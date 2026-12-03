@@ -7,7 +7,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Что такое Unix-временны́е метки, почему они начинаются с 1 января 1970 года, как конвертировать их в читаемые даты и как с ними работать на практике.",
     date: "2026-03-20",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 9,
     category: "Инструменты разработчика",
     tags: ["unix timestamp", "время", "дата", "эпоха", "разработка"],
@@ -22,7 +22,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Как работает процентное кодирование URL, какие символы нужно кодировать, в чём разница между encodeURIComponent и encodeURI, и когда кодирование URL важно для безопасности.",
     date: "2026-03-19",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 7,
     category: "Инструменты разработчика",
     tags: ["url", "кодирование", "декодирование", "процентное кодирование", "веб"],
@@ -37,7 +37,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Что такое UUID, чем отличаются версии UUID v1, v4, v5, когда использовать UUID вместо последовательных идентификаторов и как безопасно генерировать их в браузере.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 8,
     category: "Инструменты разработчика",
     tags: ["uuid", "идентификаторы", "генератор", "уникальность", "разработка"],
@@ -52,7 +52,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Как работают права доступа к файлам Unix, что означают восьмеричные коды chmod, как читать вывод ls -l и практические примеры команд chmod.",
     date: "2026-03-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 8,
     category: "Инструменты разработчика",
     tags: ["chmod", "права доступа", "linux", "unix", "файловая система"],
@@ -67,7 +67,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Что означает каждый код состояния HTTP, как интерпретировать ответы 1xx, 2xx, 3xx, 4xx и 5xx и как использовать правильные коды при проектировании API.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 7,
     category: "Инструменты разработчика",
     tags: ["http", "коды состояния", "api", "веб", "разработка"],
@@ -82,7 +82,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Как работают кодеки видео, в чём разница между H.264, H.265, VP9 и AV1, что такое битрейт и как балансировать между качеством и размером файла.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 7,
     category: "Медиаинструменты",
     tags: ["видео", "сжатие", "кодеки", "h.264", "h.265", "av1"],
@@ -97,7 +97,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Чем отличаются форматы изображений, когда использовать JPEG, PNG, WebP или AVIF, как работают алгоритмы сжатия и как выбрать правильный формат для вашего проекта.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 8,
     category: "Инструменты работы с изображениями",
     tags: ["изображения", "форматы", "jpeg", "png", "webp", "avif", "сжатие"],
@@ -112,7 +112,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Что такое EXIF-данные, какие метаданные хранятся в фотографиях, как они могут раскрыть вашу личную информацию и как безопасно удалить их перед публикацией.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 8,
     category: "Конфиденциальность и безопасность",
     tags: ["exif", "метаданные", "конфиденциальность", "фотографии", "геолокация"],
@@ -127,7 +127,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Что такое SVG, как писать SVG-код вручную, как оптимизировать SVG-файлы и почему SVG лучше растровых изображений для иконок, логотипов и иллюстраций.",
     date: "2026-03-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 9,
     category: "Инструменты разработчика",
     tags: ["svg", "векторная графика", "веб", "иконки", "анимация"],
@@ -142,7 +142,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Откуда взялся Lorem Ipsum, почему он выглядит как латынь, когда стоит и когда не стоит использовать текст-заполнитель в дизайне и прототипировании.",
     date: "2026-03-17",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 6,
     category: "Текстовые инструменты",
     tags: ["lorem ipsum", "текст-заполнитель", "дизайн", "типографика", "прототипирование"],
@@ -157,7 +157,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Полный справочник синтаксиса Markdown: заголовки, списки, ссылки, изображения, таблицы, блоки кода и расширения GitHub Flavored Markdown.",
     date: "2026-03-18",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 7,
     category: "Текстовые инструменты",
     tags: ["markdown", "форматирование", "текст", "документация", "github"],
@@ -172,7 +172,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Как работают алгоритмы diff, как читать унифицированный формат diff, когда использовать построчное, пословное и посимвольное сравнение и практические применения.",
     date: "2026-03-19",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 6,
     category: "Инструменты разработчика",
     tags: ["diff", "сравнение текста", "git", "версионирование", "разработка"],
@@ -187,7 +187,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Что такое клиентское шифрование, как работает AES-256-GCM, чем симметричное шифрование отличается от асимметричного и как безопасно шифровать текст прямо в браузере.",
     date: "2026-03-20",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 7,
     category: "Безопасность",
     tags: ["шифрование", "aes", "конфиденциальность", "безопасность", "криптография"],
@@ -202,7 +202,7 @@ export const ruPostsB4: BlogPost[] = [
     description:
       "Как работает частотный анализ слов, зачем фильтруют стоп-слова, что такое TF-IDF и как использовать частотный анализ для SEO, редактирования и академических исследований.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     readTime: 6,
     category: "Текстовые инструменты",
     tags: ["частота слов", "анализ текста", "tf-idf", "seo", "стоп-слова"],

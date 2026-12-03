@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "totp-generator | BrowseryTools";
+export const alt = "totp-generator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

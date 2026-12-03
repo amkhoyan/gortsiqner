@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="random-picker" variant="inline" />
       <p>
-        BrowseryTools <strong>Random Picker</strong> menggabungkan empat pengacak klasik dalam satu
+        Pghpegh <strong>Random Picker</strong> menggabungkan empat pengacak klasik dalam satu
         halaman: <strong>generator angka acak</strong>, <strong>pelemparan dadu</strong>, <strong>
         pelemparan koin</strong>, dan <strong>pemilih nama acak</strong> (bergaya roda) untuk undian
         dan giveaway. Semuanya berjalan secara lokal di browsermu — tidak ada server yang memutuskan
@@ -88,7 +88,7 @@ export default function Content() {
       <p>
         Aplikasi randomizer dan situs roda memang ada, tetapi kebanyakan terkubur di bawah iklan,
         meminta kamu mendaftar, atau menjalankan pengacakan di server yang tidak bisa kamu periksa.
-        Random picker BrowseryTools adalah kebalikannya: halaman statis tunggal yang melakukan
+        Random picker Pghpegh adalah kebalikannya: halaman statis tunggal yang melakukan
         pekerjaannya sepenuhnya di perangkatmu. Tidak ada yang kamu ketik — bukan peserta giveaway,
         bukan nama murid — yang pernah meninggalkan browsermu. Kamu bisa menyalin hasil apa pun ke
         clipboard, membookmark halaman, atau berbagi URL dengan rekan yang membutuhkan lemparan koin

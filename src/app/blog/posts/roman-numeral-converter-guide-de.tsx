@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="roman-numeral" variant="inline" />
       <p>
         Wenn Sie nur die Antwort brauchen, wandelt der{" "}
-        <a href="/tools/roman-numeral">BrowseryTools Römische-Zahlen-Umrechner</a> Zahlen in
+        <a href="/tools/roman-numeral">Pghpegh Römische-Zahlen-Umrechner</a> Zahlen in
         römische Zahlen und zurück in Ihrem Browser um — kostenlos, ohne Anmeldung, nichts wird
         hochgeladen. Lesen Sie weiter, um zu verstehen, wie das System tatsächlich funktioniert,
         damit Sie jedes Ergebnis selbst überprüfen können.
@@ -140,7 +140,7 @@ IV   =    4   (5 - 1)
       <p>
         Öffnen Sie den <a href="/tools/roman-numeral">Römische-Zahlen-Umrechner</a>, um beliebige
         Zahlen in beide Richtungen zu übersetzen — praktisch zum Entschlüsseln eines Urheberrechtsjahrs
-        oder zum Schreiben eines Tattoos, Titels oder Grundsteins. Auf BrowseryTools gibt es außerdem
+        oder zum Schreiben eines Tattoos, Titels oder Grundsteins. Auf Pghpegh gibt es außerdem
         einen{" "}
         <a href="/tools/calculator">wissenschaftlichen Taschenrechner</a> und einen{" "}
         <a href="/tools/percentage-calculator">Prozentrechner</a> für die Mathematik, die die Römer

@@ -100,7 +100,7 @@ export function buildJsonLd(
     },
     publisher: {
       "@type": "Organization",
-      name: "BrowseryTools",
+      name: "Pghpegh",
       url: BASE_URL,
     },
   });

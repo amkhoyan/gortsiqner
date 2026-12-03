@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "webcam-test | BrowseryTools";
+export const alt = "webcam-test | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

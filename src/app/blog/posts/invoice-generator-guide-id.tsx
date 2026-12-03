@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Kamu bisa menggunakan{" "}
-        <a href="/tools/invoice">BrowseryTools Invoice Generator</a> — gratis, tanpa daftar, semua
+        <a href="/tools/invoice">Pghpegh Invoice Generator</a> — gratis, tanpa daftar, semua
         data tersimpan di browsermu.
       </p>
 
@@ -201,7 +201,7 @@ export default function Content() {
         Itu saja.
       </p>
       <p>
-        <a href="/tools/invoice">BrowseryTools Invoice Generator</a> melakukan persis itu — tanpa
+        <a href="/tools/invoice">Pghpegh Invoice Generator</a> melakukan persis itu — tanpa
         akun, tanpa langganan, dan tidak ada yang disimpan di server mana pun. Isi detailmu, tambahkan
         item baris, atur syarat pembayaran, dan unduh PDF yang bersih. Data invoicemu tetap di
         browsermu.

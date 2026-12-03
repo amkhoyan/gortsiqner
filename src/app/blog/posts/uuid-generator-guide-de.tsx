@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="uuid-generator" variant="inline" />
       <p>
         UUIDs und andere eindeutige IDs können Sie sofort mit dem{" "}
-        <a href="/tools/uuid-generator">BrowseryTools UUID-Generator</a> erzeugen — kostenlos, ohne
+        <a href="/tools/uuid-generator">Pghpegh UUID-Generator</a> erzeugen — kostenlos, ohne
         Anmeldung, alles wird lokal in Ihrem Browser generiert.
       </p>
 
@@ -183,7 +183,7 @@ nanoid(10);    // → "IRFa-VaY2b"  (custom length)`}
         aber bei großem Datenvolumen dennoch real. Die praktische Lösung: Verwenden Sie UUID v7 oder
         CUID2 (die monoton ansteigen), und das Fragmentierungsproblem verschwindet weitgehend.
         Nutzen Sie den{" "}
-        <a href="/tools/uuid-generator">BrowseryTools UUID-Generator</a>, um v7-UUIDs zum Testen
+        <a href="/tools/uuid-generator">Pghpegh UUID-Generator</a>, um v7-UUIDs zum Testen
         Ihres Schemas zu generieren, bevor Sie sich auf ein Format festlegen.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

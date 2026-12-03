@@ -8,7 +8,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "La plupart des gens utilisent des mots de passe faibles sans le savoir. Découvrez ce qui rend un mot de passe solide, comment vérifier le vôtre instantanément et en générer d'inviolables — le tout en toute confidentialité dans votre navigateur.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Sécurité",
     tags: [
       "mot de passe",
@@ -30,7 +30,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Supprimez l'arrière-plan de vos photos instantanément grâce à l'IA, directement dans votre navigateur. Sans téléversement, sans abonnement, sans filigrane. Vos images ne quittent jamais votre appareil.",
     date: "2026-02-12",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils d'image",
     tags: [
       "suppression d'arrière-plan",
@@ -53,7 +53,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Du minuteur Pomodoro aux listes de tâches, de l'horloge mondiale au suivi des dépenses — découvrez les outils de productivité qui fonctionnent entièrement dans votre navigateur, sans aucune collecte de données.",
     date: "2026-02-10",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Productivité",
     tags: [
       "productivité",
@@ -75,7 +75,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Compression d'images, conversion de formats, redimensionnement, correction des couleurs et suppression d'arrière-plan — le tout traité localement dans votre navigateur, sans téléversement et gratuitement.",
     date: "2026-02-08",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils d'image",
     tags: [
       "compression d'image",
@@ -97,7 +97,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Générez un nombre illimité de QR codes pour tout contenu — URL, texte brut, identifiants Wi-Fi, vCards — avec une personnalisation complète. 100 % gratuit, sans inscription, fonctionne hors ligne.",
     date: "2026-02-05",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils utilitaires",
     tags: [
       "QR code",
@@ -119,7 +119,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Convertisseur de casse, générateur de Lorem ipsum, compteur de caractères, outil de comparaison de texte, éditeur Markdown et bien plus. Tout ce dont un rédacteur ou un développeur a besoin — gratuit et privé.",
     date: "2026-02-03",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils de texte",
     tags: [
       "outils de texte",
@@ -140,7 +140,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Découvrez ce qu'est l'encodage Base64, pourquoi il existe, où il est utilisé, et comment encoder et décoder des chaînes Base64 instantanément dans votre navigateur — sans aucun outil à installer.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils de développement",
     tags: [
       "base64",
@@ -161,7 +161,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Les jetons JWT sont partout dans l'authentification moderne. Découvrez ce qu'ils contiennent, comment les décoder, repérer les problèmes d'expiration et déboguer les problèmes d'authentification — le tout en toute confidentialité dans votre navigateur.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils de développement",
     tags: [
       "JWT",
@@ -184,7 +184,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Construisez visuellement des dégradés CSS linéaires, radiaux et coniques avec un aperçu en direct. Copiez du CSS prêt pour la production en un clic — sans logiciel de design.",
     date: "2026-02-20",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils de design",
     tags: ["CSS", "dégradé", "design", "frontend", "UI", "couleurs"],
     readTime: 5,
@@ -200,7 +200,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Comprenez la différence entre MD5, SHA-1, SHA-256 et SHA-512. Générez des empreintes de fichiers et de texte instantanément dans votre navigateur. Apprenez quand chaque algorithme est approprié.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Sécurité",
     tags: [
       "hachage",
@@ -222,7 +222,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Votre navigateur peut enregistrer votre écran, une fenêtre ou un onglet grâce à l'API Screen Capture. Découvrez comment capturer une vidéo pour des tutoriels, des rapports de bogues et des démonstrations — sans aucune extension.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils utilitaires",
     tags: [
       "enregistreur d'écran",
@@ -244,7 +244,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Remplissez des bases de données, prototypez des interfaces et écrivez des tests avec de faux noms, e-mails, adresses, numéros de téléphone réalistes et plus encore — exportés en JSON ou CSV, le tout dans votre navigateur.",
     date: "2026-02-16",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils de développement",
     tags: [
       "fausses données",
@@ -267,7 +267,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "La syntaxe cron reste obscure jusqu'à ce que vous compreniez les cinq champs. Apprenez à lire et écrire des expressions cron, à éviter les erreurs courantes et à analyser n'importe quelle planification instantanément dans votre navigateur.",
     date: "2026-02-14",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Outils de développement",
     tags: [
       "cron",
@@ -290,7 +290,7 @@ export const frPostsB2: BlogPost[] = [
     description:
       "Calculez votre IMC instantanément en unités métriques ou impériales. Comprenez ce que signifie ce chiffre, ses limites et à quoi correspond un poids santé pour votre taille.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Santé et forme",
     tags: ["IMC", "indice de masse corporelle", "santé", "poids", "calculateur"],
     readTime: 6,

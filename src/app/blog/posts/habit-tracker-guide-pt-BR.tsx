@@ -288,10 +288,10 @@ export default function Content() {
         possa estar offline.
       </p>
 
-      <h2>Como Funciona o Rastreador de Hábitos do BrowseryTools</h2>
+      <h2>Como Funciona o Rastreador de Hábitos do Pghpegh</h2>
       <p>
         O{" "}
-        <a href="/tools/habit-tracker">Rastreador de Hábitos do BrowseryTools</a> é projetado em
+        <a href="/tools/habit-tracker">Rastreador de Hábitos do Pghpegh</a> é projetado em
         torno dos princípios acima — simples o suficiente para você realmente usá-lo, completo
         o suficiente para fazer tudo o que um rastreador de hábitos precisa fazer.
       </p>
@@ -326,7 +326,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Seus dados de hábitos nunca saem do seu dispositivo.</strong> O Rastreador de
-        Hábitos do BrowseryTools armazena tudo no localStorage do seu navegador. Nada é enviado
+        Hábitos do Pghpegh armazena tudo no localStorage do seu navegador. Nada é enviado
         a qualquer servidor, nenhuma conta é necessária e ninguém — incluindo nós — pode ver
         quais hábitos você está rastreando. Suas rotinas privadas ficam privadas.
       </div>

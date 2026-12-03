@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="text-diff" variant="inline" />
       <p>
         Kamu bisa membandingkan dua blok teks apa pun secara instan menggunakan{" "}
-        <a href="/tools/text-diff">BrowseryTools Text Diff tool</a> — gratis, tanpa daftar,
+        <a href="/tools/text-diff">Pghpegh Text Diff tool</a> — gratis, tanpa daftar,
         semuanya tetap di browsermu.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
         </li>
       </ul>
       <p>
-        <a href="/tools/text-diff">BrowseryTools Text Diff tool</a> menyoroti perbedaan secara
+        <a href="/tools/text-diff">Pghpegh Text Diff tool</a> menyoroti perbedaan secara
         inline, sehingga mudah melihat perubahan sekilas tanpa membaca format unified diff secara
         manual.
       </p>
@@ -174,7 +174,7 @@ git diff --stat               # summary: files changed, insertions, deletions`}
         <li><strong>vimdiff</strong> — diff berdampingan berbasis terminal di dalam Vim. Kuat untuk perbandingan cepat tanpa meninggalkan terminal; kurva belajar yang curam.</li>
         <li><strong>Beyond Compare</strong> — alat desktop komersial dengan sinkronisasi folder, diff biner, dan three-way merge. Standar emas untuk perbandingan dokumen non-developer.</li>
         <li><strong>Meld</strong> — alat diff GUI gratis, lintas platform dengan dukungan three-way merge. Alternatif gratis terbaik untuk Beyond Compare.</li>
-        <li><strong>BrowseryTools Text Diff</strong> — instan, berbasis browser, tanpa instalasi. Terbaik untuk perbandingan satu kali yang cepat, terutama untuk teks yang tidak ingin kamu tempel ke layanan online.</li>
+        <li><strong>Pghpegh Text Diff</strong> — instan, berbasis browser, tanpa instalasi. Terbaik untuk perbandingan satu kali yang cepat, terutama untuk teks yang tidak ingin kamu tempel ke layanan online.</li>
       </ul>
       <ToolCTA slug="text-diff" variant="card" />
     </div>

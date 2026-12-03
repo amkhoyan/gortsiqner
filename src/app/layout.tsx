@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, IBM_Plex_Sans_Arabic } from "next/font/google";
+import {
+  Bricolage_Grotesque,
+  IBM_Plex_Sans_Arabic,
+  Noto_Sans_Armenian,
+  Unbounded,
+} from "next/font/google";
 import localFont from "next/font/local";
 import { cookies, headers } from "next/headers";
 import "./globals.css";
@@ -16,7 +21,31 @@ import {
 } from "@/lib/locales";
 import { loadMessages } from "@/lib/messages";
 
-const inter = Inter({ subsets: ["latin"] });
+// Pghpegh type system: Bricolage Grotesque (Latin body), Noto Sans Armenian
+// (Armenian glyphs for every weight), Unbounded (chunky Latin display face).
+const bricolage = Bricolage_Grotesque({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-body-latin",
+  display: "swap",
+  // No metric-matched local fallback: it would claim Armenian glyphs from a
+  // system font before Noto Sans Armenian gets a chance.
+  adjustFontFallback: false,
+  fallback: [],
+});
+const notoArmenian = Noto_Sans_Armenian({
+  subsets: ["armenian", "latin"],
+  weight: ["400", "500", "600", "700", "800", "900"],
+  variable: "--font-armenian",
+  display: "swap",
+});
+const unbounded = Unbounded({
+  subsets: ["latin", "latin-ext"],
+  weight: ["500", "700", "900"],
+  variable: "--font-display-latin",
+  display: "swap",
+  adjustFontFallback: false,
+  fallback: [],
+});
 
 // Satoshi (Fontshare/ITF free license, self-hosted) — the wordmark face only.
 // Exposed as a variable so exactly one selector opts in (.railWordmark).
@@ -38,11 +67,11 @@ const ibmPlexSansArabic = IBM_Plex_Sans_Arabic({
 
 export const metadata: Metadata = {
   title: {
-    default: "BrowseryTools — أدواتك | Free Browser-Based Productivity Tools",
-    template: "%s | BrowseryTools — أدواتك",
+    default: "Պղպեղ Pghpegh | Անվճար գործիքներ բրաուզերում",
+    template: "%s | Պղպեղ",
   },
   description:
-    "Essential browser-based tools for productivity. No servers. Full privacy. Convert files, compress images, generate passwords, format code, and more — all in your browser. | أدواتك — كل أدوات المتصفح في مكان واحد. بدون خوادم. خصوصية تامة.",
+    "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
   keywords: [
     "browser tools",
     "productivity tools",
@@ -56,18 +85,12 @@ export const metadata: Metadata = {
     "client-side tools",
     "no server required",
     "free online tools",
-    // Arabic keywords
-    "أدواتك",
-    "أدوات متصفح",
-    "أدوات مجانية",
-    "أدوات إنتاجية",
-    "خصوصية تامة",
-    "بدون خوادم",
-    "أدوات الويب",
-    "تحويل الملفات",
-    "ضغط الصور",
-    "مولد كلمات المرور",
-    "أدوات مجانية للمطورين",
+    // Armenian keywords
+    "Պղպեղ",
+    "անվճար գործիքներ",
+    "նկարի սեղմում",
+    "PDF գործիքներ",
+    "գաղտնաբառի գեներատոր",
   ],
   authors: [{ name: "aghyadev" }],
   creator: "aghyadev",
@@ -83,27 +106,27 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "hy_AM",
     alternateLocale: ogAlternateLocales(),
     url: "https://browserytools.com",
-    title: "BrowseryTools — أدواتك | Free Browser-Based Productivity Tools",
+    title: "Պղպեղ Pghpegh | Անվճար գործիքներ բրաուզերում",
     description:
-      "Essential browser-based tools for productivity. No servers. Full privacy. | أدواتك — كل أدوات المتصفح في مكان واحد. بدون خوادم. خصوصية تامة.",
-    siteName: "BrowseryTools — أدواتك",
+      "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
+    siteName: "Պղպեղ",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "BrowseryTools - Essential Browser-Based Productivity Tools",
+        alt: "Pghpegh - Essential Browser-Based Productivity Tools",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BrowseryTools — أدواتك | Free Browser-Based Productivity Tools",
+    title: "Պղպեղ Pghpegh | Անվճար գործիքներ բրաուզերում",
     description:
-      "Essential browser-based tools for productivity. No servers. Full privacy. | أدواتك — كل أدوات المتصفح في مكان واحد. بدون خوادم. خصوصية تامة.",
+      "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
     images: ["/og-image.png"],
     creator: "@aghyadev",
     site: "@aghyadev",
@@ -140,7 +163,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "BrowseryTools",
+    title: "Pghpegh",
   },
   other: {
     "msapplication-TileColor": "#161615",
@@ -193,10 +216,10 @@ export default async function RootLayout({
     <html
       lang={initialLocale}
       dir={getDir(initialLocale)}
-      className={`${ibmPlexSansArabic.variable} ${satoshi.variable}`}
+      className={`${ibmPlexSansArabic.variable} ${satoshi.variable} ${bricolage.variable} ${notoArmenian.variable} ${unbounded.variable}`}
       suppressHydrationWarning
     >
-      <body className={inter.className}>
+      <body>
         <Providers
           initialLocale={initialLocale}
           initialMessages={initialMessages}

@@ -26,7 +26,7 @@ export default function Content() {
 
       <h2>Make a Mind Map in Your Browser — No Install Required</h2>
       <p>
-        The <a href="/tools/mind-map">BrowseryTools Mind Map Maker</a> is a node-based editor that opens
+        The <a href="/tools/mind-map">Pghpegh Mind Map Maker</a> is a node-based editor that opens
         instantly in any modern browser. There is nothing to download, no extension to approve, and no account
         to create. You start with a single &ldquo;Main Idea&rdquo; node in the center of the canvas, and from
         there you build outward. Here is the full workflow:
@@ -116,7 +116,7 @@ export default function Content() {
       <p>
         Open the <a href="/tools/mind-map">free online mind map maker</a>, double-click the central node to
         name your topic, and start adding branches. Everything saves automatically, exports cleanly, and stays
-        on your device. While you are exploring BrowseryTools, you might also like the{" "}
+        on your device. While you are exploring Pghpegh, you might also like the{" "}
         <a href="/tools/mermaid">Mermaid Diagram Viewer</a> for flowcharts and sequence diagrams, the{" "}
         <a href="/tools/notepad">Notepad</a> for quick notes, and the{" "}
         <a href="/tools/markdown-editor">Markdown Editor</a> for turning your outline into a finished document.

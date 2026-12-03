@@ -49,7 +49,7 @@ export async function generateMetadata({
       url,
       title: metaTitle,
       description: metaDescription,
-      siteName: "BrowseryTools — أدواتك",
+      siteName: "Պղպեղ",
       images: [
         {
           url: "/og-image.png",
@@ -104,7 +104,7 @@ export default async function Page({
       inLanguage: "en",
       isPartOf: {
         "@type": "WebSite",
-        name: "BrowseryTools",
+        name: "Pghpegh",
         url: BASE_URL,
       },
       about: {
@@ -113,7 +113,7 @@ export default async function Page({
       },
       publisher: {
         "@type": "Organization",
-        name: "BrowseryTools",
+        name: "Pghpegh",
         url: BASE_URL,
       },
     },

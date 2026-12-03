@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="word-frequency" variant="inline" />
       <p>
         Vous pouvez analyser la fréquence des mots de n'importe quel texte instantanément grâce à l'outil{" "}
-        <a href="/tools/word-frequency">Analyseur de fréquence des mots BrowseryTools</a> — gratuit,
+        <a href="/tools/word-frequency">Analyseur de fréquence des mots Pghpegh</a> — gratuit,
         sans inscription, tout reste dans votre navigateur.
       </p>
 
@@ -109,7 +109,7 @@ IDF = log(total documents / documents containing term)`}
       </ul>
       <p>
         Essayez de coller un brouillon de votre propre écriture dans l'outil{" "}
-        <a href="/tools/word-frequency">Analyseur de fréquence des mots BrowseryTools</a>. Les 20
+        <a href="/tools/word-frequency">Analyseur de fréquence des mots Pghpegh</a>. Les 20
         premiers mots de contenu, après filtrage des mots vides, devraient refléter fidèlement les
         concepts centraux du texte. Si ce n'est pas le cas, le brouillon a probablement besoin d'un
         travail structurel.

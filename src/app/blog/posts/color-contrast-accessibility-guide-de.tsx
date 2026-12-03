@@ -13,7 +13,7 @@ export default function Content() {
         am häufigsten verletzten Aspekte der Web-Zugänglichkeit, und er gehört auch zu den einfachsten
         zu behebenden, sobald man die Regeln versteht. Dieser Leitfaden erklärt den Standard, die
         Mathematik, die häufigen Fehler und wie man den{" "}
-        <a href="/tools/contrast-checker">BrowseryTools Farbkontrast-Prüfer</a> verwendet, um jedes
+        <a href="/tools/contrast-checker">Pghpegh Farbkontrast-Prüfer</a> verwendet, um jedes
         Farbpaar sofort im Browser zu überprüfen.
       </p>
 
@@ -392,9 +392,9 @@ L = 0.2126 × R_linear + 0.7152 × G_linear + 0.0722 × B_linear`}
         <li>Alle unter kognitiver Belastung – bei Müdigkeit oder Ablenkung reduziert hoher Kontrast Lesefehler</li>
       </ul>
 
-      <h2>So verwendet man den BrowseryTools Farbkontrast-Prüfer</h2>
+      <h2>So verwendet man den Pghpegh Farbkontrast-Prüfer</h2>
       <p>
-        Der <a href="/tools/contrast-checker">BrowseryTools Farbkontrast-Prüfer</a> macht es
+        Der <a href="/tools/contrast-checker">Pghpegh Farbkontrast-Prüfer</a> macht es
         kinderleicht, jede Farbkombination gegen WCAG-Standards zu prüfen:
       </p>
       <ul>

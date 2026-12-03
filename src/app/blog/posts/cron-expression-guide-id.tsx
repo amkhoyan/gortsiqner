@@ -389,10 +389,10 @@ cron(0 0 1 * ? *)           # First day of every month at midnight`}</pre>
         valid (atau berarti sesuatu yang berbeda) di AWS EventBridge, Quartz, atau konteks node-cron.
       </div>
 
-      <h2>Cara Menggunakan Cron Parser BrowseryTools</h2>
+      <h2>Cara Menggunakan Cron Parser Pghpegh</h2>
       <p>
         Menulis ekspresi cron dari awal adalah satu keahlian — memvalidasi bahwa Anda menulisnya dengan
-        benar adalah keahlian lain. <a href="/tools/cron-parser">Cron Parser BrowseryTools</a> memudahkan
+        benar adalah keahlian lain. <a href="/tools/cron-parser">Cron Parser Pghpegh</a> memudahkan
         verifikasi ekspresi apa pun sebelum masuk ke produksi.
       </p>
       <p>Tempelkan ekspresi cron 5-field (atau 6-field) apa pun ke dalam alat dan dapatkan secara instan:</p>

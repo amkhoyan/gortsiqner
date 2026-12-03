@@ -19,7 +19,8 @@ import { tools } from "@/lib/tools-config";
 import { LEGAL_LICENSE_URL } from "@/components/legal/legal-document";
 import s from "./footer.module.css";
 
-const GITHUB_URL = "https://github.com/aghyad97/browserytools";
+import { SOURCE_URL, UPSTREAM_URL } from "@/lib/brand";
+const GITHUB_URL = SOURCE_URL;
 
 /* Locale-independent matrix — category id + tool slugs; labels via i18n. */
 const MATRIX = tools
@@ -72,6 +73,15 @@ export default function Footer() {
           rel="noopener noreferrer"
         >
           {tRail("github")}
+        </a>
+        {/* Attribution to the upstream project this fork is based on. */}
+        <a
+          className={s.metaLink}
+          href={UPSTREAM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          BrowseryTools (AGPL-3.0)
         </a>
         <a
           className={s.metaLink}

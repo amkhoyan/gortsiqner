@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "classroom-timer | BrowseryTools";
+export const alt = "classroom-timer | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

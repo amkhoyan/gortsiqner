@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="prompt-formatter" variant="inline" />
       <p>
         Puedes usar el{" "}
-        <a href="/tools/prompt-formatter">Formateador de Prompts de BrowseryTools</a> —gratis, sin
+        <a href="/tools/prompt-formatter">Formateador de Prompts de Pghpegh</a> —gratis, sin
         registro, todo se queda en tu navegador— para limpiar, reestructurar y refinar tus prompts
         antes de enviarlos a cualquier modelo de IA.
       </p>
@@ -203,7 +203,7 @@ Subject line + email body, under 150 words`}
       <h2>Cómo Usar el Formateador de Prompts</h2>
       <p>
         El{" "}
-        <a href="/tools/prompt-formatter">Formateador de Prompts de BrowseryTools</a> te ayuda a aplicar
+        <a href="/tools/prompt-formatter">Formateador de Prompts de Pghpegh</a> te ayuda a aplicar
         estas técnicas sin memorizar cada regla. Pega tu prompt en bruto, elige la estructura que se
         adapte a tu caso de uso y obtén una versión limpia y bien organizada lista para enviar a
         ChatGPT, Claude, Gemini o cualquier otro modelo. No se necesita cuenta y tus prompts nunca

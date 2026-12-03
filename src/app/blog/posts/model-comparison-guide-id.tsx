@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="model-comparison" variant="inline" />
       <p>
         Anda dapat menggunakan{" "}
-        <a href="/tools/model-comparison">BrowseryTools Model Comparison tool</a> — gratis, tanpa
+        <a href="/tools/model-comparison">Pghpegh Model Comparison tool</a> — gratis, tanpa
         pendaftaran, semuanya tetap di browser Anda — untuk membandingkan model secara berdampingan
         di berbagai dimensi kunci sebelum membuat keputusan.
       </p>
@@ -169,7 +169,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Uji dengan{" "}
-          <a href="/tools/model-comparison">BrowseryTools Model Comparison tool</a></strong> — Lihat
+          <a href="/tools/model-comparison">Pghpegh Model Comparison tool</a></strong> — Lihat
           spesifikasi model, harga, dan ukuran jendela konteks berdampingan untuk dengan cepat
           mempersempit kandidat sebelum menjalankan suite test Anda.
         </li>
@@ -211,7 +211,7 @@ export default function Content() {
         memenuhi tolok ukur kualitas Anda dengan biaya terendah, dengan jendela konteks yang dibutuhkan
         aplikasi Anda, dan keandalan yang diharapkan pengguna Anda. Mulailah dengan membandingkan
         spesifikasi dan harga dengan{" "}
-        <a href="/tools/model-comparison">BrowseryTools Model Comparison tool</a>, lalu jalankan
+        <a href="/tools/model-comparison">Pghpegh Model Comparison tool</a>, lalu jalankan
         evaluasi Anda sendiri pada contoh nyata sebelum berkomitmen pada model di produksi.
       </p>
 

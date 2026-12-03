@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "word-frequency | BrowseryTools";
+export const alt = "word-frequency | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

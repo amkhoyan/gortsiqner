@@ -16,7 +16,7 @@ export default function Content() {
         20% da sintaxe que cobre 80% dos casos de uso do mundo real: classes de caracteres,
         quantificadores, âncoras, grupos e flags. Ao longo do caminho, você pode testar cada
         exemplo no{" "}
-        <a href="/tools/regex-tester">Testador de Regex do BrowseryTools</a> — gratuito, sem
+        <a href="/tools/regex-tester">Testador de Regex do Pghpegh</a> — gratuito, sem
         cadastro, tudo fica no seu navegador.
       </p>
 
@@ -202,7 +202,7 @@ export default function Content() {
       </p>
       <p>
         O{" "}
-        <a href="/tools/regex-tester">Testador de Regex do BrowseryTools</a> permite que você
+        <a href="/tools/regex-tester">Testador de Regex do Pghpegh</a> permite que você
         escreva um padrão, cole strings de teste e veja todas as correspondências destacadas
         instantaneamente. Roda inteiramente no seu navegador, para que você possa testar com
         dados reais — logs, entrada do usuário, strings de produção — sem enviar nada a um servidor.

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "pomodoro | BrowseryTools";
+export const alt = "pomodoro | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

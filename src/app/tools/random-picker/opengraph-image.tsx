@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "random-picker | BrowseryTools";
+export const alt = "random-picker | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

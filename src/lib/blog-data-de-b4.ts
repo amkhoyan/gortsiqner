@@ -7,7 +7,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Alles, was Entwickler über Unix-Zeit wissen müssen — was die Epoche ist, das Y2K38-Problem, Timestamp-Konvertierungen in JavaScript, Python und SQL, die Millisekunden-vs.-Sekunden-Falle, Zeitzonenbehandlung sowie Timestamps in JWTs und Datenbanken.",
     date: "2026-03-20",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["unix timestamp", "epoche", "datetime", "javascript", "python", "zeitzone"],
     readTime: 9,
@@ -21,7 +21,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Erfahren Sie, warum Sonderzeichen URLs beschädigen, wie Prozent-Kodierung auf Byte-Ebene funktioniert, der entscheidende Unterschied zwischen encodeURI und encodeURIComponent und häufige Kodierungsfehler in echten Anwendungen.",
     date: "2026-03-19",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["URL-Kodierung", "Prozent-Kodierung", "HTTP", "Webentwicklung", "JavaScript"],
     readTime: 7,
@@ -35,7 +35,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Ein tiefer Einblick in UUID v1, v4 und v7, NanoID und CUID2 — was jedes Format ist, wie Kollisionswahrscheinlichkeit funktioniert und wann Sie welches für Datenbankprimärschlüssel, URLs und verteilte Systeme verwenden.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["UUID", "NanoID", "CUID", "Datenbank", "verteilte Systeme", "Bezeichner"],
     readTime: 8,
@@ -49,7 +49,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Ein vollständiger Leitfaden zu Unix-Dateiberechtigungen — das Eigentümer/Gruppe/Andere-Modell, Oktalnotation (755, 644, 777), symbolische Notation, Setuid/Setgid/Sticky Bit und Praxisbeispiele für Webserver und SSH-Schlüssel.",
     date: "2026-03-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["chmod", "Linux", "Dateiberechtigungen", "Unix", "Sicherheit", "Systemadministration"],
     readTime: 8,
@@ -63,7 +63,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Eine praktische Referenz für HTTP-Statuscodes — die fünf Kategorien, Tiefblicke auf 200, 201, 204, 301, 302, 304, 400, 401, 403, 404, 409, 422, 429, 500, 502, 503 sowie Leitlinien zum REST-API-Design und Debugging in DevTools.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["HTTP", "Statuscodes", "REST API", "Webentwicklung", "Debugging"],
     readTime: 7,
@@ -77,7 +77,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Ein praktischer Leitfaden zur Videokomprimierung: wie Codecs wie H.264, H.265, VP9 und AV1 funktionieren, was die Dateigröße wirklich steuert, verlustfreie vs. verlustbehaftete Komprimierung und die besten Einstellungen für E-Mail, Web, soziale Medien und Archivierung.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Medien-Tools",
     tags: ["Videokomprimierung", "H.264", "Codec", "Dateigröße", "Videobearbeitung"],
     readTime: 7,
@@ -91,7 +91,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Verstehen Sie, wie JPEG, PNG, WebP und AVIF Bilder intern komprimieren, wann Sie jedes Format einsetzen, wie sie Core Web Vitals beeinflussen und wie Sie das richtige Format für den richtigen Browser ausliefern.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Bild-Tools",
     tags: ["Bildformate", "JPEG", "PNG", "WebP", "AVIF", "Web-Performance", "Core Web Vitals"],
     readTime: 8,
@@ -105,7 +105,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "EXIF-Daten betten GPS-Koordinaten, Geräteseriennummern und Zeitstempel in jedes Foto ein, das Sie aufnehmen. Erfahren Sie, was aufgezeichnet wird, die realen Datenschutzrisiken, bekannte Fälle wo Standorte enthüllt wurden und wie man sie anzeigt und entfernt.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Datenschutz & Sicherheit",
     tags: ["EXIF", "Metadaten", "Datenschutz", "GPS", "Fotosicherheit", "Bilddaten"],
     readTime: 8,
@@ -119,7 +119,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Alles über SVG: das XML-basierte Vektorformat, das unendlich skaliert, wie Kernelemente wie path und viewBox funktionieren, CSS-Gestaltung und Animation, SVGO-Optimierung, XSS-Risiken durch nutzerhochgeladene SVGs und wann SVG in PNG konvertiert werden soll.",
     date: "2026-03-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["SVG", "Vektorgrafiken", "Webentwicklung", "CSS", "SVGO", "Icons"],
     readTime: 9,
@@ -133,7 +133,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Die ganze Geschichte hinter Lorem Ipsum — von Ciceros philosophischem Text aus 45 v. Chr. bis zu modernen Design-Workflows. Erfahren Sie, wann Sie es verwenden, wann Sie es vermeiden und wie Sie genau die Menge generieren, die Sie benötigen.",
     date: "2026-03-17",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Text-Tools",
     tags: ["lorem ipsum", "Platzhaltertext", "Design", "Typografie"],
     readTime: 6,
@@ -147,7 +147,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Ein umfassender Leitfaden zu Markdown — wer es erstellt hat und warum, vollständige Syntaxreferenz von Grundlagen bis erweiterten Funktionen, Markdown-Varianten (CommonMark, GFM, MDX) und häufige Fehler zu vermeiden.",
     date: "2026-03-18",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Text-Tools",
     tags: ["markdown", "Syntax", "Schreiben", "Dokumentation", "Entwickler"],
     readTime: 7,
@@ -161,7 +161,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Erfahren Sie, wie Text-Diff-Algorithmen funktionieren, wie man Unified-Diff-Ausgaben liest, den Unterschied zwischen Zeilen- und Wortebene-Diffs und wie git diff intern funktioniert.",
     date: "2026-03-19",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Entwickler-Tools",
     tags: ["diff", "Textvergleich", "git", "Code-Review", "Dateivergleich"],
     readTime: 6,
@@ -175,7 +175,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Ein praktischer Leitfaden zur browserbasierten Textverschlüsselung — was clientseitige Verschlüsselung wirklich bedeutet, symmetrische vs. asymmetrische Algorithmen, Schlüsselableitung aus Passwörtern und die realen Grenzen der In-Browser-Kryptografie.",
     date: "2026-03-20",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Sicherheit",
     tags: ["Verschlüsselung", "AES", "Sicherheit", "Datenschutz", "Kryptografie", "Browser"],
     readTime: 7,
@@ -189,7 +189,7 @@ export const dePostsB4: BlogPost[] = [
     description:
       "Wie Wortfrequenzanalyse Schreibmuster, Schlüsselwortdichte und Dokumentthemen enthüllt. Behandelt Stoppwörter, TF-IDF einfach erklärt, Anwendungsfälle für Autoren und SEO sowie akademische Anwendungen wie Autorschaftsattribution.",
     date: "2026-05-21",
-    author: "BrowseryTools Team",
+    author: "Pghpegh Team",
     category: "Text-Tools",
     tags: ["Wortfrequenz", "Textanalyse", "SEO", "Schreiben", "NLP", "Inhalt"],
     readTime: 6,

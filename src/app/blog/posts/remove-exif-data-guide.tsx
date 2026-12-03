@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="exif-remover" variant="inline" />
       <p>
         You can <strong>strip metadata from a photo</strong> right now with the{" "}
-        <a href="/tools/exif-remover">BrowseryTools EXIF Remover</a> — free, no sign-up, and the image
+        <a href="/tools/exif-remover">Pghpegh EXIF Remover</a> — free, no sign-up, and the image
         never leaves your browser.
       </p>
 
@@ -58,7 +58,7 @@ export default function Content() {
       <p>
         The cleanest way to strip metadata in the browser is to <em>re-encode the pixels</em>. When an image
         is drawn onto an HTML canvas and exported again, the browser writes a brand-new file containing only
-        the pixel data — none of the original EXIF header survives. That is exactly how the BrowseryTools
+        the pixel data — none of the original EXIF header survives. That is exactly how the Pghpegh
         EXIF Remover works:
       </p>
       <ol>

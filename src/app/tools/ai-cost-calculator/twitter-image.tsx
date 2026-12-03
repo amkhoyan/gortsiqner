@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "ai-cost-calculator | BrowseryTools";
+export const alt = "ai-cost-calculator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -9,7 +9,7 @@ export default function Content() {
         properties repeat in predictable patterns. Whether you are a student cramming for a chemistry exam, a
         developer building a science app, or simply curious about why gold sits next to platinum, having a
         fast, clean periodic table at your fingertips is genuinely useful. That is exactly what the{" "}
-        <a href="/tools/periodic-table">BrowseryTools interactive periodic table</a> gives you: all 118
+        <a href="/tools/periodic-table">Pghpegh interactive periodic table</a> gives you: all 118
         elements, color-coded, searchable, and clickable, running entirely in your browser with nothing to
         install.
       </p>

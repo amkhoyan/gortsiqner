@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "qr-generator | BrowseryTools";
+export const alt = "qr-generator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

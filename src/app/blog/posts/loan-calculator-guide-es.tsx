@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Puedes usar la{" "}
-        <a href="/tools/loan-calculator">Calculadora de Préstamos de BrowseryTools</a> — gratuita,
+        <a href="/tools/loan-calculator">Calculadora de Préstamos de Pghpegh</a> — gratuita,
         sin registro, todo permanece en tu navegador.
       </p>
 
@@ -50,7 +50,7 @@ export default function Content() {
       </p>
       <p>
         No necesitas calcular esto a mano. La{" "}
-        <a href="/tools/loan-calculator">Calculadora de Préstamos de BrowseryTools</a> aplica la
+        <a href="/tools/loan-calculator">Calculadora de Préstamos de Pghpegh</a> aplica la
         fórmula al instante — pero entender lo que hace la fórmula te ayuda a interpretar los
         resultados de forma inteligente.
       </p>
@@ -199,7 +199,7 @@ export default function Content() {
       </p>
       <p>
         Calcula los números antes de refinanciar. La{" "}
-        <a href="/tools/loan-calculator">Calculadora de Préstamos de BrowseryTools</a> te permite
+        <a href="/tools/loan-calculator">Calculadora de Préstamos de Pghpegh</a> te permite
         comparar escenarios en paralelo — ajusta el plazo y observa el impacto exacto sobre el
         total de intereses pagados antes de tomar ninguna decisión.
       </p>

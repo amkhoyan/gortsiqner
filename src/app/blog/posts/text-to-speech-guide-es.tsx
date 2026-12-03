@@ -8,7 +8,7 @@ export default function Content() {
         instalar, sin suscripción, sin cuenta, sin subida de archivos. Si alguna vez has querido escuchar un artículo
         en lugar de leerlo, corregir un ensayo de oído o generar una locución rápida para un borrador, tu
         navegador ya tiene el motor para hacerlo — y la herramienta{" "}
-        <a href="/tools/text-to-speech">Texto a Voz de BrowseryTools</a> convierte ese motor en una interfaz sencilla y
+        <a href="/tools/text-to-speech">Texto a Voz de Pghpegh</a> convierte ese motor en una interfaz sencilla y
         gratuita que puedes usar en segundos.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
       <h2>Pruébalo ahora</h2>
       <p>
         Abre la <a href="/tools/text-to-speech">herramienta de Texto a Voz</a>, pega algo de texto, elige una voz y
-        pulsa reproducir. Es gratis, privada e instantánea. Ya que estás aquí, explora el resto de BrowseryTools —
+        pulsa reproducir. Es gratis, privada e instantánea. Ya que estás aquí, explora el resto de Pghpegh —
         desde un <a href="/tools/text-counter">contador de texto</a> y un{" "}
         <a href="/tools/text-case">conversor de mayúsculas y minúsculas</a> hasta un{" "}
         <a href="/tools/markdown-editor">editor de Markdown</a> — todos ejecutándose íntegramente en tu navegador, sin

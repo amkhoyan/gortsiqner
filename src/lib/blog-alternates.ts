@@ -12,12 +12,12 @@
  * base (`ibqa-aljihaz-mustayqizan-ar`), so they form single-member families and
  * honestly declare no alternates rather than being guessed into the wrong one.
  */
-import { SITE_URL, localeCodes, defaultLocale, type Locale } from "./locales";
+import { SITE_URL, localeCodes, type Locale } from "./locales";
 import { blogPosts, getPostLocale } from "./blog-data";
 
 /** Strip a trailing `-<locale>` suffix, if the post is a suffixed translation. */
 function baseSlug(slug: string, locale: Locale): string {
-  if (locale === defaultLocale) return slug;
+  if (locale === "en") return slug;
   const suffix = `-${locale}`;
   return slug.endsWith(suffix) ? slug.slice(0, -suffix.length) : slug;
 }
@@ -63,7 +63,7 @@ export function blogHreflang(slug: string): Record<string, string> | undefined {
   if (entries.length < 2) return undefined;
 
   const languages: Record<string, string> = Object.fromEntries(entries);
-  const english = family[defaultLocale];
+  const english = family.en;
   if (english) languages["x-default"] = `${SITE_URL}/blog/${english}`;
   return languages;
 }

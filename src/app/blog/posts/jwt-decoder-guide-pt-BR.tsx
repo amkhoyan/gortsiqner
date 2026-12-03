@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="jwt-decoder" variant="inline" />
       <p>
-        O <a href="/tools/jwt-decoder">Decodificador de JWT do BrowseryTools</a> permite que você cole qualquer token JWT e
+        O <a href="/tools/jwt-decoder">Decodificador de JWT do Pghpegh</a> permite que você cole qualquer token JWT e
         veja instantaneamente seu cabeçalho, payload e status de expiração decodificados — tudo no seu navegador, com o token
         nunca saindo do seu dispositivo.
       </p>
@@ -182,7 +182,7 @@ export default function Content() {
         semanas) são mais convenientes, mas mais perigosos se comprometidos.
       </p>
       <p>
-        O <a href="/tools/jwt-decoder">Decodificador de JWT do BrowseryTools</a> lê automaticamente as claims <code>exp</code>{" "}
+        O <a href="/tools/jwt-decoder">Decodificador de JWT do Pghpegh</a> lê automaticamente as claims <code>exp</code>{" "}
         e <code>iat</code> e as exibe como datas legíveis por humanos junto com os timestamps Unix brutos,
         para que você nunca precise fazer a conta de cabeça manualmente.
       </p>
@@ -259,7 +259,7 @@ export default function Content() {
         claims (como mostrar o nome do usuário em uma interface), nunca para tomar decisões de autorização.
       </div>
 
-      <h2>Como usar o Decodificador de JWT do BrowseryTools</h2>
+      <h2>Como usar o Decodificador de JWT do Pghpegh</h2>
       <p>
         Abra o <a href="/tools/jwt-decoder">Decodificador de JWT</a> e cole seu token no campo de entrada.
         A ferramenta divide o token imediatamente nos dois pontos e exibe:
@@ -292,7 +292,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Seus tokens permanecem privados:</strong> Os tokens JWT frequentemente contêm IDs de usuário, endereços de e-mail,
-        papéis e outros dados pessoais. O Decodificador de JWT do BrowseryTools processa seu token inteiramente no seu
+        papéis e outros dados pessoais. O Decodificador de JWT do Pghpegh processa seu token inteiramente no seu
         navegador — ele nunca é enviado a qualquer servidor, nunca é registrado e nunca é armazenado. Você pode colar com segurança
         tokens de produção para inspecioná-los sem se preocupar com exposição. Quando você fecha a aba, ele desaparece.
       </div>
@@ -301,7 +301,7 @@ export default function Content() {
       <p>
         Seja depurando um token expirado, inspecionando claims de um provedor OAuth, verificando quais
         papéis foram concedidos a um usuário ou simplesmente tentando entender o que o seu sistema de autenticação está
-        de fato emitindo — o <a href="/tools/jwt-decoder">Decodificador de JWT do BrowseryTools</a> dá a você as
+        de fato emitindo — o <a href="/tools/jwt-decoder">Decodificador de JWT do Pghpegh</a> dá a você as
         respostas instantaneamente. Sem registro, sem extensões para instalar, sem dados enviados para lugar nenhum.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

@@ -19,7 +19,7 @@ export default function Content() {
       </p>
       <p>
         Kamu bisa menggunakan{" "}
-        <a href="/tools/timezone-converter">BrowseryTools Timezone Converter</a> — gratis, tanpa
+        <a href="/tools/timezone-converter">Pghpegh Timezone Converter</a> — gratis, tanpa
         daftar, semua data tersimpan di browsermu.
       </p>
 
@@ -121,7 +121,7 @@ export default function Content() {
           <strong>Gunakan alat yang menampilkan beberapa zona waktu secara bersamaan.</strong> Jam
           dunia yang menampilkan UTC, setiap waktu lokal anggota tim saat ini, dan offset memudahkan
           pengecekan sekilas tanpa aritmatika mental.{" "}
-          <a href="/tools/timezone-converter">BrowseryTools Timezone Converter</a> memungkinkan kamu
+          <a href="/tools/timezone-converter">Pghpegh Timezone Converter</a> memungkinkan kamu
           membandingkan beberapa kota sekaligus.
         </li>
         <li>

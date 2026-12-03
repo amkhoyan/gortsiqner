@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "sql-formatter | BrowseryTools";
+export const alt = "sql-formatter | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

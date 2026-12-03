@@ -202,12 +202,12 @@ export default function Content() {
       <h2>Verifique a força da sua senha atual instantaneamente</h2>
       <p>
         Antes de mudar qualquer coisa, vale a pena entender exatamente o quão fortes são suas senhas atuais.
-        O BrowseryTools oferece um verificador de força de senha gratuito e privado que analisa sua senha localmente — os
+        O Pghpegh oferece um verificador de força de senha gratuito e privado que analisa sua senha localmente — os
         caracteres que você digita nunca saem do seu navegador.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Experimente agora:</strong> Acesse o{" "}
-        <a href="/tools/password-strength">Verificador de Força de Senha do BrowseryTools</a> para ver exatamente como suas
+        <a href="/tools/password-strength">Verificador de Força de Senha do Pghpegh</a> para ver exatamente como suas
         senhas pontuam. A ferramenta verifica o comprimento, a diversidade de caracteres, padrões comuns e correspondências de dicionário — e
         informa quanto tempo levaria, de forma realista, para quebrá-la.
       </div>
@@ -223,7 +223,7 @@ export default function Content() {
         estruturas previsíveis. A solução é deixar que uma máquina gere a aleatoriedade para você.
       </p>
       <p>
-        O <a href="/tools/password-generator">Gerador de Senhas do BrowseryTools</a> cria senhas criptograficamente
+        O <a href="/tools/password-generator">Gerador de Senhas do Pghpegh</a> cria senhas criptograficamente
         aleatórias usando o gerador de números aleatórios seguro embutido no seu navegador. Você pode personalizar:
       </p>
       <ul>
@@ -233,7 +233,7 @@ export default function Content() {
         <li>A quantidade de senhas a gerar de uma vez</li>
       </ul>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Garantia de privacidade:</strong> O gerador de senhas do BrowseryTools roda inteiramente no seu navegador usando
+        <strong>Garantia de privacidade:</strong> O gerador de senhas do Pghpegh roda inteiramente no seu navegador usando
         a Web Crypto API. Nenhuma senha jamais é transmitida a qualquer servidor. A geração acontece no seu dispositivo,
         apenas para os seus olhos.
       </div>
@@ -300,7 +300,7 @@ export default function Content() {
       <h2>Comece agora mesmo — leva 2 minutos</h2>
       <p>
         Você não precisa reformular tudo de uma vez. Comece pelas suas contas mais críticas: e-mail, banco
-        e sua principal rede social. Substitua essas senhas primeiro usando o Gerador de Senhas do BrowseryTools,
+        e sua principal rede social. Substitua essas senhas primeiro usando o Gerador de Senhas do Pghpegh,
         depois verifique a força do que você já tem usando o Verificador de Força de Senha.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>
@@ -324,7 +324,7 @@ export default function Content() {
       </div>
       <p>
         Ambas as ferramentas rodam inteiramente no seu navegador. Suas senhas nunca são transmitidas, registradas ou armazenadas em qualquer lugar
-        fora do seu próprio dispositivo. Essa é a promessa do BrowseryTools — ferramentas poderosas que genuinamente respeitam sua
+        fora do seu próprio dispositivo. Essa é a promessa do Pghpegh — ferramentas poderosas que genuinamente respeitam sua
         privacidade.
       </p>
       <ToolCTA slug="password-strength" variant="card" />

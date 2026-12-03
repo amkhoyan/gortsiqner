@@ -8,7 +8,7 @@ export default function Content() {
         Sem aplicativo para instalar, sem assinatura, sem conta, sem envio. Se você já quis ouvir um artigo em vez
         de lê-lo, revisar uma redação de ouvido ou gerar uma narração rápida para um rascunho, seu navegador já tem
         o motor para fazer isso — e a ferramenta{" "}
-        <a href="/tools/text-to-speech">Texto para Fala do BrowseryTools</a> transforma esse motor em uma interface
+        <a href="/tools/text-to-speech">Texto para Fala do Pghpegh</a> transforma esse motor em uma interface
         simples e gratuita que você pode usar em segundos.
       </p>
 
@@ -118,7 +118,7 @@ export default function Content() {
       <h2>Experimente agora</h2>
       <p>
         Abra a <a href="/tools/text-to-speech">ferramenta de Texto para Fala</a>, cole algum texto, escolha uma voz
-        e pressione play. É gratuita, privada e instantânea. Já que está por aqui, explore o resto do BrowseryTools
+        e pressione play. É gratuita, privada e instantânea. Já que está por aqui, explore o resto do Pghpegh
         — de um <a href="/tools/text-counter">contador de texto</a> e{" "}
         <a href="/tools/text-case">conversor de maiúsculas/minúsculas</a> a um{" "}
         <a href="/tools/markdown-editor">editor de Markdown</a> — tudo rodando inteiramente no seu navegador, sem

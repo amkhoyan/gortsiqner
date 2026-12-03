@@ -8,7 +8,7 @@ export default function Content() {
         install, no subscription, no account, no upload. If you have ever wanted to listen to an article
         instead of reading it, proofread an essay by ear, or generate a quick voiceover for a draft, your
         browser already has the engine to do it — and the{" "}
-        <a href="/tools/text-to-speech">BrowseryTools Text to Speech</a> tool turns that engine into a simple,
+        <a href="/tools/text-to-speech">Pghpegh Text to Speech</a> tool turns that engine into a simple,
         free interface you can use in seconds.
       </p>
       <ToolCTA slug="text-to-speech" variant="inline" />
@@ -115,7 +115,7 @@ export default function Content() {
       <h2>Try It Now</h2>
       <p>
         Open the <a href="/tools/text-to-speech">Text to Speech tool</a>, paste some text, choose a voice, and
-        press play. It is free, private, and instant. While you are here, explore the rest of BrowseryTools —
+        press play. It is free, private, and instant. While you are here, explore the rest of Pghpegh —
         from a <a href="/tools/text-counter">text counter</a> and{" "}
         <a href="/tools/text-case">case converter</a> to a{" "}
         <a href="/tools/markdown-editor">Markdown editor</a> — all running entirely in your browser, with no

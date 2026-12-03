@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        <strong>BrowseryTools</strong> regroupe les utilitaires de développement les plus essentiels dans une suite unique, rapide et axée sur la confidentialité. Tout s&apos;exécute localement dans votre navigateur. Aucun téléversement. Aucune clé d&apos;API. Aucune limite de débit. Ce guide passe en revue chaque outil et vous montre exactement quand et pourquoi vous y feriez appel.
+        <strong>Pghpegh</strong> regroupe les utilitaires de développement les plus essentiels dans une suite unique, rapide et axée sur la confidentialité. Tout s&apos;exécute localement dans votre navigateur. Aucun téléversement. Aucune clé d&apos;API. Aucune limite de débit. Ce guide passe en revue chaque outil et vous montre exactement quand et pourquoi vous y feriez appel.
       </p>
 
       <div style={{background: "rgba(245,158,11,0.08)", border: "1px solid rgba(245,158,11,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -39,7 +39,7 @@ curl -s https://api.example.com/user/42
 # Minified response that's hard to read:
 {"id":42,"name":"Alice","roles":["admin","editor"],"meta":{"created":"2024-01-01","active":true}}
 
-# Paste into BrowseryTools JSON Formatter → instantly readable:
+# Paste into Pghpegh JSON Formatter → instantly readable:
 {
   "id": 42,
   "name": "Alice",
@@ -70,7 +70,7 @@ curl -s https://api.example.com/user/42
 echo "dXNlcjpwYXNzd29yZA==" | base64 -d
 # Output: user:password
 
-# Same thing — paste into BrowseryTools Base64 Decoder, no terminal needed`}</code></pre>
+# Same thing — paste into Pghpegh Base64 Decoder, no terminal needed`}</code></pre>
 
       <Link href="/tools/base64" style={{display: "inline-block", margin: "8px 0 24px", padding: "8px 18px", background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "8px", textDecoration: "none", fontWeight: "600", fontSize: "14px"}}>Ouvrir l&apos;encodeur/décodeur Base64 →</Link>
 
@@ -85,13 +85,13 @@ echo "dXNlcjpwYXNzd29yZA==" | base64 -d
       </p>
 
       <div style={{background: "rgba(239,68,68,0.07)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Note de sécurité :</strong> ne collez jamais de jetons JWT de production dans un décodeur tiers inconnu — ces jetons représentent des sessions utilisateur actives. BrowseryTools décode les JWT entièrement dans votre navigateur à l&apos;aide d&apos;opérations sur les chaînes Base64. Le jeton ne quitte jamais votre appareil, ce qui en fait le seul choix sûr pour inspecter des jetons issus d&apos;environnements en production.
+        <strong>Note de sécurité :</strong> ne collez jamais de jetons JWT de production dans un décodeur tiers inconnu — ces jetons représentent des sessions utilisateur actives. Pghpegh décode les JWT entièrement dans votre navigateur à l&apos;aide d&apos;opérations sur les chaînes Base64. Le jeton ne quitte jamais votre appareil, ce qui en fait le seul choix sûr pour inspecter des jetons issus d&apos;environnements en production.
       </div>
 
       <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`// A typical JWT has three Base64-encoded parts separated by dots:
 // eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyXzQyIiwiZXhwIjoxNzA5MDAwMDAwfQ.sig
 
-// BrowseryTools JWT Decoder shows:
+// Pghpegh JWT Decoder shows:
 // Header:  { "alg": "HS256" }
 // Payload: { "sub": "user_42", "exp": 1709000000 }
 // Status:  ⚠ Expired (expired 3 days ago)`}</code></pre>
@@ -134,7 +134,7 @@ f47ac10b-58cc-4372-a567-0e02b2c3d479
         <li>Vérifier si deux gros blocs de texte sont identiques sans les comparer caractère par caractère</li>
       </ul>
 
-      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`Input: "Hello, BrowseryTools!"
+      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`Input: "Hello, Pghpegh!"
 
 MD5:    a4e1c5f0e8d2b3c7a1f6e9d4b2c8a0f3
 SHA-1:  3f4a7b2e1c9d5f0a8b3e6c4d2a1f7e9b5c0d8a2
@@ -289,10 +289,10 @@ Octal 644 → Binary: 110 100 100
         </table>
       </div>
 
-      <h2>Pourquoi BrowseryTools plutôt que des paquets npm ou des API cloud ?</h2>
+      <h2>Pourquoi Pghpegh plutôt que des paquets npm ou des API cloud ?</h2>
 
       <p>
-        La comparaison honnête : quand devriez-vous utiliser BrowseryTools plutôt que d&apos;installer un paquet ou d&apos;appeler une API ?
+        La comparaison honnête : quand devriez-vous utiliser Pghpegh plutôt que d&apos;installer un paquet ou d&apos;appeler une API ?
       </p>
 
       <div style={{display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "14px", margin: "24px 0"}}>
@@ -315,7 +315,7 @@ Octal 644 → Binary: 110 100 100
           </ul>
         </div>
         <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "10px", padding: "16px"}}>
-          <div style={{fontWeight: "700", marginBottom: "8px", fontSize: "14px", color: "#16a34a"}}>BrowseryTools</div>
+          <div style={{fontWeight: "700", marginBottom: "8px", fontSize: "14px", color: "#16a34a"}}>Pghpegh</div>
           <ul style={{margin: 0, paddingLeft: "16px", fontSize: "13px", lineHeight: "1.7", opacity: 0.85}}>
             <li>Zéro configuration, fonctionne instantanément</li>
             <li>Aucune dépendance</li>
@@ -326,17 +326,17 @@ Octal 644 → Binary: 110 100 100
       </div>
 
       <p>
-        La réponse est : utilisez BrowseryTools pour les <em>tâches manuelles, exploratoires et ponctuelles</em> qu&apos;il serait excessif de scripter. Décoder un JWT pour déboguer un problème d&apos;authentification, formater une réponse d&apos;API pour comprendre sa forme, générer un UUID pour un test unique — ce sont exactement les moments où un outil de navigateur rapide et sans friction vous épargne 10 minutes de configuration pour un travail de 10 secondes.
+        La réponse est : utilisez Pghpegh pour les <em>tâches manuelles, exploratoires et ponctuelles</em> qu&apos;il serait excessif de scripter. Décoder un JWT pour déboguer un problème d&apos;authentification, formater une réponse d&apos;API pour comprendre sa forme, générer un UUID pour un test unique — ce sont exactement les moments où un outil de navigateur rapide et sans friction vous épargne 10 minutes de configuration pour un travail de 10 secondes.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Astuce pour les développeurs :</strong> ajoutez <code>browserytools.com</code> à vos favoris à côté des outils de développement de votre navigateur. Quand vous êtes en plein débogage et que vous devez rapidement décoder, hacher, formater ou convertir quelque chose, avoir ces outils à un onglet de distance vous permet de rester dans le flux au lieu de changer de contexte pour écrire un script jetable.
       </div>
 
-      <h2>Au-delà des outils pour développeurs : d&apos;autres utilitaires BrowseryTools</h2>
+      <h2>Au-delà des outils pour développeurs : d&apos;autres utilitaires Pghpegh</h2>
 
       <p>
-        BrowseryTools couvre bien plus que les utilitaires pour développeurs. La même approche axée sur la confidentialité, sans téléversement, s&apos;applique à :
+        Pghpegh couvre bien plus que les utilitaires pour développeurs. La même approche axée sur la confidentialité, sans téléversement, s&apos;applique à :
       </p>
 
       <ul>
@@ -366,7 +366,7 @@ Octal 644 → Binary: 110 100 100
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(245,158,11,0.1), rgba(234,88,12,0.1))", border: "1px solid rgba(245,158,11,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>⚡</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Commencez à utiliser BrowseryTools — aucune configuration requise</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Commencez à utiliser Pghpegh — aucune configuration requise</h2>
         <p style={{margin: "0 0 20px", opacity: 0.8, maxWidth: "520px", marginLeft: "auto", marginRight: "auto"}}>
           Les 10 outils pour développeurs ci-dessus — ainsi que des dizaines d&apos;autres — sont gratuits, instantanés et n&apos;exigent aucun compte, aucune installation et aucune configuration. Ouvrez un outil et commencez à travailler en moins de 3 secondes.
         </p>

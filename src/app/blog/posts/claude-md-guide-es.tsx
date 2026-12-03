@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="claude-md-generator" variant="inline" />
       <p>
         Un archivo <code>CLAUDE.md</code> resuelve esto. Puedes usar el{" "}
-        <a href="/tools/claude-md-generator">Generador de CLAUDE.md de BrowseryTools</a> —gratis, sin
+        <a href="/tools/claude-md-generator">Generador de CLAUDE.md de Pghpegh</a> —gratis, sin
         registro, todo se queda en tu navegador— para construir un archivo de contexto bien estructurado
         para tu proyecto en minutos.
       </p>
@@ -171,7 +171,7 @@ which wrap supabase-js queries. Never call supabase directly in components.
       <p>
         Escribir un <code>CLAUDE.md</code> desde cero significa recordar cubrir cada sección importante
         y rellenarlas de forma consistente. El{" "}
-        <a href="/tools/claude-md-generator">Generador de CLAUDE.md de BrowseryTools</a> proporciona
+        <a href="/tools/claude-md-generator">Generador de CLAUDE.md de Pghpegh</a> proporciona
         un formulario estructurado que te guía por cada sección —stack tecnológico, comandos,
         arquitectura, convenciones, archivos clave— y produce un archivo Markdown limpio y bien
         formateado que puedes colocar directamente en la raíz de tu proyecto. Tarda unos cinco minutos

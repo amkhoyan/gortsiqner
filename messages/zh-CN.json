@@ -44,7 +44,7 @@
     "new": "新",
     "addToFavorites": "添加到收藏",
     "removeFromFavorites": "从收藏中移除",
-    "siteName": "BrowseryTools",
+    "siteName": "Pghpegh",
     "siteTagline": "基于浏览器的必备生产力工具",
     "siteDescription": "基于浏览器的必备生产力工具。无需服务器。完全隐私。",
     "modelDownloadSize": "首次使用此工具时会下载一个 {size} 的 AI 模型——之后会缓存在浏览器中。"
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "搜索工具",
-    "logoAlt": "BrowseryTools",
+    "logoAlt": "Pghpegh",
     "comingSoon": "即将推出",
     "noToolsFound": "未找到工具"
   },
@@ -74,8 +74,8 @@
     "starProject": "在 GitHub 上标星项目",
     "faq": {
       "title": "常见的问题",
-      "q1": "什么是 BrowseryTools？",
-      "a1": "BrowseryTools 是一系列免费、开源、基于浏览器的实用工具集合，涵盖图像、文件、文本、音视频等多个领域——无需注册，无需服务器。",
+      "q1": "什么是 Pghpegh？",
+      "a1": "Pghpegh 是一系列免费、开源、基于浏览器的实用工具集合，涵盖图像、文件、文本、音视频等多个领域——无需注册，无需服务器。",
       "q2": "我的文件会离开我的设备吗？",
       "a2": "不会。所有处理都通过 WebAssembly 和 Web Workers 等 Web API 在您的浏览器本地完成。您的文件不会被上传到任何服务器。",
       "q3": "真的免费吗？",
@@ -85,8 +85,8 @@
       "a4_link": "GitHub 页面",
       "q5": "离线可以使用吗？",
       "a5": "许多工具在首次加载后仍可继续使用，但完整的离线支持取决于浏览器的缓存机制。我们正在持续改进这一点。",
-      "q6": "BrowseryTools 是开源的吗？",
-      "a6_pre": "是的。BrowseryTools 完全开源。您可以查看代码、报告问题到我们的",
+      "q6": "Pghpegh 是开源的吗？",
+      "a6_pre": "是的。Pghpegh 完全开源。您可以查看代码、报告问题到我们的",
       "a6_link": "GitHub 仓库"
     }
   },
@@ -3589,7 +3589,7 @@
       "copiedToClipboard": "已复制到剪贴板"
     },
     "Footer": {
-      "copyright": "© {year} BrowseryTools。保留所有权利。",
+      "copyright": "© {year} Pghpegh。保留所有权利。",
       "source": "源代码"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "BrowseryTools 博客",
+    "blogTitle": "Pghpegh 博客",
     "backToTools": "返回工具",
-    "footerNote": "BrowseryTools 的所有工具完全在您的浏览器中运行 — 不上传、无需账户、无广告。",
+    "footerNote": "Pghpegh 的所有工具完全在您的浏览器中运行 — 不上传、无需账户、无广告。",
     "privacyTitle": "您的所有数据都保留在设备上",
-    "privacyDesc": "BrowseryTools 上的每个工具完全在您的浏览器中运行。不会向任何服务器上传文件。无需账户。无广告。永远免费。",
+    "privacyDesc": "Pghpegh 上的每个工具完全在您的浏览器中运行。不会向任何服务器上传文件。无需账户。无广告。永远免费。",
     "exploreTools": "探索所有工具 →",
     "featured": "精选",
     "allPosts": "全部文章",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "拖放任意文件到这里",
     "dropSuggest": "我们会为你匹配合适的工具——图片直接在设备上压缩。",
     "starLead": "{count}+ 款工具。无广告，无账号，不上传。",
-    "starBody": "BrowseryTools 免费，而且会一直免费。如果它帮你省了时间，最快的支持方式就是在 GitHub 上点个星。",
+    "starBody": "Pghpegh 免费，而且会一直免费。如果它帮你省了时间，最快的支持方式就是在 GitHub 上点个星。",
     "starCta": "在 GitHub 上加星"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "隐私政策",
-      "intro": "BrowseryTools 的设计让你的文件根本没有理由离开你的设备。这个页面用简单的话说明这意味着什么，以及我们究竟收集了哪些少量数据。",
+      "intro": "Pghpegh 的设计让你的文件根本没有理由离开你的设备。这个页面用简单的话说明这意味着什么，以及我们究竟收集了哪些少量数据。",
       "noAccountsHeading": "无需账号，无需登录",
       "noAccountsBody": "没有任何东西需要注册。我们不会要求你的姓名、邮箱或支付信息，也不会在任何地方为你建立档案。",
       "onDeviceHeading": "你的文件从不离开你的设备",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "使用条款",
-      "intro": "BrowseryTools 是自由软件。使用它，即表示你同意以下内容——比你想象的要短。",
+      "intro": "Pghpegh 是自由软件。使用它，即表示你同意以下内容——比你想象的要短。",
       "licenseHeading": "开源许可协议",
       "licenseBody": "代码采用 GNU Affero 通用公共许可证 v3.0（AGPL-3.0）授权。你可以自由阅读、fork 并运行自己的副本，只需遵守该许可协议的条款。",
       "freeHeading": "对所有人免费",
       "freeBody": "每个工具都免费使用，个人项目和商业项目一视同仁。没有付费墙，没有使用次数限制，也没有把好功能藏起来的高级版本。",
       "warrantyHeading": "不提供任何担保",
-      "warrantyBody": "BrowseryTools 按“原样”提供，不附带任何形式的担保。我们努力让每个工具都准确可靠，但在把结果用于任何重要事情之前，验证结果是你自己的责任。",
+      "warrantyBody": "Pghpegh 按“原样”提供，不附带任何形式的担保。我们努力让每个工具都准确可靠，但在把结果用于任何重要事情之前，验证结果是你自己的责任。",
       "acceptableUseHeading": "可接受的使用方式",
       "acceptableUseBody": "请将这些工具用于合法目的。你要对自己处理的内容负责，并遵守适用于该内容的相关法律。",
       "changesHeading": "本条款的变更",
-      "changesBody": "随着项目的发展，我们可能会更新这些条款。变更后继续使用 BrowseryTools，即表示你接受新的条款。",
+      "changesBody": "随着项目的发展，我们可能会更新这些条款。变更后继续使用 Pghpegh，即表示你接受新的条款。",
       "contactHeading": "有疑问",
       "contactBody": "欢迎就这些条款提出问题——在 GitHub 上联系我们。"
     }
   },
   "Comparisons": {
     "sectionLabel": "对比",
-    "tableCaption": "{competitor} 与 BrowseryTools 对比",
+    "tableCaption": "{competitor} 与 Pghpegh 对比",
     "colAspect": "关注点",
-    "colUs": "BrowseryTools",
+    "colUs": "Pghpegh",
     "colThem": "{competitor}",
-    "edgeUs": "优势：BrowseryTools",
+    "edgeUs": "优势：Pghpegh",
     "edgeThem": "优势：{competitor}",
     "edgeMixed": "视具体任务而定",
     "theirEdgeTitle": "{competitor} 确实更强的地方",

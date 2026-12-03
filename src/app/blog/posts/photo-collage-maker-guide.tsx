@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="photo-collage" variant="inline" />
       <p>
-        The <a href="/tools/photo-collage">BrowseryTools Photo Collage maker</a> takes the opposite
+        The <a href="/tools/photo-collage">Pghpegh Photo Collage maker</a> takes the opposite
         approach. It is a <strong>free online photo collage maker</strong> that runs entirely in your
         browser. Your photos never leave your device, there is no account, no watermark, and no limit on
         how many collages you make. This guide walks through how it works and how to get a clean,

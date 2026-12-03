@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Vous pouvez utiliser le{" "}
-        <a href="/tools/timezone-converter">BrowseryTools Timezone Converter</a> — gratuit, sans
+        <a href="/tools/timezone-converter">Pghpegh Timezone Converter</a> — gratuit, sans
         inscription, tout reste dans votre navigateur.
       </p>
 
@@ -129,7 +129,7 @@ export default function Content() {
           Une horloge mondiale montrant l'UTC, l'heure locale actuelle de chaque membre de
           l'équipe, et le décalage facilite la vérification d'un coup d'œil sans calcul mental.
           Le{" "}
-          <a href="/tools/timezone-converter">BrowseryTools Timezone Converter</a> vous permet
+          <a href="/tools/timezone-converter">Pghpegh Timezone Converter</a> vous permet
           de comparer plusieurs villes instantanément.
         </li>
         <li>

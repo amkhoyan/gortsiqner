@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="svg" variant="inline" />
       <p>
         Puedes ver, inspeccionar y optimizar cualquier archivo SVG con la{" "}
-        <a href="/tools/svg">Herramienta SVG de BrowseryTools</a> — gratuita, sin registro, todo se
+        <a href="/tools/svg">Herramienta SVG de Pghpegh</a> — gratuita, sin registro, todo se
         ejecuta en tu navegador.
       </p>
 
@@ -187,7 +187,7 @@ export default function Content() {
       </p>
       <p>
         La{" "}
-        <a href="/tools/svg">Herramienta SVG de BrowseryTools</a> aplica optimización SVG en tu
+        <a href="/tools/svg">Herramienta SVG de Pghpegh</a> aplica optimización SVG en tu
         navegador, dándote el resultado optimizado sin instalar ninguna herramienta de línea de comandos.
       </p>
 
@@ -269,7 +269,7 @@ export default function Content() {
       </p>
       <p>
         La{" "}
-        <a href="/tools/svg">Herramienta SVG de BrowseryTools</a> puede renderizar SVG a PNG en la
+        <a href="/tools/svg">Herramienta SVG de Pghpegh</a> puede renderizar SVG a PNG en la
         resolución que elijas, gestionando la conversión en el navegador sin subir nada al servidor.
         Útil cuando tienes un SVG de una herramienta de diseño y necesitas un PNG para un contexto
         que no acepta SVG.

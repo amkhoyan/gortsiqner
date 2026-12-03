@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="prompt-formatter" variant="inline" />
       <p>
         Anda dapat menggunakan{" "}
-        <a href="/tools/prompt-formatter">BrowseryTools Prompt Formatter</a> — gratis, tanpa pendaftaran,
+        <a href="/tools/prompt-formatter">Pghpegh Prompt Formatter</a> — gratis, tanpa pendaftaran,
         semuanya tetap di browser Anda — untuk membersihkan, merestrukturisasi, dan menyempurnakan
         prompt Anda sebelum mengirimnya ke model AI mana pun.
       </p>
@@ -195,7 +195,7 @@ Baris subjek + isi email, di bawah 150 kata`}
 
       <h2>Menggunakan Prompt Formatter</h2>
       <p>
-        <a href="/tools/prompt-formatter">BrowseryTools Prompt Formatter</a> membantu Anda menerapkan
+        <a href="/tools/prompt-formatter">Pghpegh Prompt Formatter</a> membantu Anda menerapkan
         teknik-teknik ini tanpa harus mengingat setiap aturan. Tempel prompt mentah Anda, pilih
         struktur yang sesuai dengan kasus penggunaan Anda, dan dapatkan versi yang bersih dan
         terorganisir dengan baik yang siap dikirim ke ChatGPT, Claude, Gemini, atau model apa pun.

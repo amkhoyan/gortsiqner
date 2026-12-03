@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="markdown-editor" variant="inline" />
       <p>
         Kamu bisa menulis dan mempratinjau Markdown secara instan menggunakan{" "}
-        <a href="/tools/markdown-editor">BrowseryTools Markdown Editor</a> — gratis, tanpa daftar,
+        <a href="/tools/markdown-editor">Pghpegh Markdown Editor</a> — gratis, tanpa daftar,
         semuanya tetap di browsermu.
       </p>
 
@@ -219,7 +219,7 @@ function greet(name) {
         <li><strong>Mengasumsikan sintaksis yang diperluas bersifat universal</strong> — tabel dan daftar tugas adalah fitur GFM yang tidak didukung semua prosesor; periksa lingkungan targetmu</li>
       </ul>
       <p>
-        <a href="/tools/markdown-editor">BrowseryTools Markdown Editor</a> menyediakan pratinjau
+        <a href="/tools/markdown-editor">Pghpegh Markdown Editor</a> menyediakan pratinjau
         langsung sehingga kamu dapat menemukan masalah rendering segera saat menulis, tanpa menyalin
         teks ke alat lain. Tempel Markdown-mu dan lihat output HTML yang dirender berdampingan.
       </p>

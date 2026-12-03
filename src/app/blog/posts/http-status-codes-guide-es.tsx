@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="http-status" variant="inline" />
       <p>
         Puedes consultar cualquier código de estado HTTP con la{" "}
-        <a href="/tools/http-status">Referencia de Códigos de Estado HTTP de BrowseryTools</a> — gratuita,
+        <a href="/tools/http-status">Referencia de Códigos de Estado HTTP de Pghpegh</a> — gratuita,
         sin registro, todo se ejecuta en tu navegador.
       </p>
 
@@ -180,7 +180,7 @@ Authorization: Bearer <token-de-usuario-regular-válido>
       </p>
       <p>
         Cuando encuentres un código de estado desconocido, la{" "}
-        <a href="/tools/http-status">Referencia de Códigos de Estado HTTP de BrowseryTools</a> te
+        <a href="/tools/http-status">Referencia de Códigos de Estado HTTP de Pghpegh</a> te
         da la descripción oficial, el RFC del que proviene y notas sobre el uso habitual — sin necesidad
         de abandonar tu pestaña del navegador.
       </p>

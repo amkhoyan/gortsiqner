@@ -9,7 +9,7 @@ export default function Content() {
         automatisch. Und dennoch haben die meisten Menschen, die ihren BMI-Wert kennen, nur eine vage Vorstellung davon,
         was er eigentlich misst, wie er berechnet wird und — entscheidend — was er Ihnen nicht sagen kann. Dieser
         Leitfaden behandelt all das: die Formel, die Kategorien, die Geschichte, die echten Grenzen und wie Sie den{" "}
-        <a href="/tools/bmi-calculator">BrowseryTools BMI-Rechner</a> nutzen, um Ihr Ergebnis sofort und privat in Ihrem
+        <a href="/tools/bmi-calculator">Pghpegh BMI-Rechner</a> nutzen, um Ihr Ergebnis sofort und privat in Ihrem
         Browser zu erhalten.
       </p>
 
@@ -238,7 +238,7 @@ Obergrenze = 24.9 × 3.0625 = 76.3 kg`}
       </pre>
       <p>
         Für eine Person mit 1,75 m Körpergröße entspricht ein normaler BMI also einem Körpergewicht zwischen etwa
-        56,7 kg und 76,3 kg — ein Bereich von nahezu 20 kg. Der <a href="/tools/bmi-calculator">BrowseryTools
+        56,7 kg und 76,3 kg — ein Bereich von nahezu 20 kg. Der <a href="/tools/bmi-calculator">Pghpegh
         BMI-Rechner</a> zeigt diesen gesunden Bereich automatisch unterhalb Ihres Ergebnisses an, sodass Sie genau
         sehen, wo Sie relativ zur Normalkategorie für Ihre spezifische Körpergröße stehen.
       </p>
@@ -266,9 +266,9 @@ Obergrenze = 24.9 × 3.0625 = 76.3 kg`}
         Ergebnisse aufwiesen.
       </p>
 
-      <h2>So nutzen Sie den BrowseryTools BMI-Rechner</h2>
+      <h2>So nutzen Sie den Pghpegh BMI-Rechner</h2>
       <p>
-        Der <a href="/tools/bmi-calculator">BrowseryTools BMI-Rechner</a> ist darauf ausgelegt, Ihnen ein sofortiges,
+        Der <a href="/tools/bmi-calculator">Pghpegh BMI-Rechner</a> ist darauf ausgelegt, Ihnen ein sofortiges,
         klares Ergebnis mit nützlichem Kontext zu liefern:
       </p>
       <ul>
@@ -293,7 +293,7 @@ Obergrenze = 24.9 × 3.0625 = 76.3 kg`}
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "28px 0"}}>
         <strong>Ihre Daten verlassen niemals Ihr Gerät.</strong> Der BMI-Rechner läuft vollständig in Ihrem Browser. Die
         von Ihnen eingegebenen Werte für Körpergröße und Gewicht werden nur für die Berechnung auf dem Bildschirm
-        verwendet und niemals an BrowseryTools-Server übertragen, in einer Datenbank gespeichert oder an einen Dritten
+        verwendet und niemals an Pghpegh-Server übertragen, in einer Datenbank gespeichert oder an einen Dritten
         weitergegeben. Nichts wird protokolliert. Das Schließen des Tabs verwirft alles.
       </div>
 
@@ -302,7 +302,7 @@ Obergrenze = 24.9 × 3.0625 = 76.3 kg`}
           Medizinischer Haftungsausschluss
         </p>
         <p style={{marginTop: 0, marginBottom: 0, fontSize: "0.95rem"}}>
-          Der BrowseryTools BMI-Rechner ist ausschließlich ein Informationswerkzeug. Der BMI ist eine
+          Der Pghpegh BMI-Rechner ist ausschließlich ein Informationswerkzeug. Der BMI ist eine
           Screening-Kennzahl, kein Diagnosemaß. Das von ihm gelieferte Ergebnis ist keine medizinische Beratung und
           sollte nicht verwendet werden, um Entscheidungen über Ihre Gesundheit, Ernährung oder Behandlung zu treffen,
           ohne eine qualifizierte medizinische Fachkraft zu konsultieren. Wenn Sie Bedenken hinsichtlich Ihres

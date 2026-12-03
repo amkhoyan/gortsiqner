@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "bingo-card-generator | BrowseryTools";
+export const alt = "bingo-card-generator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

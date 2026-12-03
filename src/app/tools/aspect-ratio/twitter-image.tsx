@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "aspect-ratio | BrowseryTools";
+export const alt = "aspect-ratio | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

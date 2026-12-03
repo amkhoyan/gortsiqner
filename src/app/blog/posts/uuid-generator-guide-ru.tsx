@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="uuid-generator" variant="inline" />
       <p>
         Вы можете мгновенно генерировать UUID и другие уникальные идентификаторы с помощью{" "}
-        <a href="/tools/uuid-generator">генератора UUID BrowseryTools</a> — бесплатно, без регистрации,
+        <a href="/tools/uuid-generator">генератора UUID Pghpegh</a> — бесплатно, без регистрации,
         всё генерируется локально в браузере.
       </p>
 
@@ -177,7 +177,7 @@ nanoid(10);    // → "IRFa-VaY2b"  (настраиваемая длина)`}
         В PostgreSQL с некластеризованным UUID-индексом потери меньше, но при больших объёмах всё
         равно реальны. Практическое решение: используйте UUID v7 или CUID2 (которые монотонно
         возрастают), и проблема фрагментации в значительной мере исчезает. Используйте{" "}
-        <a href="/tools/uuid-generator">генератор UUID BrowseryTools</a> для генерации UUID v7 при
+        <a href="/tools/uuid-generator">генератор UUID Pghpegh</a> для генерации UUID v7 при
         тестировании схемы перед выбором формата.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

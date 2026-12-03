@@ -12,7 +12,7 @@ export default function Content() {
       <ToolCTA slug="pdf-to-word" variant="inline" />
       <p>
         يمكنك تجربة ذلك بنفسك مع{" "}
-        <a href="/tools/pdf-to-word">أداة PDF إلى Word من BrowseryTools</a>، التي تعمل بالكامل داخل
+        <a href="/tools/pdf-to-word">أداة PDF إلى Word من Pghpegh</a>، التي تعمل بالكامل داخل
         متصفحك. هذا المقال عن الطبقة التي تحتها: ما الذي يجعل عكس تخطيط PDF صعباً، والخطوات العملية
         التي تمنحك أنظف ملف <code>.docx</code> ممكن.
       </p>

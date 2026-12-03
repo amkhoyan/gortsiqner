@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "stopwatch | BrowseryTools";
+export const alt = "stopwatch | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

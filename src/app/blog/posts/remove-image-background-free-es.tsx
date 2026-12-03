@@ -7,7 +7,7 @@ export default function Content() {
         Quitar el fondo de una imagen solía ser una tarea reservada para diseñadores profesionales. Hoy lleva unos 5
         segundos — y puedes hacerlo por completo en tu navegador, sin subidas, sin cuenta, sin marcas de agua y sin
         coste. Esta guía explica cómo funciona la tecnología, por qué las alternativas populares tienen inconvenientes
-        importantes y cómo obtener resultados perfectos siempre con BrowseryTools.
+        importantes y cómo obtener resultados perfectos siempre con Pghpegh.
       </p>
 
       <ToolCTA slug="bg-removal" variant="inline" />
@@ -66,9 +66,9 @@ export default function Content() {
         confidenciales, eso es un riesgo significativo y a menudo innecesario.
       </div>
 
-      <h2>El enfoque de BrowseryTools: IA que se ejecuta en tu dispositivo</h2>
+      <h2>El enfoque de Pghpegh: IA que se ejecuta en tu dispositivo</h2>
       <p>
-        La eliminación de fondos de BrowseryTools funciona de forma fundamentalmente diferente a todos los servicios
+        La eliminación de fondos de Pghpegh funciona de forma fundamentalmente diferente a todos los servicios
         descritos arriba. El modelo de IA se ejecuta por completo dentro de tu navegador usando la potencia de
         procesamiento de tu propio ordenador. Tus imágenes nunca salen de tu dispositivo.
       </p>
@@ -126,9 +126,9 @@ export default function Content() {
         </div>
       </div>
 
-      <h2>Cómo quitar un fondo con BrowseryTools</h2>
+      <h2>Cómo quitar un fondo con Pghpegh</h2>
       <p>
-        La <a href="/tools/bg-removal">herramienta de eliminación de fondos de BrowseryTools</a> está diseñada para ser
+        La <a href="/tools/bg-removal">herramienta de eliminación de fondos de Pghpegh</a> está diseñada para ser
         lo más sencilla posible. Este es el proceso completo paso a paso:
       </p>
       <ol>
@@ -153,7 +153,7 @@ export default function Content() {
         </li>
       </ol>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Cero subidas, cero cuentas:</strong> BrowseryTools procesa tus imágenes por completo en tu propio
+        <strong>Cero subidas, cero cuentas:</strong> Pghpegh procesa tus imágenes por completo en tu propio
         dispositivo. No se envía ningún dato de imagen a ningún servidor en ningún momento. No necesitas crear una
         cuenta, verificar un correo electrónico ni proporcionar ninguna información personal. Solo abre la herramienta y
         úsala.
@@ -195,7 +195,7 @@ export default function Content() {
       <p>
         Amazon, Shopify y la mayoría de los marketplaces exigen o recomiendan encarecidamente imágenes de producto con
         fondo blanco. En lugar de contratar a un fotógrafo con un montaje de estudio o pagar un servicio de retoque,
-        puedes fotografiar productos sobre cualquier superficie neutra y quitar el fondo en segundos con BrowseryTools.
+        puedes fotografiar productos sobre cualquier superficie neutra y quitar el fondo en segundos con Pghpegh.
         Procesa un catálogo de productos entero sin subir ni una sola imagen a un servicio externo.
       </p>
 
@@ -225,18 +225,18 @@ export default function Content() {
       <h3>Trabajo de clientes y confidencialidad</h3>
       <p>
         Si trabajas con imágenes de clientes — fotos de producto, retratos, materiales confidenciales — lo último que
-        quieres es subir esos archivos a un servidor externo. Con BrowseryTools, las imágenes de los clientes se quedan
+        quieres es subir esos archivos a un servidor externo. Con Pghpegh, las imágenes de los clientes se quedan
         en tu equipo. Y punto.
       </p>
 
-      <h2>Comparación directa: BrowseryTools frente a las alternativas</h2>
+      <h2>Comparación directa: Pghpegh frente a las alternativas</h2>
 
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "0.9rem"}}>
           <thead>
             <tr style={{background: "rgba(99,102,241,0.15)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Característica</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Remove.bg</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Canva Pro</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Photoshop</th>
@@ -291,7 +291,7 @@ export default function Content() {
 
       <h2>Eliminación de fondos por lotes</h2>
       <p>
-        Si tienes un lote de imágenes de producto que procesar, BrowseryTools también admite la eliminación de fondos
+        Si tienes un lote de imágenes de producto que procesar, Pghpegh también admite la eliminación de fondos
         por lotes. Puedes subir varias imágenes a la vez y procesarlas de forma secuencial sin salir de la herramienta
         ni configurar ningún script de procesamiento por lotes. Para vendedores de comercio electrónico o creadores de
         contenido con bibliotecas grandes, esto hace que la herramienta sea realmente práctica para flujos de trabajo
@@ -300,7 +300,7 @@ export default function Content() {
 
       <h2>¿Qué ocurre con tus imágenes?</h2>
       <p>
-        Nada sale de tu dispositivo. Cuando subes una imagen a la herramienta de eliminación de fondos de BrowseryTools,
+        Nada sale de tu dispositivo. Cuando subes una imagen a la herramienta de eliminación de fondos de Pghpegh,
         el JavaScript de la página lee el archivo usando la File API del navegador y lo pasa directamente al entorno de
         ejecución ONNX que corre en un Web Worker. El modelo de segmentación se ejecuta localmente, el PNG de salida se
         genera en memoria y tú lo descargas. En ningún momento ningún dato de imagen viaja por una conexión de red.
@@ -311,7 +311,7 @@ export default function Content() {
         imagen.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Transparencia por diseño:</strong> BrowseryTools está construido sobre el principio de que tus datos te
+        <strong>Transparencia por diseño:</strong> Pghpegh está construido sobre el principio de que tus datos te
         pertenecen. El procesamiento de IA en el navegador no es un apaño — es la decisión arquitectónica correcta para
         herramientas que manejan contenido personal o sensible.
       </div>

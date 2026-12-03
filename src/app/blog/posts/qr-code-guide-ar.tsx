@@ -13,7 +13,7 @@ export default function Content() {
         في هذا الدليل ستتعرف على تاريخ QR Code وكيف يخزّن البيانات وأنواعه وكيف تنشئه احترافيًا. وإذا أردت
         البدء فورًا، يمكنك استخدام{" "}
         <a href="/tools/qr-generator">مولّد QR Code</a> و{" "}
-        <a href="/tools/qr-scanner">ماسح QR Code</a> من BrowseryTools — أداتان مجانيتان تعملان بالكامل في
+        <a href="/tools/qr-scanner">ماسح QR Code</a> من Pghpegh — أداتان مجانيتان تعملان بالكامل في
         متصفحك.
       </p>
 
@@ -111,7 +111,7 @@ export default function Content() {
       </ul>
       <div style={{background: "rgba(20,184,166,0.08)", border: "1px solid rgba(20,184,166,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>جرّب الأداة الآن:</strong> استخدم{" "}
-        <a href="/tools/qr-generator">مولّد QR Code من BrowseryTools</a> لإنشاء رمز احترافي لأي محتوى،
+        <a href="/tools/qr-generator">مولّد QR Code من Pghpegh</a> لإنشاء رمز احترافي لأي محتوى،
         وامسحه مباشرةً باستخدام{" "}
         <a href="/tools/qr-scanner">ماسح QR Code</a> للتحقق منه — كل ذلك مجانًا في متصفحك.
       </div>

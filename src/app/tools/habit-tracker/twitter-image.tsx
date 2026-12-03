@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "habit-tracker | BrowseryTools";
+export const alt = "habit-tracker | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Sie können den{" "}
-        <a href="/tools/loan-calculator">BrowseryTools Kreditrechner</a> verwenden — kostenlos, ohne
+        <a href="/tools/loan-calculator">Pghpegh Kreditrechner</a> verwenden — kostenlos, ohne
         Anmeldung, alles bleibt in Ihrem Browser.
       </p>
 
@@ -50,7 +50,7 @@ export default function Content() {
       </p>
       <p>
         Sie müssen das nicht von Hand berechnen. Der{" "}
-        <a href="/tools/loan-calculator">BrowseryTools Kreditrechner</a> erledigt die Formel sofort
+        <a href="/tools/loan-calculator">Pghpegh Kreditrechner</a> erledigt die Formel sofort
         — aber das Verständnis, was die Formel tut, hilft Ihnen, die Ergebnisse intelligent zu
         interpretieren.
       </p>
@@ -199,7 +199,7 @@ export default function Content() {
       </p>
       <p>
         Rechnen Sie durch, bevor Sie refinanzieren. Der{" "}
-        <a href="/tools/loan-calculator">BrowseryTools Kreditrechner</a> ermöglicht es Ihnen, Szenarien
+        <a href="/tools/loan-calculator">Pghpegh Kreditrechner</a> ermöglicht es Ihnen, Szenarien
         nebeneinander zu vergleichen — passen Sie die Laufzeit an und sehen Sie die genauen
         Auswirkungen auf die insgesamt gezahlten Zinsen, bevor Sie eine Entscheidung treffen.
       </p>

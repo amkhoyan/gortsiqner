@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "cubic-bezier | BrowseryTools";
+export const alt = "cubic-bezier | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

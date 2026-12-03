@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="base64" variant="inline" />
       <p>
         Anda dapat meng-encode dan men-decode string Base64 apa pun secara instan menggunakan{" "}
-        <a href="/tools/base64">Encoder/Decoder Base64 BrowseryTools</a> — gratis, tanpa pendaftaran,
+        <a href="/tools/base64">Encoder/Decoder Base64 Pghpegh</a> — gratis, tanpa pendaftaran,
         dan tidak ada yang pernah meninggalkan browser Anda.
       </p>
 
@@ -116,7 +116,7 @@ export default function Content() {
       </div>
       <p>
         Encoding Base64 dari <code>"Man"</code> adalah <code>TWFu</code>. Anda dapat memverifikasi ini
-        menggunakan <a href="/tools/base64">alat Base64 BrowseryTools</a>. Ketika panjang input bukan
+        menggunakan <a href="/tools/base64">alat Base64 Pghpegh</a>. Ketika panjang input bukan
         kelipatan 3, karakter padding (<code>=</code> atau <code>==</code>) ditambahkan untuk membawa
         output ke kelipatan 4 karakter. Misalnya, <code>"Ma"</code> menghasilkan <code>TWE=</code> dan{" "}
         <code>"M"</code>{" "}
@@ -196,7 +196,7 @@ data:
       </pre>
       <p>
         Untuk mengetahui nilai-nilai tersebut sebenarnya, tempel <code>YWRtaW4=</code> ke dalam{" "}
-        <a href="/tools/base64">Decoder Base64 BrowseryTools</a>. Hasilnya adalah <code>admin</code>. Tempel{" "}
+        <a href="/tools/base64">Decoder Base64 Pghpegh</a>. Hasilnya adalah <code>admin</code>. Tempel{" "}
         <code>cGFzc3dvcmQxMjM=</code> dan Anda mendapatkan <code>password123</code>. Kubernetes meng-encode
         Base64 nilai secret untuk pemformatan YAML yang aman, bukan untuk keamanan — keamanan sebenarnya
         berasal dari Kubernetes RBAC dan enkripsi at-rest, bukan dari encoding itu sendiri.
@@ -220,7 +220,7 @@ data:
       <p>
         Base64URL digunakan dalam JWT, token OAuth, dan konteks apa pun di mana string yang dienkode harus
         bertahan transmisi URL tanpa percent-encoding.{" "}
-        <a href="/tools/base64">Alat Base64 BrowseryTools</a> mendukung varian standar maupun URL-safe.
+        <a href="/tools/base64">Alat Base64 Pghpegh</a> mendukung varian standar maupun URL-safe.
       </p>
 
       <h2>Kapan TIDAK Menggunakan Base64</h2>
@@ -318,12 +318,12 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       </pre>
       <p>
         Untuk encoding atau decoding ad-hoc yang cepat tanpa menulis kode apa pun,{" "}
-        <a href="/tools/base64">alat Base64 BrowseryTools</a> adalah opsi tercepat — tempel string Anda,
+        <a href="/tools/base64">alat Base64 Pghpegh</a> adalah opsi tercepat — tempel string Anda,
         pilih encode atau decode, dan hasilnya muncul secara instan. Tidak ada yang dikirim ke server.
       </p>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Jaminan privasi:</strong> Encoder dan decoder Base64 BrowseryTools memproses semuanya
+        <strong>Jaminan privasi:</strong> Encoder dan decoder Base64 Pghpegh memproses semuanya
         secara lokal di browser Anda menggunakan JavaScript. Jika Anda meng-encode data sensitif — kunci
         API, secret, konfigurasi privat — data tersebut tidak pernah menyentuh server. Data Anda tetap
         di perangkat Anda.
@@ -333,7 +333,7 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       <p>
         Baik Anda mendekode Kubernetes secret, memeriksa payload JWT, membuat data URI untuk gambar inline,
         atau hanya penasaran apa yang dikandung string Base64 —{" "}
-        <a href="/tools/base64">Encoder/Decoder Base64 BrowseryTools</a> menanganinya dalam satu klik.
+        <a href="/tools/base64">Encoder/Decoder Base64 Pghpegh</a> menanganinya dalam satu klik.
         Tempel input Anda, dapatkan output Anda. Tanpa iklan, tanpa pendaftaran, tanpa data yang meninggalkan
         perangkat Anda.
       </p>

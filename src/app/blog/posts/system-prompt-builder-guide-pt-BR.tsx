@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="system-prompt-builder" variant="inline" />
       <p>
         Você pode usar o{" "}
-        <a href="/tools/system-prompt-builder">Construtor de Prompts de Sistema do BrowseryTools</a>{" "}
+        <a href="/tools/system-prompt-builder">Construtor de Prompts de Sistema do Pghpegh</a>{" "}
         — gratuito, sem cadastro, tudo fica no seu navegador — para rascunhar, estruturar e
         iterar em prompts de sistema para qualquer caso de uso.
       </p>
@@ -191,7 +191,7 @@ Always include a specific, actionable takeaway at the end of each response.`}
       <h2>Construa o Seu com o Construtor de Prompts de Sistema</h2>
       <p>
         O{" "}
-        <a href="/tools/system-prompt-builder">Construtor de Prompts de Sistema do BrowseryTools</a>{" "}
+        <a href="/tools/system-prompt-builder">Construtor de Prompts de Sistema do Pghpegh</a>{" "}
         guia você por cada camada da estrutura do prompt de sistema — papel, contexto, restrições,
         formato de saída, exemplos — e os monta em um prompt limpo e pronto para copiar. É a
         forma mais rápida de ir de uma página em branco a um prompt de sistema bem estruturado

@@ -21,7 +21,7 @@ export default function Content() {
         kann Stunden verschwenden.
       </p>
       <p>
-        Der <a href="/tools/sql-formatter">BrowseryTools SQL-Formatierer</a> ermöglicht es,
+        Der <a href="/tools/sql-formatter">Pghpegh SQL-Formatierer</a> ermöglicht es,
         jede SQL-Abfrage einzufügen und sie sofort mit korrekter Einrückung, Großbuchstaben
         für Schlüsselwörter und Klausel-Trennung zu formatieren – alles lokal im Browser
         verarbeitet, keine Abfrage wird jemals an einen Server gesendet.
@@ -158,7 +158,7 @@ LIMIT 20;`}
       </ul>
       <p>
         Beide sind gültig. Man sollte sich für einen entscheiden und ihn innerhalb eines Projekts
-        konsequent anwenden. Der BrowseryTools SQL-Formatierer verwendet standardmäßig
+        konsequent anwenden. Der Pghpegh SQL-Formatierer verwendet standardmäßig
         nachgestellte Kommas, was den meisten Styleguides entspricht und die von den meisten
         Lesern erwartete Konvention ist.
       </p>
@@ -385,7 +385,7 @@ LIMIT 20;`}
         String-Funktionen.
       </div>
 
-      <h2>So verwendet man den BrowseryTools SQL-Formatierer</h2>
+      <h2>So verwendet man den Pghpegh SQL-Formatierer</h2>
       <p>
         Die Verwendung des Formatierers erfordert drei Schritte:
       </p>
@@ -415,7 +415,7 @@ LIMIT 20;`}
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Ihre Abfragen bleiben privat:</strong> SQL-Abfragen enthalten häufig Schema-Details,
-        Geschäftslogik und Daten, die die eigene Umgebung nicht verlassen sollten. Der BrowseryTools
+        Geschäftslogik und Daten, die die eigene Umgebung nicht verlassen sollten. Der Pghpegh
         SQL-Formatierer läuft zu 100 % im Browser – Ihre Abfragen werden nie an einen Server
         gesendet, nie protokolliert und nie gespeichert. Produktionsabfragen können bedenkenlos
         eingefügt werden.

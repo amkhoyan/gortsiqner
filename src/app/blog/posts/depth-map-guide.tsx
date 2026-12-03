@@ -16,7 +16,7 @@ export default function Content() {
         cloud service to get a usable depth map. That is no longer true. Modern monocular depth-estimation
         models can infer surprisingly accurate depth from a single ordinary photo, and they are now small
         enough and fast enough to run directly in a web browser. That is exactly what the{" "}
-        <a href="/tools/depth-map">BrowseryTools Depth Map Generator</a> does — an AI depth estimation tool
+        <a href="/tools/depth-map">Pghpegh Depth Map Generator</a> does — an AI depth estimation tool
         that turns any image into a depth map without uploading a single byte.
       </p>
 
@@ -95,7 +95,7 @@ export default function Content() {
         Open the <a href="/tools/depth-map">Depth Map Generator</a>, drop in a photo, pick grayscale or a
         colormap, and download your depth map as a PNG. It is free, it runs entirely in your browser, and your
         images never leave your device. Pair it with our other on-device AI tools and the rest of the{" "}
-        <a href="/tools">BrowseryTools toolkit</a> to build a complete, private creative workflow.
+        <a href="/tools">Pghpegh toolkit</a> to build a complete, private creative workflow.
       </p>
       <ToolCTA slug="depth-map" variant="card" />
     </div>

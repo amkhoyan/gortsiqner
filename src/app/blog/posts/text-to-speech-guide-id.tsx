@@ -8,7 +8,7 @@ export default function Content() {
         dengan suara keras. Tanpa aplikasi untuk dipasang, tanpa langganan, tanpa akun, tanpa unggahan. Jika Anda
         pernah ingin mendengarkan sebuah artikel alih-alih membacanya, mengoreksi esai dengan telinga, atau
         membuat voiceover cepat untuk sebuah draf, browser Anda sudah memiliki mesinnya — dan tool{" "}
-        <a href="/tools/text-to-speech">Text to Speech BrowseryTools</a> mengubah mesin itu menjadi antarmuka
+        <a href="/tools/text-to-speech">Text to Speech Pghpegh</a> mengubah mesin itu menjadi antarmuka
         sederhana dan gratis yang bisa Anda gunakan dalam hitungan detik.
       </p>
 
@@ -120,7 +120,7 @@ export default function Content() {
       <h2>Coba Sekarang</h2>
       <p>
         Buka <a href="/tools/text-to-speech">tool Text to Speech</a>, tempel beberapa teks, pilih sebuah suara,
-        dan tekan play. Ini gratis, privat, dan instan. Selagi Anda di sini, jelajahi BrowseryTools lainnya —
+        dan tekan play. Ini gratis, privat, dan instan. Selagi Anda di sini, jelajahi Pghpegh lainnya —
         mulai dari <a href="/tools/text-counter">penghitung teks</a> dan{" "}
         <a href="/tools/text-case">konverter huruf</a> hingga{" "}
         <a href="/tools/markdown-editor">editor Markdown</a> — semuanya berjalan sepenuhnya di browser Anda,

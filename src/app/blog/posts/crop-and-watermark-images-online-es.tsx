@@ -15,7 +15,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="image-resizer" variant="inline" />
       <p>
-        El <a href="/tools/image-resizer">redimensionador de imágenes de BrowseryTools</a> gestiona
+        El <a href="/tools/image-resizer">redimensionador de imágenes de Pghpegh</a> gestiona
         el recorte, el redimensionado y la marca de agua completamente en tu navegador. Sin subidas,
         sin cuenta, sin marca de agua forzada sobre tu imagen por la propia herramienta. Esta guía
         explica cómo recortar a una proporción de aspecto precisa, redimensionar sin distorsión y
@@ -106,7 +106,7 @@ export default function Content() {
         edición basada en el navegador mantiene el archivo en tu dispositivo todo el tiempo: se lee
         en la página, se edita con tu propio navegador y se exporta localmente. Nada se sube, la
         herramienta no añade su propia marca de agua y no hay límite de tamaño detrás de un muro
-        de pago. Es el mismo modelo local que hay detrás de cada herramienta de BrowseryTools, como
+        de pago. Es el mismo modelo local que hay detrás de cada herramienta de Pghpegh, como
         se explica en{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           por qué las herramientas basadas en navegador mantienen tus datos privados

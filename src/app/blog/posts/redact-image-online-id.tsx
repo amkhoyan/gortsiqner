@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="photo-censor" variant="inline" />
       <p>
-        Alat <a href="/tools/photo-censor">BrowseryTools Photo Censor</a> melakukan persis itu,
+        Alat <a href="/tools/photo-censor">Pghpegh Photo Censor</a> melakukan persis itu,
         sepenuhnya di browsermu. Kamu melukis area yang ingin disembunyikan, memilih blur, pikselasi,
         atau blok solid, dan mengekspor salinan yang bersih. Tidak ada yang diunggah. Panduan ini
         menjelaskan cara meredaksi gambar dengan benar — dan satu kesalahan yang secara diam-diam

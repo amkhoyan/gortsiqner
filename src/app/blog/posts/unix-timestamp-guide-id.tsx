@@ -17,7 +17,7 @@ export default function Content() {
       <p>
         Kamu bisa mengkonversi Unix timestamp apa pun ke tanggal yang mudah dibaca (dan sebaliknya)
         menggunakan{" "}
-        <a href="/tools/unix-timestamp">BrowseryTools Unix Timestamp Converter</a> — gratis,
+        <a href="/tools/unix-timestamp">Pghpegh Unix Timestamp Converter</a> — gratis,
         tanpa daftar, semua proses berjalan di browser.
       </p>
 
@@ -204,7 +204,7 @@ new Intl.DateTimeFormat("en-US", {
       <p>
         Untuk konversi cepat dan akurat antara Unix timestamp dan tanggal yang mudah dibaca,
         gunakan{" "}
-        <a href="/tools/unix-timestamp">BrowseryTools Unix Timestamp Converter</a>. Tempel
+        <a href="/tools/unix-timestamp">Pghpegh Unix Timestamp Converter</a>. Tempel
         timestamp untuk melihat tanggal UTC dan lokal yang sesuai, atau masukkan tanggal untuk
         mendapatkan timestampnya. Semuanya berjalan di browser — tanpa server, tanpa pelacakan.
       </p>

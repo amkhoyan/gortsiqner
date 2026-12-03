@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="random-picker" variant="inline" />
       <p>
-        Der BrowseryTools <strong>Zufalls-Picker</strong> bündelt vier klassische Zufallsgeneratoren
+        Der Pghpegh <strong>Zufalls-Picker</strong> bündelt vier klassische Zufallsgeneratoren
         auf einer Seite: einen <strong>Zufallszahlengenerator</strong>, einen{" "}
         <strong>Würfelwerfer</strong>, einen <strong>Münzwurf</strong> und einen{" "}
         <strong>zufälligen Namenspicker</strong> (Roulette-Stil) für Verlosungen und Gewinnspiele.
@@ -92,7 +92,7 @@ export default function Content() {
       <p>
         Dedizierte Randomizer-Apps und Roulette-Websites existieren, aber die meisten sind unter
         Werbung begraben, fordern eine Anmeldung oder führen die Zufälligkeit auf einem Server durch,
-        den Sie nicht einsehen können. Der BrowseryTools Zufalls-Picker ist das Gegenteil: eine
+        den Sie nicht einsehen können. Der Pghpegh Zufalls-Picker ist das Gegenteil: eine
         einzelne statische Seite, die ihre Arbeit vollständig auf Ihrem Gerät erledigt. Nichts, was
         Sie eintippen — nicht Ihre Gewinnspielteilnehmer, nicht die Namen Ihrer Schüler — verlässt
         je Ihren Browser. Sie können jedes Ergebnis in die Zwischenablage kopieren, die Seite als

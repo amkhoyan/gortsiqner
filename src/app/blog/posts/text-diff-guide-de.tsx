@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="text-diff" variant="inline" />
       <p>
         Sie können zwei Textblöcke sofort mit dem{" "}
-        <a href="/tools/text-diff">BrowseryTools Text-Diff-Tool</a> vergleichen — kostenlos, ohne
+        <a href="/tools/text-diff">Pghpegh Text-Diff-Tool</a> vergleichen — kostenlos, ohne
         Anmeldung, alles läuft in Ihrem Browser.
       </p>
 
@@ -119,7 +119,7 @@ export default function Content() {
         </li>
       </ul>
       <p>
-        Das <a href="/tools/text-diff">BrowseryTools Text-Diff-Tool</a> hebt Unterschiede inline
+        Das <a href="/tools/text-diff">Pghpegh Text-Diff-Tool</a> hebt Unterschiede inline
         hervor und macht es einfach, Änderungen auf einen Blick zu erkennen, ohne das
         Unified-Diff-Format manuell lesen zu müssen.
       </p>
@@ -178,7 +178,7 @@ git diff --stat               # summary: files changed, insertions, deletions`}
         <li><strong>vimdiff</strong> — terminalbasierter Seite-an-Seite-Diff in Vim. Leistungsfähig für schnelle Vergleiche, ohne das Terminal zu verlassen; steile Lernkurve.</li>
         <li><strong>Beyond Compare</strong> — kommerzielles Desktop-Tool mit Ordner-Synchronisierung, Binär-Diff und Drei-Wege-Merge. Der Goldstandard für Dokumentenvergleiche ohne Entwicklerhintergrund.</li>
         <li><strong>Meld</strong> — kostenlose, plattformübergreifende GUI-Diff-Tool mit Drei-Wege-Merge-Unterstützung. Die beste kostenlose Alternative zu Beyond Compare.</li>
-        <li><strong>BrowseryTools Text-Diff</strong> — sofort, browserbasiert, keine Installation. Am besten für schnelle einmalige Vergleiche, besonders bei Text, den Sie nicht in einen Online-Dienst einfügen möchten.</li>
+        <li><strong>Pghpegh Text-Diff</strong> — sofort, browserbasiert, keine Installation. Am besten für schnelle einmalige Vergleiche, besonders bei Text, den Sie nicht in einen Online-Dienst einfügen möchten.</li>
       </ul>
       <ToolCTA slug="text-diff" variant="card" />
     </div>

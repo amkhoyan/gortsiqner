@@ -5,7 +5,7 @@ export default function Content() {
         El texto es la materia prima de casi todo lo que se crea en un ordenador — código, contenido, documentación,
         correo, especificaciones de diseño, textos de marketing, redacción técnica y todo lo demás. Sin embargo, la
         mayoría de la gente improvisa su flujo de trabajo con texto a partir de una mezcla de pesados editores de
-        escritorio, lentas aplicaciones web y procesos manuales que fácilmente podrían automatizarse. BrowseryTools
+        escritorio, lentas aplicaciones web y procesos manuales que fácilmente podrían automatizarse. Pghpegh
         ofrece un conjunto completo de herramientas de texto gratuitas y basadas en el navegador que cubren todas las
         tareas de texto comunes a las que se enfrentan a diario los escritores, los desarrolladores y los creadores de
         contenido.
@@ -20,7 +20,7 @@ export default function Content() {
       <p>
         El formato de mayúsculas y minúsculas es una de esas pequeñas tareas que aparece constantemente en contextos de
         desarrollo y escritura pero que no tiene un atajo de teclado satisfactorio en la mayoría de los editores. El{" "}
-        <a href="/tools/text-case">Conversor de mayúsculas y minúsculas de BrowseryTools</a> maneja todas las
+        <a href="/tools/text-case">Conversor de mayúsculas y minúsculas de Pghpegh</a> maneja todas las
         transformaciones comunes en un único lugar:
       </p>
       <ul>
@@ -50,7 +50,7 @@ export default function Content() {
       <p>
         Markdown se ha convertido en la lengua franca de la documentación técnica, los archivos README, las entradas de
         blog, las notas y cualquier lugar donde el texto necesite un formato ligero sin la sobrecarga de un procesador
-        de texto completo. El <a href="/tools/markdown-editor">Editor de Markdown de BrowseryTools</a> proporciona una
+        de texto completo. El <a href="/tools/markdown-editor">Editor de Markdown de Pghpegh</a> proporciona una
         interfaz de panel dividido: escribe Markdown sin formato a la izquierda y ve la vista previa del HTML formateado
         a la derecha, en tiempo real.
       </p>
@@ -76,7 +76,7 @@ export default function Content() {
         lugar de evaluar el diseño.
       </p>
       <p>
-        El <a href="/tools/lorem-ipsum">Generador de Lorem Ipsum de BrowseryTools</a> te permite especificar exactamente
+        El <a href="/tools/lorem-ipsum">Generador de Lorem Ipsum de Pghpegh</a> te permite especificar exactamente
         cuánto texto de relleno necesitas — por párrafos, oraciones o palabras — y lo genera al instante. Cópialo
         directamente en tu herramienta de diseño, maqueta o plantilla de desarrollo.
       </p>
@@ -95,7 +95,7 @@ export default function Content() {
         libros se evalúan por estimaciones de palabras y páginas.
       </p>
       <p>
-        El <a href="/tools/text-counter">Contador de texto de BrowseryTools</a> te da conteos en vivo de todas las
+        El <a href="/tools/text-counter">Contador de texto de Pghpegh</a> te da conteos en vivo de todas las
         dimensiones simultáneamente: caracteres (con y sin espacios), palabras, oraciones y párrafos. Pega tu texto y
         todos los conteos se actualizan al instante — sin enviar nada, sin recargar, sin esperas.
       </p>
@@ -109,7 +109,7 @@ export default function Content() {
       <p>
         Comparar dos versiones de un documento, un archivo de configuración, una cláusula legal o cualquier bloque de
         texto es una tarea que surge constantemente en la edición, la revisión de código y la gestión de contenido. El{" "}
-        <a href="/tools/text-diff">Comparador de texto de BrowseryTools</a> toma dos entradas de texto, las compara línea
+        <a href="/tools/text-diff">Comparador de texto de Pghpegh</a> toma dos entradas de texto, las compara línea
         por línea y resalta las adiciones, las eliminaciones y los cambios con un código de colores claro.
       </p>
       <p>
@@ -128,7 +128,7 @@ export default function Content() {
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Recordatorio de privacidad:</strong> el Comparador de texto, como todas las herramientas de
-        BrowseryTools, procesa todo localmente en tu navegador. El texto legal confidencial, los archivos de
+        Pghpegh, procesa todo localmente en tu navegador. El texto legal confidencial, los archivos de
         configuración propietarios y los documentos empresariales sensibles pueden compararse sin que ningún dato salga
         de tu equipo. Esta es una ventaja importante frente a las herramientas de comparación en la nube que procesan tu
         texto en sus servidores.
@@ -142,7 +142,7 @@ export default function Content() {
         y ser difícil de interpretar.
       </p>
       <p>
-        El <a href="/tools/html-formatter">Formateador de HTML de BrowseryTools</a> funciona en ambas direcciones:
+        El <a href="/tools/html-formatter">Formateador de HTML de Pghpegh</a> funciona en ambas direcciones:
       </p>
       <ul>
         <li><strong>Formatear/Embellecer:</strong> toma HTML minificado o desordenado y lo genera con una sangría y unos saltos de línea consistentes, haciendo que la estructura sea inmediatamente legible</li>
@@ -157,7 +157,7 @@ export default function Content() {
       <h2>Bloc de notas — el cuaderno de borrador siempre listo</h2>
       <p>
         A veces no necesitas un documento con formato ni una herramienta estructurada — solo necesitas un lugar donde
-        poner texto ahora mismo. El <a href="/tools/notepad">Bloc de notas de BrowseryTools</a> es un área de texto
+        poner texto ahora mismo. El <a href="/tools/notepad">Bloc de notas de Pghpegh</a> es un área de texto
         plano que guarda automáticamente todo lo que escribes en localStorage. Cierra el navegador, vuelve a abrirlo y tu
         texto sigue ahí.
       </p>
@@ -177,7 +177,7 @@ export default function Content() {
         tiempo frente a un teclado.
       </p>
       <p>
-        El <a href="/tools/typing-test">Test de mecanografía de BrowseryTools</a> mide tus palabras por minuto y tu
+        El <a href="/tools/typing-test">Test de mecanografía de Pghpegh</a> mide tus palabras por minuto y tu
         precisión frente a un pasaje estándar. Te da una referencia honesta de en qué punto estás y, si te pruebas con
         regularidad, una visión clara de si la práctica está mejorando tu velocidad y tu precisión.
       </p>
@@ -191,7 +191,7 @@ export default function Content() {
       <h2>Editor de texto enriquecido — edición WYSIWYG en el navegador</h2>
       <p>
         No todo el mundo se siente cómodo con Markdown o HTML, y no todos los contextos requieren un formato técnico. El{" "}
-        <a href="/tools/rich-editor">Editor de texto enriquecido de BrowseryTools</a> proporciona una interfaz familiar
+        <a href="/tools/rich-editor">Editor de texto enriquecido de Pghpegh</a> proporciona una interfaz familiar
         de estilo procesador de texto — negrita, cursiva, subrayado, encabezados, listas, enlaces — donde ves el
         resultado formateado mientras escribes, sin necesidad de conocer ninguna sintaxis de marcado.
       </p>
@@ -204,7 +204,7 @@ export default function Content() {
 
       <h2>Por qué un solo conjunto en lugar de nueve sitios web distintos</h2>
       <p>
-        La alternativa habitual a BrowseryTools es buscar cada herramienta de forma individual cuando la necesitas —
+        La alternativa habitual a Pghpegh es buscar cada herramienta de forma individual cuando la necesitas —
         "comparador de texto online", "generador de lorem ipsum", "formateador de HTML" — y aterrizar en un sitio web
         diferente cada vez. Esos sitios web suelen llevar anuncios, pueden imponer límites de conteo de palabras, a
         menudo requieren crear una cuenta para ciertas funciones y varían mucho en calidad y fiabilidad.
@@ -215,7 +215,7 @@ export default function Content() {
         localmente, no hay riesgo para la privacidad sin importar qué texto pegues.
       </p>
       <p>
-        Guarda BrowseryTools en marcadores, o fija algunas pestañas, y estas herramientas estarán listas en el momento
+        Guarda Pghpegh en marcadores, o fija algunas pestañas, y estas herramientas estarán listas en el momento
         en que las necesites — lo que, si escribes código o contenido para ganarte la vida, es probablemente varias
         veces hoy.
       </p>

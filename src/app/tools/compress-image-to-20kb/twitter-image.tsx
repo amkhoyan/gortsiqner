@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "compress-image-to-20kb | BrowseryTools";
+export const alt = "compress-image-to-20kb | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

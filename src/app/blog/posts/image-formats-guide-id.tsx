@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="image-converter" variant="inline" />
       <p>
         Kamu bisa mengkonversi antara format apa pun menggunakan{" "}
-        <a href="/tools/image-converter">BrowseryTools Image Converter</a> — gratis, tanpa daftar,
+        <a href="/tools/image-converter">Pghpegh Image Converter</a> — gratis, tanpa daftar,
         dan semuanya berjalan secara lokal di browsermu.
       </p>
 
@@ -208,7 +208,7 @@ export default function Content() {
       <p>
         Untuk mengkonversi gambar yang ada ke WebP atau AVIF untuk pengaturan multi-format seperti
         ini,{" "}
-        <a href="/tools/image-converter">BrowseryTools Image Converter</a> menangani konversi batch
+        <a href="/tools/image-converter">Pghpegh Image Converter</a> menangani konversi batch
         tanpa mengupload apa pun ke server — file sumbermu tetap di perangkatmu.
       </p>
 

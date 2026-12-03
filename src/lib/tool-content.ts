@@ -8352,15 +8352,15 @@ const FALLBACK_COPY = {
   en: {
     intro: {
       "on-device": (name, category) =>
-        `${name} is a free tool in the ${category} category on BrowseryTools. It runs entirely in your browser: what you give it is processed on your own device and is never uploaded to a server, there's no registration, no ads and no watermarks, and it keeps working with no connection once the page has loaded.`,
+        `${name} is a free tool in the ${category} category on Pghpegh. It runs entirely in your browser: what you give it is processed on your own device and is never uploaded to a server, there's no registration, no ads and no watermarks, and it keeps working with no connection once the page has loaded.`,
       "model-download": (name, category) =>
-        `${name} is a free tool in the ${category} category on BrowseryTools, and it runs its model on your own device — what you feed it is processed locally and is never uploaded to a server. It isn't fully self-contained, though: the model files it needs are downloaded from a third-party CDN the first time you use it, then cached by your browser. So the first run needs an internet connection and takes noticeably longer than later ones, and the tool only works offline once those files are cached. There's no registration, no ads and no watermarks.`,
+        `${name} is a free tool in the ${category} category on Pghpegh, and it runs its model on your own device — what you feed it is processed locally and is never uploaded to a server. It isn't fully self-contained, though: the model files it needs are downloaded from a third-party CDN the first time you use it, then cached by your browser. So the first run needs an internet connection and takes noticeably longer than later ones, and the tool only works offline once those files are cached. There's no registration, no ads and no watermarks.`,
       "remote-data": (name, category) =>
-        `${name} is a free tool in the ${category} category on BrowseryTools. Unlike most tools here it isn't fully self-contained: it requests data from a third-party service in order to work, so it needs an internet connection and that service sees the request. Everything else — the calculation and the result — happens in your browser on your own device. There's no registration, no ads and no watermarks.`,
+        `${name} is a free tool in the ${category} category on Pghpegh. Unlike most tools here it isn't fully self-contained: it requests data from a third-party service in order to work, so it needs an internet connection and that service sees the request. Everything else — the calculation and the result — happens in your browser on your own device. There's no registration, no ads and no watermarks.`,
       "remote-processing": (name, category) =>
-        `${name} is a free tool in the ${category} category on BrowseryTools, and it's the exception to how the rest of this site works: part of its processing happens off your device. What you give it is sent to a third-party service to be handled, so it needs an internet connection and you shouldn't use it for anything confidential. BrowseryTools itself stores nothing, and there's no registration, no ads and no watermarks.`,
+        `${name} is a free tool in the ${category} category on Pghpegh, and it's the exception to how the rest of this site works: part of its processing happens off your device. What you give it is sent to a third-party service to be handled, so it needs an internet connection and you shouldn't use it for anything confidential. Pghpegh itself stores nothing, and there's no registration, no ads and no watermarks.`,
       "no-user-data": (name, category) =>
-        `${name} is a free tool in the ${category} category on BrowseryTools. It runs in your browser with no installation and no registration, and no ads or watermarks. It doesn't ask you for any content, so there's nothing here to upload or store in the first place.`,
+        `${name} is a free tool in the ${category} category on Pghpegh. It runs in your browser with no installation and no registration, and no ads or watermarks. It doesn't ask you for any content, so there's nothing here to upload or store in the first place.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8387,15 +8387,15 @@ const FALLBACK_COPY = {
   ar: {
     intro: {
       "on-device": (name, category) =>
-        `${name} أداة مجانية ضمن فئة «${category}» على BrowseryTools. تعمل بالكامل داخل متصفحك: ما تعطيه لها يُعالَج على جهازك ولا يُرفع إلى أي خادم، ولا تسجيل ولا إعلانات ولا علامات مائية، وتبقى تعمل بلا اتصال بعد تحميل الصفحة.`,
+        `${name} أداة مجانية ضمن فئة «${category}» على Pghpegh. تعمل بالكامل داخل متصفحك: ما تعطيه لها يُعالَج على جهازك ولا يُرفع إلى أي خادم، ولا تسجيل ولا إعلانات ولا علامات مائية، وتبقى تعمل بلا اتصال بعد تحميل الصفحة.`,
       "model-download": (name, category) =>
-        `${name} أداة مجانية ضمن فئة «${category}» على BrowseryTools، وتشغّل نموذجها على جهازك أنت — فما تعطيه لها يُعالَج محليًا ولا يُرفع إلى أي خادم. لكنها ليست مكتفية بذاتها تمامًا: تُنزَّل ملفات النموذج التي تحتاجها من شبكة توصيل محتوى تابعة لطرف ثالث عند أول استخدام، ثم يحفظها متصفحك. لذا يحتاج التشغيل الأول إلى اتصال بالإنترنت ويستغرق وقتًا أطول بوضوح من المرات التالية، ولا تعمل الأداة دون اتصال إلا بعد حفظ تلك الملفات. ولا تسجيل ولا إعلانات ولا علامات مائية.`,
+        `${name} أداة مجانية ضمن فئة «${category}» على Pghpegh، وتشغّل نموذجها على جهازك أنت — فما تعطيه لها يُعالَج محليًا ولا يُرفع إلى أي خادم. لكنها ليست مكتفية بذاتها تمامًا: تُنزَّل ملفات النموذج التي تحتاجها من شبكة توصيل محتوى تابعة لطرف ثالث عند أول استخدام، ثم يحفظها متصفحك. لذا يحتاج التشغيل الأول إلى اتصال بالإنترنت ويستغرق وقتًا أطول بوضوح من المرات التالية، ولا تعمل الأداة دون اتصال إلا بعد حفظ تلك الملفات. ولا تسجيل ولا إعلانات ولا علامات مائية.`,
       "remote-data": (name, category) =>
-        `${name} أداة مجانية ضمن فئة «${category}» على BrowseryTools. وخلافًا لمعظم الأدوات هنا فهي ليست مكتفية بذاتها: تطلب بيانات من خدمة تابعة لطرف ثالث لتعمل، فتحتاج اتصالًا بالإنترنت وترى تلك الخدمة الطلب. أما كل ما عدا ذلك — الحساب والنتيجة — فيجري في متصفحك على جهازك. ولا تسجيل ولا إعلانات ولا علامات مائية.`,
+        `${name} أداة مجانية ضمن فئة «${category}» على Pghpegh. وخلافًا لمعظم الأدوات هنا فهي ليست مكتفية بذاتها: تطلب بيانات من خدمة تابعة لطرف ثالث لتعمل، فتحتاج اتصالًا بالإنترنت وترى تلك الخدمة الطلب. أما كل ما عدا ذلك — الحساب والنتيجة — فيجري في متصفحك على جهازك. ولا تسجيل ولا إعلانات ولا علامات مائية.`,
       "remote-processing": (name, category) =>
-        `${name} أداة مجانية ضمن فئة «${category}» على BrowseryTools، وهي الاستثناء من طريقة عمل بقية الموقع: جزء من المعالجة يجري خارج جهازك. فما تعطيه لها يُرسَل إلى خدمة تابعة لطرف ثالث لتتولّاه، أي أنها تحتاج اتصالًا بالإنترنت، ولا ينبغي أن تستخدمها لأي شيء سرّي. ولا يخزّن BrowseryTools شيئًا بنفسه، ولا تسجيل ولا إعلانات ولا علامات مائية.`,
+        `${name} أداة مجانية ضمن فئة «${category}» على Pghpegh، وهي الاستثناء من طريقة عمل بقية الموقع: جزء من المعالجة يجري خارج جهازك. فما تعطيه لها يُرسَل إلى خدمة تابعة لطرف ثالث لتتولّاه، أي أنها تحتاج اتصالًا بالإنترنت، ولا ينبغي أن تستخدمها لأي شيء سرّي. ولا يخزّن Pghpegh شيئًا بنفسه، ولا تسجيل ولا إعلانات ولا علامات مائية.`,
       "no-user-data": (name, category) =>
-        `${name} أداة مجانية ضمن فئة «${category}» على BrowseryTools. تعمل في متصفحك دون تثبيت ودون تسجيل، وبلا إعلانات أو علامات مائية. وهي لا تطلب منك أي محتوى، فلا يوجد هنا ما يمكن رفعه أو تخزينه أصلًا.`,
+        `${name} أداة مجانية ضمن فئة «${category}» على Pghpegh. تعمل في متصفحك دون تثبيت ودون تسجيل، وبلا إعلانات أو علامات مائية. وهي لا تطلب منك أي محتوى، فلا يوجد هنا ما يمكن رفعه أو تخزينه أصلًا.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8422,15 +8422,15 @@ const FALLBACK_COPY = {
   es: {
     intro: {
       "on-device": (name, category) =>
-        `${name} es una herramienta gratuita de la categoría ${category} en BrowseryTools. Funciona por completo en tu navegador: lo que le das se procesa en tu propio dispositivo y nunca se sube a un servidor, no hay registro, ni anuncios, ni marcas de agua, y sigue funcionando sin conexión una vez cargada la página.`,
+        `${name} es una herramienta gratuita de la categoría ${category} en Pghpegh. Funciona por completo en tu navegador: lo que le das se procesa en tu propio dispositivo y nunca se sube a un servidor, no hay registro, ni anuncios, ni marcas de agua, y sigue funcionando sin conexión una vez cargada la página.`,
       "model-download": (name, category) =>
-        `${name} es una herramienta gratuita de la categoría ${category} en BrowseryTools, y ejecuta su modelo en tu propio dispositivo: lo que le das se procesa localmente y nunca se sube a un servidor. Aun así, no es del todo autónoma: los archivos del modelo que necesita se descargan de una CDN de terceros la primera vez que la usas y tu navegador los guarda en caché. Por eso la primera ejecución necesita conexión a internet y tarda bastante más que las siguientes, y la herramienta solo funciona sin conexión cuando esos archivos ya están en caché. No hay registro, ni anuncios, ni marcas de agua.`,
+        `${name} es una herramienta gratuita de la categoría ${category} en Pghpegh, y ejecuta su modelo en tu propio dispositivo: lo que le das se procesa localmente y nunca se sube a un servidor. Aun así, no es del todo autónoma: los archivos del modelo que necesita se descargan de una CDN de terceros la primera vez que la usas y tu navegador los guarda en caché. Por eso la primera ejecución necesita conexión a internet y tarda bastante más que las siguientes, y la herramienta solo funciona sin conexión cuando esos archivos ya están en caché. No hay registro, ni anuncios, ni marcas de agua.`,
       "remote-data": (name, category) =>
-        `${name} es una herramienta gratuita de la categoría ${category} en BrowseryTools. A diferencia de la mayoría de las herramientas de aquí, no es autónoma: para funcionar pide datos a un servicio de terceros, así que necesita conexión a internet y ese servicio ve la petición. Todo lo demás — el cálculo y el resultado — ocurre en tu navegador, en tu propio dispositivo. No hay registro, ni anuncios, ni marcas de agua.`,
+        `${name} es una herramienta gratuita de la categoría ${category} en Pghpegh. A diferencia de la mayoría de las herramientas de aquí, no es autónoma: para funcionar pide datos a un servicio de terceros, así que necesita conexión a internet y ese servicio ve la petición. Todo lo demás — el cálculo y el resultado — ocurre en tu navegador, en tu propio dispositivo. No hay registro, ni anuncios, ni marcas de agua.`,
       "remote-processing": (name, category) =>
-        `${name} es una herramienta gratuita de la categoría ${category} en BrowseryTools, y es la excepción a cómo funciona el resto del sitio: parte del procesamiento ocurre fuera de tu dispositivo. Lo que le das se envía a un servicio de terceros para que lo procese, así que necesita conexión a internet y no deberías usarla para nada confidencial. BrowseryTools no almacena nada por su parte, y no hay registro, ni anuncios, ni marcas de agua.`,
+        `${name} es una herramienta gratuita de la categoría ${category} en Pghpegh, y es la excepción a cómo funciona el resto del sitio: parte del procesamiento ocurre fuera de tu dispositivo. Lo que le das se envía a un servicio de terceros para que lo procese, así que necesita conexión a internet y no deberías usarla para nada confidencial. Pghpegh no almacena nada por su parte, y no hay registro, ni anuncios, ni marcas de agua.`,
       "no-user-data": (name, category) =>
-        `${name} es una herramienta gratuita de la categoría ${category} en BrowseryTools. Funciona en tu navegador sin instalación y sin registro, y sin anuncios ni marcas de agua. No te pide ningún contenido, así que aquí no hay nada que subir ni que guardar.`,
+        `${name} es una herramienta gratuita de la categoría ${category} en Pghpegh. Funciona en tu navegador sin instalación y sin registro, y sin anuncios ni marcas de agua. No te pide ningún contenido, así que aquí no hay nada que subir ni que guardar.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8457,15 +8457,15 @@ const FALLBACK_COPY = {
   "pt-BR": {
     intro: {
       "on-device": (name, category) =>
-        `${name} é uma ferramenta gratuita da categoria ${category} no BrowseryTools. Ela funciona inteiramente no seu navegador: o que você fornece é processado no seu próprio dispositivo e nunca é enviado para um servidor, não há cadastro, anúncios nem marcas d'água, e ela continua funcionando sem conexão depois que a página carrega.`,
+        `${name} é uma ferramenta gratuita da categoria ${category} no Pghpegh. Ela funciona inteiramente no seu navegador: o que você fornece é processado no seu próprio dispositivo e nunca é enviado para um servidor, não há cadastro, anúncios nem marcas d'água, e ela continua funcionando sem conexão depois que a página carrega.`,
       "model-download": (name, category) =>
-        `${name} é uma ferramenta gratuita da categoria ${category} no BrowseryTools e executa o modelo no seu próprio dispositivo: o que você entrega a ela é processado localmente e nunca é enviado para um servidor. Ainda assim, ela não é totalmente autossuficiente: os arquivos de modelo de que precisa são baixados de uma CDN de terceiros no primeiro uso e ficam em cache no seu navegador. Por isso a primeira execução exige conexão com a internet e demora bem mais que as seguintes, e a ferramenta só funciona offline depois que esses arquivos estão em cache. Não há cadastro, anúncios nem marcas d'água.`,
+        `${name} é uma ferramenta gratuita da categoria ${category} no Pghpegh e executa o modelo no seu próprio dispositivo: o que você entrega a ela é processado localmente e nunca é enviado para um servidor. Ainda assim, ela não é totalmente autossuficiente: os arquivos de modelo de que precisa são baixados de uma CDN de terceiros no primeiro uso e ficam em cache no seu navegador. Por isso a primeira execução exige conexão com a internet e demora bem mais que as seguintes, e a ferramenta só funciona offline depois que esses arquivos estão em cache. Não há cadastro, anúncios nem marcas d'água.`,
       "remote-data": (name, category) =>
-        `${name} é uma ferramenta gratuita da categoria ${category} no BrowseryTools. Diferentemente da maioria das ferramentas daqui, ela não é autossuficiente: para funcionar, pede dados a um serviço de terceiros, ou seja, precisa de conexão com a internet e esse serviço vê a requisição. Todo o resto — o cálculo e o resultado — acontece no seu navegador, no seu próprio dispositivo. Não há cadastro, anúncios nem marcas d'água.`,
+        `${name} é uma ferramenta gratuita da categoria ${category} no Pghpegh. Diferentemente da maioria das ferramentas daqui, ela não é autossuficiente: para funcionar, pede dados a um serviço de terceiros, ou seja, precisa de conexão com a internet e esse serviço vê a requisição. Todo o resto — o cálculo e o resultado — acontece no seu navegador, no seu próprio dispositivo. Não há cadastro, anúncios nem marcas d'água.`,
       "remote-processing": (name, category) =>
-        `${name} é uma ferramenta gratuita da categoria ${category} no BrowseryTools e é a exceção ao funcionamento do restante do site: parte do processamento acontece fora do seu dispositivo. O que você fornece é enviado a um serviço de terceiros para ser processado, então ela precisa de conexão com a internet e você não deve usá-la para nada confidencial. O próprio BrowseryTools não armazena nada, e não há cadastro, anúncios nem marcas d'água.`,
+        `${name} é uma ferramenta gratuita da categoria ${category} no Pghpegh e é a exceção ao funcionamento do restante do site: parte do processamento acontece fora do seu dispositivo. O que você fornece é enviado a um serviço de terceiros para ser processado, então ela precisa de conexão com a internet e você não deve usá-la para nada confidencial. O próprio Pghpegh não armazena nada, e não há cadastro, anúncios nem marcas d'água.`,
       "no-user-data": (name, category) =>
-        `${name} é uma ferramenta gratuita da categoria ${category} no BrowseryTools. Funciona no seu navegador sem instalação e sem cadastro, e sem anúncios ou marcas d'água. Ela não pede nenhum conteúdo a você, então aqui não há nada para enviar nem para guardar.`,
+        `${name} é uma ferramenta gratuita da categoria ${category} no Pghpegh. Funciona no seu navegador sem instalação e sem cadastro, e sem anúncios ou marcas d'água. Ela não pede nenhum conteúdo a você, então aqui não há nada para enviar nem para guardar.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8492,15 +8492,15 @@ const FALLBACK_COPY = {
   fr: {
     intro: {
       "on-device": (name, category) =>
-        `${name} est un outil gratuit de la catégorie ${category} sur BrowseryTools. Il fonctionne entièrement dans votre navigateur : ce que vous lui donnez est traité sur votre propre appareil et n'est jamais envoyé à un serveur, il n'y a ni inscription, ni publicité, ni filigrane, et il continue de fonctionner sans connexion une fois la page chargée.`,
+        `${name} est un outil gratuit de la catégorie ${category} sur Pghpegh. Il fonctionne entièrement dans votre navigateur : ce que vous lui donnez est traité sur votre propre appareil et n'est jamais envoyé à un serveur, il n'y a ni inscription, ni publicité, ni filigrane, et il continue de fonctionner sans connexion une fois la page chargée.`,
       "model-download": (name, category) =>
-        `${name} est un outil gratuit de la catégorie ${category} sur BrowseryTools, et il exécute son modèle sur votre propre appareil : ce que vous lui confiez est traité en local et n'est jamais envoyé à un serveur. Il n'est pas pour autant totalement autonome : les fichiers du modèle dont il a besoin sont téléchargés depuis un CDN tiers à la première utilisation, puis mis en cache par votre navigateur. La première exécution demande donc une connexion internet et prend nettement plus de temps que les suivantes, et l'outil ne fonctionne hors ligne qu'une fois ces fichiers en cache. Il n'y a ni inscription, ni publicité, ni filigrane.`,
+        `${name} est un outil gratuit de la catégorie ${category} sur Pghpegh, et il exécute son modèle sur votre propre appareil : ce que vous lui confiez est traité en local et n'est jamais envoyé à un serveur. Il n'est pas pour autant totalement autonome : les fichiers du modèle dont il a besoin sont téléchargés depuis un CDN tiers à la première utilisation, puis mis en cache par votre navigateur. La première exécution demande donc une connexion internet et prend nettement plus de temps que les suivantes, et l'outil ne fonctionne hors ligne qu'une fois ces fichiers en cache. Il n'y a ni inscription, ni publicité, ni filigrane.`,
       "remote-data": (name, category) =>
-        `${name} est un outil gratuit de la catégorie ${category} sur BrowseryTools. Contrairement à la plupart des outils du site, il n'est pas autonome : il interroge un service tiers pour fonctionner, il lui faut donc une connexion internet et ce service voit la requête. Tout le reste — le calcul et le résultat — se passe dans votre navigateur, sur votre propre appareil. Il n'y a ni inscription, ni publicité, ni filigrane.`,
+        `${name} est un outil gratuit de la catégorie ${category} sur Pghpegh. Contrairement à la plupart des outils du site, il n'est pas autonome : il interroge un service tiers pour fonctionner, il lui faut donc une connexion internet et ce service voit la requête. Tout le reste — le calcul et le résultat — se passe dans votre navigateur, sur votre propre appareil. Il n'y a ni inscription, ni publicité, ni filigrane.`,
       "remote-processing": (name, category) =>
-        `${name} est un outil gratuit de la catégorie ${category} sur BrowseryTools, et c'est l'exception au fonctionnement du reste du site : une partie du traitement a lieu en dehors de votre appareil. Ce que vous lui donnez est transmis à un service tiers qui s'en charge ; il faut donc une connexion internet, et vous ne devriez pas l'utiliser pour quoi que ce soit de confidentiel. BrowseryTools, de son côté, ne conserve rien, et il n'y a ni inscription, ni publicité, ni filigrane.`,
+        `${name} est un outil gratuit de la catégorie ${category} sur Pghpegh, et c'est l'exception au fonctionnement du reste du site : une partie du traitement a lieu en dehors de votre appareil. Ce que vous lui donnez est transmis à un service tiers qui s'en charge ; il faut donc une connexion internet, et vous ne devriez pas l'utiliser pour quoi que ce soit de confidentiel. Pghpegh, de son côté, ne conserve rien, et il n'y a ni inscription, ni publicité, ni filigrane.`,
       "no-user-data": (name, category) =>
-        `${name} est un outil gratuit de la catégorie ${category} sur BrowseryTools. Il fonctionne dans votre navigateur sans installation ni inscription, sans publicité ni filigrane. Il ne vous demande aucun contenu : il n'y a donc rien ici à envoyer ni à conserver.`,
+        `${name} est un outil gratuit de la catégorie ${category} sur Pghpegh. Il fonctionne dans votre navigateur sans installation ni inscription, sans publicité ni filigrane. Il ne vous demande aucun contenu : il n'y a donc rien ici à envoyer ni à conserver.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8527,15 +8527,15 @@ const FALLBACK_COPY = {
   de: {
     intro: {
       "on-device": (name, category) =>
-        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf BrowseryTools. Es läuft vollständig in deinem Browser: Was du ihm gibst, wird auf deinem eigenen Gerät verarbeitet und nie auf einen Server hochgeladen. Es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen, und sobald die Seite geladen ist, funktioniert es auch ohne Verbindung weiter.`,
+        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf Pghpegh. Es läuft vollständig in deinem Browser: Was du ihm gibst, wird auf deinem eigenen Gerät verarbeitet und nie auf einen Server hochgeladen. Es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen, und sobald die Seite geladen ist, funktioniert es auch ohne Verbindung weiter.`,
       "model-download": (name, category) =>
-        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf BrowseryTools und führt sein Modell auf deinem eigenen Gerät aus — was du ihm übergibst, wird lokal verarbeitet und nie auf einen Server hochgeladen. Ganz eigenständig ist es aber nicht: Die benötigten Modelldateien werden bei der ersten Nutzung von einem Drittanbieter-CDN heruntergeladen und danach von deinem Browser zwischengespeichert. Der erste Durchlauf braucht deshalb eine Internetverbindung und dauert spürbar länger als alle weiteren; offline funktioniert das Tool erst, wenn diese Dateien im Cache liegen. Es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen.`,
+        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf Pghpegh und führt sein Modell auf deinem eigenen Gerät aus — was du ihm übergibst, wird lokal verarbeitet und nie auf einen Server hochgeladen. Ganz eigenständig ist es aber nicht: Die benötigten Modelldateien werden bei der ersten Nutzung von einem Drittanbieter-CDN heruntergeladen und danach von deinem Browser zwischengespeichert. Der erste Durchlauf braucht deshalb eine Internetverbindung und dauert spürbar länger als alle weiteren; offline funktioniert das Tool erst, wenn diese Dateien im Cache liegen. Es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen.`,
       "remote-data": (name, category) =>
-        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf BrowseryTools. Anders als die meisten Tools hier ist es nicht eigenständig: Es fragt zum Arbeiten Daten bei einem Drittanbieter-Dienst ab, braucht also eine Internetverbindung, und dieser Dienst sieht die Anfrage. Alles Übrige — die Berechnung und das Ergebnis — passiert in deinem Browser auf deinem eigenen Gerät. Es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen.`,
+        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf Pghpegh. Anders als die meisten Tools hier ist es nicht eigenständig: Es fragt zum Arbeiten Daten bei einem Drittanbieter-Dienst ab, braucht also eine Internetverbindung, und dieser Dienst sieht die Anfrage. Alles Übrige — die Berechnung und das Ergebnis — passiert in deinem Browser auf deinem eigenen Gerät. Es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen.`,
       "remote-processing": (name, category) =>
-        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf BrowseryTools und die Ausnahme von der Arbeitsweise des restlichen Angebots: Ein Teil der Verarbeitung findet außerhalb deines Geräts statt. Was du ihm gibst, wird zur Verarbeitung an einen Drittanbieter-Dienst geschickt. Es braucht also eine Internetverbindung, und du solltest es für nichts Vertrauliches verwenden. BrowseryTools selbst speichert nichts, und es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen.`,
+        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf Pghpegh und die Ausnahme von der Arbeitsweise des restlichen Angebots: Ein Teil der Verarbeitung findet außerhalb deines Geräts statt. Was du ihm gibst, wird zur Verarbeitung an einen Drittanbieter-Dienst geschickt. Es braucht also eine Internetverbindung, und du solltest es für nichts Vertrauliches verwenden. Pghpegh selbst speichert nichts, und es gibt keine Anmeldung, keine Werbung und keine Wasserzeichen.`,
       "no-user-data": (name, category) =>
-        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf BrowseryTools. Es läuft in deinem Browser, ohne Installation und ohne Anmeldung, ohne Werbung und ohne Wasserzeichen. Es fragt keinerlei Inhalte von dir ab — hier gibt es also von vornherein nichts, was hochgeladen oder gespeichert werden könnte.`,
+        `${name} ist ein kostenloses Tool aus der Kategorie ${category} auf Pghpegh. Es läuft in deinem Browser, ohne Installation und ohne Anmeldung, ohne Werbung und ohne Wasserzeichen. Es fragt keinerlei Inhalte von dir ab — hier gibt es also von vornherein nichts, was hochgeladen oder gespeichert werden könnte.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8562,15 +8562,15 @@ const FALLBACK_COPY = {
   ru: {
     intro: {
       "on-device": (name, category) =>
-        `${name} — бесплатный инструмент в категории «${category}» на BrowseryTools. Он полностью работает в браузере: то, что вы ему передаёте, обрабатывается на вашем устройстве и никогда не загружается на сервер. Регистрации нет, рекламы и водяных знаков тоже, а после загрузки страницы инструмент продолжает работать без подключения к сети.`,
+        `${name} — бесплатный инструмент в категории «${category}» на Pghpegh. Он полностью работает в браузере: то, что вы ему передаёте, обрабатывается на вашем устройстве и никогда не загружается на сервер. Регистрации нет, рекламы и водяных знаков тоже, а после загрузки страницы инструмент продолжает работать без подключения к сети.`,
       "model-download": (name, category) =>
-        `${name} — бесплатный инструмент в категории «${category}» на BrowseryTools; свою модель он запускает прямо на вашем устройстве, так что переданное вами обрабатывается локально и никогда не загружается на сервер. Полностью автономным его, однако, не назовёшь: нужные файлы модели скачиваются со стороннего CDN при первом запуске, а затем сохраняются в кеше браузера. Поэтому первый запуск требует подключения к интернету и занимает заметно больше времени, чем последующие, а без сети инструмент работает только после того, как эти файлы окажутся в кеше. Регистрации нет, рекламы и водяных знаков тоже.`,
+        `${name} — бесплатный инструмент в категории «${category}» на Pghpegh; свою модель он запускает прямо на вашем устройстве, так что переданное вами обрабатывается локально и никогда не загружается на сервер. Полностью автономным его, однако, не назовёшь: нужные файлы модели скачиваются со стороннего CDN при первом запуске, а затем сохраняются в кеше браузера. Поэтому первый запуск требует подключения к интернету и занимает заметно больше времени, чем последующие, а без сети инструмент работает только после того, как эти файлы окажутся в кеше. Регистрации нет, рекламы и водяных знаков тоже.`,
       "remote-data": (name, category) =>
-        `${name} — бесплатный инструмент в категории «${category}» на BrowseryTools. В отличие от большинства инструментов здесь он не автономен: чтобы работать, он запрашивает данные у стороннего сервиса, поэтому ему нужно подключение к интернету, а сервис видит этот запрос. Всё остальное — расчёт и результат — происходит в браузере на вашем устройстве. Регистрации нет, рекламы и водяных знаков тоже.`,
+        `${name} — бесплатный инструмент в категории «${category}» на Pghpegh. В отличие от большинства инструментов здесь он не автономен: чтобы работать, он запрашивает данные у стороннего сервиса, поэтому ему нужно подключение к интернету, а сервис видит этот запрос. Всё остальное — расчёт и результат — происходит в браузере на вашем устройстве. Регистрации нет, рекламы и водяных знаков тоже.`,
       "remote-processing": (name, category) =>
-        `${name} — бесплатный инструмент в категории «${category}» на BrowseryTools, и он исключение из того, как устроен остальной сайт: часть обработки происходит за пределами вашего устройства. То, что вы ему передаёте, отправляется на обработку стороннему сервису, поэтому нужен интернет, и использовать его для чего-либо конфиденциального не стоит. Сам BrowseryTools ничего не хранит; регистрации нет, рекламы и водяных знаков тоже.`,
+        `${name} — бесплатный инструмент в категории «${category}» на Pghpegh, и он исключение из того, как устроен остальной сайт: часть обработки происходит за пределами вашего устройства. То, что вы ему передаёте, отправляется на обработку стороннему сервису, поэтому нужен интернет, и использовать его для чего-либо конфиденциального не стоит. Сам Pghpegh ничего не хранит; регистрации нет, рекламы и водяных знаков тоже.`,
       "no-user-data": (name, category) =>
-        `${name} — бесплатный инструмент в категории «${category}» на BrowseryTools. Он работает в браузере без установки и без регистрации, без рекламы и водяных знаков. Никакого содержимого он у вас не запрашивает, так что загружать или хранить здесь попросту нечего.`,
+        `${name} — бесплатный инструмент в категории «${category}» на Pghpegh. Он работает в браузере без установки и без регистрации, без рекламы и водяных знаков. Никакого содержимого он у вас не запрашивает, так что загружать или хранить здесь попросту нечего.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8597,15 +8597,15 @@ const FALLBACK_COPY = {
   id: {
     intro: {
       "on-device": (name, category) =>
-        `${name} adalah alat gratis di kategori ${category} pada BrowseryTools. Alat ini berjalan sepenuhnya di browser Anda: apa yang Anda berikan diproses di perangkat Anda sendiri dan tidak pernah diunggah ke server, tanpa pendaftaran, tanpa iklan, dan tanpa tanda air, serta tetap berfungsi tanpa koneksi setelah halaman selesai dimuat.`,
+        `${name} adalah alat gratis di kategori ${category} pada Pghpegh. Alat ini berjalan sepenuhnya di browser Anda: apa yang Anda berikan diproses di perangkat Anda sendiri dan tidak pernah diunggah ke server, tanpa pendaftaran, tanpa iklan, dan tanpa tanda air, serta tetap berfungsi tanpa koneksi setelah halaman selesai dimuat.`,
       "model-download": (name, category) =>
-        `${name} adalah alat gratis di kategori ${category} pada BrowseryTools, dan modelnya berjalan di perangkat Anda sendiri — apa yang Anda berikan diproses secara lokal dan tidak pernah diunggah ke server. Meski begitu, alat ini tidak sepenuhnya mandiri: berkas model yang dibutuhkan diunduh dari CDN pihak ketiga saat pertama kali dipakai, lalu disimpan di cache browser Anda. Karena itu, penggunaan pertama memerlukan koneksi internet dan terasa jauh lebih lama dibanding penggunaan berikutnya, dan alat ini baru bisa dipakai luring setelah berkas tersebut tersimpan di cache. Tidak ada pendaftaran, iklan, atau tanda air.`,
+        `${name} adalah alat gratis di kategori ${category} pada Pghpegh, dan modelnya berjalan di perangkat Anda sendiri — apa yang Anda berikan diproses secara lokal dan tidak pernah diunggah ke server. Meski begitu, alat ini tidak sepenuhnya mandiri: berkas model yang dibutuhkan diunduh dari CDN pihak ketiga saat pertama kali dipakai, lalu disimpan di cache browser Anda. Karena itu, penggunaan pertama memerlukan koneksi internet dan terasa jauh lebih lama dibanding penggunaan berikutnya, dan alat ini baru bisa dipakai luring setelah berkas tersebut tersimpan di cache. Tidak ada pendaftaran, iklan, atau tanda air.`,
       "remote-data": (name, category) =>
-        `${name} adalah alat gratis di kategori ${category} pada BrowseryTools. Berbeda dari kebanyakan alat di sini, alat ini tidak mandiri: untuk bekerja ia meminta data ke layanan pihak ketiga, sehingga membutuhkan koneksi internet dan layanan tersebut melihat permintaan itu. Selebihnya — perhitungan dan hasilnya — berlangsung di browser pada perangkat Anda sendiri. Tidak ada pendaftaran, iklan, atau tanda air.`,
+        `${name} adalah alat gratis di kategori ${category} pada Pghpegh. Berbeda dari kebanyakan alat di sini, alat ini tidak mandiri: untuk bekerja ia meminta data ke layanan pihak ketiga, sehingga membutuhkan koneksi internet dan layanan tersebut melihat permintaan itu. Selebihnya — perhitungan dan hasilnya — berlangsung di browser pada perangkat Anda sendiri. Tidak ada pendaftaran, iklan, atau tanda air.`,
       "remote-processing": (name, category) =>
-        `${name} adalah alat gratis di kategori ${category} pada BrowseryTools, dan alat ini adalah pengecualian dari cara kerja bagian lain situs ini: sebagian pemrosesannya terjadi di luar perangkat Anda. Apa yang Anda berikan dikirim ke layanan pihak ketiga untuk diproses, jadi alat ini memerlukan koneksi internet dan sebaiknya tidak Anda pakai untuk apa pun yang bersifat rahasia. BrowseryTools sendiri tidak menyimpan apa pun, dan tidak ada pendaftaran, iklan, atau tanda air.`,
+        `${name} adalah alat gratis di kategori ${category} pada Pghpegh, dan alat ini adalah pengecualian dari cara kerja bagian lain situs ini: sebagian pemrosesannya terjadi di luar perangkat Anda. Apa yang Anda berikan dikirim ke layanan pihak ketiga untuk diproses, jadi alat ini memerlukan koneksi internet dan sebaiknya tidak Anda pakai untuk apa pun yang bersifat rahasia. Pghpegh sendiri tidak menyimpan apa pun, dan tidak ada pendaftaran, iklan, atau tanda air.`,
       "no-user-data": (name, category) =>
-        `${name} adalah alat gratis di kategori ${category} pada BrowseryTools. Alat ini berjalan di browser tanpa pemasangan dan tanpa pendaftaran, serta tanpa iklan atau tanda air. Alat ini tidak meminta konten apa pun dari Anda, jadi memang tidak ada yang perlu diunggah atau disimpan di sini.`,
+        `${name} adalah alat gratis di kategori ${category} pada Pghpegh. Alat ini berjalan di browser tanpa pemasangan dan tanpa pendaftaran, serta tanpa iklan atau tanda air. Alat ini tidak meminta konten apa pun dari Anda, jadi memang tidak ada yang perlu diunggah atau disimpan di sini.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8632,15 +8632,15 @@ const FALLBACK_COPY = {
   "zh-CN": {
     intro: {
       "on-device": (name, category) =>
-        `${zhLead(name)}是 BrowseryTools 上“${category}”分类中的一款免费工具。它完全在您的浏览器中运行：您交给它的内容都在本机处理，不会上传到任何服务器；无需注册，没有广告，也没有水印。页面加载完成后，断网也能继续使用。`,
+        `${zhLead(name)}是 Pghpegh 上“${category}”分类中的一款免费工具。它完全在您的浏览器中运行：您交给它的内容都在本机处理，不会上传到任何服务器；无需注册，没有广告，也没有水印。页面加载完成后，断网也能继续使用。`,
       "model-download": (name, category) =>
-        `${zhLead(name)}是 BrowseryTools 上“${category}”分类中的一款免费工具，模型直接在您自己的设备上运行——您交给它的内容都在本地处理，不会上传到任何服务器。不过它并非完全自给自足：首次使用时，所需的模型文件会从第三方 CDN 下载，随后由浏览器缓存。因此首次运行需要联网，耗时也明显长于之后几次；只有等这些文件缓存完毕，工具才能离线使用。无需注册，没有广告，也没有水印。`,
+        `${zhLead(name)}是 Pghpegh 上“${category}”分类中的一款免费工具，模型直接在您自己的设备上运行——您交给它的内容都在本地处理，不会上传到任何服务器。不过它并非完全自给自足：首次使用时，所需的模型文件会从第三方 CDN 下载，随后由浏览器缓存。因此首次运行需要联网，耗时也明显长于之后几次；只有等这些文件缓存完毕，工具才能离线使用。无需注册，没有广告，也没有水印。`,
       "remote-data": (name, category) =>
-        `${zhLead(name)}是 BrowseryTools 上“${category}”分类中的一款免费工具。与这里的大多数工具不同，它并非完全自给自足：运行时需要向第三方服务请求数据，因此必须联网，该服务也会看到这次请求。其余部分——计算和结果——都在您设备上的浏览器里完成。无需注册，没有广告，也没有水印。`,
+        `${zhLead(name)}是 Pghpegh 上“${category}”分类中的一款免费工具。与这里的大多数工具不同，它并非完全自给自足：运行时需要向第三方服务请求数据，因此必须联网，该服务也会看到这次请求。其余部分——计算和结果——都在您设备上的浏览器里完成。无需注册，没有广告，也没有水印。`,
       "remote-processing": (name, category) =>
-        `${zhLead(name)}是 BrowseryTools 上“${category}”分类中的一款免费工具，也是本站其余工具工作方式的例外：它有一部分处理是在您的设备之外完成的。您交给它的内容会发送给第三方服务处理，因此需要联网，也不要用它处理任何机密内容。BrowseryTools 本身不存储任何内容；无需注册，没有广告，也没有水印。`,
+        `${zhLead(name)}是 Pghpegh 上“${category}”分类中的一款免费工具，也是本站其余工具工作方式的例外：它有一部分处理是在您的设备之外完成的。您交给它的内容会发送给第三方服务处理，因此需要联网，也不要用它处理任何机密内容。Pghpegh 本身不存储任何内容；无需注册，没有广告，也没有水印。`,
       "no-user-data": (name, category) =>
-        `${zhLead(name)}是 BrowseryTools 上“${category}”分类中的一款免费工具。它在浏览器中运行，无需安装、无需注册，没有广告和水印。它不会向您索取任何内容，因此这里本来就没有什么可上传或存储的。`,
+        `${zhLead(name)}是 Pghpegh 上“${category}”分类中的一款免费工具。它在浏览器中运行，无需安装、无需注册，没有广告和水印。它不会向您索取任何内容，因此这里本来就没有什么可上传或存储的。`,
     },
     faq: {
       "model-download": (name) => [
@@ -8670,15 +8670,15 @@ const FALLBACK_COPY = {
   tr: {
     intro: {
       "on-device": (name, category) =>
-        `${name}, BrowseryTools üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır. Tamamen tarayıcınızda çalışır: verdiğiniz içerik kendi cihazınızda işlenir ve hiçbir sunucuya yüklenmez. Kayıt yok, reklam yok, filigran yok; sayfa bir kez yüklendikten sonra bağlantı olmadan da çalışmayı sürdürür.`,
+        `${name}, Pghpegh üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır. Tamamen tarayıcınızda çalışır: verdiğiniz içerik kendi cihazınızda işlenir ve hiçbir sunucuya yüklenmez. Kayıt yok, reklam yok, filigran yok; sayfa bir kez yüklendikten sonra bağlantı olmadan da çalışmayı sürdürür.`,
       "model-download": (name, category) =>
-        `${name}, BrowseryTools üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır ve modelini kendi cihazınızda çalıştırır — verdiğiniz içerik yerel olarak işlenir ve hiçbir sunucuya yüklenmez. Yine de tümüyle kendi kendine yeten bir araç değildir: ihtiyaç duyduğu model dosyaları ilk kullanımda üçüncü taraf bir CDN üzerinden indirilir, ardından tarayıcınız tarafından önbelleğe alınır. Bu yüzden ilk çalıştırma internet bağlantısı gerektirir ve sonrakilere göre gözle görülür biçimde uzun sürer; araç ancak bu dosyalar önbelleğe alındıktan sonra çevrimdışı çalışır. Kayıt yok, reklam yok, filigran yok.`,
+        `${name}, Pghpegh üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır ve modelini kendi cihazınızda çalıştırır — verdiğiniz içerik yerel olarak işlenir ve hiçbir sunucuya yüklenmez. Yine de tümüyle kendi kendine yeten bir araç değildir: ihtiyaç duyduğu model dosyaları ilk kullanımda üçüncü taraf bir CDN üzerinden indirilir, ardından tarayıcınız tarafından önbelleğe alınır. Bu yüzden ilk çalıştırma internet bağlantısı gerektirir ve sonrakilere göre gözle görülür biçimde uzun sürer; araç ancak bu dosyalar önbelleğe alındıktan sonra çevrimdışı çalışır. Kayıt yok, reklam yok, filigran yok.`,
       "remote-data": (name, category) =>
-        `${name}, BrowseryTools üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır. Buradaki araçların çoğundan farklı olarak kendi kendine yetmez: çalışabilmek için üçüncü taraf bir hizmetten veri ister, dolayısıyla internet bağlantısına ihtiyaç duyar ve o hizmet bu isteği görür. Geri kalan her şey — hesaplama ve sonuç — kendi cihazınızdaki tarayıcıda gerçekleşir. Kayıt yok, reklam yok, filigran yok.`,
+        `${name}, Pghpegh üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır. Buradaki araçların çoğundan farklı olarak kendi kendine yetmez: çalışabilmek için üçüncü taraf bir hizmetten veri ister, dolayısıyla internet bağlantısına ihtiyaç duyar ve o hizmet bu isteği görür. Geri kalan her şey — hesaplama ve sonuç — kendi cihazınızdaki tarayıcıda gerçekleşir. Kayıt yok, reklam yok, filigran yok.`,
       "remote-processing": (name, category) =>
-        `${name}, BrowseryTools üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır ve sitenin geri kalanının çalışma biçiminin istisnasıdır: işlemenin bir bölümü cihazınızın dışında gerçekleşir. Verdiğiniz içerik, işlenmek üzere üçüncü taraf bir hizmete gönderilir; bu nedenle internet bağlantısı gerekir ve aracı gizli hiçbir şey için kullanmamalısınız. BrowseryTools'un kendisi hiçbir şey saklamaz; kayıt yok, reklam yok, filigran yok.`,
+        `${name}, Pghpegh üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır ve sitenin geri kalanının çalışma biçiminin istisnasıdır: işlemenin bir bölümü cihazınızın dışında gerçekleşir. Verdiğiniz içerik, işlenmek üzere üçüncü taraf bir hizmete gönderilir; bu nedenle internet bağlantısı gerekir ve aracı gizli hiçbir şey için kullanmamalısınız. Pghpegh'un kendisi hiçbir şey saklamaz; kayıt yok, reklam yok, filigran yok.`,
       "no-user-data": (name, category) =>
-        `${name}, BrowseryTools üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır. Tarayıcınızda, kurulum ve kayıt gerektirmeden, reklamsız ve filigransız çalışır. Sizden herhangi bir içerik istemez; dolayısıyla burada yüklenecek ya da saklanacak bir şey zaten yoktur.`,
+        `${name}, Pghpegh üzerinde ${category} kategorisinde yer alan ücretsiz bir araçtır. Tarayıcınızda, kurulum ve kayıt gerektirmeden, reklamsız ve filigransız çalışır. Sizden herhangi bir içerik istemez; dolayısıyla burada yüklenecek ya da saklanacak bir şey zaten yoktur.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8707,15 +8707,15 @@ const FALLBACK_COPY = {
   hi: {
     intro: {
       "on-device": (name, category) =>
-        `${name}, BrowseryTools पर ${category} श्रेणी का एक मुफ़्त टूल है। यह पूरी तरह आपके ब्राउज़र में चलता है: आप जो कुछ इसे देते हैं, वह आपके अपने डिवाइस पर ही प्रोसेस होता है और कभी किसी सर्वर पर अपलोड नहीं होता। न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क — और पेज एक बार लोड हो जाने के बाद यह बिना इंटरनेट कनेक्शन के भी काम करता रहता है।`,
+        `${name}, Pghpegh पर ${category} श्रेणी का एक मुफ़्त टूल है। यह पूरी तरह आपके ब्राउज़र में चलता है: आप जो कुछ इसे देते हैं, वह आपके अपने डिवाइस पर ही प्रोसेस होता है और कभी किसी सर्वर पर अपलोड नहीं होता। न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क — और पेज एक बार लोड हो जाने के बाद यह बिना इंटरनेट कनेक्शन के भी काम करता रहता है।`,
       "model-download": (name, category) =>
-        `${name}, BrowseryTools पर ${category} श्रेणी का एक मुफ़्त टूल है और अपना मॉडल आपके अपने डिवाइस पर चलाता है — आप जो कुछ इसे देते हैं, वह लोकल स्तर पर प्रोसेस होता है और कभी किसी सर्वर पर अपलोड नहीं होता। फिर भी यह पूरी तरह आत्मनिर्भर नहीं है: इसे जिन मॉडल फ़ाइलों की ज़रूरत होती है, वे पहली बार इस्तेमाल करने पर एक थर्ड-पार्टी CDN से डाउनलोड होती हैं और उसके बाद आपका ब्राउज़र उन्हें कैश में रख लेता है। इसीलिए पहली बार चलाने पर इंटरनेट कनेक्शन ज़रूरी है और इसमें बाद की बार से काफ़ी ज़्यादा समय लगता है; ये फ़ाइलें कैश हो जाने के बाद ही यह टूल ऑफ़लाइन काम करता है। न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क।`,
+        `${name}, Pghpegh पर ${category} श्रेणी का एक मुफ़्त टूल है और अपना मॉडल आपके अपने डिवाइस पर चलाता है — आप जो कुछ इसे देते हैं, वह लोकल स्तर पर प्रोसेस होता है और कभी किसी सर्वर पर अपलोड नहीं होता। फिर भी यह पूरी तरह आत्मनिर्भर नहीं है: इसे जिन मॉडल फ़ाइलों की ज़रूरत होती है, वे पहली बार इस्तेमाल करने पर एक थर्ड-पार्टी CDN से डाउनलोड होती हैं और उसके बाद आपका ब्राउज़र उन्हें कैश में रख लेता है। इसीलिए पहली बार चलाने पर इंटरनेट कनेक्शन ज़रूरी है और इसमें बाद की बार से काफ़ी ज़्यादा समय लगता है; ये फ़ाइलें कैश हो जाने के बाद ही यह टूल ऑफ़लाइन काम करता है। न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क।`,
       "remote-data": (name, category) =>
-        `${name}, BrowseryTools पर ${category} श्रेणी का एक मुफ़्त टूल है। यहाँ के ज़्यादातर टूल्स से अलग, यह आत्मनिर्भर नहीं है: काम करने के लिए यह एक थर्ड-पार्टी सेवा से डेटा माँगता है, इसलिए इसे इंटरनेट कनेक्शन चाहिए और वह सेवा इस अनुरोध को देखती है। बाकी सब कुछ — गणना और नतीजा — आपके अपने डिवाइस पर, आपके ब्राउज़र में ही होता है। न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क।`,
+        `${name}, Pghpegh पर ${category} श्रेणी का एक मुफ़्त टूल है। यहाँ के ज़्यादातर टूल्स से अलग, यह आत्मनिर्भर नहीं है: काम करने के लिए यह एक थर्ड-पार्टी सेवा से डेटा माँगता है, इसलिए इसे इंटरनेट कनेक्शन चाहिए और वह सेवा इस अनुरोध को देखती है। बाकी सब कुछ — गणना और नतीजा — आपके अपने डिवाइस पर, आपके ब्राउज़र में ही होता है। न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क।`,
       "remote-processing": (name, category) =>
-        `${name}, BrowseryTools पर ${category} श्रेणी का एक मुफ़्त टूल है और यह बाकी साइट के तरीके का अपवाद है: इसकी कुछ प्रोसेसिंग आपके डिवाइस के बाहर होती है। आप जो कुछ इसे देते हैं, वह प्रोसेस होने के लिए एक थर्ड-पार्टी सेवा को भेजा जाता है, इसलिए इंटरनेट कनेक्शन ज़रूरी है और आपको इसे किसी भी गोपनीय चीज़ के लिए इस्तेमाल नहीं करना चाहिए। BrowseryTools खुद कुछ भी स्टोर नहीं करता; न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क।`,
+        `${name}, Pghpegh पर ${category} श्रेणी का एक मुफ़्त टूल है और यह बाकी साइट के तरीके का अपवाद है: इसकी कुछ प्रोसेसिंग आपके डिवाइस के बाहर होती है। आप जो कुछ इसे देते हैं, वह प्रोसेस होने के लिए एक थर्ड-पार्टी सेवा को भेजा जाता है, इसलिए इंटरनेट कनेक्शन ज़रूरी है और आपको इसे किसी भी गोपनीय चीज़ के लिए इस्तेमाल नहीं करना चाहिए। Pghpegh खुद कुछ भी स्टोर नहीं करता; न रजिस्ट्रेशन, न विज्ञापन, न वॉटरमार्क।`,
       "no-user-data": (name, category) =>
-        `${name}, BrowseryTools पर ${category} श्रेणी का एक मुफ़्त टूल है। यह आपके ब्राउज़र में चलता है — न कुछ इंस्टॉल करना पड़ता है, न रजिस्ट्रेशन, और न ही कोई विज्ञापन या वॉटरमार्क। यह आपसे किसी तरह का कोई कंटेंट माँगता ही नहीं, इसलिए यहाँ अपलोड या स्टोर करने के लिए कुछ है ही नहीं।`,
+        `${name}, Pghpegh पर ${category} श्रेणी का एक मुफ़्त टूल है। यह आपके ब्राउज़र में चलता है — न कुछ इंस्टॉल करना पड़ता है, न रजिस्ट्रेशन, और न ही कोई विज्ञापन या वॉटरमार्क। यह आपसे किसी तरह का कोई कंटेंट माँगता ही नहीं, इसलिए यहाँ अपलोड या स्टोर करने के लिए कुछ है ही नहीं।`,
     },
     faq: {
       "model-download": (name) => [
@@ -8742,15 +8742,15 @@ const FALLBACK_COPY = {
   vi: {
     intro: {
       "on-device": (name, category) =>
-        `${name} là công cụ miễn phí thuộc danh mục ${category} trên BrowseryTools. Công cụ này chạy hoàn toàn trong trình duyệt của bạn: những gì bạn đưa vào đều được xử lý ngay trên thiết bị của bạn và không bao giờ được tải lên máy chủ. Không cần đăng ký, không quảng cáo, không hình mờ, và sau khi trang đã tải xong thì công cụ vẫn chạy được dù không có kết nối.`,
+        `${name} là công cụ miễn phí thuộc danh mục ${category} trên Pghpegh. Công cụ này chạy hoàn toàn trong trình duyệt của bạn: những gì bạn đưa vào đều được xử lý ngay trên thiết bị của bạn và không bao giờ được tải lên máy chủ. Không cần đăng ký, không quảng cáo, không hình mờ, và sau khi trang đã tải xong thì công cụ vẫn chạy được dù không có kết nối.`,
       "model-download": (name, category) =>
-        `${name} là công cụ miễn phí thuộc danh mục ${category} trên BrowseryTools, và nó chạy mô hình ngay trên thiết bị của bạn — những gì bạn đưa vào được xử lý cục bộ và không bao giờ được tải lên máy chủ. Tuy vậy, công cụ này không hoàn toàn khép kín: các tệp mô hình mà nó cần sẽ được tải xuống từ một CDN của bên thứ ba trong lần dùng đầu tiên, rồi được trình duyệt lưu vào bộ nhớ đệm. Vì thế lần chạy đầu tiên cần có kết nối internet và mất nhiều thời gian hơn hẳn những lần sau; công cụ chỉ hoạt động ngoại tuyến sau khi các tệp đó đã nằm trong bộ nhớ đệm. Không cần đăng ký, không quảng cáo, không hình mờ.`,
+        `${name} là công cụ miễn phí thuộc danh mục ${category} trên Pghpegh, và nó chạy mô hình ngay trên thiết bị của bạn — những gì bạn đưa vào được xử lý cục bộ và không bao giờ được tải lên máy chủ. Tuy vậy, công cụ này không hoàn toàn khép kín: các tệp mô hình mà nó cần sẽ được tải xuống từ một CDN của bên thứ ba trong lần dùng đầu tiên, rồi được trình duyệt lưu vào bộ nhớ đệm. Vì thế lần chạy đầu tiên cần có kết nối internet và mất nhiều thời gian hơn hẳn những lần sau; công cụ chỉ hoạt động ngoại tuyến sau khi các tệp đó đã nằm trong bộ nhớ đệm. Không cần đăng ký, không quảng cáo, không hình mờ.`,
       "remote-data": (name, category) =>
-        `${name} là công cụ miễn phí thuộc danh mục ${category} trên BrowseryTools. Khác với hầu hết công cụ ở đây, nó không khép kín: để hoạt động, nó phải yêu cầu dữ liệu từ một dịch vụ của bên thứ ba, nên cần kết nối internet và dịch vụ đó nhìn thấy yêu cầu. Mọi phần còn lại — việc tính toán và kết quả — đều diễn ra trong trình duyệt trên thiết bị của bạn. Không cần đăng ký, không quảng cáo, không hình mờ.`,
+        `${name} là công cụ miễn phí thuộc danh mục ${category} trên Pghpegh. Khác với hầu hết công cụ ở đây, nó không khép kín: để hoạt động, nó phải yêu cầu dữ liệu từ một dịch vụ của bên thứ ba, nên cần kết nối internet và dịch vụ đó nhìn thấy yêu cầu. Mọi phần còn lại — việc tính toán và kết quả — đều diễn ra trong trình duyệt trên thiết bị của bạn. Không cần đăng ký, không quảng cáo, không hình mờ.`,
       "remote-processing": (name, category) =>
-        `${name} là công cụ miễn phí thuộc danh mục ${category} trên BrowseryTools, và đây là ngoại lệ so với cách hoạt động của phần còn lại trên trang: một phần việc xử lý diễn ra bên ngoài thiết bị của bạn. Những gì bạn đưa vào sẽ được gửi tới một dịch vụ của bên thứ ba để xử lý, nên công cụ cần kết nối internet và bạn không nên dùng nó cho bất cứ nội dung nào cần giữ kín. Bản thân BrowseryTools không lưu trữ gì cả, và không cần đăng ký, không quảng cáo, không hình mờ.`,
+        `${name} là công cụ miễn phí thuộc danh mục ${category} trên Pghpegh, và đây là ngoại lệ so với cách hoạt động của phần còn lại trên trang: một phần việc xử lý diễn ra bên ngoài thiết bị của bạn. Những gì bạn đưa vào sẽ được gửi tới một dịch vụ của bên thứ ba để xử lý, nên công cụ cần kết nối internet và bạn không nên dùng nó cho bất cứ nội dung nào cần giữ kín. Bản thân Pghpegh không lưu trữ gì cả, và không cần đăng ký, không quảng cáo, không hình mờ.`,
       "no-user-data": (name, category) =>
-        `${name} là công cụ miễn phí thuộc danh mục ${category} trên BrowseryTools. Công cụ chạy trong trình duyệt, không cần cài đặt, không cần đăng ký, không quảng cáo và không hình mờ. Nó không hỏi bạn bất kỳ nội dung nào, nên ở đây vốn dĩ chẳng có gì để tải lên hay lưu lại.`,
+        `${name} là công cụ miễn phí thuộc danh mục ${category} trên Pghpegh. Công cụ chạy trong trình duyệt, không cần cài đặt, không cần đăng ký, không quảng cáo và không hình mờ. Nó không hỏi bạn bất kỳ nội dung nào, nên ở đây vốn dĩ chẳng có gì để tải lên hay lưu lại.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8779,15 +8779,15 @@ const FALLBACK_COPY = {
   ja: {
     intro: {
       "on-device": (name, category) =>
-        `${name}は BrowseryTools の「${category}」カテゴリにある無料ツールです。処理はすべてブラウザ内で完結し、渡した内容はお使いの端末で処理されます。サーバーにアップロードされることはありません。登録も広告もウォーターマークもなく、ページの読み込みが終われば接続がなくても使い続けられます。`,
+        `${name}は Pghpegh の「${category}」カテゴリにある無料ツールです。処理はすべてブラウザ内で完結し、渡した内容はお使いの端末で処理されます。サーバーにアップロードされることはありません。登録も広告もウォーターマークもなく、ページの読み込みが終われば接続がなくても使い続けられます。`,
       "model-download": (name, category) =>
-        `${name}は BrowseryTools の「${category}」カテゴリにある無料ツールで、モデルをお使いの端末上で実行します。渡した内容はローカルで処理され、サーバーにアップロードされることはありません。ただし、完全に自己完結しているわけではありません。必要なモデルファイルは初回利用時にサードパーティの CDN からダウンロードされ、その後はブラウザにキャッシュされます。そのため初回の実行にはインターネット接続が必要で、二回目以降よりもはっきりと時間がかかります。オフラインで使えるようになるのは、これらのファイルがキャッシュされたあとです。登録も広告もウォーターマークもありません。`,
+        `${name}は Pghpegh の「${category}」カテゴリにある無料ツールで、モデルをお使いの端末上で実行します。渡した内容はローカルで処理され、サーバーにアップロードされることはありません。ただし、完全に自己完結しているわけではありません。必要なモデルファイルは初回利用時にサードパーティの CDN からダウンロードされ、その後はブラウザにキャッシュされます。そのため初回の実行にはインターネット接続が必要で、二回目以降よりもはっきりと時間がかかります。オフラインで使えるようになるのは、これらのファイルがキャッシュされたあとです。登録も広告もウォーターマークもありません。`,
       "remote-data": (name, category) =>
-        `${name}は BrowseryTools の「${category}」カテゴリにある無料ツールです。ここにあるほとんどのツールとは違い、これは自己完結していません。動作するためにサードパーティのサービスへデータを要求するので、インターネット接続が必要で、そのサービスにはこのリクエストが見えます。それ以外、つまり計算と結果の表示は、お使いの端末のブラウザ内で行われます。登録も広告もウォーターマークもありません。`,
+        `${name}は Pghpegh の「${category}」カテゴリにある無料ツールです。ここにあるほとんどのツールとは違い、これは自己完結していません。動作するためにサードパーティのサービスへデータを要求するので、インターネット接続が必要で、そのサービスにはこのリクエストが見えます。それ以外、つまり計算と結果の表示は、お使いの端末のブラウザ内で行われます。登録も広告もウォーターマークもありません。`,
       "remote-processing": (name, category) =>
-        `${name}は BrowseryTools の「${category}」カテゴリにある無料ツールですが、このサイトのほかのツールの仕組みとは異なり、処理の一部が端末の外で行われます。渡した内容は処理のためサードパーティのサービスへ送信されるので、インターネット接続が必要です。機密性のある内容には使わないでください。BrowseryTools 自体は何も保存しません。登録も広告もウォーターマークもありません。`,
+        `${name}は Pghpegh の「${category}」カテゴリにある無料ツールですが、このサイトのほかのツールの仕組みとは異なり、処理の一部が端末の外で行われます。渡した内容は処理のためサードパーティのサービスへ送信されるので、インターネット接続が必要です。機密性のある内容には使わないでください。Pghpegh 自体は何も保存しません。登録も広告もウォーターマークもありません。`,
       "no-user-data": (name, category) =>
-        `${name}は BrowseryTools の「${category}」カテゴリにある無料ツールです。インストールも登録も不要で、広告もウォーターマークもなく、ブラウザ内で動作します。このツールは内容の入力を求めないため、そもそもアップロードしたり保存したりするものがありません。`,
+        `${name}は Pghpegh の「${category}」カテゴリにある無料ツールです。インストールも登録も不要で、広告もウォーターマークもなく、ブラウザ内で動作します。このツールは内容の入力を求めないため、そもそもアップロードしたり保存したりするものがありません。`,
     },
     faq: {
       "model-download": (name) => [
@@ -8816,15 +8816,15 @@ const FALLBACK_COPY = {
   fa: {
     intro: {
       "on-device": (name, category) =>
-        `${name} ابزاری رایگان در دستهٔ «${category}» در BrowseryTools است. این ابزار کاملاً در مرورگر شما اجرا می‌شود: هرچه به آن بدهید روی دستگاه خودتان پردازش می‌شود و هرگز روی سروری آپلود نمی‌شود. نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی؛ و پس از بارگذاری صفحه، بدون اتصال هم به کار خود ادامه می‌دهد.`,
+        `${name} ابزاری رایگان در دستهٔ «${category}» در Pghpegh است. این ابزار کاملاً در مرورگر شما اجرا می‌شود: هرچه به آن بدهید روی دستگاه خودتان پردازش می‌شود و هرگز روی سروری آپلود نمی‌شود. نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی؛ و پس از بارگذاری صفحه، بدون اتصال هم به کار خود ادامه می‌دهد.`,
       "model-download": (name, category) =>
-        `${name} ابزاری رایگان در دستهٔ «${category}» در BrowseryTools است و مدل خود را روی دستگاه شما اجرا می‌کند — هرچه به آن بدهید به‌صورت محلی پردازش می‌شود و هرگز روی سروری آپلود نمی‌شود. با این حال کاملاً خودبسنده نیست: فایل‌های مدلی که به آن‌ها نیاز دارد، در نخستین استفاده از یک CDN شخص ثالث دانلود می‌شوند و سپس مرورگر شما آن‌ها را در حافظهٔ نهان نگه می‌دارد. به همین دلیل اجرای نخست به اتصال اینترنت نیاز دارد و به‌طور محسوسی بیشتر از دفعات بعد طول می‌کشد؛ این ابزار تنها پس از ذخیره شدن آن فایل‌ها در حافظهٔ نهان به‌صورت آفلاین کار می‌کند. نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی.`,
+        `${name} ابزاری رایگان در دستهٔ «${category}» در Pghpegh است و مدل خود را روی دستگاه شما اجرا می‌کند — هرچه به آن بدهید به‌صورت محلی پردازش می‌شود و هرگز روی سروری آپلود نمی‌شود. با این حال کاملاً خودبسنده نیست: فایل‌های مدلی که به آن‌ها نیاز دارد، در نخستین استفاده از یک CDN شخص ثالث دانلود می‌شوند و سپس مرورگر شما آن‌ها را در حافظهٔ نهان نگه می‌دارد. به همین دلیل اجرای نخست به اتصال اینترنت نیاز دارد و به‌طور محسوسی بیشتر از دفعات بعد طول می‌کشد؛ این ابزار تنها پس از ذخیره شدن آن فایل‌ها در حافظهٔ نهان به‌صورت آفلاین کار می‌کند. نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی.`,
       "remote-data": (name, category) =>
-        `${name} ابزاری رایگان در دستهٔ «${category}» در BrowseryTools است. برخلاف بیشتر ابزارهای اینجا خودبسنده نیست: برای کار کردن از یک سرویس شخص ثالث داده می‌خواهد، پس به اتصال اینترنت نیاز دارد و آن سرویس این درخواست را می‌بیند. باقی کار — محاسبه و نتیجه — در مرورگر و روی دستگاه خودتان انجام می‌شود. نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی.`,
+        `${name} ابزاری رایگان در دستهٔ «${category}» در Pghpegh است. برخلاف بیشتر ابزارهای اینجا خودبسنده نیست: برای کار کردن از یک سرویس شخص ثالث داده می‌خواهد، پس به اتصال اینترنت نیاز دارد و آن سرویس این درخواست را می‌بیند. باقی کار — محاسبه و نتیجه — در مرورگر و روی دستگاه خودتان انجام می‌شود. نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی.`,
       "remote-processing": (name, category) =>
-        `${name} ابزاری رایگان در دستهٔ «${category}» در BrowseryTools است و استثنای شیوهٔ کار بقیهٔ این سایت به شمار می‌رود: بخشی از پردازش بیرون از دستگاه شما انجام می‌شود. هرچه به آن بدهید برای پردازش به یک سرویس شخص ثالث فرستاده می‌شود، بنابراین به اتصال اینترنت نیاز دارد و نباید آن را برای هیچ چیز محرمانه‌ای به کار ببرید. خودِ BrowseryTools چیزی ذخیره نمی‌کند؛ نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی.`,
+        `${name} ابزاری رایگان در دستهٔ «${category}» در Pghpegh است و استثنای شیوهٔ کار بقیهٔ این سایت به شمار می‌رود: بخشی از پردازش بیرون از دستگاه شما انجام می‌شود. هرچه به آن بدهید برای پردازش به یک سرویس شخص ثالث فرستاده می‌شود، بنابراین به اتصال اینترنت نیاز دارد و نباید آن را برای هیچ چیز محرمانه‌ای به کار ببرید. خودِ Pghpegh چیزی ذخیره نمی‌کند؛ نه ثبت‌نامی لازم است، نه تبلیغی هست و نه واترمارکی.`,
       "no-user-data": (name, category) =>
-        `${name} ابزاری رایگان در دستهٔ «${category}» در BrowseryTools است. بدون نصب، بدون ثبت‌نام و بدون تبلیغات و واترمارک در مرورگر شما اجرا می‌شود. این ابزار هیچ محتوایی از شما نمی‌خواهد، پس اصلاً چیزی برای آپلود یا ذخیره کردن وجود ندارد.`,
+        `${name} ابزاری رایگان در دستهٔ «${category}» در Pghpegh است. بدون نصب، بدون ثبت‌نام و بدون تبلیغات و واترمارک در مرورگر شما اجرا می‌شود. این ابزار هیچ محتوایی از شما نمی‌خواهد، پس اصلاً چیزی برای آپلود یا ذخیره کردن وجود ندارد.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8854,15 +8854,15 @@ const FALLBACK_COPY = {
   ko: {
     intro: {
       "on-device": (name, category) =>
-        `${name}, BrowseryTools의 ${category} 카테고리에 있는 무료 도구입니다. 이 도구는 전적으로 브라우저 안에서 실행됩니다. 입력한 내용은 사용자의 기기에서 처리되며 서버로 업로드되지 않습니다. 가입도, 광고도, 워터마크도 없고 페이지가 한 번 로드된 뒤에는 연결이 없어도 계속 사용할 수 있습니다.`,
+        `${name}, Pghpegh의 ${category} 카테고리에 있는 무료 도구입니다. 이 도구는 전적으로 브라우저 안에서 실행됩니다. 입력한 내용은 사용자의 기기에서 처리되며 서버로 업로드되지 않습니다. 가입도, 광고도, 워터마크도 없고 페이지가 한 번 로드된 뒤에는 연결이 없어도 계속 사용할 수 있습니다.`,
       "model-download": (name, category) =>
-        `${name}, BrowseryTools의 ${category} 카테고리에 있는 무료 도구입니다. 모델은 사용자의 기기에서 직접 실행되므로 입력한 내용은 로컬에서 처리되며 서버로 업로드되지 않습니다. 다만 완전히 독립적이지는 않습니다. 필요한 모델 파일은 처음 사용할 때 제3자 CDN에서 내려받은 뒤 브라우저에 캐시됩니다. 그래서 첫 실행에는 인터넷 연결이 필요하고 이후 실행보다 눈에 띄게 오래 걸리며, 이 파일들이 캐시된 뒤에야 오프라인으로 쓸 수 있습니다. 가입도, 광고도, 워터마크도 없습니다.`,
+        `${name}, Pghpegh의 ${category} 카테고리에 있는 무료 도구입니다. 모델은 사용자의 기기에서 직접 실행되므로 입력한 내용은 로컬에서 처리되며 서버로 업로드되지 않습니다. 다만 완전히 독립적이지는 않습니다. 필요한 모델 파일은 처음 사용할 때 제3자 CDN에서 내려받은 뒤 브라우저에 캐시됩니다. 그래서 첫 실행에는 인터넷 연결이 필요하고 이후 실행보다 눈에 띄게 오래 걸리며, 이 파일들이 캐시된 뒤에야 오프라인으로 쓸 수 있습니다. 가입도, 광고도, 워터마크도 없습니다.`,
       "remote-data": (name, category) =>
-        `${name}, BrowseryTools의 ${category} 카테고리에 있는 무료 도구입니다. 여기 있는 대부분의 도구와 달리 이 도구는 독립적이지 않습니다. 작동하려면 제3자 서비스에 데이터를 요청해야 하므로 인터넷 연결이 필요하고, 그 서비스는 이 요청을 보게 됩니다. 나머지, 즉 계산과 결과는 모두 사용자의 기기 브라우저 안에서 이루어집니다. 가입도, 광고도, 워터마크도 없습니다.`,
+        `${name}, Pghpegh의 ${category} 카테고리에 있는 무료 도구입니다. 여기 있는 대부분의 도구와 달리 이 도구는 독립적이지 않습니다. 작동하려면 제3자 서비스에 데이터를 요청해야 하므로 인터넷 연결이 필요하고, 그 서비스는 이 요청을 보게 됩니다. 나머지, 즉 계산과 결과는 모두 사용자의 기기 브라우저 안에서 이루어집니다. 가입도, 광고도, 워터마크도 없습니다.`,
       "remote-processing": (name, category) =>
-        `${name}, BrowseryTools의 ${category} 카테고리에 있는 무료 도구이며 이 사이트의 다른 도구들과는 다르게 동작합니다. 처리의 일부가 기기 바깥에서 이루어지기 때문입니다. 입력한 내용은 처리를 위해 제3자 서비스로 전송되므로 인터넷 연결이 필요하고, 기밀에 해당하는 자료에는 사용하지 마세요. BrowseryTools 자체는 아무것도 저장하지 않으며 가입도, 광고도, 워터마크도 없습니다.`,
+        `${name}, Pghpegh의 ${category} 카테고리에 있는 무료 도구이며 이 사이트의 다른 도구들과는 다르게 동작합니다. 처리의 일부가 기기 바깥에서 이루어지기 때문입니다. 입력한 내용은 처리를 위해 제3자 서비스로 전송되므로 인터넷 연결이 필요하고, 기밀에 해당하는 자료에는 사용하지 마세요. Pghpegh 자체는 아무것도 저장하지 않으며 가입도, 광고도, 워터마크도 없습니다.`,
       "no-user-data": (name, category) =>
-        `${name}, BrowseryTools의 ${category} 카테고리에 있는 무료 도구입니다. 설치도 가입도 필요 없고 광고나 워터마크도 없이 브라우저에서 실행됩니다. 이 도구는 어떤 내용도 입력받지 않으므로 애초에 업로드하거나 저장할 것이 없습니다.`,
+        `${name}, Pghpegh의 ${category} 카테고리에 있는 무료 도구입니다. 설치도 가입도 필요 없고 광고나 워터마크도 없이 브라우저에서 실행됩니다. 이 도구는 어떤 내용도 입력받지 않으므로 애초에 업로드하거나 저장할 것이 없습니다.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8892,15 +8892,15 @@ const FALLBACK_COPY = {
   pl: {
     intro: {
       "on-device": (name, category) =>
-        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie BrowseryTools. Działa w całości w Twojej przeglądarce: to, co mu przekażesz, jest przetwarzane na Twoim własnym urządzeniu i nigdy nie trafia na serwer. Nie ma rejestracji, reklam ani znaków wodnych, a po wczytaniu strony narzędzie działa dalej nawet bez połączenia.`,
+        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie Pghpegh. Działa w całości w Twojej przeglądarce: to, co mu przekażesz, jest przetwarzane na Twoim własnym urządzeniu i nigdy nie trafia na serwer. Nie ma rejestracji, reklam ani znaków wodnych, a po wczytaniu strony narzędzie działa dalej nawet bez połączenia.`,
       "model-download": (name, category) =>
-        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie BrowseryTools, które uruchamia swój model na Twoim własnym urządzeniu — to, co mu przekażesz, jest przetwarzane lokalnie i nigdy nie trafia na serwer. Nie jest jednak w pełni samowystarczalne: potrzebne pliki modelu są przy pierwszym użyciu pobierane z zewnętrznej sieci CDN, a następnie zapisywane w pamięci podręcznej przeglądarki. Dlatego pierwsze uruchomienie wymaga połączenia z internetem i trwa wyraźnie dłużej niż kolejne, a bez sieci narzędzie działa dopiero wtedy, gdy te pliki są już w pamięci podręcznej. Nie ma rejestracji, reklam ani znaków wodnych.`,
+        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie Pghpegh, które uruchamia swój model na Twoim własnym urządzeniu — to, co mu przekażesz, jest przetwarzane lokalnie i nigdy nie trafia na serwer. Nie jest jednak w pełni samowystarczalne: potrzebne pliki modelu są przy pierwszym użyciu pobierane z zewnętrznej sieci CDN, a następnie zapisywane w pamięci podręcznej przeglądarki. Dlatego pierwsze uruchomienie wymaga połączenia z internetem i trwa wyraźnie dłużej niż kolejne, a bez sieci narzędzie działa dopiero wtedy, gdy te pliki są już w pamięci podręcznej. Nie ma rejestracji, reklam ani znaków wodnych.`,
       "remote-data": (name, category) =>
-        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie BrowseryTools. W odróżnieniu od większości narzędzi w tym serwisie nie jest samowystarczalne: do działania pobiera dane z usługi zewnętrznej, potrzebuje więc połączenia z internetem, a ta usługa widzi zapytanie. Cała reszta — obliczenia i wynik — dzieje się w przeglądarce, na Twoim własnym urządzeniu. Nie ma rejestracji, reklam ani znaków wodnych.`,
+        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie Pghpegh. W odróżnieniu od większości narzędzi w tym serwisie nie jest samowystarczalne: do działania pobiera dane z usługi zewnętrznej, potrzebuje więc połączenia z internetem, a ta usługa widzi zapytanie. Cała reszta — obliczenia i wynik — dzieje się w przeglądarce, na Twoim własnym urządzeniu. Nie ma rejestracji, reklam ani znaków wodnych.`,
       "remote-processing": (name, category) =>
-        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie BrowseryTools i wyjątek od zasady, na jakiej działa reszta serwisu: część przetwarzania odbywa się poza Twoim urządzeniem. To, co mu przekażesz, jest wysyłane do przetworzenia do usługi zewnętrznej, narzędzie wymaga więc połączenia z internetem i nie należy używać go do niczego poufnego. Sam BrowseryTools niczego nie przechowuje, nie ma też rejestracji, reklam ani znaków wodnych.`,
+        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie Pghpegh i wyjątek od zasady, na jakiej działa reszta serwisu: część przetwarzania odbywa się poza Twoim urządzeniem. To, co mu przekażesz, jest wysyłane do przetworzenia do usługi zewnętrznej, narzędzie wymaga więc połączenia z internetem i nie należy używać go do niczego poufnego. Sam Pghpegh niczego nie przechowuje, nie ma też rejestracji, reklam ani znaków wodnych.`,
       "no-user-data": (name, category) =>
-        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie BrowseryTools. Działa w przeglądarce, bez instalacji i bez rejestracji, bez reklam i bez znaków wodnych. Nie prosi Cię o żadną treść, więc nie ma tu czego wysyłać ani przechowywać.`,
+        `${name} to bezpłatne narzędzie z kategorii „${category}” w serwisie Pghpegh. Działa w przeglądarce, bez instalacji i bez rejestracji, bez reklam i bez znaków wodnych. Nie prosi Cię o żadną treść, więc nie ma tu czego wysyłać ani przechowywać.`,
     },
     faq: {
       "model-download": (name) => [
@@ -8931,15 +8931,15 @@ const FALLBACK_COPY = {
   it: {
     intro: {
       "on-device": (name, category) =>
-        `${name} è uno strumento gratuito della categoria ${category} su BrowseryTools. Funziona interamente nel browser: quello che gli dai viene elaborato sul tuo dispositivo e non viene mai caricato su un server, non ci sono registrazione, pubblicità né filigrane, e una volta caricata la pagina continua a funzionare anche senza connessione.`,
+        `${name} è uno strumento gratuito della categoria ${category} su Pghpegh. Funziona interamente nel browser: quello che gli dai viene elaborato sul tuo dispositivo e non viene mai caricato su un server, non ci sono registrazione, pubblicità né filigrane, e una volta caricata la pagina continua a funzionare anche senza connessione.`,
       "model-download": (name, category) =>
-        `${name} è uno strumento gratuito della categoria ${category} su BrowseryTools ed esegue il suo modello direttamente sul tuo dispositivo: quello che gli dai viene elaborato in locale e non viene mai caricato su un server. Non è però del tutto autosufficiente: i file del modello di cui ha bisogno vengono scaricati da una CDN di terze parti al primo utilizzo e poi conservati nella cache del browser. Per questo la prima esecuzione richiede una connessione a internet e dura molto più a lungo delle successive, e lo strumento funziona offline soltanto dopo che quei file sono in cache. Non ci sono registrazione, pubblicità né filigrane.`,
+        `${name} è uno strumento gratuito della categoria ${category} su Pghpegh ed esegue il suo modello direttamente sul tuo dispositivo: quello che gli dai viene elaborato in locale e non viene mai caricato su un server. Non è però del tutto autosufficiente: i file del modello di cui ha bisogno vengono scaricati da una CDN di terze parti al primo utilizzo e poi conservati nella cache del browser. Per questo la prima esecuzione richiede una connessione a internet e dura molto più a lungo delle successive, e lo strumento funziona offline soltanto dopo che quei file sono in cache. Non ci sono registrazione, pubblicità né filigrane.`,
       "remote-data": (name, category) =>
-        `${name} è uno strumento gratuito della categoria ${category} su BrowseryTools. A differenza della maggior parte degli strumenti presenti qui non è autosufficiente: per funzionare richiede dati a un servizio di terze parti, quindi ha bisogno di una connessione a internet e quel servizio vede la richiesta. Tutto il resto — il calcolo e il risultato — avviene nel browser, sul tuo dispositivo. Non ci sono registrazione, pubblicità né filigrane.`,
+        `${name} è uno strumento gratuito della categoria ${category} su Pghpegh. A differenza della maggior parte degli strumenti presenti qui non è autosufficiente: per funzionare richiede dati a un servizio di terze parti, quindi ha bisogno di una connessione a internet e quel servizio vede la richiesta. Tutto il resto — il calcolo e il risultato — avviene nel browser, sul tuo dispositivo. Non ci sono registrazione, pubblicità né filigrane.`,
       "remote-processing": (name, category) =>
-        `${name} è uno strumento gratuito della categoria ${category} su BrowseryTools ed è l'eccezione al modo in cui funziona il resto del sito: una parte dell'elaborazione avviene fuori dal tuo dispositivo. Quello che gli dai viene inviato a un servizio di terze parti che se ne occupa, quindi serve una connessione a internet e non dovresti usarlo per niente di riservato. BrowseryTools di suo non conserva nulla, e non ci sono registrazione, pubblicità né filigrane.`,
+        `${name} è uno strumento gratuito della categoria ${category} su Pghpegh ed è l'eccezione al modo in cui funziona il resto del sito: una parte dell'elaborazione avviene fuori dal tuo dispositivo. Quello che gli dai viene inviato a un servizio di terze parti che se ne occupa, quindi serve una connessione a internet e non dovresti usarlo per niente di riservato. Pghpegh di suo non conserva nulla, e non ci sono registrazione, pubblicità né filigrane.`,
       "no-user-data": (name, category) =>
-        `${name} è uno strumento gratuito della categoria ${category} su BrowseryTools. Funziona nel browser senza installazione e senza registrazione, senza pubblicità né filigrane. Non ti chiede alcun contenuto, quindi qui non c'è nulla da caricare o da conservare.`,
+        `${name} è uno strumento gratuito della categoria ${category} su Pghpegh. Funziona nel browser senza installazione e senza registrazione, senza pubblicità né filigrane. Non ti chiede alcun contenuto, quindi qui non c'è nulla da caricare o da conservare.`,
     },
     faq: {
       "model-download": (name) => [

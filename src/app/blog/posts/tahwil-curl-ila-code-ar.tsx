@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        أداة <a href="/tools/curl-converter">محوّل cURL من BrowseryTools</a> تفعل ذلك فوراً — الصق أمر cURL
+        أداة <a href="/tools/curl-converter">محوّل cURL من Pghpegh</a> تفعل ذلك فوراً — الصق أمر cURL
         واحصل على كود نظيف بـ JavaScript <code>fetch</code> وPython <code>requests</code> وNode.js والمزيد،
         كل ذلك في متصفحك دون رفع أي شيء. يوضّح هذا الدليل ربط الأعلام بالكود كي تقرأ المخرجات وتثق بها.
       </p>

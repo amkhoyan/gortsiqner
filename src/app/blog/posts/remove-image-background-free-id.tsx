@@ -8,7 +8,7 @@ export default function Content() {
         hanya membutuhkan sekitar 5 detik — dan Anda bisa melakukannya langsung di browser, tanpa upload,
         tanpa akun, tanpa watermark, dan tanpa biaya. Panduan ini menjelaskan cara kerja teknologinya,
         mengapa alternatif populer memiliki kelemahan nyata, dan bagaimana mendapatkan hasil sempurna setiap
-        saat menggunakan BrowseryTools.
+        saat menggunakan Pghpegh.
       </p>
 
       <ToolCTA slug="bg-removal" variant="inline" />
@@ -71,9 +71,9 @@ export default function Content() {
         produk proprietary, itu adalah risiko yang signifikan dan sering kali tidak perlu.
       </div>
 
-      <h2>Pendekatan BrowseryTools: AI yang Berjalan di Perangkat Anda</h2>
+      <h2>Pendekatan Pghpegh: AI yang Berjalan di Perangkat Anda</h2>
       <p>
-        BrowseryTools Background Removal bekerja secara fundamental berbeda dari setiap layanan yang
+        Pghpegh Background Removal bekerja secara fundamental berbeda dari setiap layanan yang
         dijelaskan di atas. Model AI berjalan sepenuhnya di dalam browser Anda menggunakan daya pemrosesan
         komputer Anda sendiri. Gambar Anda tidak pernah meninggalkan perangkat Anda.
       </p>
@@ -132,9 +132,9 @@ export default function Content() {
         </div>
       </div>
 
-      <h2>Cara Menghapus Latar Belakang Menggunakan BrowseryTools</h2>
+      <h2>Cara Menghapus Latar Belakang Menggunakan Pghpegh</h2>
       <p>
-        <a href="/tools/bg-removal">Alat Background Removal BrowseryTools</a> dirancang sesederhana mungkin.
+        <a href="/tools/bg-removal">Alat Background Removal Pghpegh</a> dirancang sesederhana mungkin.
         Berikut proses langkah demi langkah yang lengkap:
       </p>
       <ol>
@@ -159,7 +159,7 @@ export default function Content() {
         </li>
       </ol>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Nol upload, nol akun:</strong> BrowseryTools memproses gambar Anda sepenuhnya di perangkat
+        <strong>Nol upload, nol akun:</strong> Pghpegh memproses gambar Anda sepenuhnya di perangkat
         Anda sendiri. Tidak ada data gambar yang dikirim ke server mana pun. Anda tidak perlu membuat akun,
         memverifikasi alamat email, atau memberikan informasi pribadi apa pun. Cukup buka alatnya dan gunakan.
       </div>
@@ -201,7 +201,7 @@ export default function Content() {
         Amazon, Shopify, dan sebagian besar marketplace mengharuskan atau sangat merekomendasikan gambar
         produk berlatar belakang putih. Alih-alih menyewa fotografer dengan setup studio atau membayar
         layanan retouching, Anda bisa memotret produk di atas permukaan netral apa pun dan menghapus
-        latar belakang dalam hitungan detik dengan BrowseryTools. Proses seluruh katalog produk tanpa
+        latar belakang dalam hitungan detik dengan Pghpegh. Proses seluruh katalog produk tanpa
         mengunggah satu pun gambar ke layanan pihak ketiga.
       </p>
 
@@ -231,18 +231,18 @@ export default function Content() {
       <h3>Pekerjaan Klien dan Kerahasiaan</h3>
       <p>
         Jika Anda bekerja dengan gambar klien — foto produk, potret, materi proprietary — hal terakhir yang
-        Anda inginkan adalah mengunggah file-file tersebut ke server pihak ketiga. Dengan BrowseryTools,
+        Anda inginkan adalah mengunggah file-file tersebut ke server pihak ketiga. Dengan Pghpegh,
         gambar klien tetap berada di mesin Anda. Titik.
       </p>
 
-      <h2>Perbandingan Langsung: BrowseryTools vs. Alternatif</h2>
+      <h2>Perbandingan Langsung: Pghpegh vs. Alternatif</h2>
 
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "0.9rem"}}>
           <thead>
             <tr style={{background: "rgba(99,102,241,0.15)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Fitur</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Remove.bg</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Canva Pro</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Photoshop</th>
@@ -297,7 +297,7 @@ export default function Content() {
 
       <h2>Penghapusan Latar Belakang Massal</h2>
       <p>
-        Jika Anda memiliki sekumpulan gambar produk untuk diproses, BrowseryTools juga mendukung penghapusan
+        Jika Anda memiliki sekumpulan gambar produk untuk diproses, Pghpegh juga mendukung penghapusan
         latar belakang massal. Anda dapat mengunggah beberapa gambar sekaligus dan memprosesnya secara
         berurutan tanpa meninggalkan alat atau menyiapkan skrip batch apa pun. Bagi penjual e-commerce atau
         pembuat konten dengan perpustakaan besar, ini membuat alat ini benar-benar praktis untuk alur kerja
@@ -307,7 +307,7 @@ export default function Content() {
       <h2>Apa yang Terjadi pada Gambar Anda?</h2>
       <p>
         Tidak ada yang meninggalkan perangkat Anda. Ketika Anda mengunggah gambar ke alat Background Removal
-        BrowseryTools, JavaScript di halaman membaca file menggunakan File API browser dan meneruskannya
+        Pghpegh, JavaScript di halaman membaca file menggunakan File API browser dan meneruskannya
         langsung ke runtime ONNX yang berjalan di Web Worker. Model segmentasi berjalan secara lokal, output
         PNG dihasilkan dalam memori, dan Anda mengunduhnya. Tidak ada data gambar yang berpindah melalui
         koneksi jaringan pada titik mana pun.
@@ -318,7 +318,7 @@ export default function Content() {
         saat memproses gambar.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Transparansi by design:</strong> BrowseryTools dibangun di atas prinsip bahwa data Anda
+        <strong>Transparansi by design:</strong> Pghpegh dibangun di atas prinsip bahwa data Anda
         adalah milik Anda. Pemrosesan AI berbasis browser bukan sebuah solusi sementara — ini adalah pilihan
         arsitektur yang tepat untuk alat yang menangani konten pribadi atau sensitif.
       </div>

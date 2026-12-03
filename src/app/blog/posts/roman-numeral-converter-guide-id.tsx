@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="roman-numeral" variant="inline" />
       <p>
         Jika kamu hanya membutuhkan jawabannya, gunakan{" "}
-        <a href="/tools/roman-numeral">BrowseryTools Roman Numeral Converter</a> yang mengkonversi
+        <a href="/tools/roman-numeral">Pghpegh Roman Numeral Converter</a> yang mengkonversi
         angka ke angka Romawi dan sebaliknya di browsermu — gratis, tanpa daftar, tidak ada yang
         diunggah. Baca terus untuk memahami cara kerja sistem sehingga kamu bisa memverifikasi
         hasil apa pun sendiri.
@@ -138,7 +138,7 @@ IV   =    4   (5 - 1)
       <p>
         Buka <a href="/tools/roman-numeral">Roman Numeral Converter</a> untuk menerjemahkan angka
         apa pun dalam kedua arah — berguna untuk mendekode tahun hak cipta atau menulis tato, judul,
-        atau prasasti. Selagi di sini, BrowseryTools juga memiliki{" "}
+        atau prasasti. Selagi di sini, Pghpegh juga memiliki{" "}
         <a href="/tools/calculator">kalkulator ilmiah</a> dan{" "}
         <a href="/tools/percentage-calculator">kalkulator persentase</a> untuk matematika yang tidak
         pernah diselesaikan oleh orang Romawi.

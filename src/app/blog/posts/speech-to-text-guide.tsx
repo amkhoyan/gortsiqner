@@ -11,7 +11,7 @@ export default function Content() {
         keyboard ever could. The good news is that you do not need to install
         Dragon, buy a subscription, or sign up for a cloud service to do it. Your
         browser already has a free, private voice-typing engine built in — and{" "}
-        <a href="/tools/speech-to-text">BrowseryTools Speech to Text</a> puts it
+        <a href="/tools/speech-to-text">Pghpegh Speech to Text</a> puts it
         one click away.
       </p>
       <ToolCTA slug="speech-to-text" variant="inline" />
@@ -138,7 +138,7 @@ export default function Content() {
 
       <h2>Privacy: Your Voice Stays With You</h2>
       <p>
-        Every tool on BrowseryTools follows the same rule: process everything in
+        Every tool on Pghpegh follows the same rule: process everything in
         the browser, never require an account, never show ads. The Speech to Text
         tool does not store your recordings, does not save your transcript on any
         server, and does not run analytics on what you say. When you close the
@@ -154,7 +154,7 @@ export default function Content() {
         or share the link with a friend who types too much.
       </p>
       <p>
-        While you are here, explore the rest of BrowseryTools — from a{" "}
+        While you are here, explore the rest of Pghpegh — from a{" "}
         <a href="/tools/notepad">Notepad</a> for jotting down ideas, to a{" "}
         <a href="/tools/text-counter">word counter</a> for your drafts, to a{" "}
         <a href="/tools/markdown-editor">Markdown editor</a> for polishing them.

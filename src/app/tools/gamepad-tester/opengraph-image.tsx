@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "gamepad-tester | BrowseryTools";
+export const alt = "gamepad-tester | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

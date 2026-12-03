@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        Les outils basés sur le navigateur comme ceux de <strong>BrowseryTools</strong> reposent sur un principe fondamentalement différent : <em>vos données ne quittent jamais votre appareil</em>. Comprendre pourquoi cette distinction compte pourrait protéger votre carrière, votre entreprise et votre vie privée.
+        Les outils basés sur le navigateur comme ceux de <strong>Pghpegh</strong> reposent sur un principe fondamentalement différent : <em>vos données ne quittent jamais votre appareil</em>. Comprendre pourquoi cette distinction compte pourrait protéger votre carrière, votre entreprise et votre vie privée.
       </p>
 
       <h2>Le coût caché des outils cloud «&nbsp;gratuits&nbsp;»</h2>
@@ -53,15 +53,15 @@ export default function Content() {
         Les outils «&nbsp;gratuits&nbsp;» doivent bien gagner de l&apos;argent d&apos;une manière ou d&apos;une autre. Quand le produit est gratuit, c&apos;est souvent vous le produit. Les données des utilisateurs — y compris les métadonnées sur les fichiers que vous téléversez, la fréquence de vos visites, et même le contenu de vos documents — peuvent être vendues à des courtiers en données, utilisées pour de la publicité ciblée, ou cédées sous licence à des sociétés de recherche.
       </p>
 
-      <h2>En quoi BrowseryTools est différent : tout s&apos;exécute dans votre navigateur</h2>
+      <h2>En quoi Pghpegh est différent : tout s&apos;exécute dans votre navigateur</h2>
 
       <p>
-        BrowseryTools est construit autour d&apos;un principe architectural unique : <strong>zéro traitement serveur</strong>. Chaque calcul se déroule à l&apos;intérieur de votre navigateur grâce à JavaScript, aux API Web et à WebAssembly. Lorsque vous utilisez un outil BrowseryTools, le seul serveur impliqué est celui qui fournit initialement le code de la page web — après cela, votre navigateur fait tout le travail.
+        Pghpegh est construit autour d&apos;un principe architectural unique : <strong>zéro traitement serveur</strong>. Chaque calcul se déroule à l&apos;intérieur de votre navigateur grâce à JavaScript, aux API Web et à WebAssembly. Lorsque vous utilisez un outil Pghpegh, le seul serveur impliqué est celui qui fournit initialement le code de la page web — après cela, votre navigateur fait tout le travail.
       </p>
 
       {/* Visual comparison */}
       <div style={{margin: "32px 0"}}>
-        <h3>Outil cloud vs. BrowseryTools : ce qui se passe réellement</h3>
+        <h3>Outil cloud vs. Pghpegh : ce qui se passe réellement</h3>
 
         <div style={{display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginTop: "16px"}}>
           {/* Cloud Tool column */}
@@ -81,11 +81,11 @@ export default function Content() {
             </ol>
           </div>
 
-          {/* BrowseryTools column */}
+          {/* Pghpegh column */}
           <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "12px", padding: "20px"}}>
             <div style={{fontWeight: "700", color: "#16a34a", marginBottom: "12px", display: "flex", alignItems: "center", gap: "8px"}}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              BrowseryTools
+              Pghpegh
             </div>
             <ol style={{margin: 0, paddingLeft: "18px", fontSize: "14px", lineHeight: "1.8"}}>
               <li>Vous ouvrez un outil dans votre navigateur</li>
@@ -103,13 +103,13 @@ export default function Content() {
       <h2>La technologie derrière le traitement local</h2>
 
       <p>
-        Les outils de navigateur axés sur la confidentialité ne sont possibles que grâce à des avancées majeures dans les capacités des navigateurs web au cours de la dernière décennie. Voici comment BrowseryTools tire parti de ces technologies :
+        Les outils de navigateur axés sur la confidentialité ne sont possibles que grâce à des avancées majeures dans les capacités des navigateurs web au cours de la dernière décennie. Voici comment Pghpegh tire parti de ces technologies :
       </p>
 
       <h3>Suppression d&apos;arrière-plan : un modèle d&apos;apprentissage automatique ONNX exécuté localement</h3>
 
       <p>
-        Supprimer l&apos;arrière-plan d&apos;une photo a traditionnellement exigé d&apos;envoyer votre image à un service d&apos;IA cloud comme Remove.bg. L&apos;<Link href="/tools/bg-removal">outil de suppression d&apos;arrière-plan</Link> de BrowseryTools exécute un modèle ONNX (Open Neural Network Exchange) compressé directement dans votre navigateur grâce à ONNX Runtime for Web. Votre photo est traitée par un réseau de neurones tournant sur votre propre machine — aucun pixel n&apos;est jamais transmis où que ce soit.
+        Supprimer l&apos;arrière-plan d&apos;une photo a traditionnellement exigé d&apos;envoyer votre image à un service d&apos;IA cloud comme Remove.bg. L&apos;<Link href="/tools/bg-removal">outil de suppression d&apos;arrière-plan</Link> de Pghpegh exécute un modèle ONNX (Open Neural Network Exchange) compressé directement dans votre navigateur grâce à ONNX Runtime for Web. Votre photo est traitée par un réseau de neurones tournant sur votre propre machine — aucun pixel n&apos;est jamais transmis où que ce soit.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -119,7 +119,7 @@ export default function Content() {
       <h3>Génération de mots de passe : la Web Crypto API</h3>
 
       <p>
-        Lorsque vous utilisez le <Link href="/tools/password-generator">générateur de mots de passe</Link>, BrowseryTools appelle <code>crypto.getRandomValues()</code> — une API native du navigateur reposant sur le générateur de nombres pseudo-aléatoires cryptographiquement sûr (CSPRNG) du système d&apos;exploitation. C&apos;est la même source d&apos;entropie utilisée par les systèmes d&apos;exploitation pour les clés cryptographiques. Le mot de passe généré est calculé entièrement en mémoire et vous est affiché. Il n&apos;est jamais envoyé où que ce soit.
+        Lorsque vous utilisez le <Link href="/tools/password-generator">générateur de mots de passe</Link>, Pghpegh appelle <code>crypto.getRandomValues()</code> — une API native du navigateur reposant sur le générateur de nombres pseudo-aléatoires cryptographiquement sûr (CSPRNG) du système d&apos;exploitation. C&apos;est la même source d&apos;entropie utilisée par les systèmes d&apos;exploitation pour les clés cryptographiques. Le mot de passe généré est calculé entièrement en mémoire et vous est affiché. Il n&apos;est jamais envoyé où que ce soit.
       </p>
 
       <h3>Hachage : le SubtleCrypto de la Web Crypto API</h3>
@@ -143,7 +143,7 @@ export default function Content() {
             <tr style={{background: "rgba(99,102,241,0.1)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700"}}>Fonctionnalité</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#ef4444"}}>Outil cloud</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Pghpegh</th>
             </tr>
           </thead>
           <tbody>
@@ -201,25 +201,25 @@ export default function Content() {
       <h3>«&nbsp;Cette approche est-elle réellement éprouvée pour des tâches d&apos;IA comme la suppression d&apos;arrière-plan ?&nbsp;»</h3>
 
       <p>
-        Oui. ONNX Runtime for Web et TensorFlow.js ont rendu possible l&apos;exécution locale de réseaux de neurones sophistiqués. L&apos;accélération WebGPU (disponible dans les versions récentes de Chrome et Firefox) peut accélérer considérablement l&apos;inférence des modèles. La qualité de la suppression d&apos;arrière-plan locale de BrowseryTools rivalise avec de nombreux services cloud précisément parce que le modèle sous-jacent est le même — seul l&apos;environnement d&apos;exécution diffère.
+        Oui. ONNX Runtime for Web et TensorFlow.js ont rendu possible l&apos;exécution locale de réseaux de neurones sophistiqués. L&apos;accélération WebGPU (disponible dans les versions récentes de Chrome et Firefox) peut accélérer considérablement l&apos;inférence des modèles. La qualité de la suppression d&apos;arrière-plan locale de Pghpegh rivalise avec de nombreux services cloud précisément parce que le modèle sous-jacent est le même — seul l&apos;environnement d&apos;exécution diffère.
       </p>
 
       <h3>«&nbsp;Comment puis-je savoir que des données ne sont pas envoyées en secret ?&nbsp;»</h3>
 
       <p>
-        Vous pouvez le vérifier vous-même. Ouvrez les outils de développement de votre navigateur (F12), allez dans l&apos;onglet Réseau, et observez les requêtes pendant que vous utilisez n&apos;importe quel outil BrowseryTools. Vous ne verrez aucune requête sortante contenant vos données. Cette transparence est quelque chose qu&apos;aucun service cloud à code fermé ne peut offrir.
+        Vous pouvez le vérifier vous-même. Ouvrez les outils de développement de votre navigateur (F12), allez dans l&apos;onglet Réseau, et observez les requêtes pendant que vous utilisez n&apos;importe quel outil Pghpegh. Vous ne verrez aucune requête sortante contenant vos données. Cette transparence est quelque chose qu&apos;aucun service cloud à code fermé ne peut offrir.
       </p>
 
-      <h2>Une note sur les propres pratiques de données de BrowseryTools</h2>
+      <h2>Une note sur les propres pratiques de données de Pghpegh</h2>
 
       <p>
-        BrowseryTools n&apos;utilise aucun compte utilisateur, aucun cookie de suivi, et aucun outil d&apos;analyse tiers recevant les données de vos fichiers. Le site utilise des journaux d&apos;accès de serveur web standard (comme n&apos;importe quel site) et peut utiliser des analyses respectueuses de la vie privée pour comprendre le trafic global — mais le contenu de votre travail, vos fichiers, vos mots de passe et vos documents ne touche jamais un serveur BrowseryTools. Jamais.
+        Pghpegh n&apos;utilise aucun compte utilisateur, aucun cookie de suivi, et aucun outil d&apos;analyse tiers recevant les données de vos fichiers. Le site utilise des journaux d&apos;accès de serveur web standard (comme n&apos;importe quel site) et peut utiliser des analyses respectueuses de la vie privée pour comprendre le trafic global — mais le contenu de votre travail, vos fichiers, vos mots de passe et vos documents ne touche jamais un serveur Pghpegh. Jamais.
       </p>
 
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1))", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>🔒</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Essayez BrowseryTools — vos données restent avec vous</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Essayez Pghpegh — vos données restent avec vous</h2>
         <p style={{margin: "0 0 20px", color: "inherit", opacity: 0.8, maxWidth: "480px", marginLeft: "auto", marginRight: "auto"}}>
           Plus de 70 outils gratuits — éditeurs d&apos;images, utilitaires pour développeurs, outils de texte, convertisseurs, et plus encore — tous s&apos;exécutant à 100&nbsp;% dans votre navigateur. Aucune inscription. Aucun téléversement. Aucune publicité.
         </p>

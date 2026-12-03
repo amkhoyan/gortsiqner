@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="pii-redactor" variant="inline" />
       <p>
         You can do it right now with the{" "}
-        <a href="/tools/pii-redactor">BrowseryTools PII Detector &amp; Redactor</a>. Paste your text,
+        <a href="/tools/pii-redactor">Pghpegh PII Detector &amp; Redactor</a>. Paste your text,
         let the tool detect names, organizations, locations, emails, phone numbers, credit-card-like
         numbers, and IP addresses, then copy a clean, redacted version. Everything runs in your
         browser — your text is never sent to a server.

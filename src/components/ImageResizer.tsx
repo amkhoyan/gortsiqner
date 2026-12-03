@@ -109,7 +109,7 @@ export default function ImageResizer() {
 
   // Watermark state
   const [wmKind, setWmKind] = useState<WatermarkKind>("text");
-  const [wmText, setWmText] = useState("© BrowseryTools");
+  const [wmText, setWmText] = useState("© Pghpegh");
   const [wmFontSize, setWmFontSize] = useState(48);
   // content value: default watermark draw color
   const [wmColor, setWmColor] = useState("#ffffff");

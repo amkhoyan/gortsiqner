@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="url-encoder" variant="inline" />
       <p>
         URLs können Sie sofort mit dem{" "}
-        <a href="/tools/url-encoder">BrowseryTools URL-Encoder/Decoder</a> kodieren und dekodieren —
+        <a href="/tools/url-encoder">Pghpegh URL-Encoder/Decoder</a> kodieren und dekodieren —
         kostenlos, ohne Anmeldung, alles läuft in Ihrem Browser.
       </p>
 
@@ -186,7 +186,7 @@ new URLSearchParams({ q: "rock & roll" }).toString()
         Ob Sie einen OAuth-Redirect debuggen, einen Query-String manuell aufbauen, eine fehlerhafte
         API-Anfrage untersuchen oder einfach verstehen möchten, was eine prozent-kodierte URL enthält —
         der{" "}
-        <a href="/tools/url-encoder">BrowseryTools URL-Encoder/Decoder</a> erledigt das sofort. Fügen
+        <a href="/tools/url-encoder">Pghpegh URL-Encoder/Decoder</a> erledigt das sofort. Fügen
         Sie Ihre Zeichenkette ein, wählen Sie Kodieren oder Dekodieren, und sehen Sie das Ergebnis
         unmittelbar. Keine Serveraufrufe, keine Anmeldung.
       </p>

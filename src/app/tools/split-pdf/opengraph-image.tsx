@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "split-pdf | BrowseryTools";
+export const alt = "split-pdf | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "json-to-ts | BrowseryTools";
+export const alt = "json-to-ts | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

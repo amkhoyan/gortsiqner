@@ -46,7 +46,7 @@ export interface ComparisonRow {
   key: string;
   /** The thing being compared, e.g. "Where your file is processed". */
   aspect: string;
-  /** What BrowseryTools actually does. */
+  /** What Pghpegh actually does. */
   us: string;
   /** What the competitor actually does, per their own published pages. */
   them: string;

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "jwt-decoder | BrowseryTools";
+export const alt = "jwt-decoder | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

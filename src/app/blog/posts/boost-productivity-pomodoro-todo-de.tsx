@@ -5,7 +5,7 @@ export default function Content() {
         Bei Produktivität geht es nicht darum, mehr zu tun — es geht darum, die richtigen Dinge mit Fokus und Absicht zu
         tun. Ob Sie im Homeoffice arbeiten, studieren, freiberuflich tätig sind oder als Führungskraft ein Dutzend
         Prioritäten jonglieren: Die Tools, zu denen Sie täglich greifen, prägen, wie viel Sie tatsächlich erledigen. Die
-        gute Nachricht: Sie brauchen keine teuren Abonnements oder aufgeblähten Desktop-Apps. BrowseryTools bietet eine
+        gute Nachricht: Sie brauchen keine teuren Abonnements oder aufgeblähten Desktop-Apps. Pghpegh bietet eine
         vollständige Sammlung von Produktivitäts-Tools, die direkt in Ihrem Browser laufen, Ihre Daten lokal speichern
         und Sie niemals auffordern, ein Konto zu erstellen oder eine Werbung anzusehen.
       </p>
@@ -23,7 +23,7 @@ export default function Content() {
         die Motivation hoch und trainiert Ihr Gehirn, bestimmte Zeitfenster mit tiefer Konzentration zu verknüpfen.
       </p>
       <p>
-        Der <a href="/tools/pomodoro">BrowseryTools Pomodoro-Timer</a> setzt diese Technik mit einer aufgeräumten,
+        Der <a href="/tools/pomodoro">Pghpegh Pomodoro-Timer</a> setzt diese Technik mit einer aufgeräumten,
         ablenkungsfreien Oberfläche um. Er erfasst, wie viele Pomodoros Sie pro Sitzung absolvieren, lässt Sie die
         Intervalllängen an Ihren Arbeitsablauf anpassen und spielt am Ende jeder Sitzung ein dezentes Tonsignal ab. Da
         er vollständig im Browser-Tab läuft, gibt es nichts zu installieren und kein Konto zu verwalten. Öffnen Sie ihn,
@@ -37,7 +37,7 @@ export default function Content() {
 
       <h2>2. Aufgabenliste — Aufgaben erfassen, organisieren und tatsächlich abschließen</h2>
       <p>
-        Eine Aufgabenliste ist nur dann nützlich, wenn Sie ihr vertrauen und sie auch verwenden. Die <a href="/tools/todo">BrowseryTools
+        Eine Aufgabenliste ist nur dann nützlich, wenn Sie ihr vertrauen und sie auch verwenden. Die <a href="/tools/todo">Pghpegh
         Aufgabenliste</a> ist nach diesem Grundsatz aufgebaut. Aufgaben sind über drei Registerkarten organisiert — Alle,
         Aktiv und Erledigt —, sodass Sie stets genau wissen, was noch offen ist und was Sie bereits abgehakt haben.
         Punkte abzuhaken fühlt sich befriedigend an, und die Registerkarte „Erledigt" gibt Ihnen über den Tag hinweg
@@ -55,7 +55,7 @@ export default function Content() {
         Wenn Sie mit Kollegen, Kunden oder Auftragnehmern über Zeitzonen hinweg zusammenarbeiten, wissen Sie, wie leicht
         man einen Anruf für 9 Uhr eigener Zeit ansetzt, nur um zu merken, dass es für die andere Person 2 Uhr nachts
         ist. Mit der{" "}
-        <a href="/tools/world-clock">BrowseryTools Weltuhr</a> können Sie mehrere Städte hinzufügen und ihre aktuellen
+        <a href="/tools/world-clock">Pghpegh Weltuhr</a> können Sie mehrere Städte hinzufügen und ihre aktuellen
         Ortszeiten nebeneinander sehen, was es kinderleicht macht, Überschneidungsfenster für Meetings zu finden oder zu
         wissen, ob es vertretbar ist, jetzt gerade eine dringende Nachricht zu senden.
       </p>
@@ -69,7 +69,7 @@ export default function Content() {
       <p>
         Finanzielle Klarheit ist eine Produktivitäts-Superkraft. Wenn Sie Ihre Ausgabenmuster kennen, treffen Sie
         bessere Entscheidungen und verschwenden weniger geistige Energie damit, Käufe zu hinterfragen. Mit dem{" "}
-        <a href="/tools/expense-tracker">BrowseryTools Ausgaben-Tracker</a> können Sie Ausgaben nach Kategorie erfassen,
+        <a href="/tools/expense-tracker">Pghpegh Ausgaben-Tracker</a> können Sie Ausgaben nach Kategorie erfassen,
         Ihre Ausgaben auf einen Blick sehen und erkennen, wo Sie Ihr Budget überschreiten — ohne Ihre Finanzdaten an
         eine Drittanbieter-App oder einen Cloud-Dienst weiterzugeben.
       </p>
@@ -83,7 +83,7 @@ export default function Content() {
       <h2>5. Timer — für alles herunterzählen, das eine Frist hat</h2>
       <p>
         Ein Countdown-Timer ist eines der vielseitigsten Produktivitäts-Tools, die Sie haben können. Der{" "}
-        <a href="/tools/timer">BrowseryTools Timer</a> ist ideal für Präsentationen (bleiben Sie mit Ihrem Vortrag
+        <a href="/tools/timer">Pghpegh Timer</a> ist ideal für Präsentationen (bleiben Sie mit Ihrem Vortrag
         innerhalb der zugeteilten Zeit), zum Kochen (verkochen Sie nie wieder Nudeln), für Trainingsintervalle
         (Belastungs-/Pausenzyklen für HIIT), Meeting-Agenden (Zeit pro Tagesordnungspunkt zuteilen) und jeden
         fokussierten Arbeitsblock, der keine standardmäßige Pomodoro-Länge hat.
@@ -98,7 +98,7 @@ export default function Content() {
         Ideen sind flüchtig. Ein schneller Gedanke während eines Meetings, ein Code-Schnipsel, den Sie sichern möchten,
         ein Satz, den Sie in einem Podcast gehört haben — diese Dinge verflüchtigen sich, wenn Sie sie nicht sofort
         festhalten. Der{" "}
-        <a href="/tools/notepad">BrowseryTools Notizblock</a> speichert alles, was Sie tippen, automatisch über
+        <a href="/tools/notepad">Pghpegh Notizblock</a> speichert alles, was Sie tippen, automatisch über
         localStorage, sodass Ihre Notizen selbst dann auf Sie warten, wenn Sie den Tab versehentlich schließen, sobald
         Sie zurückkehren.
       </p>
@@ -108,7 +108,7 @@ export default function Content() {
       </p>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Warum keine Werbung, keine Konten, keine Ablenkungen?</strong> Jedes BrowseryTools-Tool ist darauf
+        <strong>Warum keine Werbung, keine Konten, keine Ablenkungen?</strong> Jedes Pghpegh-Tool ist darauf
         ausgelegt, Ihnen nicht im Weg zu stehen. Es gibt keine Pop-ups, keine Upgrade-Aufforderungen, keine Login-Hürden
         und keine Tracking-Skripte, die Ihr Verhalten erfassen. Öffnen Sie ein Tool, nutzen Sie es, schließen Sie es.
         Das ist das ganze Erlebnis.
@@ -118,7 +118,7 @@ export default function Content() {
       <p>
         Wie viele Unzen in einem Kilogramm? Was sind 72 °F in Celsius? Wie viele Meilen sind 10 Kilometer? Das sind
         genau die Art von schnellen Umrechnungen, die Ihren Arbeitsfluss unterbrechen, wenn Sie sie googeln müssen. Der{" "}
-        <a href="/tools/unit-converter">BrowseryTools Einheitenumrechner</a> bewältigt Länge, Gewicht, Temperatur,
+        <a href="/tools/unit-converter">Pghpegh Einheitenumrechner</a> bewältigt Länge, Gewicht, Temperatur,
         Volumen, Fläche, Geschwindigkeit und mehr — alles in einem einzigen Tool.
       </p>
       <p>
@@ -129,7 +129,7 @@ export default function Content() {
       <h2>8. Altersrechner — nützlich für Personalwesen, Planung und Geburtstage</h2>
       <p>
         Genaue Altersangaben zu berechnen klingt einfach, bis Sie die exakte Anzahl an Jahren, Monaten und Tagen
-        zwischen zwei Daten benötigen. Der <a href="/tools/age-calculator">BrowseryTools Altersrechner</a> ist nützlich
+        zwischen zwei Daten benötigen. Der <a href="/tools/age-calculator">Pghpegh Altersrechner</a> ist nützlich
         für Personalfachleute, die Anspruchsdaten von Mitarbeitenden überprüfen, Projektmanager, die Fristen berechnen,
         Lehrkräfte, die mit Einschreibefenstern von Schülern arbeiten, oder alle, die eine Überraschungs-Geburtstagsfeier
         präzise planen.
@@ -143,7 +143,7 @@ export default function Content() {
       <p>
         Bevor Sie einen Kreditvertrag unterschreiben, sollten Sie genau wissen, wie hoch Ihre monatliche Rate sein wird
         und wie viel Gesamtzinsen Sie über die Laufzeit des Kredits zahlen. Mit dem{" "}
-        <a href="/tools/loan-calculator">BrowseryTools Kreditrechner</a> können Sie Kreditsumme, Zinssatz und Laufzeit
+        <a href="/tools/loan-calculator">Pghpegh Kreditrechner</a> können Sie Kreditsumme, Zinssatz und Laufzeit
         eingeben und sofort Ihre Tilgungsaufschlüsselung sehen.
       </p>
       <p>
@@ -155,7 +155,7 @@ export default function Content() {
       <h2>10. Prozentrechner — schnelle Mathematik ohne die geistige Last</h2>
       <p>
         Prozente kommen ständig vor: Rabatte, Trinkgeld, Steuern, Wachstumsraten, Gewinnmargen, Notenumrechnungen. Der
-        <a href="/tools/percentage-calculator">BrowseryTools Prozentrechner</a>{" "}
+        <a href="/tools/percentage-calculator">Pghpegh Prozentrechner</a>{" "}
         bewältigt die häufigsten Prozentfragen — Was sind X % von Y? X ist wie viel Prozent von Y? Wie hoch ist die
         prozentuale Änderung von X zu Y? —, sodass Sie in Sekunden eine Antwort erhalten und weitermachen können.
       </p>
@@ -172,7 +172,7 @@ export default function Content() {
         werden oder ihre Preise ändern.
       </p>
       <p>
-        Browserbasierte Tools wie die auf BrowseryTools belegen eine völlig andere Kategorie. Sie sind auf jedem Gerät
+        Browserbasierte Tools wie die auf Pghpegh belegen eine völlig andere Kategorie. Sie sind auf jedem Gerät
         mit einem Browser sofort verfügbar. Ihre Daten werden im localStorage gespeichert — das heißt, sie liegen auf
         Ihrem Rechner, nicht auf irgendeinem Server. Es gibt keine Kontoerstellung, kein Passwort zum Merken, kein
         Abonnement zum Kündigen. Einmal geladen, funktionieren sie offline. Und weil sie kostenlos sind, gibt es keine
@@ -198,7 +198,7 @@ export default function Content() {
         leichter, mit diesen Gewohnheiten zu beginnen.
       </p>
       <p>
-        Alle Tools sind kostenlos auf BrowseryTools verfügbar, ohne dass eine Anmeldung erforderlich ist. Erkunden Sie
+        Alle Tools sind kostenlos auf Pghpegh verfügbar, ohne dass eine Anmeldung erforderlich ist. Erkunden Sie
         die gesamte Sammlung und bauen Sie den ablenkungsfreien Arbeitsablauf auf, nach dem Sie gesucht haben.
       </p>
     </div>

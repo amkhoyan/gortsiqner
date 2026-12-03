@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "airgap-transfer | BrowseryTools";
+export const alt = "airgap-transfer | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -44,7 +44,7 @@
     "new": "新着",
     "addToFavorites": "お気に入りに追加",
     "removeFromFavorites": "お気に入りから削除",
-    "siteName": "BrowseryTools",
+    "siteName": "Pghpegh",
     "siteTagline": "ブラウザだけで使える実用ツール集",
     "siteDescription": "ブラウザで完結する実用ツール集。サーバー送信なし、プライバシーは完全に保たれます。",
     "modelDownloadSize": "このツールの初回利用時に {size} のAIモデルをダウンロードします。以降はブラウザにキャッシュされます。"
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "ツールを検索...",
-    "logoAlt": "BrowseryTools",
+    "logoAlt": "Pghpegh",
     "comingSoon": "近日公開",
     "noToolsFound": "ツールが見つかりません"
   },
@@ -74,7 +74,7 @@
     "starProject": "GitHubでスターを付ける",
     "faq": {
       "title": "よくある質問",
-      "q1": "BrowseryTools とは何ですか。",
+      "q1": "Pghpegh とは何ですか。",
       "a1": "画像・ファイル・テキスト・音声/動画などを扱える、無料でオープンソースのブラウザ向けツール集です。登録不要、サーバーへの送信もありません。",
       "q2": "ファイルはデバイスの外に出ますか。",
       "a2": "いいえ。処理はすべて WebAssembly や Web Worker などのブラウザ機能を使い、お使いのブラウザ内で完結します。ファイルがサーバーにアップロードされることはありません。",
@@ -85,8 +85,8 @@
       "a4_link": "GitHubページ",
       "q5": "オフラインでも使えますか。",
       "a5": "最初の読み込みが終わればそのまま使えるツールも多くありますが、完全なオフライン対応はブラウザのキャッシュ動作に左右されます。この点は順次改善しています。",
-      "q6": "BrowseryTools はオープンソースですか。",
-      "a6_pre": "はい。BrowseryTools は完全にオープンソースです。コードの閲覧、不具合の報告、開発への参加は次の場所からどうぞ:",
+      "q6": "Pghpegh はオープンソースですか。",
+      "a6_pre": "はい。Pghpegh は完全にオープンソースです。コードの閲覧、不具合の報告、開発への参加は次の場所からどうぞ:",
       "a6_link": "GitHubリポジトリ"
     }
   },
@@ -3633,7 +3633,7 @@
       "copiedToClipboard": "クリップボードにコピーしました"
     },
     "Footer": {
-      "copyright": "© {year} BrowseryTools. All rights reserved.",
+      "copyright": "© {year} Pghpegh. All rights reserved.",
       "source": "ソースコード"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "BrowseryTools ブログ",
+    "blogTitle": "Pghpegh ブログ",
     "backToTools": "ツール一覧に戻る",
-    "footerNote": "BrowseryTools のツールはすべてブラウザ内で動作します。アップロードもアカウントも広告もありません。",
+    "footerNote": "Pghpegh のツールはすべてブラウザ内で動作します。アップロードもアカウントも広告もありません。",
     "privacyTitle": "データはすべてお使いのデバイスに留まります",
-    "privacyDesc": "BrowseryTools のすべてのツールはブラウザ内で完結します。ファイルがサーバーに送られることはありません。アカウントも広告もなく、ずっと無料です。",
+    "privacyDesc": "Pghpegh のすべてのツールはブラウザ内で完結します。ファイルがサーバーに送られることはありません。アカウントも広告もなく、ずっと無料です。",
     "exploreTools": "すべてのツールを見る →",
     "featured": "注目の記事",
     "allPosts": "すべての記事",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "ファイルをここにドロップ",
     "dropSuggest": "適したツールを判別します。画像はデバイス上で圧縮されます。",
     "starLead": "{count}+ のツール。広告なし、アカウントなし、アップロードなし。",
-    "starBody": "BrowseryTools は無料で、これからも無料です。時間の節約になったなら、GitHub でスターを付けるのがいちばん早い応援になります。",
+    "starBody": "Pghpegh は無料で、これからも無料です。時間の節約になったなら、GitHub でスターを付けるのがいちばん早い応援になります。",
     "starCta": "GitHub でスターを付ける"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "プライバシーポリシー",
-      "intro": "BrowseryTools は、ファイルがデバイスの外に出る理由がそもそも生じないように作られています。このページでは、それが具体的に何を意味するのか、そして数少ない収集データについて平易に説明します。",
+      "intro": "Pghpegh は、ファイルがデバイスの外に出る理由がそもそも生じないように作られています。このページでは、それが具体的に何を意味するのか、そして数少ない収集データについて平易に説明します。",
       "noAccountsHeading": "アカウントもログインもありません",
       "noAccountsBody": "登録する必要は何もありません。氏名・メールアドレス・支払い情報を求めることはなく、利用者のプロフィールをどこかに作成することもありません。",
       "onDeviceHeading": "ファイルがデバイスの外に出ることはありません",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "利用規約",
-      "intro": "BrowseryTools は自由なソフトウェアです。利用にあたって同意いただく内容は以下のとおりで、一般的な規約よりずっと短いはずです。",
+      "intro": "Pghpegh は自由なソフトウェアです。利用にあたって同意いただく内容は以下のとおりで、一般的な規約よりずっと短いはずです。",
       "licenseHeading": "オープンソースライセンス",
       "licenseBody": "コードは GNU Affero General Public License v3.0（AGPL-3.0）の下でライセンスされています。同ライセンスの条件に従い、閲覧・フォーク・自前での運用が自由に行えます。",
       "freeHeading": "誰でも無料",
       "freeBody": "すべてのツールは個人利用でも商用利用でも無料です。有料の壁も利用回数の制限もなく、便利な機能が上位プランに隠されていることもありません。",
       "warrantyHeading": "保証はありません",
-      "warrantyBody": "BrowseryTools は現状のまま提供され、いかなる保証も伴いません。各ツールの正確性と信頼性の維持に努めていますが、重要な用途に用いる前に結果を検証する責任は利用者にあります。",
+      "warrantyBody": "Pghpegh は現状のまま提供され、いかなる保証も伴いません。各ツールの正確性と信頼性の維持に努めていますが、重要な用途に用いる前に結果を検証する責任は利用者にあります。",
       "acceptableUseHeading": "許容される利用",
       "acceptableUseBody": "ツールは適法な目的で利用してください。処理する内容と、それに適用される法令の遵守については利用者が責任を負います。",
       "changesHeading": "本規約の変更",
-      "changesBody": "プロジェクトの進展にあわせて本規約を更新する場合があります。変更後も BrowseryTools を使い続けた場合、新しい規約に同意したものとみなします。",
+      "changesBody": "プロジェクトの進展にあわせて本規約を更新する場合があります。変更後も Pghpegh を使い続けた場合、新しい規約に同意したものとみなします。",
       "contactHeading": "お問い合わせ",
       "contactBody": "本規約に関する質問はいつでも歓迎します。GitHub からご連絡ください。"
     }
   },
   "Comparisons": {
     "sectionLabel": "比較",
-    "tableCaption": "{competitor} と BrowseryTools の比較",
+    "tableCaption": "{competitor} と Pghpegh の比較",
     "colAspect": "比較の観点",
-    "colUs": "BrowseryTools",
+    "colUs": "Pghpegh",
     "colThem": "{competitor}",
-    "edgeUs": "優位: BrowseryTools",
+    "edgeUs": "優位: Pghpegh",
     "edgeThem": "優位: {competitor}",
     "edgeMixed": "用途による",
     "theirEdgeTitle": "{competitor} が明確に優れている点",

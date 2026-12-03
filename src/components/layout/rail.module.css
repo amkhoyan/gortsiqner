@@ -316,3 +316,7 @@
 @media (max-width: 900px) {
   .railSheet { display: flex; }
 }
+
+/* Pghpegh: the desktop side rail is retired in favour of the top header
+   (top-bar.tsx). The sheet variant still powers the mobile drawer. */
+.rail { display: none; }

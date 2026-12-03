@@ -19,7 +19,7 @@ export default function Content() {
         dropping the filler. There are two broad approaches. <strong>Extractive</strong> summarizers pull out
         the most important existing sentences. <strong>Abstractive</strong> summarizers — the kind powered by
         modern AI — actually rewrite the content in new, condensed language, the way a human would when asked
-        for a quick recap. The <a href="/tools/text-summarizer">BrowseryTools Text Summarizer</a> uses an
+        for a quick recap. The <a href="/tools/text-summarizer">Pghpegh Text Summarizer</a> uses an
         abstractive model, so the AI summary reads like a natural paragraph rather than a list of clipped quotes.
       </p>
 
@@ -49,7 +49,7 @@ export default function Content() {
       <p>
         Most online summarizers send your text to a remote server, where it is processed by an API you cannot
         see and, in some cases, retained for training. For confidential material — legal documents, internal
-        strategy, personal writing, unpublished research — that is a real risk. The BrowseryTools summarizer
+        strategy, personal writing, unpublished research — that is a real risk. The Pghpegh summarizer
         flips the model. The AI runs locally in your browser using your own device&rsquo;s processor. The model
         files download once from a public CDN and are cached on your machine; after that, your text never leaves
         the tab. No upload, no server log, no third-party API. Your words stay yours.

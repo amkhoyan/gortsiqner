@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "glassmorphism-generator | BrowseryTools";
+export const alt = "glassmorphism-generator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="context-window" variant="inline" />
       <p>
         Anda dapat menggunakan{" "}
-        <a href="/tools/context-window">BrowseryTools Context Window tool</a> — gratis, tanpa
+        <a href="/tools/context-window">Pghpegh Context Window tool</a> — gratis, tanpa
         pendaftaran, semuanya tetap di browser Anda — untuk memvisualisasikan berapa banyak jendela
         konteks model yang ditempati konten Anda sebelum mengirimnya ke API.
       </p>
@@ -179,7 +179,7 @@ export default function Content() {
       </p>
       <p>
         Untuk pemeriksaan pra-penerbangan sebelum mengirim permintaan, gunakan{" "}
-        <a href="/tools/context-window">BrowseryTools Context Window tool</a> untuk menempel prompt
+        <a href="/tools/context-window">Pghpegh Context Window tool</a> untuk menempel prompt
         Anda dan melihat dengan tepat berapa banyak token yang ditempatinya dan berapa persentase dari
         jendela konteks setiap model yang diwakilinya. Ini sangat berguna saat membangun system prompt
         atau merancang strategi pengambilan RAG — Anda dapat melihat dampak pilihan Anda sebelum

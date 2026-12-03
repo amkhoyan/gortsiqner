@@ -4,13 +4,13 @@ export default function Content() {
       <p>
         Jede Woche bezahlen Millionen Menschen für Abonnements von Bildbearbeitungssoftware oder laden sensible Fotos in
         cloudbasierte Tools hoch — nicht weil sie erweiterte Funktionen brauchen, sondern weil sie keine schnelle,
-        kostenlose Alternative finden konnten. BrowseryTools gibt es, um das zu ändern. Jedes Bildwerkzeug in der
+        kostenlose Alternative finden konnten. Pghpegh gibt es, um das zu ändern. Jedes Bildwerkzeug in der
         Sammlung läuft vollständig in Ihrem Browser und nutzt die Rechenleistung Ihres Geräts. Ihre Fotos verlassen
         niemals Ihren Rechner. Keine Uploads, keine Wasserzeichen, keine Abonnements und keine Größenbeschränkungen, die
         von einem Server auferlegt werden, der seine Bandbreitenrechnung schützen muss.
       </p>
       <p>
-        Dieser Leitfaden behandelt jedes auf BrowseryTools verfügbare Bildwerkzeug, erklärt, wie jedes einzelne
+        Dieser Leitfaden behandelt jedes auf Pghpegh verfügbare Bildwerkzeug, erklärt, wie jedes einzelne
         funktioniert, und führt durch die praxisnahen Anwendungsfälle, in denen sie glänzen.
       </p>
 
@@ -54,7 +54,7 @@ export default function Content() {
       <h2>Bildkomprimierung — Dateien verkleinern, ohne Qualität zu opfern</h2>
       <p>
         Große Bilddateien verlangsamen Websites, verstopfen E-Mail-Anhänge und fressen Speicherplatz. Das{" "}
-        <a href="/tools/image-compression">BrowseryTools Bildkomprimierung</a>-Tool reduziert die Dateigröße von JPEG-,
+        <a href="/tools/image-compression">Pghpegh Bildkomprimierung</a>-Tool reduziert die Dateigröße von JPEG-,
         PNG- und WebP-Bildern, indem es intelligente Komprimierungsalgorithmen direkt im Browser anwendet.
       </p>
       <p>
@@ -76,7 +76,7 @@ export default function Content() {
         Verschiedene Plattformen und Anwendungen erfordern verschiedene Bildformate. Entwickler, die mit Web-Assets
         arbeiten, benötigen oft WebP für die Performance. Druckabläufe erfordern unter Umständen eine spezielle
         Farbraumbehandlung. Manche Altsysteme akzeptieren nur BMP. Mit dem{" "}
-        <a href="/tools/image-converter">BrowseryTools Bildkonverter</a> können Sie in Sekunden zwischen PNG, JPEG, WebP
+        <a href="/tools/image-converter">Pghpegh Bildkonverter</a> können Sie in Sekunden zwischen PNG, JPEG, WebP
         und BMP konvertieren.
       </p>
       <p>
@@ -98,7 +98,7 @@ export default function Content() {
       <p>
         Ob Sie Bilder für ein bestimmtes Social-Media-Format vorbereiten, ein Produktfoto auf eine Vorlage anpassen oder
         ein großes Bild auf Web-Anzeigeabmessungen verkleinern — die{" "}
-        <a href="/tools/image-resizer">BrowseryTools Bildgrößenänderung</a> gibt Ihnen präzise Kontrolle über die
+        <a href="/tools/image-resizer">Pghpegh Bildgrößenänderung</a> gibt Ihnen präzise Kontrolle über die
         Ausgabeabmessungen.
       </p>
       <p>
@@ -117,7 +117,7 @@ export default function Content() {
       <h2>Farbkorrektur — Helligkeit, Kontrast und Sättigung anpassen</h2>
       <p>
         Ein Foto, das bei nicht idealen Lichtverhältnissen aufgenommen wurde, benötigt oft eine grundlegende
-        Farbkorrektur, bevor es einsatzbereit ist. Das <a href="/tools/color-correction">BrowseryTools
+        Farbkorrektur, bevor es einsatzbereit ist. Das <a href="/tools/color-correction">Pghpegh
         Farbkorrektur</a>-Tool bietet Regler für Helligkeit, Kontrast, Sättigung und Farbton — die vier zentralen
         Anpassungen, die den Großteil der alltäglichen Fotokorrekturbedürfnisse abdecken.
       </p>
@@ -139,7 +139,7 @@ export default function Content() {
       <p>
         Die Hintergrundentfernung erforderte früher entweder professionelle Photoshop-Kenntnisse oder das Hochladen
         Ihres Bildes in einen Dienst, der es auf seinen Servern verarbeitete (und eine Kopie behielt). Das{" "}
-        <a href="/tools/bg-removal">BrowseryTools Hintergrundentfernung</a>-Tool verwendet ein
+        <a href="/tools/bg-removal">Pghpegh Hintergrundentfernung</a>-Tool verwendet ein
         Machine-Learning-Modell, das direkt im Browser läuft, um das Motiv eines Fotos zu erkennen und den Hintergrund
         zu entfernen.
       </p>
@@ -158,7 +158,7 @@ export default function Content() {
 
       <h2>Ein vollständiges Workflow-Beispiel: E-Commerce-Produktbilder vorbereiten</h2>
       <p>
-        So könnte ein Produktfotograf oder E-Commerce-Verkäufer BrowseryTools nutzen, um ein rohes Produktfoto in
+        So könnte ein Produktfotograf oder E-Commerce-Verkäufer Pghpegh nutzen, um ein rohes Produktfoto in
         Minuten von der Kamera bis zur Shop-Reife zu bringen:
       </p>
       <ol>
@@ -180,13 +180,13 @@ export default function Content() {
       </ol>
       <p>
         Dieser gesamte Arbeitsablauf — der zuvor Photoshop, einen kostenpflichtigen Canva-Plan oder mehrere
-        verschiedene Web-Uploads erfordert hätte — lässt sich nun kostenlos in BrowseryTools abschließen, wobei jeder
+        verschiedene Web-Uploads erfordert hätte — lässt sich nun kostenlos in Pghpegh abschließen, wobei jeder
         Schritt lokal auf Ihrem Gerät stattfindet.
       </p>
 
       <h2>Keine Installationen, keine Konten, kein Warten</h2>
       <p>
-        Jedes Bildwerkzeug auf BrowseryTools ist sofort in Ihrem Browser verfügbar. Es gibt nichts herunterzuladen, kein
+        Jedes Bildwerkzeug auf Pghpegh ist sofort in Ihrem Browser verfügbar. Es gibt nichts herunterzuladen, kein
         Konto zu erstellen, keine Testphase und kein Wasserzeichen auf der Ausgabe. Setzen Sie Lesezeichen auf die
         Tools, die Sie am häufigsten verwenden, und sie sind bereit, wann immer Sie sie brauchen.
       </p>
@@ -197,7 +197,7 @@ export default function Content() {
       </p>
       <p>
         Beginnen Sie mit dem Tool, das Ihren unmittelbarsten Bedarf deckt, und erkunden Sie den Rest der
-        Bild-Sammlung auf BrowseryTools, wie es Ihr Arbeitsablauf erfordert.
+        Bild-Sammlung auf Pghpegh, wie es Ihr Arbeitsablauf erfordert.
       </p>
     </div>
   );

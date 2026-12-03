@@ -4,13 +4,13 @@ export default function Content() {
       <p>
         Chaque semaine, des millions de personnes paient des abonnements à des logiciels d'édition d'image ou téléversent des
         photos sensibles vers des outils basés sur le cloud — non pas parce qu'elles ont besoin de fonctionnalités avancées, mais parce qu'elles n'ont pas pu
-        trouver une alternative rapide et gratuite. BrowseryTools existe pour changer cela. Chaque outil d'image de la suite
+        trouver une alternative rapide et gratuite. Pghpegh existe pour changer cela. Chaque outil d'image de la suite
         s'exécute entièrement à l'intérieur de votre navigateur en utilisant la puissance de traitement de votre appareil. Vos photos ne quittent jamais
         votre machine. Pas de téléversement, pas de filigrane, pas d'abonnement et pas de limite de taille imposée par un serveur
         qui doit protéger sa facture de bande passante.
       </p>
       <p>
-        Ce guide couvre tous les outils d'image disponibles sur BrowseryTools, explique le fonctionnement de chacun et
+        Ce guide couvre tous les outils d'image disponibles sur Pghpegh, explique le fonctionnement de chacun et
         détaille les cas d'usage concrets où ils excellent.
       </p>
 
@@ -53,7 +53,7 @@ export default function Content() {
       <h2>Compression d'image — réduisez les fichiers sans sacrifier la qualité</h2>
       <p>
         Les fichiers image volumineux ralentissent les sites web, encombrent les pièces jointes d'e-mails et dévorent le stockage. L'outil de{" "}
-        <a href="/tools/image-compression">compression d'image de BrowseryTools</a> réduit la taille de fichier
+        <a href="/tools/image-compression">compression d'image de Pghpegh</a> réduit la taille de fichier
         des images JPEG, PNG et WebP en appliquant des algorithmes de compression intelligents directement dans le navigateur.
       </p>
       <p>
@@ -75,7 +75,7 @@ export default function Content() {
         Différentes plateformes et applications nécessitent différents formats d'image. Les développeurs travaillant avec des
         ressources web ont souvent besoin de WebP pour la performance. Les flux de travail d'impression peuvent exiger une gestion spécifique de l'espace colorimétrique.
         Certains systèmes hérités n'acceptent que le BMP. Le{" "}
-        <a href="/tools/image-converter">Convertisseur d'image de BrowseryTools</a> vous permet de convertir entre PNG,
+        <a href="/tools/image-converter">Convertisseur d'image de Pghpegh</a> vous permet de convertir entre PNG,
         JPEG, WebP et BMP en quelques secondes.
       </p>
       <p>
@@ -96,7 +96,7 @@ export default function Content() {
       <p>
         Que vous prépariez des images pour un format de réseau social spécifique, que vous redimensionniez une photo de produit pour qu'elle s'adapte à
         un modèle, ou que vous réduisiez une grande image aux dimensions d'affichage web, le{" "}
-        <a href="/tools/image-resizer">Redimensionneur d'image de BrowseryTools</a> vous donne un contrôle précis sur les dimensions
+        <a href="/tools/image-resizer">Redimensionneur d'image de Pghpegh</a> vous donne un contrôle précis sur les dimensions
         de sortie.
       </p>
       <p>
@@ -115,7 +115,7 @@ export default function Content() {
       <h2>Correction des couleurs — ajustez la luminosité, le contraste et la saturation</h2>
       <p>
         Une photo prise dans des conditions d'éclairage imparfaites nécessite souvent une correction des couleurs de base avant d'être
-        prête à l'emploi. L'outil de <a href="/tools/color-correction">correction des couleurs de BrowseryTools</a> fournit
+        prête à l'emploi. L'outil de <a href="/tools/color-correction">correction des couleurs de Pghpegh</a> fournit
         des curseurs pour la luminosité, le contraste, la saturation et la teinte — les quatre ajustements essentiels qui couvrent la
         majorité des besoins quotidiens de correction de photos.
       </p>
@@ -137,7 +137,7 @@ export default function Content() {
       <p>
         La suppression d'arrière-plan nécessitait autrefois soit des compétences professionnelles en Photoshop, soit le téléversement de votre image vers
         un service qui la traitait sur ses serveurs (et en conservait une copie). L'outil de{" "}
-        <a href="/tools/bg-removal">suppression d'arrière-plan de BrowseryTools</a> utilise un modèle d'apprentissage automatique
+        <a href="/tools/bg-removal">suppression d'arrière-plan de Pghpegh</a> utilise un modèle d'apprentissage automatique
         qui s'exécute directement dans le navigateur pour identifier le sujet d'une photo et supprimer l'arrière-plan.
       </p>
       <p>
@@ -154,7 +154,7 @@ export default function Content() {
 
       <h2>Exemple de flux de travail complet : préparer des images de produits e-commerce</h2>
       <p>
-        Voici comment un photographe de produits ou un vendeur e-commerce pourrait utiliser BrowseryTools pour faire passer une photo de
+        Voici comment un photographe de produits ou un vendeur e-commerce pourrait utiliser Pghpegh pour faire passer une photo de
         produit brute de l'appareil photo à la boutique en quelques minutes :
       </p>
       <ol>
@@ -176,13 +176,13 @@ export default function Content() {
       </ol>
       <p>
         Tout ce flux de travail — qui nécessitait auparavant Photoshop, un abonnement Canva payant ou plusieurs
-        téléversements web différents — peut désormais être réalisé gratuitement dans BrowseryTools, chaque étape se déroulant
+        téléversements web différents — peut désormais être réalisé gratuitement dans Pghpegh, chaque étape se déroulant
         localement sur votre appareil.
       </p>
 
       <h2>Aucune installation, aucun compte, aucune attente</h2>
       <p>
-        Chaque outil d'image de BrowseryTools est disponible immédiatement dans votre navigateur. Il n'y a rien à
+        Chaque outil d'image de Pghpegh est disponible immédiatement dans votre navigateur. Il n'y a rien à
         télécharger, aucun compte à créer, aucune période d'essai et aucun filigrane sur la sortie. Mettez en favori les outils
         que vous utilisez le plus souvent et ils seront prêts dès que vous en aurez besoin.
       </p>
@@ -193,7 +193,7 @@ export default function Content() {
       </p>
       <p>
         Commencez par l'outil qui répond à votre besoin le plus immédiat, et explorez le reste de la suite d'images
-        sur BrowseryTools au gré des exigences de votre flux de travail.
+        sur Pghpegh au gré des exigences de votre flux de travail.
       </p>
     </div>
   );

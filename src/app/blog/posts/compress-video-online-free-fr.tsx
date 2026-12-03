@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
-        C'est exactement ce que fait l'outil <a href="/tools/compress-video">BrowseryTools Compress Video</a>.
+        C'est exactement ce que fait l'outil <a href="/tools/compress-video">Pghpegh Compress Video</a>.
         Il réduit la taille du fichier vidéo directement dans l'onglet du navigateur — sans envoi,
         sans compte, sans filigrane, sans limite de taille cachée derrière un payant. Ce guide
         explique comment réduire une vidéo, quels paramètres font vraiment la différence, et
@@ -108,7 +108,7 @@ export default function Content() {
         La compression dans le navigateur contourne tout cela. La vidéo est traitée par votre
         propre navigateur avec votre propre matériel. Rien n'est uploadé, rien n'est stocké, et
         il n'y a pas de limite de taille au-delà de ce que votre machine peut gérer. C'est privé
-        par conception, pas par promesse. La même philosophie traverse chaque outil de BrowseryTools —
+        par conception, pas par promesse. La même philosophie traverse chaque outil de Pghpegh —
         apprenez-en plus dans{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           pourquoi les outils basés sur le navigateur sont la façon la plus sûre de gérer vos données

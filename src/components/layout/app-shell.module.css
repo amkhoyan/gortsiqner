@@ -7,7 +7,7 @@
 
 /* Home / document-scroll region (footer sits at the bottom of the page). */
 .content {
-  margin-inline-start: 253px;
+  margin-inline-start: 0;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -20,7 +20,7 @@
    internally while the rail stays put), so tools relying on a definite-height
    parent keep working. */
 .contentScroll {
-  margin-inline-start: 253px;
+  margin-inline-start: 0;
   block-size: 100dvh;
   overflow-y: auto;
 }

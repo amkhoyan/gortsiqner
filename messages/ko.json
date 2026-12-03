@@ -44,7 +44,7 @@
     "new": "신규",
     "addToFavorites": "즐겨찾기에 추가",
     "removeFromFavorites": "즐겨찾기에서 제거",
-    "siteName": "BrowseryTools",
+    "siteName": "Pghpegh",
     "siteTagline": "브라우저에서 바로 쓰는 필수 생산성 도구",
     "siteDescription": "브라우저에서 바로 쓰는 필수 생산성 도구. 서버 없이, 완전한 프라이버시.",
     "modelDownloadSize": "이 도구를 처음 사용할 때 {size} 크기의 AI 모델을 다운로드하며, 이후에는 브라우저 캐시에서 불러옵니다."
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "도구 검색...",
-    "logoAlt": "BrowseryTools",
+    "logoAlt": "Pghpegh",
     "comingSoon": "준비 중",
     "noToolsFound": "도구를 찾을 수 없습니다"
   },
@@ -74,8 +74,8 @@
     "starProject": "GitHub에서 프로젝트에 스타 주기",
     "faq": {
       "title": "자주 묻는 질문",
-      "q1": "BrowseryTools란 무엇인가요?",
-      "a1": "BrowseryTools는 이미지, 파일, 텍스트, 오디오·동영상 등을 다루는 무료 오픈소스 브라우저 도구 모음입니다. 가입도, 서버도 필요 없습니다.",
+      "q1": "Pghpegh란 무엇인가요?",
+      "a1": "Pghpegh는 이미지, 파일, 텍스트, 오디오·동영상 등을 다루는 무료 오픈소스 브라우저 도구 모음입니다. 가입도, 서버도 필요 없습니다.",
       "q2": "내 파일이 기기 밖으로 나가나요?",
       "a2": "아니요. 모든 처리는 WebAssembly, Web Worker 같은 웹 API를 사용해 브라우저 안에서 이루어집니다. 파일은 서버로 업로드되지 않습니다.",
       "q3": "정말 무료인가요?",
@@ -85,8 +85,8 @@
       "a4_link": "GitHub 페이지입니다",
       "q5": "오프라인에서도 작동하나요?",
       "a5": "많은 도구가 처음 불러온 뒤에도 계속 작동하지만, 완전한 오프라인 지원 여부는 브라우저의 캐시 상태에 따라 다릅니다. 이 부분은 계속 개선하고 있습니다.",
-      "q6": "BrowseryTools는 오픈소스인가요?",
-      "a6_pre": "네. BrowseryTools는 완전한 오픈소스입니다. 코드를 살펴보고 이슈를 등록하고 기여할 수 있는 곳은",
+      "q6": "Pghpegh는 오픈소스인가요?",
+      "a6_pre": "네. Pghpegh는 완전한 오픈소스입니다. 코드를 살펴보고 이슈를 등록하고 기여할 수 있는 곳은",
       "a6_link": "GitHub 저장소입니다"
     }
   },
@@ -3633,7 +3633,7 @@
       "copiedToClipboard": "클립보드에 복사되었습니다"
     },
     "Footer": {
-      "copyright": "© {year} BrowseryTools. 모든 권리 보유.",
+      "copyright": "© {year} Pghpegh. 모든 권리 보유.",
       "source": "소스 코드"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "BrowseryTools 블로그",
+    "blogTitle": "Pghpegh 블로그",
     "backToTools": "도구로 돌아가기",
-    "footerNote": "BrowseryTools의 모든 도구는 브라우저 안에서만 실행됩니다 — 업로드도, 계정도, 광고도 없습니다.",
+    "footerNote": "Pghpegh의 모든 도구는 브라우저 안에서만 실행됩니다 — 업로드도, 계정도, 광고도 없습니다.",
     "privacyTitle": "모든 데이터는 기기에만 남습니다",
-    "privacyDesc": "BrowseryTools의 모든 도구는 브라우저 안에서만 실행됩니다. 어떤 파일도 서버로 업로드되지 않습니다. 계정도 광고도 없으며, 언제나 무료입니다.",
+    "privacyDesc": "Pghpegh의 모든 도구는 브라우저 안에서만 실행됩니다. 어떤 파일도 서버로 업로드되지 않습니다. 계정도 광고도 없으며, 언제나 무료입니다.",
     "exploreTools": "모든 도구 둘러보기 →",
     "featured": "추천",
     "allPosts": "전체 글",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "여기에 아무 파일이나 끌어다 놓으세요",
     "dropSuggest": "알맞은 도구를 찾아 드립니다 — 이미지는 기기 안에서 압축됩니다.",
     "starLead": "{count}+개 도구. 광고 없음, 계정 없음, 업로드 없음.",
-    "starBody": "BrowseryTools는 무료이며 앞으로도 무료입니다. 시간을 아꼈다면 GitHub에서 스타를 눌러 주시는 것이 가장 큰 도움이 됩니다.",
+    "starBody": "Pghpegh는 무료이며 앞으로도 무료입니다. 시간을 아꼈다면 GitHub에서 스타를 눌러 주시는 것이 가장 큰 도움이 됩니다.",
     "starCta": "GitHub에서 스타 누르기"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "개인정보 처리방침",
-      "intro": "BrowseryTools는 파일이 기기를 벗어날 이유가 아예 없도록 만들어졌습니다. 이 페이지에서는 그것이 무슨 뜻인지, 그리고 저희가 수집하는 얼마 되지 않는 데이터가 무엇인지 쉬운 말로 설명합니다.",
+      "intro": "Pghpegh는 파일이 기기를 벗어날 이유가 아예 없도록 만들어졌습니다. 이 페이지에서는 그것이 무슨 뜻인지, 그리고 저희가 수집하는 얼마 되지 않는 데이터가 무엇인지 쉬운 말로 설명합니다.",
       "noAccountsHeading": "계정도, 로그인도 없습니다",
       "noAccountsBody": "가입할 것이 없습니다. 이름, 이메일, 결제 정보를 묻지 않으며, 어디에도 사용자 프로필을 만들지 않습니다.",
       "onDeviceHeading": "파일이 기기를 벗어나지 않습니다",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "이용약관",
-      "intro": "BrowseryTools는 자유 소프트웨어입니다. 이 서비스를 사용하면 아래 내용에 동의하는 것이 됩니다. 대부분의 약관보다 짧습니다.",
+      "intro": "Pghpegh는 자유 소프트웨어입니다. 이 서비스를 사용하면 아래 내용에 동의하는 것이 됩니다. 대부분의 약관보다 짧습니다.",
       "licenseHeading": "오픈소스 라이선스",
       "licenseBody": "코드는 GNU Affero General Public License v3.0 (AGPL-3.0)에 따라 제공됩니다. 해당 라이선스의 조건에 따라 자유롭게 코드를 읽고, 포크하고, 직접 복사본을 실행할 수 있습니다.",
       "freeHeading": "모두에게 무료",
       "freeBody": "모든 도구는 개인 프로젝트든 상업 프로젝트든 무료로 사용할 수 있습니다. 결제 장벽도, 사용량 제한도, 좋은 기능을 감춰 두는 프리미엄 등급도 없습니다.",
       "warrantyHeading": "보증 없음",
-      "warrantyBody": "BrowseryTools는 어떠한 종류의 보증도 없이 있는 그대로 제공됩니다. 모든 도구를 정확하고 안정적으로 유지하기 위해 노력하지만, 중요한 일에 결과를 사용하기 전에 그 결과를 확인할 책임은 사용자에게 있습니다.",
+      "warrantyBody": "Pghpegh는 어떠한 종류의 보증도 없이 있는 그대로 제공됩니다. 모든 도구를 정확하고 안정적으로 유지하기 위해 노력하지만, 중요한 일에 결과를 사용하기 전에 그 결과를 확인할 책임은 사용자에게 있습니다.",
       "acceptableUseHeading": "허용되는 사용",
       "acceptableUseBody": "도구는 합법적인 목적으로 사용해 주세요. 처리하는 콘텐츠에 대한 책임, 그리고 그에 적용되는 법률을 지킬 책임은 사용자에게 있습니다.",
       "changesHeading": "약관의 변경",
-      "changesBody": "프로젝트가 발전함에 따라 이 약관을 갱신할 수 있습니다. 변경 후에도 BrowseryTools를 계속 사용하면 새 약관에 동의하는 것이 됩니다.",
+      "changesBody": "프로젝트가 발전함에 따라 이 약관을 갱신할 수 있습니다. 변경 후에도 Pghpegh를 계속 사용하면 새 약관에 동의하는 것이 됩니다.",
       "contactHeading": "문의",
       "contactBody": "이 약관에 대한 질문은 언제든 환영합니다 — GitHub에서 연락해 주세요."
     }
   },
   "Comparisons": {
     "sectionLabel": "비교",
-    "tableCaption": "{competitor} 대 BrowseryTools 비교",
+    "tableCaption": "{competitor} 대 Pghpegh 비교",
     "colAspect": "중요한 기준",
-    "colUs": "BrowseryTools",
+    "colUs": "Pghpegh",
     "colThem": "{competitor}",
-    "edgeUs": "우위: BrowseryTools",
+    "edgeUs": "우위: Pghpegh",
     "edgeThem": "우위: {competitor}",
     "edgeMixed": "작업에 따라 다릅니다",
     "theirEdgeTitle": "{competitor} 쪽이 확실히 더 나은 부분",

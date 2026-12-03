@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "prompt-formatter | BrowseryTools";
+export const alt = "prompt-formatter | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

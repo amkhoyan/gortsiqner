@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="model-comparison" variant="inline" />
       <p>
         Mit dem{" "}
-        <a href="/tools/model-comparison">BrowseryTools Modell-Vergleichstool</a> – kostenlos, keine
+        <a href="/tools/model-comparison">Pghpegh Modell-Vergleichstool</a> – kostenlos, keine
         Anmeldung, alles bleibt im Browser – können Modelle vor einer Entscheidung entlang
         wichtiger Dimensionen nebeneinander verglichen werden.
       </p>
@@ -180,7 +180,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Mit dem{" "}
-          <a href="/tools/model-comparison">BrowseryTools Modell-Vergleichstool</a> testen</strong> –
+          <a href="/tools/model-comparison">Pghpegh Modell-Vergleichstool</a> testen</strong> –
           Modell-Spezifikationen, Preisgestaltung und Kontextfenstergrößen nebeneinander anzeigen,
           um Kandidaten schnell einzugrenzen, bevor die Test-Suite ausgeführt wird.
         </li>
@@ -221,7 +221,7 @@ export default function Content() {
         das die eigene Qualitätsanforderung zu den niedrigsten Kosten erfüllt, mit dem
         Kontextfenster, das die Anwendung benötigt, und der Zuverlässigkeit, die Nutzer erwarten.
         Zuerst die Spezifikationen und Preise mit dem{" "}
-        <a href="/tools/model-comparison">BrowseryTools Modell-Vergleichstool</a> vergleichen,
+        <a href="/tools/model-comparison">Pghpegh Modell-Vergleichstool</a> vergleichen,
         dann eine eigene Bewertung an echten Beispielen durchführen, bevor man sich in der
         Produktion auf ein Modell festlegt.
       </p>

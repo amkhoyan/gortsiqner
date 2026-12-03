@@ -19,7 +19,7 @@ export default function Content() {
         formatada pode desperdiçar horas.
       </p>
       <p>
-        O <a href="/tools/sql-formatter">Formatador de SQL do BrowseryTools</a> permite colar
+        O <a href="/tools/sql-formatter">Formatador de SQL do Pghpegh</a> permite colar
         qualquer query SQL e formatá-la instantaneamente com indentação adequada, palavras-chave
         em maiúsculas e separação de cláusulas — tudo processado localmente no seu navegador,
         sem que nenhuma query seja enviada a um servidor.
@@ -155,7 +155,7 @@ LIMIT 20;`}
       </ul>
       <p>
         Ambos são válidos. Escolha um e use-o consistentemente dentro de um projeto. O Formatador
-        de SQL do BrowseryTools usa vírgulas ao final por padrão, o que se alinha com a maioria
+        de SQL do Pghpegh usa vírgulas ao final por padrão, o que se alinha com a maioria
         dos guias de estilo e é a convenção que a maioria dos leitores espera.
       </p>
 
@@ -379,7 +379,7 @@ LIMIT 20;`}
         <code>GROUP BY</code>, funções de janela e funções de string.
       </div>
 
-      <h2>Como Usar o Formatador de SQL do BrowseryTools</h2>
+      <h2>Como Usar o Formatador de SQL do Pghpegh</h2>
       <p>
         Usar o formatador leva três passos:
       </p>
@@ -410,7 +410,7 @@ LIMIT 20;`}
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Suas queries ficam privadas:</strong> Queries SQL frequentemente contêm detalhes
         de esquema, lógica de negócios e dados que não devem sair do seu ambiente. O Formatador
-        de SQL do BrowseryTools funciona 100% no seu navegador — suas queries nunca são enviadas
+        de SQL do Pghpegh funciona 100% no seu navegador — suas queries nunca são enviadas
         a qualquer servidor, nunca são registradas e nunca são armazenadas. Cole queries de
         produção com confiança.
       </div>

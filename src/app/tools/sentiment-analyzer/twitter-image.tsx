@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "sentiment-analyzer | BrowseryTools";
+export const alt = "sentiment-analyzer | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

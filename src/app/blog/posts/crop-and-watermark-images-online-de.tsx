@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="image-resizer" variant="inline" />
       <p>
-        Der <a href="/tools/image-resizer">BrowseryTools Bildbearbeitungs-Tool</a> übernimmt
+        Der <a href="/tools/image-resizer">Pghpegh Bildbearbeitungs-Tool</a> übernimmt
         Zuschneiden, Skalieren und Wasserzeichnen vollständig in Ihrem Browser. Kein Upload, kein
         Konto, kein vom Tool aufgezwungenes Wasserzeichen. Dieser Leitfaden erklärt, wie man auf ein
         genaues Seitenverhältnis zuschneidet, ohne Verzerrung skaliert und ein Wasserzeichen
@@ -105,7 +105,7 @@ export default function Content() {
         hält die Datei die ganze Zeit auf Ihrem Gerät: Sie wird in die Seite eingelesen, mit Ihrem
         eigenen Browser bearbeitet und lokal exportiert. Nichts wird hochgeladen, das Tool fügt
         kein eigenes Wasserzeichen hinzu, und es gibt keine Größenbeschränkung hinter einer
-        Zahlungsschranke. Es ist dasselbe Local-First-Modell, das jedem BrowseryTools-Tool zugrunde
+        Zahlungsschranke. Es ist dasselbe Local-First-Modell, das jedem Pghpegh-Tool zugrunde
         liegt, wie erklärt in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           warum browser-basierte Tools Ihre Daten privat halten

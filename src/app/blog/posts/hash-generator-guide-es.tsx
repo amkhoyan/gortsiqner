@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Esta guía explica qué son las funciones hash, cómo funciona cada algoritmo principal, cuándo es apropiado cada
         uno (y cuándo es peligrosamente inapropiado) y cómo usar el{" "}
-        <a href="/tools/hash-generator">Generador de hash de BrowseryTools</a> para calcular hashes al instante en tu
+        <a href="/tools/hash-generator">Generador de hash de Pghpegh</a> para calcular hashes al instante en tu
         navegador con total privacidad.
       </p>
 
@@ -209,7 +209,7 @@ export default function Content() {
         <li>Compara tu hash calculado con el hash publicado carácter por carácter. Cualquier diferencia significa que el archivo no es lo que el editor distribuyó.</li>
       </ul>
       <p>
-        El <a href="/tools/hash-generator">Generador de hash de BrowseryTools</a> admite el hashing de archivos —
+        El <a href="/tools/hash-generator">Generador de hash de Pghpegh</a> admite el hashing de archivos —
         arrastra un archivo y calculará el hash localmente en tu navegador sin subir nada. Compara el resultado
         directamente con la suma de verificación publicada.
       </p>
@@ -277,7 +277,7 @@ export default function Content() {
         <li><strong>Integridad de cookies:</strong> muchos frameworks web usan HMAC para firmar las cookies de sesión, evitando que los usuarios manipulen sus propios datos de sesión.</li>
       </ul>
 
-      <h2>Cómo usar el Generador de hash de BrowseryTools</h2>
+      <h2>Cómo usar el Generador de hash de Pghpegh</h2>
       <p>
         El <a href="/tools/hash-generator">Generador de hash</a> admite el hashing tanto de entrada de texto como de
         archivos subidos por completo en tu navegador. Así funciona:
@@ -306,11 +306,11 @@ export default function Content() {
 
       <h2>Privacidad: la Web Crypto API</h2>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Todo se queda en tu dispositivo.</strong> El Generador de hash de BrowseryTools usa la API integrada del
+        <strong>Todo se queda en tu dispositivo.</strong> El Generador de hash de Pghpegh usa la API integrada del
         navegador <code>window.crypto.subtle</code> (la Web Crypto API) para calcular los hashes de la familia SHA. Esta
         es criptografía nativa implementada por el motor C++ de tu navegador — no cálculos de JavaScript. Para MD5, se
         ejecuta localmente una implementación en JavaScript puro. En ambos casos, ningún dato — ni un solo byte de tu
-        texto o del contenido de tu archivo — se transmite jamás a los servidores de BrowseryTools ni a ningún servicio
+        texto o del contenido de tu archivo — se transmite jamás a los servidores de Pghpegh ni a ningún servicio
         externo. El cálculo del hash ocurre por completo dentro del proceso de tu navegador.
       </div>
 

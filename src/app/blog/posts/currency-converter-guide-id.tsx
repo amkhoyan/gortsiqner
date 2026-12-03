@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         Kamu bisa menggunakan{" "}
-        <a href="/tools/currency-converter">BrowseryTools Currency Converter</a> — gratis, tanpa
+        <a href="/tools/currency-converter">Pghpegh Currency Converter</a> — gratis, tanpa
         daftar, semua data tersimpan di browsermu — untuk memeriksa kurs mid-market terkini sebelum
         melakukan pertukaran apa pun.
       </p>
@@ -70,7 +70,7 @@ export default function Content() {
         <li>
           <strong>Kurs mid-market</strong> — Kurs interbank yang sebenarnya. Tersedia untuk referensi
           di situs data keuangan dan{" "}
-          <a href="/tools/currency-converter">BrowseryTools Currency Converter</a>. Tidak tersedia
+          <a href="/tools/currency-converter">Pghpegh Currency Converter</a>. Tidak tersedia
           untuk transaksi ritel, tetapi berguna sebagai tolok ukur untuk mengukur berapa banyak
           yang kamu rugikan dari pertukaran mana pun.
         </li>

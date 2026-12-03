@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Ce guide couvre tout ce que vous devez savoir sur les dégradés CSS — les trois types, le système d'angles,
         des cas d'usage concrets avec du code prêt à copier, les erreurs courantes et comment utiliser le{" "}
-        <a href="/tools/css-gradient">Générateur de dégradés CSS de BrowseryTools</a> pour construire exactement ce dont vous avez besoin
+        <a href="/tools/css-gradient">Générateur de dégradés CSS de Pghpegh</a> pour construire exactement ce dont vous avez besoin
         sans écrire une seule ligne à partir de zéro.
       </p>
 
@@ -308,7 +308,7 @@ background: repeating-linear-gradient(
         contraste suffisant sur toute son étendue.
       </div>
 
-      <h2>Utiliser le Générateur de dégradés CSS de BrowseryTools</h2>
+      <h2>Utiliser le Générateur de dégradés CSS de Pghpegh</h2>
       <p>
         Le <a href="/tools/css-gradient">Générateur de dégradés CSS</a> vous donne un aperçu visuel en direct à mesure que vous
         configurez chaque paramètre. Voici comment l'utiliser efficacement :

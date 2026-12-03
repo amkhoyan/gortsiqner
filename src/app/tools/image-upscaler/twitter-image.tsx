@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "image-upscaler | BrowseryTools";
+export const alt = "image-upscaler | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

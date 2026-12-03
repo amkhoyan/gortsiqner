@@ -13,6 +13,14 @@ export type Dir = "ltr" | "rtl";
 
 export const LOCALES = [
   {
+    // Pghpegh is Armenian-first: hy is the default, served at unprefixed URLs.
+    code: "hy",
+    label: "Հայերեն",
+    short: "ՀԱՅ",
+    dir: "ltr",
+    ogLocale: "hy_AM",
+  },
+  {
     code: "en",
     label: "English",
     short: "EN",
@@ -138,7 +146,7 @@ export const LOCALES = [
 export type LocaleConfig = (typeof LOCALES)[number];
 export type Locale = LocaleConfig["code"];
 
-export const defaultLocale: Locale = "en";
+export const defaultLocale: Locale = "hy";
 export const localeCodes = LOCALES.map((l) => l.code) as Locale[];
 
 const byCode = new Map<string, LocaleConfig>(LOCALES.map((l) => [l.code, l]));
@@ -185,7 +193,7 @@ export const LOCALE_COOKIE = "browsery-locale";
 /**
  * Prefix an app-relative path with a locale segment.
  *
- * English is the unprefixed default — `/tools/x` stays `/tools/x` — because
+ * The default locale (Armenian in this fork) is the unprefixed default — `/tools/x` stays `/tools/x` — because
  * those URLs are already indexed and must never move. Every other locale gets
  * `/{code}` in front: `localePath("/tools/x", "es") === "/es/tools/x"`.
  */

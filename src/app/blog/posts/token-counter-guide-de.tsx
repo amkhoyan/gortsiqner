@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="token-counter" variant="inline" />
       <p>
         Mit dem{" "}
-        <a href="/tools/token-counter">BrowseryTools Token-Zähler</a> – kostenlos, keine Anmeldung,
+        <a href="/tools/token-counter">Pghpegh Token-Zähler</a> – kostenlos, keine Anmeldung,
         alles bleibt im Browser – kann die Token-Anzahl für beliebigen Text bestimmt werden, bevor
         er an eine API gesendet wird.
       </p>
@@ -135,7 +135,7 @@ export default function Content() {
         nicht-lateinische Schriften baut, wird feststellen, dass Kostenschätzungen aus englischen
         Tests die tatsächlichen API-Kosten erheblich unterschätzen. Immer Token-Anzahlen mit
         dem tatsächlichen Inhalt über den{" "}
-        <a href="/tools/token-counter">BrowseryTools Token-Zähler</a> oder eine Tokenizer-Bibliothek
+        <a href="/tools/token-counter">Pghpegh Token-Zähler</a> oder eine Tokenizer-Bibliothek
         messen, bevor man Budgetprojektionen erstellt.
       </p>
 
@@ -205,7 +205,7 @@ export default function Content() {
         auf eine Architektur festlegt oder in Produktion geht. Die System-Eingabeaufforderung,
         eine repräsentative Nutzernachricht und jeden Kontext, den man einzuschließen plant, in
         den{" "}
-        <a href="/tools/token-counter">BrowseryTools Token-Zähler</a> einfügen. Man sieht sofort,
+        <a href="/tools/token-counter">Pghpegh Token-Zähler</a> einfügen. Man sieht sofort,
         ob das Design gut im Kontextfenster liegt oder gefährlich nahe an dessen Grenze – und
         hat die Zahlen, die für eine genaue Kostenschätzung benötigt werden.
       </p>

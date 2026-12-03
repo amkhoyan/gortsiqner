@@ -72,7 +72,7 @@ export default function Content() {
         they do with it.
       </p>
       <p>
-        BrowseryTools&apos; converter never uploads the file anywhere. The decode-and-re-encode work
+        Pghpegh&apos; converter never uploads the file anywhere. The decode-and-re-encode work
         happens entirely in your browser tab using WebAssembly, so the photo never leaves your device.
         For a family photo, a screenshot with personal information in it, or anything else you would
         rather not send to a stranger&apos;s server, that difference matters.
@@ -98,7 +98,7 @@ export default function Content() {
         Open <a href="/tools/heic-to-jpg">HEIC to JPG</a>, drop in the photo that would not upload, and
         download the converted file — usually done in under a second. Need PNG instead? Use{" "}
         <a href="/tools/heic-to-png">HEIC to PNG</a>. Either way, the photo never leaves your device.
-        While you are there, check out the rest of BrowseryTools&apos; image tools, including{" "}
+        While you are there, check out the rest of Pghpegh&apos; image tools, including{" "}
         <a href="/tools/compress-image-to-20kb">image compression</a> for the next form that caps your
         upload size.
       </p>

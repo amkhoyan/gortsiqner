@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="system-prompt-builder" variant="inline" />
       <p>
         Mit dem{" "}
-        <a href="/tools/system-prompt-builder">BrowseryTools System-Prompt-Builder</a> – kostenlos,
+        <a href="/tools/system-prompt-builder">Pghpegh System-Prompt-Builder</a> – kostenlos,
         keine Anmeldung, alles bleibt im Browser – können System-Prompts für jeden Anwendungsfall
         entworfen, strukturiert und iteriert werden.
       </p>
@@ -179,7 +179,7 @@ Always include a specific, actionable takeaway at the end of each response.`}
       <h2>Mit dem System-Prompt-Builder erstellen</h2>
       <p>
         Der{" "}
-        <a href="/tools/system-prompt-builder">BrowseryTools System-Prompt-Builder</a> führt durch
+        <a href="/tools/system-prompt-builder">Pghpegh System-Prompt-Builder</a> führt durch
         jede Schicht der System-Prompt-Struktur – Rolle, Kontext, Einschränkungen, Ausgabeformat,
         Beispiele – und stellt sie zu einem sauberen, kopierfertigen Prompt zusammen. Das ist der
         schnellste Weg, von einer leeren Seite zu einem gut strukturierten System-Prompt zu

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "markdown-editor | BrowseryTools";
+export const alt = "markdown-editor | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
         Vous pouvez compresser n'importe quel fichier vidéo dès maintenant grâce au{" "}
-        <a href="/tools/compress-video">Compresseur vidéo BrowseryTools</a> — gratuit, sans inscription,
+        <a href="/tools/compress-video">Compresseur vidéo Pghpegh</a> — gratuit, sans inscription,
         et l'intégralité du traitement s'exécute localement dans votre navigateur. Vos séquences ne
         quittent jamais votre appareil.
       </p>
@@ -160,7 +160,7 @@ export default function Content() {
       </ul>
       <p>
         Pour une compression rapide sans configurer un environnement de montage complet, le{" "}
-        <a href="/tools/compress-video">Compresseur vidéo BrowseryTools</a> gère les paramètres pour
+        <a href="/tools/compress-video">Compresseur vidéo Pghpegh</a> gère les paramètres pour
         vous et traite tout dans votre navigateur — pas d'uploads, pas d'attente, pas d'accès tiers à
         vos séquences.
       </p>

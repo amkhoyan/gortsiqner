@@ -8,7 +8,7 @@
  * - Loaded via dynamic import so the (large) onnxruntime-web code stays out of
  *   the main bundle and only loads when an AI tool is actually used.
  * - Models are fetched from the HF CDN on first use and cached on-device by the
- *   browser; nothing is uploaded — on-brand for BrowseryTools' privacy promise.
+ *   browser; nothing is uploaded — on-brand for Pghpegh' privacy promise.
  * - Pipelines are cached per task+model so repeated calls don't re-load.
  * - WebGPU is used when available with an automatic fallback to WASM.
  */

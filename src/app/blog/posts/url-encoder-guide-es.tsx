@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="url-encoder" variant="inline" />
       <p>
         Puedes codificar y decodificar URLs al instante con el{" "}
-        <a href="/tools/url-encoder">Codificador/Decodificador de URL de BrowseryTools</a> — gratuito,
+        <a href="/tools/url-encoder">Codificador/Decodificador de URL de Pghpegh</a> — gratuito,
         sin registro, todo se procesa en tu navegador.
       </p>
 
@@ -183,7 +183,7 @@ new URLSearchParams({ q: "rock & roll" }).toString()
         inspeccionando una petición de API malformada o simplemente intentando entender qué contiene una
         URL codificada porcentualmente —
         el{" "}
-        <a href="/tools/url-encoder">Codificador/Decodificador de URL de BrowseryTools</a> lo gestiona al
+        <a href="/tools/url-encoder">Codificador/Decodificador de URL de Pghpegh</a> lo gestiona al
         instante. Pega tu cadena, elige codificar o decodificar, y ve el resultado de inmediato. Sin
         llamadas al servidor, sin registro.
       </p>

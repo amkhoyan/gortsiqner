@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="totp-generator" variant="inline" />
       <p>
-        The <a href="/tools/totp-generator">BrowseryTools TOTP Generator</a> computes standard
+        The <a href="/tools/totp-generator">Pghpegh TOTP Generator</a> computes standard
         RFC&nbsp;6238 time-based one-time passwords locally, using your browser&apos;s built-in
         WebCrypto engine. You can track multiple accounts at once, add them by secret key, by an{" "}
         <code dir="ltr">otpauth://</code> link, or by uploading a screenshot of a QR code. No install,
@@ -126,7 +126,7 @@ export default function Content() {
         Open the <a href="/tools/totp-generator">TOTP Generator</a>, add your first account by secret,
         link, or QR screenshot, and watch the code roll over every 30 seconds. It keeps working offline
         while the page stays open, and nothing you type into it ever leaves your device. While you are there,
-        check out the rest of BrowseryTools&apos; security utilities, including a{" "}
+        check out the rest of Pghpegh&apos; security utilities, including a{" "}
         <a href="/tools/password-strength">password strength checker</a> and a{" "}
         <a href="/tools/text-encryption">text encryption tool</a>.
       </p>

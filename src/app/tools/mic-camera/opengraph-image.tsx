@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "mic-camera | BrowseryTools";
+export const alt = "mic-camera | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

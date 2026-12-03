@@ -15,7 +15,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="svg-png" variant="inline" />
       <p>
-        El <a href="/tools/svg-png">conversor de SVG a PNG de BrowseryTools</a> lo hace en tu
+        El <a href="/tools/svg-png">conversor de SVG a PNG de Pghpegh</a> lo hace en tu
         navegador — pega o sube un SVG, elige una resolución y descarga un PNG nítido. Sin subida,
         sin cuenta, sin marca de agua. Esta guía explica cuándo convertir, cómo elegir la resolución
         correcta y cómo conservar un fondo transparente.
@@ -87,7 +87,7 @@ export default function Content() {
         que el archivo es renderizado por tu propia máquina y nunca se sube a ningún lugar. Tu
         logotipo, tus activos de marca y cualquier dato incrustado permanecen en tu dispositivo.
         También es más rápido: sin espera de subida, sin cola de descarga, sin ida y vuelta al
-        servidor. Este enfoque local es el mismo que hay detrás de cada herramienta de BrowseryTools
+        servidor. Este enfoque local es el mismo que hay detrás de cada herramienta de Pghpegh
         — más en{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           por qué las herramientas basadas en navegador mantienen tus datos privados

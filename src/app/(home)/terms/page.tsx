@@ -3,7 +3,7 @@ import { LegalDocument } from "@/components/legal/legal-document";
 
 export const metadata = generatePageMetadata(
   "Terms of Use",
-  "BrowseryTools is free, AGPL-3.0 licensed software provided as-is, with no warranty.",
+  "Pghpegh is free, AGPL-3.0 licensed software provided as-is, with no warranty.",
   "/terms"
 );
 

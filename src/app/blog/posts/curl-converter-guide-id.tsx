@@ -15,7 +15,7 @@ export default function Content() {
         Terjemahan tersebut membosankan dan rawan kesalahan. Header, skema autentikasi, request body,
         dan URL encoding semuanya harus dipetakan ke pemanggilan method yang tepat dalam bahasa yang
         tepat.{" "}
-        <a href="/tools/curl-converter">BrowseryTools cURL Converter</a> melakukan ini secara otomatis —
+        <a href="/tools/curl-converter">Pghpegh cURL Converter</a> melakukan ini secara otomatis —
         tempel perintah cURL dan dapatkan kode yang setara dalam JavaScript fetch, Python requests,
         Node.js axios, dan lainnya. Gratis, tanpa pendaftaran, semuanya tetap di browser Anda.
       </p>
@@ -174,7 +174,7 @@ const data = response.data;`}
         Ini sangat berharga untuk debugging: jika permintaan browser berhasil tetapi permintaan kode
         Anda gagal, tempel keduanya ke diff dan temukan perbedaan header atau body-nya. Anda juga
         dapat menempel cURL yang disalin langsung ke{" "}
-        <a href="/tools/curl-converter">BrowseryTools cURL Converter</a> untuk mendapatkan kode
+        <a href="/tools/curl-converter">Pghpegh cURL Converter</a> untuk mendapatkan kode
         setara dalam bahasa pilihan Anda — konverter menangani semua escaping, kutipan, dan terjemahan
         flag secara otomatis.
       </p>
@@ -186,7 +186,7 @@ const data = response.data;`}
         cURL dengan lancar — dan menerjemahkannya secara akurat ke bahasa apa pun yang Anda kerjakan —
         adalah keterampilan praktis yang memberikan manfaat setiap kali Anda mengintegrasikan API baru.
         Lewati terjemahan manual yang membosankan dan gunakan{" "}
-        <a href="/tools/curl-converter">BrowseryTools cURL Converter</a> untuk mendapatkan kode yang
+        <a href="/tools/curl-converter">Pghpegh cURL Converter</a> untuk mendapatkan kode yang
         bersih dan dapat dijalankan dalam hitungan detik.
       </p>
       <ToolCTA slug="curl-converter" variant="card" />

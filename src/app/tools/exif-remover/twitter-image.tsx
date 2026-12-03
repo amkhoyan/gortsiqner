@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "exif-remover | BrowseryTools";
+export const alt = "exif-remover | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

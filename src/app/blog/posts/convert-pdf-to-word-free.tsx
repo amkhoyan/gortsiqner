@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="pdf-to-word" variant="inline" />
       <p>
-        The <a href="/tools/pdf-to-word">BrowseryTools PDF to Word tool</a> converts entirely in your
+        The <a href="/tools/pdf-to-word">Pghpegh PDF to Word tool</a> converts entirely in your
         browser. Nothing is uploaded, there is no account to create, and the output carries no
         watermark. This guide covers how the conversion works, how to get a clean result, and — just
         as important — what kinds of PDFs it is not the right tool for.
@@ -108,7 +108,7 @@ export default function Content() {
         or scanned. For anything with personal data, financial details, or client information, that
         is an unnecessary risk. Doing the conversion locally in the browser means the PDF is read and
         rebuilt on your own machine and never transmitted anywhere — the same local-first principle
-        behind every BrowseryTools utility, covered in more depth in{" "}
+        behind every Pghpegh utility, covered in more depth in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           why browser-based tools keep your data private
         </a>
@@ -118,7 +118,7 @@ export default function Content() {
       <h2>Going the Other Direction</h2>
       <p>
         If you need to go from Word back to PDF once you are done editing — say, to send a finished
-        version that recipients can't accidentally alter — BrowseryTools also has a free{" "}
+        version that recipients can't accidentally alter — Pghpegh also has a free{" "}
         <a href="/tools/word-to-pdf">Word to PDF tool</a> that works the same way, entirely in your
         browser.
       </p>

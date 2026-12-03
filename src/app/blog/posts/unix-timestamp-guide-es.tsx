@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="unix-timestamp" variant="inline" />
       <p>
         Puedes convertir cualquier marca de tiempo Unix a una fecha legible (y viceversa) con el{" "}
-        <a href="/tools/unix-timestamp">Conversor de Marcas de Tiempo Unix de BrowseryTools</a> — gratuito,
+        <a href="/tools/unix-timestamp">Conversor de Marcas de Tiempo Unix de Pghpegh</a> — gratuito,
         sin registro, todo se procesa en tu navegador.
       </p>
 
@@ -198,7 +198,7 @@ new Intl.DateTimeFormat("en-US", {
       <h2>Referencia rápida: conversiones de marcas de tiempo</h2>
       <p>
         Para conversiones rápidas y precisas entre marcas de tiempo Unix y fechas legibles, usa el{" "}
-        <a href="/tools/unix-timestamp">Conversor de Marcas de Tiempo Unix de BrowseryTools</a>. Pega una
+        <a href="/tools/unix-timestamp">Conversor de Marcas de Tiempo Unix de Pghpegh</a>. Pega una
         marca de tiempo para ver la fecha UTC y local correspondiente, o introduce una fecha para obtener
         su marca de tiempo. Todo se ejecuta en el navegador — sin servidor, sin seguimiento.
       </p>

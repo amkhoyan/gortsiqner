@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "color-correction | BrowseryTools";
+export const alt = "color-correction | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

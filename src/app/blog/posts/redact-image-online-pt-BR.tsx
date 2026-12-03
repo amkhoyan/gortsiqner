@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="photo-censor" variant="inline" />
       <p>
-        A ferramenta <a href="/tools/photo-censor">BrowseryTools Photo Censor</a> faz exatamente
+        A ferramenta <a href="/tools/photo-censor">Pghpegh Photo Censor</a> faz exatamente
         isso, inteiramente no seu navegador. Você pinta sobre as regiões que deseja ocultar,
         escolhe desfoque, pixelização ou bloco sólido e exporta uma cópia limpa. Nada é enviado.
         Este guia explica como redigir uma imagem corretamente — e o erro que vaza silenciosamente

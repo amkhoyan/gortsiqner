@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="svg-png" variant="inline" />
       <p>
-        <a href="/tools/svg-png">BrowseryTools SVG to PNG converter</a> melakukan ini di browsermu
+        <a href="/tools/svg-png">Pghpegh SVG to PNG converter</a> melakukan ini di browsermu
         — tempel atau unggah SVG, pilih resolusi, dan unduh PNG yang tajam. Tanpa unggahan, tanpa
         akun, tanpa watermark. Panduan ini menjelaskan kapan harus mengkonversi, cara memilih resolusi
         yang tepat, dan cara menjaga latar belakang transparan.
@@ -86,7 +86,7 @@ export default function Content() {
         dirender oleh mesinmu sendiri dan tidak pernah diunggah ke mana pun. Logo-mu, aset merekmu,
         dan data yang disematkan tetap di perangkatmu. Ini juga lebih cepat: tidak perlu menunggu
         unggahan, tidak ada antrean unduhan, tidak ada perjalanan pulang-pergi server. Pendekatan
-        local-first ini sama dengan yang ada di balik setiap utilitas BrowseryTools — lebih lanjut
+        local-first ini sama dengan yang ada di balik setiap utilitas Pghpegh — lebih lanjut
         tentang itu di{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           mengapa alat berbasis browser menjaga privasi datamu

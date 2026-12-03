@@ -12,7 +12,7 @@ export default function Content() {
       <ToolCTA slug="base64" variant="inline" />
       <p>
         يمكنك ترميز أي نص أو فك ترميز أي سلسلة Base64 فورًا باستخدام{" "}
-        <a href="/tools/base64">أداة Base64 من BrowseryTools</a> — مجانية تمامًا، بدون تسجيل، ولا شيء يغادر
+        <a href="/tools/base64">أداة Base64 من Pghpegh</a> — مجانية تمامًا، بدون تسجيل، ولا شيء يغادر
         متصفحك.
       </p>
 

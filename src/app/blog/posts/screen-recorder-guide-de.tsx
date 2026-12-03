@@ -17,7 +17,7 @@ export default function Content() {
         Hier ist, was die meisten Menschen nicht wissen: Ihr Browser weiß bereits, wie er Ihren Bildschirm aufnimmt. Die
         <strong>Screen Capture API</strong> (<code>getDisplayMedia</code>) ist ein W3C-Standard, der seit Jahren in
         jedem großen Browser ausgeliefert wird. Der{" "}
-        <Link href="/tools/screen-recorder">BrowseryTools Bildschirmrekorder</Link> setzt eine aufgeräumte, praktische
+        <Link href="/tools/screen-recorder">Pghpegh Bildschirmrekorder</Link> setzt eine aufgeräumte, praktische
         Oberfläche darauf — sodass Sie Ihren Bildschirm, ein bestimmtes Fenster oder einen einzelnen Browser-Tab
         aufnehmen können, ohne etwas zu installieren, ein Konto zu erstellen oder einen Cent zu bezahlen.
       </p>
@@ -92,7 +92,7 @@ export default function Content() {
         auf Ihrem Rechner ist in der Aufnahme sichtbar.
       </div>
 
-      <h2>Schritt für Schritt: So nutzen Sie den BrowseryTools Bildschirmrekorder</h2>
+      <h2>Schritt für Schritt: So nutzen Sie den Pghpegh Bildschirmrekorder</h2>
       <p>
         Der gesamte Vorgang bis zu Ihrer ersten Aufnahme dauert weniger als eine Minute. So funktioniert es genau:
       </p>
@@ -184,7 +184,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Nicht jedes Tutorial braucht eine professionelle Produktion. Wenn Sie einen Prozess für Ihr Team dokumentieren —
         wie man ein Tool konfiguriert, wie man durch einen komplexen Arbeitsablauf navigiert, wie man eine Umgebung
-        einrichtet —, erfasst eine Bildschirmaufnahme mit Erzählung dies in Minuten. Mit dem BrowseryTools-Rekorder
+        einrichtet —, erfasst eine Bildschirmaufnahme mit Erzählung dies in Minuten. Mit dem Pghpegh-Rekorder
         können Sie Mikrofon-Audio einbeziehen (erteilen Sie dem Browser die Berechtigung, wenn Sie dazu aufgefordert
         werden), sodass Sie kommentieren können, während Sie arbeiten. Das Ergebnis ist ein vollständiges,
         eigenständiges Tutorial, das in einer einzigen herunterladbaren Datei lebt.
@@ -237,7 +237,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Das ist kein nebensächliches Detail. Die Aufnahme wird im Arbeitsspeicher als <code>Blob</code>-Objekt
         innerhalb Ihres Browser-Tabs gespeichert. Wenn Sie auf „Download" klicken, schreibt der Browser dieses Blob in
-        Ihr lokales Dateisystem. Nichts wird an einen Server hochgeladen — nicht an BrowseryTools-Server, nicht an
+        Ihr lokales Dateisystem. Nichts wird an einen Server hochgeladen — nicht an Pghpegh-Server, nicht an
         irgendeinen Cloud-Dienst. Die Aufnahme durchläuft zu keinem Zeitpunkt das Netzwerk.
       </p>
       <p>
@@ -297,13 +297,13 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         die weit über das hinausgehen, was ein browserbasiertes Tool erreichen kann.
       </p>
 
-      <h2>Vergleich: BrowseryTools vs. gängige Optionen zur Bildschirmaufnahme</h2>
+      <h2>Vergleich: Pghpegh vs. gängige Optionen zur Bildschirmaufnahme</h2>
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "14px"}}>
           <thead>
             <tr style={{background: "rgba(239,68,68,0.08)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Merkmal</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Loom (kostenlos)</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>OBS Studio</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Camtasia</th>
@@ -339,7 +339,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Datenschutzhinweis:</strong> Wenn Sie Loom verwenden, wird jede Aufnahme auf Looms Server hochgeladen
         und dort standardmäßig gespeichert. Ihr Bildschirminhalt — der interne Tools, sensible Kundendaten oder
-        unveröffentlichte Funktionen enthalten kann — liegt auf einem Drittanbieterserver. BrowseryTools-Aufnahmen
+        unveröffentlichte Funktionen enthalten kann — liegt auf einem Drittanbieterserver. Pghpegh-Aufnahmen
         werden niemals hochgeladen. Die Datei wandert von Ihrem Browser direkt auf Ihre Festplatte.
       </div>
 
@@ -350,7 +350,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         kein Abonnement, keine Datenschutzkompromisse.
       </p>
       <p>
-        Öffnen Sie den <Link href="/tools/screen-recorder">BrowseryTools Bildschirmrekorder</Link>, klicken Sie auf
+        Öffnen Sie den <Link href="/tools/screen-recorder">Pghpegh Bildschirmrekorder</Link>, klicken Sie auf
         Start, nehmen Sie auf, was Sie brauchen, und laden Sie es herunter. Der gesamte Vorgang vom Öffnen des Tools bis
         zur fertigen WebM-Datei auf Ihrem Desktop dauert unter zwei Minuten.
       </p>
@@ -375,7 +375,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         <Link href="/tools/image-compression">Bildkomprimierung</Link> ·{" "}
         <Link href="/tools/bg-removal">Hintergrundentfernung</Link> ·{" "}
         <Link href="/tools/image-converter">Bildkonverter</Link> ·{" "}
-        <Link href="/">Alle BrowseryTools</Link>
+        <Link href="/">Alle Pghpegh</Link>
       </p>
       <ToolCTA slug="screen-recorder" variant="card" />
     </div>

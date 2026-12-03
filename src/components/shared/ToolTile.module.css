@@ -161,3 +161,21 @@
     transition: none;
   }
 }
+
+/* ── Pghpegh: chunky sticker tiles ── */
+.tile {
+  border: 2px solid var(--bt-ink);
+  border-radius: 14px;
+  height: 68px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover {
+    border-color: var(--bt-ink);
+    transform: translate(-3px, -3px);
+  }
+}
+.tileChip {
+  border-radius: 10px;
+  inline-size: 36px;
+  block-size: 36px;
+}

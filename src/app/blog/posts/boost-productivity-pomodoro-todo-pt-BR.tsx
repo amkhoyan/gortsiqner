@@ -5,7 +5,7 @@ export default function Content() {
         Produtividade não é sobre fazer mais — é sobre fazer as coisas certas com foco e intenção.
         Seja você um trabalhador remoto, estudante, freelancer ou gestor lidando com uma dúzia de prioridades,
         as ferramentas que você usa todos os dias moldam o quanto você realmente consegue concluir. A boa notícia: você não
-        precisa de assinaturas caras nem de aplicativos de desktop pesados. O BrowseryTools oferece um conjunto completo de
+        precisa de assinaturas caras nem de aplicativos de desktop pesados. O Pghpegh oferece um conjunto completo de
         ferramentas de produtividade que rodam diretamente no seu navegador, salvam seus dados localmente e nunca pedem que você
         crie uma conta ou assista a um anúncio.
       </p>
@@ -23,7 +23,7 @@ export default function Content() {
         a associar janelas de tempo específicas à concentração profunda.
       </p>
       <p>
-        O <a href="/tools/pomodoro">Timer Pomodoro do BrowseryTools</a> implementa essa técnica com uma
+        O <a href="/tools/pomodoro">Timer Pomodoro do Pghpegh</a> implementa essa técnica com uma
         interface limpa e sem distrações. Ele registra quantos Pomodoros você completa em cada sessão, permite que você
         personalize a duração dos intervalos conforme seu fluxo de trabalho e toca um aviso sonoro suave ao fim de cada sessão.
         Como roda inteiramente na aba do navegador, não há nada para instalar e nenhuma conta para gerenciar.
@@ -38,7 +38,7 @@ export default function Content() {
       <h2>2. Lista de Tarefas — Capture, organize e realmente conclua tarefas</h2>
       <p>
         Uma lista de tarefas só é útil se você confia nela e realmente a usa. A <a href="/tools/todo">Lista de Tarefas
-        do BrowseryTools</a> foi construída em torno desse princípio. As tarefas são organizadas em três abas — Todas, Ativas e
+        do Pghpegh</a> foi construída em torno desse princípio. As tarefas são organizadas em três abas — Todas, Ativas e
         Concluídas — para que você sempre saiba exatamente o que está pendente e o que já resolveu.
         Marcar itens como feitos é satisfatório, e a aba de concluídas oferece um registro visível do seu
         progresso ao longo do dia.
@@ -53,7 +53,7 @@ export default function Content() {
       <p>
         Se você colabora com colegas, clientes ou prestadores de serviço em diferentes fusos horários, sabe como é fácil
         agendar uma chamada às 9h no seu horário e só então perceber que são 2h da manhã para a outra pessoa. O{" "}
-        <a href="/tools/world-clock">Relógio Mundial do BrowseryTools</a> permite adicionar várias cidades e ver seus
+        <a href="/tools/world-clock">Relógio Mundial do Pghpegh</a> permite adicionar várias cidades e ver seus
         horários locais atuais lado a lado, tornando trivial encontrar janelas de sobreposição para reuniões ou saber
         se é razoável enviar uma mensagem urgente agora.
       </p>
@@ -67,7 +67,7 @@ export default function Content() {
       <p>
         Clareza financeira é um superpoder de produtividade. Quando você conhece seus padrões de gastos, toma decisões melhores
         e gasta menos energia mental questionando compras. O{" "}
-        <a href="/tools/expense-tracker">Controle de Gastos do BrowseryTools</a> permite registrar despesas por categoria,
+        <a href="/tools/expense-tracker">Controle de Gastos do Pghpegh</a> permite registrar despesas por categoria,
         ver seus gastos rapidamente e identificar onde você está acima do orçamento — sem entregar seus dados financeiros
         a nenhum aplicativo de terceiros ou serviço na nuvem.
       </p>
@@ -80,7 +80,7 @@ export default function Content() {
       <h2>5. Timer — Faça contagem regressiva para qualquer coisa com prazo</h2>
       <p>
         Um timer de contagem regressiva é uma das ferramentas de produtividade mais versáteis que você pode ter. O{" "}
-        <a href="/tools/timer">Timer do BrowseryTools</a> é ideal para apresentações (mantenha sua palestra dentro do
+        <a href="/tools/timer">Timer do Pghpegh</a> é ideal para apresentações (mantenha sua palestra dentro do
         tempo previsto), cozinha (nunca mais deixe a massa passar do ponto), intervalos de exercício (ciclos de esforço/descanso para HIIT),
         pautas de reuniões (aloque tempo por item da pauta) e qualquer bloco de trabalho focado que não tenha a duração
         padrão de um Pomodoro.
@@ -94,7 +94,7 @@ export default function Content() {
       <p>
         Ideias são frágeis. Um pensamento rápido durante uma reunião, um trecho de código que você quer salvar, uma frase que você
         ouviu em um podcast — essas coisas evaporam se você não as captura imediatamente. O{" "}
-        <a href="/tools/notepad">Bloco de Notas do BrowseryTools</a> salva automaticamente tudo o que você digita usando o localStorage,
+        <a href="/tools/notepad">Bloco de Notas do Pghpegh</a> salva automaticamente tudo o que você digita usando o localStorage,
         então, mesmo que você feche a aba acidentalmente, suas notas estarão esperando por você quando voltar.
       </p>
       <p>
@@ -103,7 +103,7 @@ export default function Content() {
       </p>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Por que sem anúncios, sem contas, sem distrações?</strong> Toda ferramenta do BrowseryTools foi projetada para
+        <strong>Por que sem anúncios, sem contas, sem distrações?</strong> Toda ferramenta do Pghpegh foi projetada para
         ficar fora do seu caminho. Não há pop-ups, nem solicitações de upgrade, nem barreiras de login, nem scripts de rastreamento
         coletando seu comportamento. Abra uma ferramenta, use-a, feche-a. Essa é toda a experiência.
       </div>
@@ -112,7 +112,7 @@ export default function Content() {
       <p>
         Quantas onças há em um quilograma? Quanto é 72 °F em Celsius? Quantas milhas são 10 quilômetros? Esses são
         os tipos de conversões rápidas que interrompem seu fluxo quando você precisa pesquisá-las no Google. O{" "}
-        <a href="/tools/unit-converter">Conversor de Unidades do BrowseryTools</a> lida com comprimento, peso, temperatura,
+        <a href="/tools/unit-converter">Conversor de Unidades do Pghpegh</a> lida com comprimento, peso, temperatura,
         volume, área, velocidade e muito mais — tudo em uma única ferramenta.
       </p>
       <p>
@@ -123,7 +123,7 @@ export default function Content() {
       <h2>8. Calculadora de Idade — Útil para RH, planejamento e aniversários</h2>
       <p>
         Calcular idades exatas parece simples até você precisar do número preciso de anos, meses e dias
-        entre duas datas. A <a href="/tools/age-calculator">Calculadora de Idade do BrowseryTools</a> é útil para
+        entre duas datas. A <a href="/tools/age-calculator">Calculadora de Idade do Pghpegh</a> é útil para
         profissionais de RH que verificam datas de elegibilidade de funcionários, gerentes de projeto que calculam prazos,
         professores que trabalham com janelas de matrícula de alunos ou qualquer pessoa que planeje uma surpresa de aniversário
         com precisão.
@@ -137,7 +137,7 @@ export default function Content() {
       <p>
         Antes de assinar qualquer contrato de empréstimo, você deve saber exatamente qual será a sua parcela mensal e quanto
         de juros totais você pagará ao longo da vida do empréstimo. A{" "}
-        <a href="/tools/loan-calculator">Calculadora de Empréstimos do BrowseryTools</a> permite informar o valor principal, a taxa de juros
+        <a href="/tools/loan-calculator">Calculadora de Empréstimos do Pghpegh</a> permite informar o valor principal, a taxa de juros
         e o prazo e ver imediatamente o detalhamento da amortização.
       </p>
       <p>
@@ -149,7 +149,7 @@ export default function Content() {
       <h2>10. Calculadora de Porcentagem — Contas rápidas sem a carga mental</h2>
       <p>
         As porcentagens aparecem o tempo todo: descontos, gorjetas, impostos, taxas de crescimento, margens de lucro, conversões
-        de notas. A <a href="/tools/percentage-calculator">Calculadora de Porcentagem do BrowseryTools</a>{" "}
+        de notas. A <a href="/tools/percentage-calculator">Calculadora de Porcentagem do Pghpegh</a>{" "}
         lida com as perguntas de porcentagem mais comuns — Quanto é X% de Y? X é qual porcentagem de Y? Qual é
         a variação percentual de X para Y? — para que você obtenha uma resposta em segundos e siga em frente.
       </p>
@@ -166,7 +166,7 @@ export default function Content() {
         preços.
       </p>
       <p>
-        Ferramentas baseadas no navegador, como as do BrowseryTools, ocupam uma categoria completamente diferente. Elas estão
+        Ferramentas baseadas no navegador, como as do Pghpegh, ocupam uma categoria completamente diferente. Elas estão
         imediatamente disponíveis em qualquer dispositivo com um navegador. Seus dados são armazenados no localStorage — ou seja,
         ficam na sua máquina, não em nenhum servidor. Não há criação de conta, nem senha para lembrar, nem
         assinatura para cancelar. Elas funcionam offline depois de carregadas. E como são gratuitas, não há barreira de custo
@@ -191,7 +191,7 @@ export default function Content() {
         cada vez — e ter a ferramenta certa pronta torna muito mais fácil iniciar esses hábitos.
       </p>
       <p>
-        Todas as ferramentas estão disponíveis gratuitamente no BrowseryTools, sem necessidade de cadastro. Explore o conjunto completo
+        Todas as ferramentas estão disponíveis gratuitamente no Pghpegh, sem necessidade de cadastro. Explore o conjunto completo
         e construa o fluxo de trabalho sem distrações que você vem procurando.
       </p>
     </div>

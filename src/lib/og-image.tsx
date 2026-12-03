@@ -5,7 +5,7 @@ import { findToolByHref } from "./tools-config";
 export const ogSize = { width: 1200, height: 630 };
 export const ogContentType = "image/png";
 
-const BRAND = "BrowseryTools";
+const BRAND = "Pghpegh";
 
 /**
  * Renders a branded 1200x630 OpenGraph image for a given tool slug.

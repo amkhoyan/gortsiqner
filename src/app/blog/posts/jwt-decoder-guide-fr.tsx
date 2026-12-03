@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="jwt-decoder" variant="inline" />
       <p>
-        Le <a href="/tools/jwt-decoder">Décodeur JWT de BrowseryTools</a> vous permet de coller n'importe quel jeton JWT et de
+        Le <a href="/tools/jwt-decoder">Décodeur JWT de Pghpegh</a> vous permet de coller n'importe quel jeton JWT et de
         voir instantanément son en-tête décodé, sa charge utile et son statut d'expiration — le tout dans votre navigateur, le jeton
         ne quittant jamais votre appareil.
       </p>
@@ -182,7 +182,7 @@ export default function Content() {
         semaines) sont plus pratiques mais plus dangereux en cas de compromission.
       </p>
       <p>
-        Le <a href="/tools/jwt-decoder">Décodeur JWT de BrowseryTools</a> lit automatiquement les revendications <code>exp</code>{" "}
+        Le <a href="/tools/jwt-decoder">Décodeur JWT de Pghpegh</a> lit automatiquement les revendications <code>exp</code>{" "}
         et <code>iat</code> et les affiche sous forme de dates lisibles par un humain à côté des horodatages Unix bruts,
         de sorte que vous n'avez jamais à faire le calcul mental manuellement.
       </p>
@@ -259,7 +259,7 @@ export default function Content() {
         des revendications (comme afficher le nom de l'utilisateur dans une interface), jamais pour prendre des décisions d'autorisation.
       </div>
 
-      <h2>Comment utiliser le Décodeur JWT de BrowseryTools</h2>
+      <h2>Comment utiliser le Décodeur JWT de Pghpegh</h2>
       <p>
         Ouvrez le <a href="/tools/jwt-decoder">Décodeur JWT</a> et collez votre jeton dans le champ de saisie.
         L'outil sépare immédiatement le jeton au niveau des deux points et affiche :
@@ -292,7 +292,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Vos jetons restent privés :</strong> les jetons JWT contiennent fréquemment des identifiants d'utilisateurs, des adresses e-mail,
-        des rôles et d'autres données personnelles. Le Décodeur JWT de BrowseryTools traite votre jeton entièrement dans votre
+        des rôles et d'autres données personnelles. Le Décodeur JWT de Pghpegh traite votre jeton entièrement dans votre
         navigateur — il n'est jamais envoyé à aucun serveur, jamais journalisé et jamais stocké. Vous pouvez coller en toute sécurité
         des jetons de production pour les inspecter sans vous soucier d'une exposition. Une fois l'onglet fermé, il a disparu.
       </div>
@@ -301,7 +301,7 @@ export default function Content() {
       <p>
         Que vous déboguiez un jeton expiré, inspectiez les revendications d'un fournisseur OAuth, vérifiiez quels
         rôles ont été accordés à un utilisateur, ou essayiez simplement de comprendre ce que votre système d'authentification émet
-        réellement — le <a href="/tools/jwt-decoder">Décodeur JWT de BrowseryTools</a> vous donne les
+        réellement — le <a href="/tools/jwt-decoder">Décodeur JWT de Pghpegh</a> vous donne les
         réponses instantanément. Pas d'inscription, pas d'extension à installer, aucune donnée envoyée où que ce soit.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

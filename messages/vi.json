@@ -44,7 +44,7 @@
     "new": "Mới",
     "addToFavorites": "Thêm vào yêu thích",
     "removeFromFavorites": "Gỡ khỏi yêu thích",
-    "siteName": "BrowseryTools",
+    "siteName": "Pghpegh",
     "siteTagline": "Công cụ năng suất thiết yếu chạy trên trình duyệt",
     "siteDescription": "Công cụ thiết yếu chạy trên trình duyệt giúp làm việc hiệu quả. Không máy chủ. Riêng tư hoàn toàn.",
     "modelDownloadSize": "Tải xuống mô hình AI {size} trong lần đầu dùng công cụ này — sau đó được lưu trong bộ nhớ đệm của trình duyệt."
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "Tìm công cụ...",
-    "logoAlt": "BrowseryTools",
+    "logoAlt": "Pghpegh",
     "comingSoon": "Sắp có",
     "noToolsFound": "Không tìm thấy công cụ nào"
   },
@@ -74,8 +74,8 @@
     "starProject": "Gắn sao dự án trên GitHub",
     "faq": {
       "title": "Câu hỏi thường gặp",
-      "q1": "BrowseryTools là gì?",
-      "a1": "BrowseryTools là bộ tiện ích miễn phí, mã nguồn mở, chạy trên trình duyệt dành cho hình ảnh, tệp, văn bản, âm thanh/video và nhiều thứ khác — không cần đăng ký, không máy chủ.",
+      "q1": "Pghpegh là gì?",
+      "a1": "Pghpegh là bộ tiện ích miễn phí, mã nguồn mở, chạy trên trình duyệt dành cho hình ảnh, tệp, văn bản, âm thanh/video và nhiều thứ khác — không cần đăng ký, không máy chủ.",
       "q2": "Tệp của tôi có rời khỏi thiết bị không?",
       "a2": "Không. Toàn bộ xử lý diễn ra cục bộ trong trình duyệt bằng các Web API như WebAssembly và Web Workers. Tệp của bạn không được tải lên máy chủ.",
       "q3": "Có thực sự miễn phí không?",
@@ -85,8 +85,8 @@
       "a4_link": "trang GitHub",
       "q5": "Công cụ có hoạt động ngoại tuyến không?",
       "a5": "Nhiều công cụ vẫn tiếp tục hoạt động sau lần tải đầu tiên, nhưng hỗ trợ ngoại tuyến đầy đủ phụ thuộc vào bộ nhớ đệm của trình duyệt. Chúng tôi đang dần cải thiện điều này.",
-      "q6": "BrowseryTools có phải mã nguồn mở không?",
-      "a6_pre": "Có. BrowseryTools hoàn toàn mã nguồn mở. Bạn có thể xem mã nguồn, báo lỗi và đóng góp trên",
+      "q6": "Pghpegh có phải mã nguồn mở không?",
+      "a6_pre": "Có. Pghpegh hoàn toàn mã nguồn mở. Bạn có thể xem mã nguồn, báo lỗi và đóng góp trên",
       "a6_link": "kho GitHub"
     }
   },
@@ -3633,7 +3633,7 @@
       "copiedToClipboard": "Đã sao chép vào bảng nhớ tạm"
     },
     "Footer": {
-      "copyright": "© {year} BrowseryTools. Bảo lưu mọi quyền.",
+      "copyright": "© {year} Pghpegh. Bảo lưu mọi quyền.",
       "source": "Mã nguồn"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "Blog BrowseryTools",
+    "blogTitle": "Blog Pghpegh",
     "backToTools": "Quay lại công cụ",
-    "footerNote": "Mọi công cụ tại BrowseryTools đều chạy hoàn toàn trong trình duyệt — không tải lên, không tài khoản, không quảng cáo.",
+    "footerNote": "Mọi công cụ tại Pghpegh đều chạy hoàn toàn trong trình duyệt — không tải lên, không tài khoản, không quảng cáo.",
     "privacyTitle": "Toàn bộ dữ liệu ở lại trên thiết bị",
-    "privacyDesc": "Mọi công cụ trên BrowseryTools đều chạy hoàn toàn trong trình duyệt. Không tệp nào được tải lên máy chủ. Không tài khoản. Không quảng cáo. Miễn phí mãi mãi.",
+    "privacyDesc": "Mọi công cụ trên Pghpegh đều chạy hoàn toàn trong trình duyệt. Không tệp nào được tải lên máy chủ. Không tài khoản. Không quảng cáo. Miễn phí mãi mãi.",
     "exploreTools": "Khám phá tất cả công cụ →",
     "featured": "Nổi bật",
     "allPosts": "Tất cả bài viết",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "Thả tệp bất kỳ vào đây",
     "dropSuggest": "Chúng tôi sẽ tìm đúng công cụ phù hợp — hình ảnh được nén trên thiết bị.",
     "starLead": "{count}+ công cụ. Không quảng cáo, không tài khoản, không tải lên.",
-    "starBody": "BrowseryTools miễn phí và sẽ luôn miễn phí. Nếu nó giúp bạn tiết kiệm thời gian, cách nhanh nhất để ủng hộ là gắn sao trên GitHub.",
+    "starBody": "Pghpegh miễn phí và sẽ luôn miễn phí. Nếu nó giúp bạn tiết kiệm thời gian, cách nhanh nhất để ủng hộ là gắn sao trên GitHub.",
     "starCta": "Gắn sao trên GitHub"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "Chính sách quyền riêng tư",
-      "intro": "BrowseryTools được xây dựng sao cho tệp của bạn không bao giờ có lý do phải rời khỏi thiết bị. Trang này giải thích, bằng ngôn ngữ dễ hiểu, điều đó nghĩa là gì và chút ít dữ liệu mà chúng tôi thực sự thu thập.",
+      "intro": "Pghpegh được xây dựng sao cho tệp của bạn không bao giờ có lý do phải rời khỏi thiết bị. Trang này giải thích, bằng ngôn ngữ dễ hiểu, điều đó nghĩa là gì và chút ít dữ liệu mà chúng tôi thực sự thu thập.",
       "noAccountsHeading": "Không tài khoản, không đăng nhập",
       "noAccountsBody": "Không có gì để đăng ký. Chúng tôi không hỏi tên, email hay thông tin thanh toán của bạn, và không tạo hồ sơ cho bạn ở bất cứ đâu.",
       "onDeviceHeading": "Tệp của bạn không bao giờ rời khỏi thiết bị",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "Điều khoản sử dụng",
-      "intro": "BrowseryTools là phần mềm miễn phí. Khi sử dụng, đây là những gì bạn đồng ý — và nó ngắn hơn phần lớn các nơi khác.",
+      "intro": "Pghpegh là phần mềm miễn phí. Khi sử dụng, đây là những gì bạn đồng ý — và nó ngắn hơn phần lớn các nơi khác.",
       "licenseHeading": "Giấy phép mã nguồn mở",
       "licenseBody": "Mã nguồn được cấp phép theo GNU Affero General Public License v3.0 (AGPL-3.0). Bạn được tự do đọc, fork và chạy bản sao của riêng mình, theo các điều khoản của giấy phép đó.",
       "freeHeading": "Miễn phí cho mọi người",
       "freeBody": "Mọi công cụ đều miễn phí, cho cả dự án cá nhân lẫn thương mại. Không tường phí, không giới hạn sử dụng, không gói cao cấp giấu đi những phần hay nhất.",
       "warrantyHeading": "Không bảo đảm",
-      "warrantyBody": "BrowseryTools được cung cấp nguyên trạng, không có bảo đảm dưới bất kỳ hình thức nào. Chúng tôi nỗ lực giữ cho mọi công cụ chính xác và đáng tin cậy, nhưng bạn chịu trách nhiệm kiểm chứng kết quả trước khi dựa vào chúng cho bất cứ việc gì quan trọng.",
+      "warrantyBody": "Pghpegh được cung cấp nguyên trạng, không có bảo đảm dưới bất kỳ hình thức nào. Chúng tôi nỗ lực giữ cho mọi công cụ chính xác và đáng tin cậy, nhưng bạn chịu trách nhiệm kiểm chứng kết quả trước khi dựa vào chúng cho bất cứ việc gì quan trọng.",
       "acceptableUseHeading": "Sử dụng hợp lệ",
       "acceptableUseBody": "Dùng các công cụ cho mục đích hợp pháp. Bạn chịu trách nhiệm về nội dung mình xử lý và về việc tuân thủ mọi luật áp dụng cho nội dung đó.",
       "changesHeading": "Thay đổi đối với các điều khoản này",
-      "changesBody": "Chúng tôi có thể cập nhật các điều khoản này khi dự án phát triển. Việc tiếp tục sử dụng BrowseryTools sau một thay đổi nghĩa là bạn chấp nhận các điều khoản mới.",
+      "changesBody": "Chúng tôi có thể cập nhật các điều khoản này khi dự án phát triển. Việc tiếp tục sử dụng Pghpegh sau một thay đổi nghĩa là bạn chấp nhận các điều khoản mới.",
       "contactHeading": "Câu hỏi",
       "contactBody": "Chúng tôi hoan nghênh mọi câu hỏi về các điều khoản này — liên hệ với chúng tôi trên GitHub."
     }
   },
   "Comparisons": {
     "sectionLabel": "So sánh",
-    "tableCaption": "{competitor} so với BrowseryTools",
+    "tableCaption": "{competitor} so với Pghpegh",
     "colAspect": "Điều quan trọng",
-    "colUs": "BrowseryTools",
+    "colUs": "Pghpegh",
     "colThem": "{competitor}",
-    "edgeUs": "Ưu thế: BrowseryTools",
+    "edgeUs": "Ưu thế: Pghpegh",
     "edgeThem": "Ưu thế: {competitor}",
     "edgeMixed": "Tuỳ công việc",
     "theirEdgeTitle": "Nơi {competitor} thực sự tốt hơn",

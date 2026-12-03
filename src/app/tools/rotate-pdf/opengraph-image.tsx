@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "rotate-pdf | BrowseryTools";
+export const alt = "rotate-pdf | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

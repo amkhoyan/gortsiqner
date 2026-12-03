@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="exif-viewer" variant="inline" />
       <p>
         Kamu bisa memeriksa metadata EXIF di foto apa pun menggunakan{" "}
-        <a href="/tools/exif-viewer">BrowseryTools EXIF Viewer</a> — gratis, tanpa daftar, dan
+        <a href="/tools/exif-viewer">Pghpegh EXIF Viewer</a> — gratis, tanpa daftar, dan
         gambar tidak pernah meninggalkan browsermu.
       </p>
 
@@ -173,7 +173,7 @@ export default function Content() {
       <ul>
         <li>
           <strong>Di browsermu</strong> — {" "}
-          <a href="/tools/exif-viewer">BrowseryTools EXIF Viewer</a> menampilkan semua tag EXIF
+          <a href="/tools/exif-viewer">Pghpegh EXIF Viewer</a> menampilkan semua tag EXIF
           dalam format yang mudah dibaca. Jatuhkan fotomu, dan kamu langsung melihat setiap field
           termasuk koordinat GPS. Tidak ada yang diunggah.
         </li>
@@ -197,7 +197,7 @@ export default function Content() {
       </p>
       <ul>
         <li>
-          <strong>BrowseryTools EXIF Viewer</strong> — {" "}
+          <strong>Pghpegh EXIF Viewer</strong> — {" "}
           <a href="/tools/exif-viewer">EXIF Viewer</a> memungkinkanmu melihat dan menghapus data
           EXIF dari foto sepenuhnya di browsermu. Tanpa upload, tanpa akun yang diperlukan.
         </li>

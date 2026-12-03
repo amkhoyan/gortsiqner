@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "svg-blob-generator | BrowseryTools";
+export const alt = "svg-blob-generator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

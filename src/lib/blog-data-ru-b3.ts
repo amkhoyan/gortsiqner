@@ -7,7 +7,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Полное руководство по требованиям WCAG к контрастности цветов, соотношениям для обычного и крупного текста, а также инструментам проверки доступности.",
     date: "2026-02-23",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты дизайна",
     tags: ["доступность", "WCAG", "контрастность цветов", "веб-дизайн", "a11y"],
     readTime: 8,
@@ -22,7 +22,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Практическое руководство по форматированию SQL-запросов: отступы, заглавные буквы ключевых слов, различия диалектов и приёмы читаемости сложных запросов.",
     date: "2026-02-22",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты разработчика",
     tags: ["SQL", "форматирование", "базы данных", "PostgreSQL", "MySQL"],
     readTime: 7,
@@ -37,7 +37,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Доказательные стратегии отслеживания привычек: как начать, поддерживать последовательность и использовать данные для формирования долгосрочного поведения.",
     date: "2026-02-21",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Продуктивность",
     tags: ["привычки", "продуктивность", "трекинг", "личное развитие"],
     readTime: 7,
@@ -52,7 +52,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Полное руководство по ценообразованию токенов для OpenAI, Anthropic и других провайдеров: как оценивать расходы, контролировать использование и оптимизировать бюджет на AI.",
     date: "2026-03-22",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "AI-инструменты",
     tags: ["AI", "расходы", "токены", "OpenAI", "Anthropic", "оптимизация бюджета"],
     readTime: 8,
@@ -66,7 +66,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Разбираем, что такое токены, как разные модели токенизируют текст, почему количество токенов важно для производительности и стоимости, и как эффективно управлять контекстным окном.",
     date: "2026-03-22",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "AI-инструменты",
     tags: ["токены", "LLM", "контекстное окно", "токенизация", "AI"],
     readTime: 7,
@@ -80,7 +80,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Что такое контекстное окно, как оно влияет на производительность модели, стратегии работы с большими документами и как выбрать модель с нужным размером контекста.",
     date: "2026-03-22",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "AI-инструменты",
     tags: ["контекстное окно", "LLM", "AI", "токены", "языковые модели"],
     readTime: 8,
@@ -94,7 +94,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Практическое сравнение ведущих языковых моделей: производительность, контекстные окна, ценообразование и выбор подходящей модели для конкретных задач.",
     date: "2026-03-22",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "AI-инструменты",
     tags: ["AI-модели", "GPT", "Claude", "Gemini", "сравнение LLM"],
     readTime: 9,
@@ -108,7 +108,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Практические техники форматирования промптов — назначение ролей, блоки инструкций, few-shot примеры, цепочка мыслей и структурированные выходные данные — для получения стабильных качественных ответов от AI.",
     date: "2026-03-21",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "AI-инструменты",
     tags: ["промпт-инжиниринг", "AI", "LLM", "форматирование промптов", "ChatGPT"],
     readTime: 7,
@@ -122,7 +122,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Полное руководство по созданию системных промптов для AI: структура роль-контекст-ограничения-формат, паттерны для типичных сценариев и стратегии тестирования.",
     date: "2026-03-21",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "AI-инструменты",
     tags: ["системный промпт", "промпт-инжиниринг", "AI", "ChatGPT", "Claude"],
     readTime: 8,
@@ -136,7 +136,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Что такое MCP, как работает архитектура клиент-хост-сервер, популярные MCP-серверы и как написать рабочий конфигурационный файл для Claude Desktop и Claude Code.",
     date: "2026-03-21",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты разработчика",
     tags: ["MCP", "Model Context Protocol", "Claude", "AI-инструменты", "конфигурация"],
     readTime: 8,
@@ -150,7 +150,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Что такое CLAUDE.md, что в него включать (стек, команды, архитектура, соглашения), а что нет, и как файл улучшает качество AI-предложений в вашем проекте.",
     date: "2026-03-21",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты разработчика",
     tags: ["CLAUDE.md", "Claude Code", "AI-разработка", "документация", "контекст проекта"],
     readTime: 7,
@@ -164,7 +164,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Практическое руководство по регулярным выражениям: базовый синтаксис, группы захвата, lookahead/lookbehind, типичные паттерны и отладка в разных языках программирования.",
     date: "2026-05-21",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты разработчика",
     tags: ["регулярные выражения", "regex", "разработка", "JavaScript", "Python"],
     readTime: 9,
@@ -178,7 +178,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Полное руководство по JSON: почему он победил XML, правила синтаксиса, типичные ошибки парсинга, форматирование vs. минификация, навигация по вложенным структурам и валидация по схеме.",
     date: "2026-03-20",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты разработчика",
     tags: ["JSON", "форматирование", "разработка", "API", "отладка"],
     readTime: 8,
@@ -192,7 +192,7 @@ export const ruPostsB3: BlogPost[] = [
     description:
       "Всё о cURL: разбор флагов, типичные REST-паттерны, конвертация в JavaScript fetch, Python requests и Node.js axios, а также работа с функцией «Copy as cURL» в DevTools.",
     date: "2026-03-20",
-    author: "BrowseryTools",
+    author: "Pghpegh",
     category: "Инструменты разработчика",
     tags: ["cURL", "HTTP", "API", "JavaScript", "Python", "разработка"],
     readTime: 8,

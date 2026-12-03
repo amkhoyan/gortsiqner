@@ -7,7 +7,7 @@ export default function Content() {
         Den Hintergrund aus einem Bild zu entfernen, war früher eine lästige Aufgabe, die professionellen Designern
         vorbehalten war. Heute dauert es etwa 5 Sekunden — und Sie können es vollständig in Ihrem Browser erledigen,
         ohne Uploads, ohne Konto, ohne Wasserzeichen und kostenlos. Dieser Leitfaden erklärt, wie die Technologie
-        funktioniert, warum die beliebten Alternativen erhebliche Nachteile haben und wie Sie mit BrowseryTools jedes
+        funktioniert, warum die beliebten Alternativen erhebliche Nachteile haben und wie Sie mit Pghpegh jedes
         Mal perfekte Ergebnisse erzielen.
       </p>
 
@@ -68,9 +68,9 @@ export default function Content() {
         Produktbilder ist das ein erhebliches und oft unnötiges Risiko.
       </div>
 
-      <h2>Der BrowseryTools-Ansatz: KI, die auf Ihrem Gerät läuft</h2>
+      <h2>Der Pghpegh-Ansatz: KI, die auf Ihrem Gerät läuft</h2>
       <p>
-        Die Hintergrundentfernung von BrowseryTools funktioniert grundlegend anders als jeder oben beschriebene Dienst.
+        Die Hintergrundentfernung von Pghpegh funktioniert grundlegend anders als jeder oben beschriebene Dienst.
         Das KI-Modell läuft vollständig in Ihrem Browser und nutzt die Rechenleistung Ihres eigenen Computers. Ihre
         Bilder verlassen niemals Ihr Gerät.
       </p>
@@ -127,9 +127,9 @@ export default function Content() {
         </div>
       </div>
 
-      <h2>So entfernen Sie einen Hintergrund mit BrowseryTools</h2>
+      <h2>So entfernen Sie einen Hintergrund mit Pghpegh</h2>
       <p>
-        Das <a href="/tools/bg-removal">BrowseryTools Tool zur Hintergrundentfernung</a> ist so unkompliziert wie
+        Das <a href="/tools/bg-removal">Pghpegh Tool zur Hintergrundentfernung</a> ist so unkompliziert wie
         möglich gestaltet. Hier der vollständige Schritt-für-Schritt-Ablauf:
       </p>
       <ol>
@@ -155,7 +155,7 @@ export default function Content() {
         </li>
       </ol>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Keine Uploads, keine Konten:</strong> BrowseryTools verarbeitet Ihre Bilder vollständig auf Ihrem
+        <strong>Keine Uploads, keine Konten:</strong> Pghpegh verarbeitet Ihre Bilder vollständig auf Ihrem
         eigenen Gerät. Zu keinem Zeitpunkt werden Bilddaten an einen Server gesendet. Sie müssen kein Konto erstellen,
         keine E-Mail-Adresse bestätigen und keine persönlichen Informationen angeben. Öffnen Sie einfach das Tool und
         nutzen Sie es.
@@ -197,7 +197,7 @@ export default function Content() {
       <p>
         Amazon, Shopify und die meisten Marktplätze verlangen oder empfehlen dringend Produktbilder mit weißem
         Hintergrund. Anstatt einen Fotografen mit Studioausstattung zu engagieren oder einen Retuschierdienst zu
-        bezahlen, können Sie Produkte auf jeder neutralen Oberfläche fotografieren und den Hintergrund mit BrowseryTools
+        bezahlen, können Sie Produkte auf jeder neutralen Oberfläche fotografieren und den Hintergrund mit Pghpegh
         in Sekunden entfernen. Verarbeiten Sie einen ganzen Produktkatalog, ohne ein einziges Bild an einen
         Drittanbieterdienst hochzuladen.
       </p>
@@ -228,18 +228,18 @@ export default function Content() {
       <h3>Kundenarbeit und Vertraulichkeit</h3>
       <p>
         Wenn Sie mit Kundenbildern arbeiten — Produktfotos, Porträts, geschützte Materialien —, ist das Letzte, was Sie
-        wollen, diese Dateien auf einen Drittanbieterserver hochzuladen. Mit BrowseryTools bleiben Kundenbilder auf
+        wollen, diese Dateien auf einen Drittanbieterserver hochzuladen. Mit Pghpegh bleiben Kundenbilder auf
         Ihrem Rechner. Punkt.
       </p>
 
-      <h2>Direktvergleich: BrowseryTools vs. die Alternativen</h2>
+      <h2>Direktvergleich: Pghpegh vs. die Alternativen</h2>
 
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "0.9rem"}}>
           <thead>
             <tr style={{background: "rgba(99,102,241,0.15)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Merkmal</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Remove.bg</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Canva Pro</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Photoshop</th>
@@ -294,7 +294,7 @@ export default function Content() {
 
       <h2>Hintergrundentfernung im Stapel</h2>
       <p>
-        Wenn Sie einen Stapel von Produktbildern verarbeiten müssen, unterstützt BrowseryTools auch die
+        Wenn Sie einen Stapel von Produktbildern verarbeiten müssen, unterstützt Pghpegh auch die
         Hintergrundentfernung im Stapel. Sie können mehrere Bilder gleichzeitig hochladen und sie nacheinander
         verarbeiten, ohne das Tool zu verlassen oder irgendwelche Stapelskripte einzurichten. Für E-Commerce-Verkäufer
         oder Content-Ersteller mit großen Bibliotheken macht das das Tool für echte Arbeitsabläufe wirklich praktikabel —
@@ -303,7 +303,7 @@ export default function Content() {
 
       <h2>Was passiert mit Ihren Bildern?</h2>
       <p>
-        Nichts verlässt Ihr Gerät. Wenn Sie ein Bild in das BrowseryTools Tool zur Hintergrundentfernung hochladen,
+        Nichts verlässt Ihr Gerät. Wenn Sie ein Bild in das Pghpegh Tool zur Hintergrundentfernung hochladen,
         liest das JavaScript auf der Seite die Datei mithilfe der File API des Browsers und übergibt sie direkt an die
         ONNX-Laufzeitumgebung, die in einem Web Worker läuft. Das Segmentierungsmodell läuft lokal, das Ausgabe-PNG wird
         im Arbeitsspeicher erzeugt, und Sie laden es herunter. Zu keinem Zeitpunkt reisen Bilddaten über eine
@@ -315,7 +315,7 @@ export default function Content() {
         eines Bildes null Netzwerkanfragen.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Transparenz by Design:</strong> BrowseryTools beruht auf dem Grundsatz, dass Ihre Daten Ihnen gehören.
+        <strong>Transparenz by Design:</strong> Pghpegh beruht auf dem Grundsatz, dass Ihre Daten Ihnen gehören.
         Browserbasierte KI-Verarbeitung ist kein Workaround — sie ist die richtige architektonische Entscheidung für
         Tools, die persönliche oder sensible Inhalte verarbeiten.
       </div>

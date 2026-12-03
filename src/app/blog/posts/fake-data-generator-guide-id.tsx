@@ -10,7 +10,7 @@ export default function Content() {
         selain pengisi paragraf, dan membuat 500 rekaman uji secara manual dalam JSON adalah cara yang
         pasti untuk merusak sore hari. Generator data palsu ada untuk memecahkan masalah ini —{" "}
         dan{" "}
-        <Link href="/tools/fake-data">Generator Data Palsu BrowseryTools</Link> melakukannya secara gratis,
+        <Link href="/tools/fake-data">Generator Data Palsu Pghpegh</Link> melakukannya secara gratis,
         secara lokal, tanpa akun, tanpa batasan baris, dan tanpa langganan.
       </p>
       <ToolCTA slug="fake-data" variant="inline" />
@@ -84,7 +84,7 @@ export default function Content() {
         </li>
       </ul>
 
-      <h2>Apa yang Dihasilkan Generator Data Palsu BrowseryTools</h2>
+      <h2>Apa yang Dihasilkan Generator Data Palsu Pghpegh</h2>
       <p>
         Generator mendukung berbagai jenis kolom di berbagai kategori. Anda memilih kolom mana yang akan
         disertakan, dan setiap rekaman yang dihasilkan berisi nilai yang realistis dan diformat dengan
@@ -271,7 +271,7 @@ mongoimport --db myapp --collection users --type csv --headerline --file fake_us
 import type { Meta, StoryObj } from '@storybook/react';
 import { UserTable } from './UserTable';
 
-// Tempel JSON yang dihasilkan langsung dari BrowseryTools:
+// Tempel JSON yang dihasilkan langsung dari Pghpegh:
 const fakeUsers = [
   { id: "a3f7c2e1...", firstName: "Meredith", lastName: "Okafor", email: "meredith.okafor47@mailbox.net", city: "Columbus" },
   { id: "b8e2d5f1...", firstName: "Derek", lastName: "Nascimento", email: "d.nascimento@webfrontier.io", city: "Portland" },
@@ -292,7 +292,7 @@ export const WithData: StoryObj<typeof UserTable> = {
         sekumpulan rekaman sekali, simpan file JSON ke direktori fixture pengujian Anda, dan impor dalam
         pengujian Anda:
       </p>
-      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`// tests/fixtures/users.json — dihasilkan oleh BrowseryTools, di-commit ke version control
+      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`// tests/fixtures/users.json — dihasilkan oleh Pghpegh, di-commit ke version control
 // tests/api/users.test.ts
 
 import users from '../fixtures/users.json';
@@ -321,17 +321,17 @@ describe('POST /api/users', () => {
         framework apa pun.
       </p>
 
-      <h2>BrowseryTools vs. Mockaroo</h2>
+      <h2>Pghpegh vs. Mockaroo</h2>
       <p>
         Mockaroo adalah generator data palsu online yang paling dikenal. Ini adalah alat yang solid, tetapi
-        memiliki hambatan yang dihilangkan BrowseryTools sepenuhnya:
+        memiliki hambatan yang dihilangkan Pghpegh sepenuhnya:
       </p>
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "14px"}}>
           <thead>
             <tr style={{background: "rgba(34,197,94,0.08)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(34,197,94,0.25)", fontWeight: "700"}}>Dimensi</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(34,197,94,0.25)", fontWeight: "700"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(34,197,94,0.25)", fontWeight: "700"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(34,197,94,0.25)", fontWeight: "700"}}>Mockaroo (Gratis)</th>
             </tr>
           </thead>
@@ -358,7 +358,7 @@ describe('POST /api/users', () => {
       <p>
         Jika Anda memerlukan jenis kolom yang sangat terspesialisasi atau output SQL, Mockaroo tetap
         berharga. Untuk kasus umum — menghasilkan JSON atau CSV yang realistis untuk rekaman pengguna —
-        BrowseryTools tidak memerlukan setup akun, tidak ada manajemen batas harian, dan tidak ada
+        Pghpegh tidak memerlukan setup akun, tidak ada manajemen batas harian, dan tidak ada
         kekhawatiran tentang skema data Anda yang dikirim ke server pihak ketiga.
       </p>
 
@@ -366,7 +366,7 @@ describe('POST /api/users', () => {
       <p>
         Setiap nama, email, alamat, dan UUID yang dihasilkan generator dibuat oleh JavaScript yang berjalan
         di tab browser Anda. Jenis kolom yang Anda pilih, jumlah rekaman yang Anda minta, dan data output
-        itu sendiri tidak pernah dikirimkan ke server mana pun. BrowseryTools tidak memiliki komponen
+        itu sendiri tidak pernah dikirimkan ke server mana pun. Pghpegh tidak memiliki komponen
         backend yang terlibat dalam generasi data.
       </p>
       <p>
@@ -393,7 +393,7 @@ describe('POST /api/users', () => {
         adalah fondasi yang tepat, dan menghasilkannya seharusnya hanya membutuhkan 30 detik.
       </p>
       <p>
-        Buka <Link href="/tools/fake-data">Generator Data Palsu BrowseryTools</Link>, pilih kolom Anda,
+        Buka <Link href="/tools/fake-data">Generator Data Palsu Pghpegh</Link>, pilih kolom Anda,
         atur jumlah rekaman, pilih JSON atau CSV, dan klik Hasilkan. Tanpa akun, tanpa batas baris, tanpa
         biaya, tidak ada yang diunggah ke mana pun.
       </p>
@@ -419,7 +419,7 @@ describe('POST /api/users', () => {
         <Link href="/tools/uuid-generator">Generator UUID</Link> ·{" "}
         <Link href="/tools/regex-tester">Penguji Regex</Link> ·{" "}
         <Link href="/tools/csv-to-json">CSV ke JSON</Link> ·{" "}
-        <Link href="/">Semua BrowseryTools</Link>
+        <Link href="/">Semua Pghpegh</Link>
       </p>
       <ToolCTA slug="fake-data" variant="card" />
     </div>

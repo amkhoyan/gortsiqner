@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Sie können den{" "}
-        <a href="/tools/invoice">BrowseryTools Rechnungsgenerator</a> verwenden — kostenlos, ohne
+        <a href="/tools/invoice">Pghpegh Rechnungsgenerator</a> verwenden — kostenlos, ohne
         Anmeldung, alles bleibt in Ihrem Browser.
       </p>
 
@@ -207,7 +207,7 @@ export default function Content() {
       </p>
       <p>
         Der{" "}
-        <a href="/tools/invoice">BrowseryTools Rechnungsgenerator</a> tut genau das — kein Konto,
+        <a href="/tools/invoice">Pghpegh Rechnungsgenerator</a> tut genau das — kein Konto,
         kein Abonnement und nichts wird auf einem Server gespeichert. Füllen Sie Ihre Daten aus,
         fügen Sie Positionen hinzu, legen Sie Ihre Zahlungsziele fest und laden Sie eine saubere
         PDF herunter. Ihre Rechnungsdaten bleiben in Ihrem Browser.

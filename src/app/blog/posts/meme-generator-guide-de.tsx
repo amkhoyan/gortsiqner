@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Es gibt einen einfacheren Weg. Sie können{" "}
         <a href="/tools/meme-generator">ein Meme online kostenlos erstellen</a> – direkt in Ihrem Browser mit
-        dem BrowseryTools Meme-Generator – ohne Konto, ohne Upload, ohne Wasserzeichen. Sie fügen ein Bild
+        dem Pghpegh Meme-Generator – ohne Konto, ohne Upload, ohne Wasserzeichen. Sie fügen ein Bild
         ein, tippen Ihren Text, ziehen ihn dahin, wo Sie ihn haben möchten, und laden ein sauberes PNG
         herunter. Das Ganze läuft lokal auf Ihrem Gerät, was bedeutet, dass Ihr Bild Ihren Computer niemals
         verlässt.
@@ -76,7 +76,7 @@ export default function Content() {
         <strong>Nichts wird hochgeladen.</strong> Der größte Grund, Memes im Browser zu erstellen, ist der
         Datenschutz. Viele Online-Meme-Maker laden Ihr Bild heimlich auf ihre Server hoch, um den Text zu
         rendern, was bedeutet, dass ein privater Screenshot oder ein Foto Ihres Teams nun auf der
-        Infrastruktur eines anderen liegt. Der BrowseryTools Meme-Generator führt all sein Zeichnen auf einem
+        Infrastruktur eines anderen liegt. Der Pghpegh Meme-Generator führt all sein Zeichnen auf einem
         lokalen <code>&lt;canvas&gt;</code>-Element aus. Ihr Bild wird in den Speicher eingelesen, auf Ihrem
         Rechner zusammengesetzt und auf Ihrem Rechner exportiert. Keine Netzwerkanfrage trägt Ihr Bild
         irgendwohin.
@@ -134,7 +134,7 @@ export default function Content() {
         kein Wasserzeichen – nur Ihr Bild, Ihr Text und am Ende ein sauberes PNG.
       </p>
       <p>
-        Während Sie hier sind, erkunden Sie den Rest von BrowseryTools. Wenn Sie Ihr Meme vor dem Posten
+        Während Sie hier sind, erkunden Sie den Rest von Pghpegh. Wenn Sie Ihr Meme vor dem Posten
         verkleinern müssen, probieren Sie das Tool zur{" "}
         <a href="/tools/image-compression">Bildkomprimierung</a>. Um das Format zu ändern, verwenden Sie den{" "}
         <a href="/tools/image-converter">Format-Konverter</a>. Um es für eine bestimmte Plattform anzupassen,

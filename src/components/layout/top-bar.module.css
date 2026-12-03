@@ -148,3 +148,72 @@
     transition: none;
   }
 }
+
+/* ── Pghpegh header ─────────────────────────────────────────────────────── */
+.bar {
+  padding-inline: 32px;
+  min-height: 72px;
+  background: color-mix(in srgb, var(--bt-bg) 86%, transparent);
+  border-block-end: 3px solid var(--bt-ink);
+}
+.bar::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -9px;
+  height: 6px;
+  background: var(--sp-gradient);
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.brandGlyph {
+  display: inline-flex;
+  transition: transform 260ms var(--bt-ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .brand:hover .brandGlyph {
+    transform: rotate(-14deg) scale(1.1);
+  }
+}
+.wordmark {
+  font-family: var(--font-armenian), sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  background: var(--sp-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.search {
+  height: 42px;
+  border: 2px solid var(--bt-ink);
+  color: var(--bt-muted);
+  box-shadow: 3px 3px 0 0 var(--bt-ink);
+  font-size: 14.5px;
+  margin-inline: auto;
+}
+@media (hover: hover) and (pointer: fine) {
+  .search:hover {
+    border-color: var(--sp-chili);
+    box-shadow: 3px 3px 0 0 var(--sp-chili);
+  }
+}
+.coffee {
+  border: 2px solid var(--bt-ink);
+  background: var(--sp-saffron);
+  color: #1a0b0b;
+  font-weight: 700;
+  font-size: 12px;
+  padding-block: 6px;
+  padding-inline: 12px;
+}
+.coffeeIcon {
+  color: #1a0b0b;
+}

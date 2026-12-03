@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
         Kamu bisa mengompresi file video apa pun sekarang menggunakan{" "}
-        <a href="/tools/compress-video">BrowseryTools Video Compressor</a> — gratis, tanpa daftar,
+        <a href="/tools/compress-video">Pghpegh Video Compressor</a> — gratis, tanpa daftar,
         dan seluruh prosesnya berjalan secara lokal di browsermu. Rekaman videomu tidak pernah
         meninggalkan perangkatmu.
       </p>
@@ -158,7 +158,7 @@ export default function Content() {
       </ul>
       <p>
         Untuk kompresi cepat tanpa mengkonfigurasi lingkungan pengeditan lengkap,{" "}
-        <a href="/tools/compress-video">BrowseryTools Video Compressor</a> menangani pengaturan
+        <a href="/tools/compress-video">Pghpegh Video Compressor</a> menangani pengaturan
         untukmu dan memproses semuanya di browsermu — tanpa upload, tanpa menunggu, tanpa akses
         pihak ketiga ke rekamanmu.
       </p>

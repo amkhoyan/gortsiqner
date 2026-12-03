@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="unix-timestamp" variant="inline" />
       <p>
         Jeden Unix-Timestamp können Sie mit dem{" "}
-        <a href="/tools/unix-timestamp">BrowseryTools Unix-Timestamp-Konverter</a> in ein
+        <a href="/tools/unix-timestamp">Pghpegh Unix-Timestamp-Konverter</a> in ein
         menschenlesbares Datum umwandeln (und zurück) — kostenlos, ohne Anmeldung, alles läuft in
         Ihrem Browser.
       </p>
@@ -200,7 +200,7 @@ new Intl.DateTimeFormat("en-US", {
       <p>
         Für schnelle und präzise Konvertierungen zwischen Unix-Timestamps und menschenlesbaren Daten
         verwenden Sie den{" "}
-        <a href="/tools/unix-timestamp">BrowseryTools Unix-Timestamp-Konverter</a>. Fügen Sie einen
+        <a href="/tools/unix-timestamp">Pghpegh Unix-Timestamp-Konverter</a>. Fügen Sie einen
         Timestamp ein, um das entsprechende UTC- und lokale Datum zu sehen, oder geben Sie ein Datum
         ein, um seinen Timestamp zu erhalten. Alles läuft im Browser — kein Server, kein Tracking.
       </p>

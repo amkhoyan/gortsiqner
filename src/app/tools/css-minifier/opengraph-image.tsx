@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "css-minifier | BrowseryTools";
+export const alt = "css-minifier | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

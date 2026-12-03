@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="text-encryption" variant="inline" />
       <p>
         Você pode criptografar e descriptografar qualquer texto diretamente no seu navegador usando a{" "}
-        <a href="/tools/text-encryption">Ferramenta de Criptografia de Texto do BrowseryTools</a> —
+        <a href="/tools/text-encryption">Ferramenta de Criptografia de Texto do Pghpegh</a> —
         gratuita, sem cadastro, seus dados nunca saem do seu dispositivo.
       </p>
 
@@ -106,7 +106,7 @@ export default function Content() {
         transmiti-lo.
       </p>
       <p>
-        A <a href="/tools/text-encryption">Ferramenta de Criptografia de Texto do BrowseryTools</a> vai
+        A <a href="/tools/text-encryption">Ferramenta de Criptografia de Texto do Pghpegh</a> vai
         além: nada é transmitido. A operação inteira é local. Você pode verificar isso abrindo as
         Ferramentas do Desenvolvedor do seu navegador, mudando para a aba Network e observando que
         nenhuma requisição é feita ao criptografar ou descriptografar. A ferramenta usa a Web Crypto API

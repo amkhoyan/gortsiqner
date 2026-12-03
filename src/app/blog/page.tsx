@@ -4,7 +4,7 @@ import { BlogIndex } from "@/components/blog/blog-index";
 import { LOCALE_COOKIE, defaultLocale, hreflangLanguages, isLocale } from "@/lib/locales";
 
 export const metadata = {
-  title: "Blog — Privacy, Security & Free Tool Guides | BrowseryTools",
+  title: "Blog — Privacy, Security & Free Tool Guides | Pghpegh",
   description: "Learn how to protect your privacy online, use free browser tools without uploading data, and master essential developer and productivity tools.",
   alternates: {
     canonical: "https://browserytools.com/blog",

@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Kamu bisa menggunakan{" "}
-        <a href="/tools/expense-tracker">BrowseryTools Expense Tracker</a> — gratis, tanpa daftar,
+        <a href="/tools/expense-tracker">Pghpegh Expense Tracker</a> — gratis, tanpa daftar,
         semua data tersimpan di browsermu.
       </p>
 

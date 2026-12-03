@@ -16,7 +16,7 @@ export default function Content() {
       <p>
         Kamu bisa menghitung nilai izin dan mengkonversi antara notasi oktal dan simbolik secara
         instan dengan{" "}
-        <a href="/tools/chmod">BrowseryTools chmod Calculator</a> — gratis, tanpa daftar, semuanya
+        <a href="/tools/chmod">Pghpegh chmod Calculator</a> — gratis, tanpa daftar, semuanya
         berjalan di browsermu.
       </p>
 
@@ -90,7 +90,7 @@ chmod 600 → owner: 6 (rw-), group: 0 (---), other: 0 (---)`}
       </pre>
       <p>
         Kamu tidak perlu menghafalkan setiap kombinasi — gunakan{" "}
-        <a href="/tools/chmod">BrowseryTools chmod Calculator</a> untuk memeriksa arti nilai oktal
+        <a href="/tools/chmod">Pghpegh chmod Calculator</a> untuk memeriksa arti nilai oktal
         apa pun atau untuk membangun nilai yang tepat untuk situasimu.
       </p>
 
@@ -167,7 +167,7 @@ chmod +x deploy.sh`}
       </pre>
       <p>
         Ketika kamu tidak yakin nilai oktal mana yang harus digunakan,{" "}
-        <a href="/tools/chmod">BrowseryTools chmod Calculator</a> memungkinkanmu mengklik checkbox
+        <a href="/tools/chmod">Pghpegh chmod Calculator</a> memungkinkanmu mengklik checkbox
         untuk izin owner, group, dan other dan langsung melihat nilai oktal dan notasi simbolik
         yang dihasilkan.
       </p>

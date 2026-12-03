@@ -4,13 +4,13 @@ export default function Content() {
       <p>
         Toda semana, milhões de pessoas pagam assinaturas de softwares de edição de imagem ou enviam fotos
         sensíveis para ferramentas baseadas na nuvem — não porque precisam de recursos avançados, mas porque não
-        conseguiram encontrar uma alternativa rápida e gratuita. O BrowseryTools existe para mudar isso. Toda ferramenta de imagem do conjunto
+        conseguiram encontrar uma alternativa rápida e gratuita. O Pghpegh existe para mudar isso. Toda ferramenta de imagem do conjunto
         roda inteiramente dentro do seu navegador, usando o poder de processamento do seu próprio dispositivo. Suas fotos nunca saem
         da sua máquina. Sem uploads, sem marcas d'água, sem assinaturas e sem limites de tamanho impostos por um servidor
         que precisa proteger sua conta de banda.
       </p>
       <p>
-        Este guia cobre todas as ferramentas de imagem disponíveis no BrowseryTools, explica como cada uma funciona e
+        Este guia cobre todas as ferramentas de imagem disponíveis no Pghpegh, explica como cada uma funciona e
         percorre os casos de uso reais em que elas se destacam.
       </p>
 
@@ -53,7 +53,7 @@ export default function Content() {
       <h2>Compressão de Imagem — Reduza arquivos sem sacrificar a qualidade</h2>
       <p>
         Arquivos de imagem grandes deixam os sites lentos, entopem anexos de e-mail e consomem armazenamento. A ferramenta de{" "}
-        <a href="/tools/image-compression">Compressão de Imagem do BrowseryTools</a> reduz o tamanho do arquivo
+        <a href="/tools/image-compression">Compressão de Imagem do Pghpegh</a> reduz o tamanho do arquivo
         de imagens JPEG, PNG e WebP aplicando algoritmos de compressão inteligentes diretamente no navegador.
       </p>
       <p>
@@ -75,7 +75,7 @@ export default function Content() {
         Plataformas e aplicativos diferentes exigem formatos de imagem diferentes. Desenvolvedores que trabalham com
         assets da web muitas vezes precisam de WebP para desempenho. Fluxos de trabalho de impressão podem exigir o tratamento de um espaço de cor específico.
         Alguns sistemas legados aceitam apenas BMP. O{" "}
-        <a href="/tools/image-converter">Conversor de Imagem do BrowseryTools</a> permite converter entre PNG,
+        <a href="/tools/image-converter">Conversor de Imagem do Pghpegh</a> permite converter entre PNG,
         JPEG, WebP e BMP em segundos.
       </p>
       <p>
@@ -96,7 +96,7 @@ export default function Content() {
       <p>
         Seja preparando imagens para um formato específico de rede social, redimensionando uma foto de produto para se ajustar a
         um modelo ou reduzindo uma imagem grande para as dimensões de exibição na web, o{" "}
-        <a href="/tools/image-resizer">Redimensionador de Imagem do BrowseryTools</a> oferece controle preciso sobre as dimensões
+        <a href="/tools/image-resizer">Redimensionador de Imagem do Pghpegh</a> oferece controle preciso sobre as dimensões
         de saída.
       </p>
       <p>
@@ -115,7 +115,7 @@ export default function Content() {
       <h2>Correção de Cor — Ajuste brilho, contraste e saturação</h2>
       <p>
         Uma foto tirada em condições de iluminação imperfeitas muitas vezes precisa de uma correção de cor básica antes de estar
-        pronta para uso. A ferramenta de <a href="/tools/color-correction">Correção de Cor do BrowseryTools</a> oferece
+        pronta para uso. A ferramenta de <a href="/tools/color-correction">Correção de Cor do Pghpegh</a> oferece
         controles deslizantes para brilho, contraste, saturação e matiz — os quatro ajustes essenciais que cobrem a
         maioria das necessidades de correção de fotos do dia a dia.
       </p>
@@ -137,7 +137,7 @@ export default function Content() {
       <p>
         A remoção de fundo costumava exigir habilidades profissionais com Photoshop ou enviar sua imagem para
         um serviço que a processaria em seus servidores (e reteria uma cópia). A ferramenta de{" "}
-        <a href="/tools/bg-removal">Remoção de Fundo do BrowseryTools</a> usa um modelo de aprendizado de máquina
+        <a href="/tools/bg-removal">Remoção de Fundo do Pghpegh</a> usa um modelo de aprendizado de máquina
         que roda diretamente no navegador para identificar o objeto principal de uma foto e remover o fundo.
       </p>
       <p>
@@ -154,7 +154,7 @@ export default function Content() {
 
       <h2>Um exemplo de fluxo de trabalho completo: preparar imagens de produtos para e-commerce</h2>
       <p>
-        Veja como um fotógrafo de produtos ou um vendedor de e-commerce poderia usar o BrowseryTools para levar uma foto
+        Veja como um fotógrafo de produtos ou um vendedor de e-commerce poderia usar o Pghpegh para levar uma foto
         bruta de produto da câmera até estar pronta para a loja em poucos minutos:
       </p>
       <ol>
@@ -176,13 +176,13 @@ export default function Content() {
       </ol>
       <p>
         Todo esse fluxo de trabalho — que antes exigiria o Photoshop, um plano pago do Canva ou vários
-        uploads diferentes para a web — agora pode ser concluído no BrowseryTools de graça, com cada etapa acontecendo
+        uploads diferentes para a web — agora pode ser concluído no Pghpegh de graça, com cada etapa acontecendo
         localmente no seu dispositivo.
       </p>
 
       <h2>Sem instalações, sem contas, sem espera</h2>
       <p>
-        Toda ferramenta de imagem do BrowseryTools está disponível imediatamente no seu navegador. Não há nada para
+        Toda ferramenta de imagem do Pghpegh está disponível imediatamente no seu navegador. Não há nada para
         baixar, nenhuma conta para criar, nenhum período de teste e nenhuma marca d'água na saída. Adicione aos favoritos as ferramentas
         que você usa com mais frequência e elas estarão prontas sempre que você precisar.
       </p>
@@ -193,7 +193,7 @@ export default function Content() {
       </p>
       <p>
         Comece com a ferramenta que atende à sua necessidade mais imediata e explore o restante do conjunto de imagens
-        no BrowseryTools conforme seu fluxo de trabalho exigir.
+        no Pghpegh conforme seu fluxo de trabalho exigir.
       </p>
     </div>
   );

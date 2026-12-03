@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="text-encryption" variant="inline" />
       <p>
         Puedes cifrar y descifrar cualquier texto directamente en tu navegador con la{" "}
-        <a href="/tools/text-encryption">Herramienta de Cifrado de Texto de BrowseryTools</a> — gratuita,
+        <a href="/tools/text-encryption">Herramienta de Cifrado de Texto de Pghpegh</a> — gratuita,
         sin registro, tus datos nunca salen de tu dispositivo.
       </p>
 
@@ -130,7 +130,7 @@ export default function Content() {
         transmitirlo.
       </p>
       <p>
-        La <a href="/tools/text-encryption">Herramienta de Cifrado de Texto de BrowseryTools</a> va más
+        La <a href="/tools/text-encryption">Herramienta de Cifrado de Texto de Pghpegh</a> va más
         lejos: no se transmite nada en absoluto. La operación completa es local. Puedes verificarlo
         abriendo las Herramientas para Desarrolladores de tu navegador, cambiando a la pestaña Red y
         observando que no se realizan solicitudes cuando cifras o descifras. La herramienta usa la

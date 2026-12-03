@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "regex-tester | BrowseryTools";
+export const alt = "regex-tester | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

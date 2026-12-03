@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="pdf-to-word" variant="inline" />
       <p>
         You can try this yourself with{" "}
-        <a href="/tools/pdf-to-word">the BrowseryTools PDF to Word tool</a>, which runs entirely in
+        <a href="/tools/pdf-to-word">the Pghpegh PDF to Word tool</a>, which runs entirely in
         your browser. This guide is about the layer underneath it: what makes PDF layout hard to
         reverse, and the practical steps that get you the cleanest possible <code>.docx</code>.
       </p>

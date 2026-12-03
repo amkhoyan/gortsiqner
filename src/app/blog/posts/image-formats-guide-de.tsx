@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="image-converter" variant="inline" />
       <p>
         Zwischen diesen Formaten können Sie mit dem{" "}
-        <a href="/tools/image-converter">BrowseryTools Bildkonverter</a> konvertieren — kostenlos,
+        <a href="/tools/image-converter">Pghpegh Bildkonverter</a> konvertieren — kostenlos,
         ohne Anmeldung, alles läuft lokal in Ihrem Browser.
       </p>
 
@@ -208,7 +208,7 @@ export default function Content() {
       <p>
         Um Ihre vorhandenen Bilder für dieses Multi-Format-Setup in WebP oder AVIF zu konvertieren,
         verarbeitet der{" "}
-        <a href="/tools/image-converter">BrowseryTools Bildkonverter</a> Stapelkonvertierungen, ohne
+        <a href="/tools/image-converter">Pghpegh Bildkonverter</a> Stapelkonvertierungen, ohne
         etwas auf einen Server hochzuladen — Ihre Quelldateien bleiben auf Ihrem Gerät.
       </p>
 

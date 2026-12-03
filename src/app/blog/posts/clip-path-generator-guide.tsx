@@ -17,7 +17,7 @@ export default function Content() {
       <p>
         This guide explains what <code>clip-path</code> does, walks through each shape function, shows
         real-world use cases with copy-ready code, and demonstrates how to build any shape visually with
-        the <a href="/tools/clip-path-generator">BrowseryTools CSS clip-path Generator</a> by dragging
+        the <a href="/tools/clip-path-generator">Pghpegh CSS clip-path Generator</a> by dragging
         points instead of typing coordinates.
       </p>
 
@@ -155,7 +155,7 @@ clip-path: inset(10% 10% 10% 10% round 12%);`}</code></pre>
         <li><strong>Hardcoding pixel coordinates.</strong> Use percentages so the shape scales with the element instead of breaking at different sizes.</li>
       </ul>
 
-      <h2>Using the BrowseryTools CSS clip-path Generator</h2>
+      <h2>Using the Pghpegh CSS clip-path Generator</h2>
       <p>
         The <a href="/tools/clip-path-generator">CSS clip-path Generator</a> turns coordinate math into
         direct manipulation. Here is how to use it:

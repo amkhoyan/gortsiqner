@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "pdf-to-word | BrowseryTools";
+export const alt = "pdf-to-word | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

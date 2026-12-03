@@ -19,7 +19,5 @@ export interface Sponsor {
 /** Milliseconds each sponsor stays on screen before rotating. */
 export const ROTATE_MS = 10_000;
 
-export const SPONSORS: Sponsor[] = [
-  { id: "kashfbank", icon: "/makers/kashfbank.png", name: "KashfBank", href: "https://kashfbank.com" },
-  { id: "superbilled", icon: "/makers/superbilled.png", name: "SuperBilled", href: "https://superbilled.com" },
-];
+// Upstream promoted the original author's apps here; the fork shows none.
+export const SPONSORS: Sponsor[] = [];

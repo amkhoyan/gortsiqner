@@ -44,7 +44,7 @@ function buildLlmsFullTxt(): string {
     touchesNetwork(dataProfileFor(t.href.replace(/^\/tools\//, ""))),
   );
 
-  lines.push("# BrowseryTools — Full Index");
+  lines.push("# Pghpegh — Full Index");
   lines.push("");
   lines.push(
     `> Free, fast, privacy-first browser tools. ${catalog.length} tools spanning image, video, audio, text & language, developer, AI/LLM, calculator, security, and everyday utility categories. No sign-up, nothing to install — open a tool and use it immediately. Available in English, Arabic, Spanish, Portuguese (BR), French, German, Russian, Indonesian, and Simplified Chinese.`,

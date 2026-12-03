@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="token-counter" variant="inline" />
       <p>
         Anda dapat menggunakan{" "}
-        <a href="/tools/token-counter">BrowseryTools Token Counter</a> — gratis, tanpa pendaftaran,
+        <a href="/tools/token-counter">Pghpegh Token Counter</a> — gratis, tanpa pendaftaran,
         semuanya tetap di browser Anda — untuk menghitung token untuk teks apa pun sebelum Anda
         mengirimnya ke API.
       </p>
@@ -127,7 +127,7 @@ export default function Content() {
         lainnya, estimasi biaya Anda yang berasal dari pengujian bahasa Inggris akan secara signifikan
         memperkirakan terlalu rendah biaya API aktual. Selalu ukur jumlah token dengan konten aktual
         Anda menggunakan{" "}
-        <a href="/tools/token-counter">BrowseryTools Token Counter</a> atau pustaka tokenizer sebelum
+        <a href="/tools/token-counter">Pghpegh Token Counter</a> atau pustaka tokenizer sebelum
         membuat proyeksi anggaran.
       </p>
 
@@ -191,7 +191,7 @@ export default function Content() {
         Kebiasaan terbaik yang perlu dibangun saat bekerja dengan API LLM adalah menghitung token
         sebelum berkomitmen pada arsitektur atau masuk ke produksi. Tempel system prompt Anda, pesan
         pengguna representatif, dan konteks apa pun yang Anda rencanakan untuk disertakan ke dalam{" "}
-        <a href="/tools/token-counter">BrowseryTools Token Counter</a>. Anda akan langsung melihat
+        <a href="/tools/token-counter">Pghpegh Token Counter</a>. Anda akan langsung melihat
         apakah desain Anda jauh dalam jendela konteks atau berbahaya mendekati batasnya — dan Anda
         akan memiliki angka yang diperlukan untuk memperkirakan biaya secara akurat.
       </p>

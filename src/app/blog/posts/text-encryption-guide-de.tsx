@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="text-encryption" variant="inline" />
       <p>
         Sie können jeden Text direkt in Ihrem Browser mit dem{" "}
-        <a href="/tools/text-encryption">BrowseryTools Text-Verschlüsselungs-Tool</a> verschlüsseln
+        <a href="/tools/text-encryption">Pghpegh Text-Verschlüsselungs-Tool</a> verschlüsseln
         und entschlüsseln — kostenlos, ohne Anmeldung, Ihre Daten verlassen niemals Ihr Gerät.
       </p>
 
@@ -133,7 +133,7 @@ export default function Content() {
         jemals übertragen — und nur, wenn Sie sich dafür entscheiden.
       </p>
       <p>
-        Das <a href="/tools/text-encryption">BrowseryTools Text-Verschlüsselungs-Tool</a> geht
+        Das <a href="/tools/text-encryption">Pghpegh Text-Verschlüsselungs-Tool</a> geht
         weiter: Es wird überhaupt nichts übertragen. Die gesamte Operation ist lokal. Sie können
         das überprüfen, indem Sie die Developer Tools Ihres Browsers öffnen, zur
         Netzwerk-Registerkarte wechseln und beobachten, dass beim Verschlüsseln oder Entschlüsseln

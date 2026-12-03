@@ -16,7 +16,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { CoffeeIcon, StarIcon } from "lucide-react";
+import { CodeIcon, StarIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { tools } from "@/lib/tools-config";
@@ -26,6 +26,7 @@ import { ThemeSwitcher } from "@/components/theme-switcher";
 import { SoundSwitcher } from "@/components/sound-switcher";
 import { playCue } from "@/lib/ui-sound";
 import { BrandGlyph } from "./brand-glyph";
+import { BRAND_NAME, SOURCE_URL } from "@/lib/brand";
 import s from "./rail.module.css";
 
 /* Categories carrying the hand-drawn "new" treatment. */
@@ -38,7 +39,7 @@ const CATEGORIES = tools
   .map((c) => ({ id: c.id, count: c.items.length }));
 
 const GITHUB_REPO = "aghyad97/browserytools";
-const GITHUB_URL = `https://github.com/${GITHUB_REPO}`;
+const GITHUB_URL = SOURCE_URL;
 
 /* Real star count from the GitHub API — cached per session, hidden on failure.
    Never render a made-up number (spec §3 hard rule). */
@@ -100,7 +101,6 @@ export function Rail({
   const t = useTranslations("Rail");
   const tc = useTranslations("ToolsConfig");
   const tCommon = useTranslations("Common");
-  const tLanding = useTranslations("Landing");
   const stars = useGithubStars();
 
   const catButton = (id: string | null, label: string) => {
@@ -149,7 +149,7 @@ export function Rail({
         </span>
         {/* Brand wordmark stays English in every locale (user ruling 2026-07-13);
             the aria-label above remains localized. */}
-        <span className={s.railWordmark}>BrowseryTools</span>
+        <span className={s.railWordmark}>{BRAND_NAME}</span>
       </Link>
 
       <nav className={s.railNav}>
@@ -185,9 +185,9 @@ export function Rail({
               [locale] segment makes every single-segment path look like an
               internal page. */}
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-          <a className={s.railCoffee} href="/coffee">
-            <CoffeeIcon size={13} className={s.coffeeIcon} />
-            {tLanding("coffee")}
+          <a className={s.railCoffee} href={SOURCE_URL} target="_blank" rel="noreferrer">
+            <CodeIcon size={13} className={s.coffeeIcon} />
+            {t("github")}
           </a>
           <div className={s.railSwitchers}>
             <span title={t("theme")}>

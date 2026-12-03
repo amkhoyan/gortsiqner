@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="video" variant="inline" />
       <p>
-        <a href="/tools/video">BrowseryTools video tool</a> memungkinkan kamu mengubah klip menjadi
+        <a href="/tools/video">Pghpegh video tool</a> memungkinkan kamu mengubah klip menjadi
         GIF langsung di browsermu — tanpa unggahan, tanpa akun, tanpa watermark. Panduan ini
         menjelaskan cara melakukannya, cara menjaga ukuran file tetap kecil (GIF cepat membesar),
         dan kapan GIF adalah pilihan yang salah.
@@ -72,7 +72,7 @@ export default function Content() {
         pun, itu adalah eksposur nyata — dan banyak dari situs tersebut menambahkan watermark atau
         membatasi durasi. Konversi berbasis browser memproses klip di perangkat kerasmu sendiri.
         Tidak ada yang diunggah, tidak ada yang disimpan, dan tidak ada watermark. Ini adalah
-        prinsip local-first yang sama di balik setiap utilitas BrowseryTools, dijelaskan di{" "}
+        prinsip local-first yang sama di balik setiap utilitas Pghpegh, dijelaskan di{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           mengapa alat berbasis browser menjaga privasi datamu
         </a>

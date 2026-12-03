@@ -16,7 +16,7 @@ export default function Content() {
       <p>
         Вот чего большинство людей не осознают: ваш браузер уже умеет записывать экран.{" "}
         <strong>Screen Capture API</strong> (<code>getDisplayMedia</code>) — это стандарт W3C, который годами
-        поставляется в каждом основном браузере. <Link href="/tools/screen-recorder">Запись экрана BrowseryTools</Link>{" "}
+        поставляется в каждом основном браузере. <Link href="/tools/screen-recorder">Запись экрана Pghpegh</Link>{" "}
         ставит поверх него чистый, практичный интерфейс — так что вы можете записывать экран, конкретное окно или
         одну вкладку браузера, ничего не устанавливая, не создавая аккаунт и не платя ни цента.
       </p>
@@ -91,7 +91,7 @@ export default function Content() {
         содержимое этой одной вкладки. Ничего больше на вашей машине в записи не видно.
       </div>
 
-      <h2>Пошагово: как пользоваться записью экрана BrowseryTools</h2>
+      <h2>Пошагово: как пользоваться записью экрана Pghpegh</h2>
       <p>
         Весь процесс до первой записи занимает менее минуты. Вот как именно это работает:
       </p>
@@ -180,7 +180,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Не каждому туториалу нужна профессиональная продакшен-обработка. Если вы документируете процесс для своей
         команды — как настроить инструмент, как пройти сложный рабочий процесс, как настроить окружение — запись
-        экрана с озвучкой запечатлеет это за минуты. Запись BrowseryTools позволяет включить звук с микрофона (дайте
+        экрана с озвучкой запечатлеет это за минуты. Запись Pghpegh позволяет включить звук с микрофона (дайте
         браузеру разрешение по запросу), так что вы можете комментировать по ходу работы. Результат — полный,
         самодостаточный туториал, живущий в одном скачиваемом файле.
       </p>
@@ -230,7 +230,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Это не мелкая деталь. Запись хранится в памяти как объект <code>Blob</code> внутри вкладки вашего браузера.
         Когда вы нажимаете «Скачать», браузер записывает этот blob в вашу локальную файловую систему. Ничего не
-        загружается ни на один сервер — ни на серверы BrowseryTools, ни в какой-либо облачный сервис. Запись ни в
+        загружается ни на один сервер — ни на серверы Pghpegh, ни в какой-либо облачный сервис. Запись ни в
         один момент не проходит по сети.
       </p>
       <p>
@@ -287,13 +287,13 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         возможности, далеко превосходящие то, с чем может сравниться любой браузерный инструмент.
       </p>
 
-      <h2>Сравнение: BrowseryTools против распространённых вариантов записи экрана</h2>
+      <h2>Сравнение: Pghpegh против распространённых вариантов записи экрана</h2>
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "14px"}}>
           <thead>
             <tr style={{background: "rgba(239,68,68,0.08)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Возможность</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Loom (бесплатно)</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>OBS Studio</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Camtasia</th>
@@ -329,7 +329,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Замечание о приватности:</strong> когда вы используете Loom, каждая запись по умолчанию загружается
         на серверы Loom и хранится там. Содержимое вашего экрана — которое может включать внутренние инструменты,
-        чувствительные данные клиентов или невыпущенные функции — живёт на стороннем сервере. Записи BrowseryTools
+        чувствительные данные клиентов или невыпущенные функции — живёт на стороннем сервере. Записи Pghpegh
         никогда не загружаются. Файл идёт из вашего браузера прямо на ваш жёсткий диск.
       </div>
 
@@ -340,7 +340,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         компромиссов в приватности.
       </p>
       <p>
-        Откройте <Link href="/tools/screen-recorder">запись экрана BrowseryTools</Link>, нажмите «Начать»,
+        Откройте <Link href="/tools/screen-recorder">запись экрана Pghpegh</Link>, нажмите «Начать»,
         захватите нужное и скачайте. Весь процесс от открытия инструмента до файла WebM на рабочем столе занимает
         менее двух минут.
       </p>
@@ -365,7 +365,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         <Link href="/tools/image-compression">Сжатие изображений</Link> ·{" "}
         <Link href="/tools/bg-removal">Удаление фона</Link> ·{" "}
         <Link href="/tools/image-converter">Конвертер изображений</Link> ·{" "}
-        <Link href="/">Все инструменты BrowseryTools</Link>
+        <Link href="/">Все инструменты Pghpegh</Link>
       </p>
       <ToolCTA slug="screen-recorder" variant="card" />
     </div>

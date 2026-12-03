@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="calculator" variant="inline" />
       <p>
-        La <a href="/tools/calculator">calculadora científica de BrowseryTools</a> te da exactamente
+        La <a href="/tools/calculator">calculadora científica de Pghpegh</a> te da exactamente
         eso: una calculadora gratuita, en el navegador, con las funciones avanzadas que necesitas,
         sin instalación ni registro. Esta guía explica qué hace una calculadora científica, los
         botones de función que la gente usa mal y cómo evitar los errores clásicos que producen
@@ -92,7 +92,7 @@ export default function Content() {
         instalar, sin pilas, sin buscar el dispositivo físico en un cajón. Funciona de forma idéntica
         en tu portátil, teléfono y un ordenador prestado. Y como todo funciona en tu navegador, nada
         de lo que escribes se envía a un servidor. El mismo enfoque local sustenta cada herramienta
-        de BrowseryTools; para más información sobre el conjunto completo, consulta nuestra{" "}
+        de Pghpegh; para más información sobre el conjunto completo, consulta nuestra{" "}
         <a href="/blog/best-free-developer-tools-browser">guía de herramientas gratuitas basadas en navegador</a>.
       </p>
 
@@ -121,7 +121,7 @@ export default function Content() {
       <p>
         Abre la <a href="/tools/calculator">calculadora científica</a> para trigonometría,
         logaritmos, potencias y constantes en cualquier navegador. Para las matemáticas del día a
-        día, BrowseryTools también tiene una{" "}
+        día, Pghpegh también tiene una{" "}
         <a href="/tools/percentage-calculator">calculadora de porcentajes</a> y una{" "}
         <a href="/tools/loan-calculator">calculadora de préstamos</a> — y si alguna vez necesitas
         descifrar un número romano, la{" "}

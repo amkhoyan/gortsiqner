@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "signature-maker | BrowseryTools";
+export const alt = "signature-maker | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

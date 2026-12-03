@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "mermaid | BrowseryTools";
+export const alt = "mermaid | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

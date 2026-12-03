@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="word-frequency" variant="inline" />
       <p>
         Puedes analizar la frecuencia de palabras de cualquier texto al instante con el{" "}
-        <a href="/tools/word-frequency">Analizador de Frecuencia de Palabras de BrowseryTools</a> —
+        <a href="/tools/word-frequency">Analizador de Frecuencia de Palabras de Pghpegh</a> —
         gratuito, sin registro, todo se ejecuta en tu navegador.
       </p>
 
@@ -117,7 +117,7 @@ IDF = log(total de documentos / documentos que contienen el término)`}
       </ul>
       <p>
         Intenta pegar un borrador de tu propia escritura en el{" "}
-        <a href="/tools/word-frequency">Analizador de Frecuencia de Palabras de BrowseryTools</a>. Las
+        <a href="/tools/word-frequency">Analizador de Frecuencia de Palabras de Pghpegh</a>. Las
         20 palabras de contenido más frecuentes, tras el filtrado de palabras vacías, deberían reflejar
         de cerca los conceptos centrales del texto. Si no lo hacen, el borrador probablemente necesita
         trabajo estructural.

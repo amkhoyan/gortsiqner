@@ -202,12 +202,12 @@ export default function Content() {
       <h2>Vérifiez instantanément la robustesse de votre mot de passe actuel</h2>
       <p>
         Avant de changer quoi que ce soit, il vaut la peine de comprendre exactement à quel point vos mots de passe actuels sont solides.
-        BrowseryTools propose un vérificateur de robustesse de mot de passe gratuit et privé qui analyse votre mot de passe localement — les
+        Pghpegh propose un vérificateur de robustesse de mot de passe gratuit et privé qui analyse votre mot de passe localement — les
         caractères que vous saisissez ne quittent jamais votre navigateur.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Essayez-le maintenant :</strong> rendez-vous sur le{" "}
-        <a href="/tools/password-strength">Vérificateur de robustesse de mot de passe BrowseryTools</a> pour voir exactement comment vos
+        <a href="/tools/password-strength">Vérificateur de robustesse de mot de passe Pghpegh</a> pour voir exactement comment vos
         mots de passe se classent. L'outil vérifie la longueur, la diversité des caractères, les motifs courants et les correspondances de dictionnaire — et
         vous indique combien de temps il faudrait réellement pour le casser.
       </div>
@@ -223,7 +223,7 @@ export default function Content() {
         structures prévisibles. La solution est de laisser une machine générer le hasard pour vous.
       </p>
       <p>
-        Le <a href="/tools/password-generator">Générateur de mots de passe BrowseryTools</a> crée des mots de passe
+        Le <a href="/tools/password-generator">Générateur de mots de passe Pghpegh</a> crée des mots de passe
         cryptographiquement aléatoires en utilisant le générateur de nombres aléatoires sécurisé intégré à votre navigateur. Vous pouvez personnaliser :
       </p>
       <ul>
@@ -233,7 +233,7 @@ export default function Content() {
         <li>Le nombre de mots de passe à générer en une fois</li>
       </ul>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Garantie de confidentialité :</strong> le générateur de mots de passe BrowseryTools s'exécute entièrement dans votre navigateur en utilisant
+        <strong>Garantie de confidentialité :</strong> le générateur de mots de passe Pghpegh s'exécute entièrement dans votre navigateur en utilisant
         l'API Web Crypto. Aucun mot de passe n'est jamais transmis à un serveur. La génération se fait sur votre appareil,
         pour vos yeux uniquement.
       </div>
@@ -300,7 +300,7 @@ export default function Content() {
       <h2>Commencez dès maintenant — cela prend 2 minutes</h2>
       <p>
         Vous n'avez pas besoin de tout revoir d'un coup. Commencez par vos comptes les plus critiques : la messagerie, la banque
-        et votre principal réseau social. Remplacez d'abord ces mots de passe à l'aide du Générateur de mots de passe BrowseryTools,
+        et votre principal réseau social. Remplacez d'abord ces mots de passe à l'aide du Générateur de mots de passe Pghpegh,
         puis vérifiez la robustesse de ce que vous avez déjà avec le Vérificateur de robustesse de mot de passe.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>
@@ -324,7 +324,7 @@ export default function Content() {
       </div>
       <p>
         Les deux outils s'exécutent entièrement dans votre navigateur. Vos mots de passe ne sont jamais transmis, journalisés ni stockés où que ce soit
-        en dehors de votre propre appareil. C'est la promesse de BrowseryTools — des outils puissants qui respectent réellement votre
+        en dehors de votre propre appareil. C'est la promesse de Pghpegh — des outils puissants qui respectent réellement votre
         confidentialité.
       </p>
       <ToolCTA slug="password-strength" variant="card" />

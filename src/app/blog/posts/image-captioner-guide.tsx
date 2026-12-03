@@ -11,7 +11,7 @@ export default function Content() {
         and writing it well for hundreds of images is one of the most tedious jobs
         in web publishing. An <strong>AI image caption generator</strong> takes the
         first draft off your plate. The{" "}
-        <a href="/tools/image-captioner">BrowseryTools Image Captioner</a> turns any
+        <a href="/tools/image-captioner">Pghpegh Image Captioner</a> turns any
         photo into a descriptive caption and a ready-to-paste{" "}
         <code>alt=&quot;…&quot;</code> snippet — entirely in your browser, with no
         upload.
@@ -45,7 +45,7 @@ export default function Content() {
 
       <h2>It Runs On Your Device — Nothing Is Uploaded</h2>
       <p>
-        This is the part that sets BrowseryTools apart. The model is fetched once
+        This is the part that sets Pghpegh apart. The model is fetched once
         from a public CDN and then cached in your browser. From that point on, every
         caption is generated locally using WebGPU when your browser supports it, or
         WebAssembly as a fallback. Your image never leaves your computer. There is no

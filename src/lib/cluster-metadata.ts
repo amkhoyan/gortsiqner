@@ -36,7 +36,7 @@ export async function buildClusterMetadata(id: ClusterId): Promise<Metadata> {
       url,
       title: name.metaTitle,
       description: name.metaDescription,
-      siteName: "BrowseryTools",
+      siteName: "Pghpegh",
       locale: localeConfig.ogLocale,
       alternateLocale: ogAlternateLocales(locale),
       images: [{ url: "/og-image.png", width: 1200, height: 630, alt: name.title }],

@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Vous pouvez chiffrer et déchiffrer n'importe quel texte directement dans votre navigateur grâce
         à l'outil{" "}
-        <a href="/tools/text-encryption">Chiffrement de texte BrowseryTools</a> — gratuit, sans
+        <a href="/tools/text-encryption">Chiffrement de texte Pghpegh</a> — gratuit, sans
         inscription, vos données ne quittent jamais votre appareil.
       </p>
 
@@ -109,7 +109,7 @@ export default function Content() {
         et seulement si vous choisissez de le transmettre.
       </p>
       <p>
-        L'outil <a href="/tools/text-encryption">Chiffrement de texte BrowseryTools</a> va encore plus
+        L'outil <a href="/tools/text-encryption">Chiffrement de texte Pghpegh</a> va encore plus
         loin : rien n'est transmis du tout. L'opération entière est locale. Vous pouvez le vérifier en
         ouvrant les Outils pour développeurs de votre navigateur, en passant à l'onglet Réseau et en
         observant qu'aucune requête n'est effectuée lorsque vous chiffrez ou déchiffrez. L'outil utilise

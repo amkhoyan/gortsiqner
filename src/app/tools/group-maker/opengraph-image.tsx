@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "group-maker | BrowseryTools";
+export const alt = "group-maker | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

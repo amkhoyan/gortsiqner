@@ -17,7 +17,7 @@ export default function Content() {
         Inilah yang kebanyakan orang tidak sadari: browser Anda sudah tahu cara merekam layar Anda.
         <strong>Screen Capture API</strong> (<code>getDisplayMedia</code>) adalah standar W3C yang telah
         dikirimkan di setiap browser utama selama bertahun-tahun.{" "}
-        <Link href="/tools/screen-recorder">Perekam Layar BrowseryTools</Link> menempatkan antarmuka yang
+        <Link href="/tools/screen-recorder">Perekam Layar Pghpegh</Link> menempatkan antarmuka yang
         bersih dan praktis di atasnya — sehingga Anda dapat merekam layar, jendela tertentu, atau tab
         browser tunggal tanpa menginstal apa pun, membuat akun, atau mengeluarkan uang sepeser pun.
       </p>
@@ -92,7 +92,7 @@ export default function Content() {
         di mesin Anda yang terlihat dalam rekaman.
       </div>
 
-      <h2>Langkah demi Langkah: Cara Menggunakan Perekam Layar BrowseryTools</h2>
+      <h2>Langkah demi Langkah: Cara Menggunakan Perekam Layar Pghpegh</h2>
       <p>
         Seluruh proses membutuhkan kurang dari satu menit untuk rekaman pertama Anda. Berikut cara
         kerjanya secara tepat:
@@ -185,7 +185,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Tidak setiap tutorial membutuhkan produksi profesional. Jika Anda mendokumentasikan proses untuk
         tim Anda — cara mengonfigurasi alat, cara menavigasi alur kerja yang kompleks, cara menyiapkan
-        lingkungan — rekaman layar dengan narasi menangkapnya dalam hitungan menit. Perekam BrowseryTools
+        lingkungan — rekaman layar dengan narasi menangkapnya dalam hitungan menit. Perekam Pghpegh
         memungkinkan Anda menyertakan audio mikrofon (berikan izin browser saat diminta), sehingga Anda
         dapat bernarasi sambil bekerja. Hasilnya adalah tutorial lengkap yang berdiri sendiri dalam satu
         file yang dapat diunduh.
@@ -238,7 +238,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Ini bukan detail kecil. Rekaman disimpan dalam memori sebagai objek <code>Blob</code> di dalam
         tab browser Anda. Ketika Anda mengklik "Unduh," browser menulis blob tersebut ke sistem file lokal
-        Anda. Tidak ada yang diunggah ke server mana pun — tidak server BrowseryTools, tidak layanan cloud
+        Anda. Tidak ada yang diunggah ke server mana pun — tidak server Pghpegh, tidak layanan cloud
         apa pun. Rekaman tidak transit jaringan pada titik mana pun.
       </p>
       <p>
@@ -299,13 +299,13 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         tetapi menawarkan kemampuan yang jauh melampaui apa yang dapat dilakukan alat berbasis browser.
       </p>
 
-      <h2>Perbandingan: BrowseryTools vs. Opsi Perekaman Layar Umum</h2>
+      <h2>Perbandingan: Pghpegh vs. Opsi Perekaman Layar Umum</h2>
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "14px"}}>
           <thead>
             <tr style={{background: "rgba(239,68,68,0.08)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Fitur</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Pghpegh</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Loom (Gratis)</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>OBS Studio</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Camtasia</th>
@@ -342,7 +342,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         <strong>Catatan privasi:</strong> Saat Anda menggunakan Loom, setiap rekaman diunggah ke server
         Loom dan disimpan di sana secara default. Konten layar Anda — yang mungkin mencakup alat internal,
         data pelanggan sensitif, atau fitur yang belum dirilis — berada di server pihak ketiga. Rekaman
-        BrowseryTools tidak pernah diunggah. File pergi langsung dari browser Anda ke hard drive Anda.
+        Pghpegh tidak pernah diunggah. File pergi langsung dari browser Anda ke hard drive Anda.
       </div>
 
       <h2>Mulai Merekam Sekarang</h2>
@@ -352,7 +352,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         tidak ada tradeoff privasi.
       </p>
       <p>
-        Buka <Link href="/tools/screen-recorder">Perekam Layar BrowseryTools</Link>, klik Mulai, rekam apa
+        Buka <Link href="/tools/screen-recorder">Perekam Layar Pghpegh</Link>, klik Mulai, rekam apa
         yang Anda butuhkan, dan unduh. Seluruh proses dari membuka alat hingga memiliki file WebM di desktop
         Anda membutuhkan kurang dari dua menit.
       </p>
@@ -377,7 +377,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         <Link href="/tools/image-compression">Kompresi Gambar</Link> ·{" "}
         <Link href="/tools/bg-removal">Penghapusan Latar Belakang</Link> ·{" "}
         <Link href="/tools/image-converter">Konverter Gambar</Link> ·{" "}
-        <Link href="/">Semua BrowseryTools</Link>
+        <Link href="/">Semua Pghpegh</Link>
       </p>
       <ToolCTA slug="screen-recorder" variant="card" />
     </div>

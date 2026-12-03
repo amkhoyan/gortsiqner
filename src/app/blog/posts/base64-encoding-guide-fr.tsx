@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="base64" variant="inline" />
       <p>
         Vous pouvez encoder et décoder n'importe quelle chaîne Base64 instantanément à l'aide de l'{" "}
-        <a href="/tools/base64">Encodeur/Décodeur Base64 de BrowseryTools</a> — gratuit, sans inscription, et rien
+        <a href="/tools/base64">Encodeur/Décodeur Base64 de Pghpegh</a> — gratuit, sans inscription, et rien
         ne quitte jamais votre navigateur.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
       </div>
       <p>
         L'encodage Base64 de <code>"Man"</code> est <code>TWFu</code>. Vous pouvez le vérifier à l'aide de l'{" "}
-        <a href="/tools/base64">outil Base64 de BrowseryTools</a>. Lorsque la longueur de l'entrée n'est pas un multiple de 3,
+        <a href="/tools/base64">outil Base64 de Pghpegh</a>. Lorsque la longueur de l'entrée n'est pas un multiple de 3,
         des caractères de remplissage (<code>=</code> ou <code>==</code>) sont ajoutés pour amener la sortie à un multiple
         de 4 caractères. Par exemple, <code>"Ma"</code> s'encode en <code>TWE=</code> et <code>"M"</code>{" "}
         s'encode en <code>TQ==</code>.
@@ -190,7 +190,7 @@ data:
       </pre>
       <p>
         Pour savoir ce que sont réellement ces valeurs, collez <code>YWRtaW4=</code> dans le{" "}
-        <a href="/tools/base64">Décodeur Base64 de BrowseryTools</a>. Le résultat est <code>admin</code>. Collez{" "}
+        <a href="/tools/base64">Décodeur Base64 de Pghpegh</a>. Le résultat est <code>admin</code>. Collez{" "}
         <code>cGFzc3dvcmQxMjM=</code> et vous obtenez <code>password123</code>. Kubernetes encode en Base64 les valeurs de
         secret pour un formatage YAML sûr, et non pour la sécurité — la sécurité réelle provient du RBAC de Kubernetes
         et du chiffrement au repos, pas de l'encodage lui-même.
@@ -213,7 +213,7 @@ data:
       <p>
         Le Base64URL est utilisé dans les JWT, les jetons OAuth et tout contexte où la chaîne encodée doit survivre à une
         transmission par URL sans encodage pour cent. L'{" "}
-        <a href="/tools/base64">outil Base64 de BrowseryTools</a> prend en charge à la fois les variantes standard et adaptées aux URL.
+        <a href="/tools/base64">outil Base64 de Pghpegh</a> prend en charge à la fois les variantes standard et adaptées aux URL.
       </p>
 
       <h2>Quand NE PAS utiliser le Base64</h2>
@@ -310,12 +310,12 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       </pre>
       <p>
         Pour un encodage ou un décodage rapide et ponctuel sans écrire de code, l'{" "}
-        <a href="/tools/base64">outil Base64 de BrowseryTools</a> est l'option la plus rapide — collez votre chaîne,
+        <a href="/tools/base64">outil Base64 de Pghpegh</a> est l'option la plus rapide — collez votre chaîne,
         choisissez encoder ou décoder, et le résultat apparaît instantanément. Rien n'est envoyé à un serveur.
       </p>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Garantie de confidentialité :</strong> l'encodeur et le décodeur Base64 de BrowseryTools traite tout
+        <strong>Garantie de confidentialité :</strong> l'encodeur et le décodeur Base64 de Pghpegh traite tout
         localement dans votre navigateur en utilisant JavaScript. Si vous encodez des données sensibles — clés d'API, secrets,
         configuration privée — elles ne touchent jamais un serveur. Vos données restent sur votre appareil.
       </div>
@@ -324,7 +324,7 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       <p>
         Que vous décodiez un secret Kubernetes, inspectiez une charge utile JWT, créiez un data URI pour une
         image en ligne, ou soyez simplement curieux de savoir ce que contient une chaîne Base64 — l'{" "}
-        <a href="/tools/base64">Encodeur/Décodeur Base64 de BrowseryTools</a> gère cela en un seul clic.
+        <a href="/tools/base64">Encodeur/Décodeur Base64 de Pghpegh</a> gère cela en un seul clic.
         Collez votre entrée, obtenez votre sortie. Pas de publicités, pas d'inscription, aucune donnée ne quitte votre appareil.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

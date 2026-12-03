@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "image-captioner | BrowseryTools";
+export const alt = "image-captioner | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

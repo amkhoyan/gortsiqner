@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="context-window" variant="inline" />
       <p>
         Mit dem{" "}
-        <a href="/tools/context-window">BrowseryTools Kontextfenster-Tool</a> – kostenlos, keine
+        <a href="/tools/context-window">Pghpegh Kontextfenster-Tool</a> – kostenlos, keine
         Anmeldung, alles bleibt im Browser – kann man visualisieren, wie viel vom Kontextfenster
         eines Modells der eigene Inhalt belegt, bevor er an eine API gesendet wird.
       </p>
@@ -180,7 +180,7 @@ export default function Content() {
       </p>
       <p>
         Für Vor-Anfrage-Prüfungen, bevor eine Anfrage gesendet wird, verwendet man das{" "}
-        <a href="/tools/context-window">BrowseryTools Kontextfenster-Tool</a>, um die
+        <a href="/tools/context-window">Pghpegh Kontextfenster-Tool</a>, um die
         Eingabeaufforderung einzufügen und genau zu sehen, wie viele Token sie belegt und welchen
         Prozentsatz des Kontextfensters jedes Modells das ausmacht. Das ist besonders nützlich
         beim Aufbau von System-Eingabeaufforderungen oder beim Entwerfen von RAG-Abrufstrategien –

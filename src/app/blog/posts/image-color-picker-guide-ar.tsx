@@ -11,7 +11,7 @@ export default function Content() {
         أسرع طريقة لذلك هي أداة <strong>انتقاء الألوان من الصور عبر الإنترنت</strong>{" "}
         تعمل بالكامل داخل متصفحك. يشرح هذا الدليل كيفية عمل ذلك، ولماذا تهمّ
         المعالجة داخل المتصفح، وكيف تستخدم{" "}
-        <a href="/tools/image-color-picker">أداة انتقاء الألوان من الصور في BrowseryTools</a>{" "}
+        <a href="/tools/image-color-picker">أداة انتقاء الألوان من الصور في Pghpegh</a>{" "}
         للحصول على قيم HEX وRGB وHSL من أي صورة في ثوانٍ.
       </p>
 

@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
-        That is exactly what the <a href="/tools/compress-video">BrowseryTools Compress Video</a> tool
+        That is exactly what the <a href="/tools/compress-video">Pghpegh Compress Video</a> tool
         does. It reduces video file size right inside the browser tab — no upload, no account, no
         watermark, no size cap hidden behind a paywall. This guide walks through how to shrink a
         video, what settings actually move the needle, and how to keep the quality you care about.
@@ -98,7 +98,7 @@ export default function Content() {
         Browser-based compression sidesteps all of that. The video is processed by your own browser
         using your own hardware. Nothing is uploaded, nothing is stored, and there is no file-size
         ceiling beyond what your machine can handle. It is private by construction, not by promise.
-        The same philosophy runs through every tool on BrowseryTools — read more in{" "}
+        The same philosophy runs through every tool on Pghpegh — read more in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           why browser-based tools are the safest way to handle your data
         </a>

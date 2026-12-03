@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "todo | BrowseryTools";
+export const alt = "todo | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

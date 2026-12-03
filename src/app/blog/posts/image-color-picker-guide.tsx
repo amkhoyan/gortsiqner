@@ -12,7 +12,7 @@ export default function Content() {
         get there is a <strong>color picker from image online</strong> that runs
         entirely in your browser. This guide explains how that works, why
         client-side picking matters, and how to use the{" "}
-        <a href="/tools/image-color-picker">BrowseryTools Image Color Picker</a>{" "}
+        <a href="/tools/image-color-picker">Pghpegh Image Color Picker</a>{" "}
         to pull HEX, RGB, and HSL values from any image in seconds.
       </p>
       <ToolCTA slug="image-color-picker" variant="inline" />

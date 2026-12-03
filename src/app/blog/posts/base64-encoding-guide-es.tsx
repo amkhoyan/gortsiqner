@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="base64" variant="inline" />
       <p>
         Puedes codificar y decodificar cualquier cadena Base64 al instante usando el{" "}
-        <a href="/tools/base64">Codificador/Decodificador Base64 de BrowseryTools</a> — gratis, sin registro y sin que
+        <a href="/tools/base64">Codificador/Decodificador Base64 de Pghpegh</a> — gratis, sin registro y sin que
         nada salga jamás de tu navegador.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
       </div>
       <p>
         La codificación Base64 de <code>"Man"</code> es <code>TWFu</code>. Puedes verificarlo usando la{" "}
-        <a href="/tools/base64">herramienta Base64 de BrowseryTools</a>. Cuando la longitud de la entrada no es múltiplo
+        <a href="/tools/base64">herramienta Base64 de Pghpegh</a>. Cuando la longitud de la entrada no es múltiplo
         de 3, se añaden caracteres de relleno (<code>=</code> o <code>==</code>) para llevar la salida a un múltiplo de
         4 caracteres. Por ejemplo, <code>"Ma"</code> se codifica como <code>TWE=</code> y <code>"M"</code>{" "}
         se codifica como <code>TQ==</code>.
@@ -193,7 +193,7 @@ data:
       </pre>
       <p>
         Para averiguar qué son realmente esos valores, pega <code>YWRtaW4=</code> en el{" "}
-        <a href="/tools/base64">Decodificador Base64 de BrowseryTools</a>. El resultado es <code>admin</code>. Pega{" "}
+        <a href="/tools/base64">Decodificador Base64 de Pghpegh</a>. El resultado es <code>admin</code>. Pega{" "}
         <code>cGFzc3dvcmQxMjM=</code> y obtienes <code>password123</code>. Kubernetes codifica en Base64 los valores
         secretos para un formato YAML seguro, no por seguridad — la seguridad real proviene del RBAC de Kubernetes y del
         cifrado en reposo, no de la codificación en sí.
@@ -217,7 +217,7 @@ data:
       <p>
         Base64URL se usa en JWTs, tokens OAuth y cualquier contexto donde la cadena codificada deba sobrevivir a la
         transmisión por URL sin codificación por porcentaje. La{" "}
-        <a href="/tools/base64">herramienta Base64 de BrowseryTools</a> admite tanto la variante estándar como la
+        <a href="/tools/base64">herramienta Base64 de Pghpegh</a> admite tanto la variante estándar como la
         variante segura para URL.
       </p>
 
@@ -319,12 +319,12 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       </pre>
       <p>
         Para una codificación o decodificación rápida y puntual sin escribir nada de código, la{" "}
-        <a href="/tools/base64">herramienta Base64 de BrowseryTools</a> es la opción más rápida — pega tu cadena, elige
+        <a href="/tools/base64">herramienta Base64 de Pghpegh</a> es la opción más rápida — pega tu cadena, elige
         codificar o decodificar y el resultado aparece al instante. No se envía nada a un servidor.
       </p>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Garantía de privacidad:</strong> el codificador y decodificador Base64 de BrowseryTools procesa todo
+        <strong>Garantía de privacidad:</strong> el codificador y decodificador Base64 de Pghpegh procesa todo
         localmente en tu navegador usando JavaScript. Si estás codificando datos sensibles — claves de API, secretos,
         configuración privada — nunca tocan un servidor. Tus datos se quedan en tu dispositivo.
       </div>
@@ -333,7 +333,7 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       <p>
         Tanto si estás decodificando un secreto de Kubernetes, inspeccionando la carga útil de un JWT, creando un data
         URI para una imagen en línea o simplemente sientes curiosidad por lo que contiene una cadena Base64 — el{" "}
-        <a href="/tools/base64">Codificador/Decodificador Base64 de BrowseryTools</a> lo resuelve con un solo clic. Pega
+        <a href="/tools/base64">Codificador/Decodificador Base64 de Pghpegh</a> lo resuelve con un solo clic. Pega
         tu entrada, obtén tu salida. Sin anuncios, sin registro, sin que ningún dato salga de tu dispositivo.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

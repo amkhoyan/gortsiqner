@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "wheel-of-names | BrowseryTools";
+export const alt = "wheel-of-names | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

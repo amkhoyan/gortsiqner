@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="base64" variant="inline" />
       <p>
         Sie können jede Base64-Zeichenkette sofort mit dem{" "}
-        <a href="/tools/base64">BrowseryTools Base64-Encoder/Decoder</a> kodieren und dekodieren — kostenlos, ohne
+        <a href="/tools/base64">Pghpegh Base64-Encoder/Decoder</a> kodieren und dekodieren — kostenlos, ohne
         Anmeldung, und nichts verlässt jemals Ihren Browser.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
       </div>
       <p>
         Die Base64-Kodierung von <code>"Man"</code> ist <code>TWFu</code>. Sie können das mit dem{" "}
-        <a href="/tools/base64">BrowseryTools Base64-Tool</a> überprüfen. Wenn die Eingabelänge kein Vielfaches von 3
+        <a href="/tools/base64">Pghpegh Base64-Tool</a> überprüfen. Wenn die Eingabelänge kein Vielfaches von 3
         ist, werden Auffüllzeichen (<code>=</code> oder <code>==</code>) angehängt, um die Ausgabe auf ein Vielfaches
         von 4 Zeichen zu bringen. Zum Beispiel kodiert <code>"Ma"</code> zu <code>TWE=</code> und <code>"M"</code>{" "}
         kodiert zu <code>TQ==</code>.
@@ -193,7 +193,7 @@ data:
       </pre>
       <p>
         Um herauszufinden, was diese Werte tatsächlich sind, fügen Sie <code>YWRtaW4=</code> in den{" "}
-        <a href="/tools/base64">BrowseryTools Base64-Decoder</a> ein. Das Ergebnis ist <code>admin</code>. Fügen Sie{" "}
+        <a href="/tools/base64">Pghpegh Base64-Decoder</a> ein. Das Ergebnis ist <code>admin</code>. Fügen Sie{" "}
         <code>cGFzc3dvcmQxMjM=</code> ein und Sie erhalten <code>password123</code>. Kubernetes kodiert Secret-Werte
         mit Base64 zur sicheren YAML-Formatierung, nicht zur Sicherheit — die eigentliche Sicherheit kommt von
         Kubernetes RBAC und der Verschlüsselung im Ruhezustand, nicht von der Kodierung selbst.
@@ -217,7 +217,7 @@ data:
       <p>
         Base64URL wird in JWTs, OAuth-Tokens und jedem Kontext verwendet, in dem die kodierte Zeichenkette die
         URL-Übertragung ohne Prozentkodierung überstehen muss. Das{" "}
-        <a href="/tools/base64">BrowseryTools Base64-Tool</a> unterstützt sowohl die Standard- als auch die
+        <a href="/tools/base64">Pghpegh Base64-Tool</a> unterstützt sowohl die Standard- als auch die
         URL-sichere Variante.
       </p>
 
@@ -317,12 +317,12 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       </pre>
       <p>
         Für schnelles Ad-hoc-Kodieren oder -Dekodieren, ohne Code zu schreiben, ist das{" "}
-        <a href="/tools/base64">BrowseryTools Base64-Tool</a> die schnellste Option — fügen Sie Ihre Zeichenkette ein,
+        <a href="/tools/base64">Pghpegh Base64-Tool</a> die schnellste Option — fügen Sie Ihre Zeichenkette ein,
         wählen Sie Kodieren oder Dekodieren, und das Ergebnis erscheint sofort. Nichts wird an einen Server gesendet.
       </p>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Datenschutzgarantie:</strong> Der BrowseryTools Base64-Encoder und -Decoder verarbeitet alles lokal in
+        <strong>Datenschutzgarantie:</strong> Der Pghpegh Base64-Encoder und -Decoder verarbeitet alles lokal in
         Ihrem Browser mithilfe von JavaScript. Wenn Sie sensible Daten kodieren — API-Schlüssel, Secrets, private
         Konfiguration —, berührt es niemals einen Server. Ihre Daten bleiben auf Ihrem Gerät.
       </div>
@@ -331,7 +331,7 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       <p>
         Ob Sie ein Kubernetes-Secret dekodieren, eine JWT-Nutzlast untersuchen, einen Daten-URI für ein Inline-Bild
         erstellen oder einfach neugierig sind, was eine Base64-Zeichenkette enthält — der{" "}
-        <a href="/tools/base64">BrowseryTools Base64-Encoder/Decoder</a> erledigt es mit einem einzigen Klick. Fügen
+        <a href="/tools/base64">Pghpegh Base64-Encoder/Decoder</a> erledigt es mit einem einzigen Klick. Fügen
         Sie Ihre Eingabe ein, erhalten Sie Ihre Ausgabe. Keine Werbung, keine Anmeldung, keine Daten, die Ihr Gerät
         verlassen.
       </p>

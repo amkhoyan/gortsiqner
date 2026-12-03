@@ -14,13 +14,16 @@
  * logical properties so the field hugs the start edge under dir="rtl" too.
  */
 
-import { CoffeeIcon, SearchIcon } from "lucide-react";
+import Link from "next/link";
+import { CodeIcon, SearchIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { roundedToolCount } from "@/lib/tools-config";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { SoundSwitcher } from "@/components/sound-switcher";
 import { openCommandPalette } from "./command-palette";
+import { BrandGlyph } from "./brand-glyph";
+import { BRAND_NAME, SOURCE_URL } from "@/lib/brand";
 import s from "./top-bar.module.css";
 
 const TOOL_COUNT = roundedToolCount();
@@ -32,6 +35,12 @@ export function TopBar() {
 
   return (
     <div className={s.bar} data-testid="top-bar">
+      <Link href="/" className={s.brand} aria-label={BRAND_NAME}>
+        <span className={s.brandGlyph}>
+          <BrandGlyph size={30} />
+        </span>
+        <span className={s.wordmark}>{BRAND_NAME}</span>
+      </Link>
       <button
         type="button"
         className={s.search}
@@ -55,12 +64,10 @@ export function TopBar() {
             <LanguageSwitcher />
           </span>
         </div>
-        {/* Plain <a>: /coffee server-redirects off-site to Stripe. See the
-            matching note in rail.tsx. */}
-        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-        <a className={s.coffee} href="/coffee">
-          <CoffeeIcon size={13} className={s.coffeeIcon} />
-          {t("coffee")}
+        {/* AGPL-3.0 §13: network users get a link to the source. */}
+        <a className={s.coffee} href={SOURCE_URL} target="_blank" rel="noreferrer">
+          <CodeIcon size={13} className={s.coffeeIcon} />
+          {tRail("github")}
         </a>
       </div>
     </div>

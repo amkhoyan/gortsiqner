@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="token-counter" variant="inline" />
       <p>
         Puedes usar el{" "}
-        <a href="/tools/token-counter">Contador de Tokens de BrowseryTools</a> —gratis, sin registro,
+        <a href="/tools/token-counter">Contador de Tokens de Pghpegh</a> —gratis, sin registro,
         todo se queda en tu navegador— para contar tokens de cualquier texto antes de enviarlo a una API.
       </p>
 
@@ -130,7 +130,7 @@ export default function Content() {
         con escritura no latina, tus estimaciones de costo derivadas de las pruebas en inglés
         infraestimará significativamente los costos reales de API. Mide siempre los recuentos de tokens
         con tu contenido real usando el{" "}
-        <a href="/tools/token-counter">Contador de Tokens de BrowseryTools</a> o una biblioteca de
+        <a href="/tools/token-counter">Contador de Tokens de Pghpegh</a> o una biblioteca de
         tokenizadores antes de hacer proyecciones de presupuesto.
       </p>
 
@@ -197,7 +197,7 @@ export default function Content() {
         El mejor hábito que puedes desarrollar al trabajar con APIs de LLM es contar tus tokens antes
         de comprometerte con una arquitectura o ir a producción. Pega tu prompt de sistema, un mensaje
         de usuario representativo y cualquier contexto que planees incluir en el{" "}
-        <a href="/tools/token-counter">Contador de Tokens de BrowseryTools</a>. Verás de inmediato si
+        <a href="/tools/token-counter">Contador de Tokens de Pghpegh</a>. Verás de inmediato si
         tu diseño está bien dentro de la ventana de contexto o peligrosamente cerca de ella —y tendrás
         los números necesarios para estimar los costos con precisión.
       </p>

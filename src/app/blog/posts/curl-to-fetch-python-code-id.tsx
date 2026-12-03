@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        <a href="/tools/curl-converter">BrowseryTools cURL Converter</a> melakukannya secara instan —
+        <a href="/tools/curl-converter">Pghpegh cURL Converter</a> melakukannya secara instan —
         tempel perintah cURL dan dapatkan kode bersih dalam JavaScript <code>fetch</code>, Python{" "}
         <code>requests</code>, Node.js, dan lainnya, semuanya di browsermu tanpa ada yang diunggah.
         Panduan ini menunjukkan pemetaan flag-ke-kode sehingga kamu bisa membaca dan mempercayai

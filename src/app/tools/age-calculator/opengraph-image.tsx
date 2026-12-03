@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "age-calculator | BrowseryTools";
+export const alt = "age-calculator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

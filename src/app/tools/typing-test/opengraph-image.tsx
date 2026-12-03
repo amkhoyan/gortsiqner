@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "typing-test | BrowseryTools";
+export const alt = "typing-test | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

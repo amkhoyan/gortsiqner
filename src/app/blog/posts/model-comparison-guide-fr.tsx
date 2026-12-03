@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="model-comparison" variant="inline" />
       <p>
         Vous pouvez utiliser l'{" "}
-        <a href="/tools/model-comparison">outil de comparaison de modèles BrowseryTools</a> — gratuit,
+        <a href="/tools/model-comparison">outil de comparaison de modèles Pghpegh</a> — gratuit,
         sans inscription, tout reste dans votre navigateur — pour comparer les modèles côte à côte sur
         les dimensions clés avant de prendre une décision.
       </p>
@@ -175,7 +175,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Testez avec l'{" "}
-          <a href="/tools/model-comparison">outil de comparaison de modèles BrowseryTools</a></strong> —
+          <a href="/tools/model-comparison">outil de comparaison de modèles Pghpegh</a></strong> —
           Voyez les spécifications, les tarifs et les tailles de fenêtres de contexte côte à côte pour
           rapidement réduire vos candidats avant de lancer votre suite de tests.
         </li>
@@ -216,7 +216,7 @@ export default function Content() {
         à votre barre de qualité au coût le plus bas, avec la fenêtre de contexte dont votre application
         a besoin, et la fiabilité qu'attendent vos utilisateurs. Commencez par comparer les spécifications
         et les tarifs avec l'{" "}
-        <a href="/tools/model-comparison">outil de comparaison de modèles BrowseryTools</a>, puis lancez
+        <a href="/tools/model-comparison">outil de comparaison de modèles Pghpegh</a>, puis lancez
         votre propre évaluation sur des exemples réels avant de vous engager sur un modèle en production.
       </p>
 

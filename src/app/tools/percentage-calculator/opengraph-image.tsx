@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "percentage-calculator | BrowseryTools";
+export const alt = "percentage-calculator | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

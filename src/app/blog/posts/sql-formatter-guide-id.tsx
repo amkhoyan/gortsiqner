@@ -19,7 +19,7 @@ export default function Content() {
         dioptimalkan dalam hitungan menit. Yang tidak diformat bisa membuang waktu berjam-jam.
       </p>
       <p>
-        <a href="/tools/sql-formatter">BrowseryTools SQL Formatter</a> memungkinkan Anda menempel
+        <a href="/tools/sql-formatter">Pghpegh SQL Formatter</a> memungkinkan Anda menempel
         query SQL apa pun dan langsung memformatnya dengan indentasi yang tepat, kata kunci huruf
         besar, dan pemisahan klausa — semua diproses secara lokal di browser Anda, tanpa query
         yang pernah dikirim ke server.
@@ -151,7 +151,7 @@ LIMIT 20;`}
         </li>
       </ul>
       <p>
-        Keduanya valid. Pilih satu dan gunakan secara konsisten dalam proyek. BrowseryTools SQL
+        Keduanya valid. Pilih satu dan gunakan secara konsisten dalam proyek. Pghpegh SQL
         Formatter menggunakan koma di belakang secara default, yang sesuai dengan mayoritas panduan
         gaya dan merupakan konvensi yang paling diharapkan pembaca.
       </p>
@@ -374,7 +374,7 @@ LIMIT 20;`}
         window function, dan fungsi string.
       </div>
 
-      <h2>Cara Menggunakan BrowseryTools SQL Formatter</h2>
+      <h2>Cara Menggunakan Pghpegh SQL Formatter</h2>
       <p>
         Menggunakan formatter hanya tiga langkah:
       </p>
@@ -402,7 +402,7 @@ LIMIT 20;`}
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Query Anda tetap privat:</strong> Query SQL sering mengandung detail skema, logika
-        bisnis, dan data yang tidak boleh meninggalkan lingkungan Anda. BrowseryTools SQL Formatter
+        bisnis, dan data yang tidak boleh meninggalkan lingkungan Anda. Pghpegh SQL Formatter
         berjalan 100% di browser Anda — query Anda tidak pernah dikirim ke server mana pun, tidak
         pernah dicatat, dan tidak pernah disimpan. Tempel query produksi dengan percaya diri.
       </div>

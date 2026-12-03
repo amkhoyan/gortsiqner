@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="prompt-formatter" variant="inline" />
       <p>
         Воспользуйтесь{" "}
-        <a href="/tools/prompt-formatter">Форматтером промптов BrowseryTools</a> — бесплатно,
+        <a href="/tools/prompt-formatter">Форматтером промптов Pghpegh</a> — бесплатно,
         без регистрации, всё остаётся в браузере — чтобы очистить, реструктурировать и
         доработать промпты перед отправкой их в любую AI-модель.
       </p>
@@ -194,7 +194,7 @@ Subject line + email body, under 150 words`}
 
       <h2>Использование Форматтера промптов</h2>
       <p>
-        <a href="/tools/prompt-formatter">Форматтер промптов BrowseryTools</a> помогает
+        <a href="/tools/prompt-formatter">Форматтер промптов Pghpegh</a> помогает
         применять эти техники, не запоминая каждое правило. Вставьте сырой промпт, выберите
         подходящую структуру и получите чистую, хорошо организованную версию, готовую к
         отправке в ChatGPT, Claude, Gemini или любую другую модель. Аккаунт не нужен, и

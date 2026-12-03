@@ -13,7 +13,7 @@ export default function Content() {
         aspectos mais impactantes e mais frequentemente violados da acessibilidade na web, e também
         um dos mais fáceis de corrigir quando você entende as regras. Este guia explica o padrão,
         a matemática, os erros comuns e como usar o{" "}
-        <a href="/tools/contrast-checker">Verificador de Contraste de Cores do BrowseryTools</a>{" "}
+        <a href="/tools/contrast-checker">Verificador de Contraste de Cores do Pghpegh</a>{" "}
         para verificar qualquer par de cores instantaneamente no seu navegador.
       </p>
 
@@ -392,10 +392,10 @@ L = 0.2126 × R_linear + 0.7152 × G_linear + 0.0722 × B_linear`}
         <li>Qualquer pessoa sob carga cognitiva — quando cansado ou distraído, alto contraste reduz erros de leitura</li>
       </ul>
 
-      <h2>Como Usar o Verificador de Contraste de Cores do BrowseryTools</h2>
+      <h2>Como Usar o Verificador de Contraste de Cores do Pghpegh</h2>
       <p>
         O{" "}
-        <a href="/tools/contrast-checker">Verificador de Contraste de Cores do BrowseryTools</a>{" "}
+        <a href="/tools/contrast-checker">Verificador de Contraste de Cores do Pghpegh</a>{" "}
         torna trivial verificar qualquer combinação de cores em relação aos padrões WCAG:
       </p>
       <ul>

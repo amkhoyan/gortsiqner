@@ -15,7 +15,7 @@ export default function Content() {
         Esa traducción es tediosa y propensa a errores. Los encabezados, los esquemas de autenticación,
         los cuerpos de solicitud y la codificación de URLs tienen que mapearse a las llamadas de método
         correctas en el lenguaje correcto. El{" "}
-        <a href="/tools/curl-converter">Conversor cURL de BrowseryTools</a> hace esto automáticamente
+        <a href="/tools/curl-converter">Conversor cURL de Pghpegh</a> hace esto automáticamente
         —pega un comando cURL y obtén el código equivalente en JavaScript fetch, Python requests,
         Node.js axios y más. Gratis, sin registro, todo se queda en tu navegador.
       </p>
@@ -176,7 +176,7 @@ const data = response.data;`}
         Esto es invaluable para la depuración: si la solicitud del navegador funciona pero la solicitud
         de tu código falla, pega ambas en una herramienta de diferencias y encuentra la diferencia de
         encabezado o cuerpo. También puedes pegar el cURL copiado directamente en el{" "}
-        <a href="/tools/curl-converter">Conversor cURL de BrowseryTools</a> para obtener el código
+        <a href="/tools/curl-converter">Conversor cURL de Pghpegh</a> para obtener el código
         equivalente en tu lenguaje preferido —el conversor maneja automáticamente todo el escapado,
         las comillas y la traducción de banderas.
       </p>
@@ -188,7 +188,7 @@ const data = response.data;`}
         leer cURL con fluidez —y a traducirlo con precisión al lenguaje en el que estás trabajando—
         es una habilidad práctica que rinde dividendos cada vez que integras una nueva API. Salta la
         tediosa traducción manual y usa el{" "}
-        <a href="/tools/curl-converter">Conversor cURL de BrowseryTools</a> para obtener código
+        <a href="/tools/curl-converter">Conversor cURL de Pghpegh</a> para obtener código
         limpio y ejecutable en segundos.
       </p>
       <ToolCTA slug="curl-converter" variant="card" />

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "depth-map | BrowseryTools";
+export const alt = "depth-map | Pghpegh";
 export const size = ogSize;
 export const contentType = ogContentType;
 

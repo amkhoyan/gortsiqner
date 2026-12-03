@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        Las herramientas basadas en el navegador como las de <strong>BrowseryTools</strong> operan según un principio fundamentalmente distinto: <em>tus datos nunca salen de tu dispositivo</em>. Entender por qué importa esa distinción podría proteger tu carrera, tu negocio y tu vida personal.
+        Las herramientas basadas en el navegador como las de <strong>Pghpegh</strong> operan según un principio fundamentalmente distinto: <em>tus datos nunca salen de tu dispositivo</em>. Entender por qué importa esa distinción podría proteger tu carrera, tu negocio y tu vida personal.
       </p>
 
       <h2>El coste oculto de las herramientas en la nube "gratuitas"</h2>
@@ -53,15 +53,15 @@ export default function Content() {
         Las herramientas "gratuitas" tienen que ganar dinero de algún modo. Cuando el producto es gratis, a menudo el producto eres tú. Los datos de usuario — incluidos los metadatos sobre los archivos que subes, la frecuencia de tus visitas e incluso el contenido de tus documentos — pueden venderse a corredores de datos, usarse para publicidad dirigida o licenciarse a empresas de investigación.
       </p>
 
-      <h2>Cómo BrowseryTools es diferente: todo se ejecuta en tu navegador</h2>
+      <h2>Cómo Pghpegh es diferente: todo se ejecuta en tu navegador</h2>
 
       <p>
-        BrowseryTools está construido en torno a un único principio arquitectónico: <strong>cero procesamiento en servidor</strong>. Cada cómputo sucede dentro de tu navegador usando JavaScript, las Web APIs y WebAssembly. Cuando usas una herramienta de BrowseryTools, el único servidor implicado es el que inicialmente entrega el código de la página web — después de eso, tu navegador hace todo el trabajo.
+        Pghpegh está construido en torno a un único principio arquitectónico: <strong>cero procesamiento en servidor</strong>. Cada cómputo sucede dentro de tu navegador usando JavaScript, las Web APIs y WebAssembly. Cuando usas una herramienta de Pghpegh, el único servidor implicado es el que inicialmente entrega el código de la página web — después de eso, tu navegador hace todo el trabajo.
       </p>
 
       {/* Visual comparison */}
       <div style={{margin: "32px 0"}}>
-        <h3>Herramienta en la nube vs. BrowseryTools: qué pasa realmente</h3>
+        <h3>Herramienta en la nube vs. Pghpegh: qué pasa realmente</h3>
 
         <div style={{display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginTop: "16px"}}>
           {/* Cloud Tool column */}
@@ -81,11 +81,11 @@ export default function Content() {
             </ol>
           </div>
 
-          {/* BrowseryTools column */}
+          {/* Pghpegh column */}
           <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "12px", padding: "20px"}}>
             <div style={{fontWeight: "700", color: "#16a34a", marginBottom: "12px", display: "flex", alignItems: "center", gap: "8px"}}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              BrowseryTools
+              Pghpegh
             </div>
             <ol style={{margin: 0, paddingLeft: "18px", fontSize: "14px", lineHeight: "1.8"}}>
               <li>Abres una herramienta en tu navegador</li>
@@ -103,13 +103,13 @@ export default function Content() {
       <h2>La tecnología detrás del procesamiento local</h2>
 
       <p>
-        Las herramientas de navegador centradas en la privacidad solo son posibles gracias a avances significativos en las capacidades de los navegadores web durante la última década. Así es como BrowseryTools aprovecha estas tecnologías:
+        Las herramientas de navegador centradas en la privacidad solo son posibles gracias a avances significativos en las capacidades de los navegadores web durante la última década. Así es como Pghpegh aprovecha estas tecnologías:
       </p>
 
       <h3>Eliminación de fondos: modelo de aprendizaje automático ONNX ejecutándose localmente</h3>
 
       <p>
-        Eliminar el fondo de una foto ha requerido tradicionalmente enviar tu imagen a un servicio de IA en la nube como Remove.bg. La <Link href="/tools/bg-removal">herramienta de eliminación de fondos</Link> de BrowseryTools ejecuta un modelo ONNX (Open Neural Network Exchange) comprimido directamente dentro de tu navegador usando el ONNX Runtime para Web. Tu foto es procesada por una red neuronal que se ejecuta en tu propia máquina — ningún píxel se transmite nunca a ninguna parte.
+        Eliminar el fondo de una foto ha requerido tradicionalmente enviar tu imagen a un servicio de IA en la nube como Remove.bg. La <Link href="/tools/bg-removal">herramienta de eliminación de fondos</Link> de Pghpegh ejecuta un modelo ONNX (Open Neural Network Exchange) comprimido directamente dentro de tu navegador usando el ONNX Runtime para Web. Tu foto es procesada por una red neuronal que se ejecuta en tu propia máquina — ningún píxel se transmite nunca a ninguna parte.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -119,7 +119,7 @@ export default function Content() {
       <h3>Generación de contraseñas: Web Crypto API</h3>
 
       <p>
-        Cuando usas el <Link href="/tools/password-generator">generador de contraseñas</Link>, BrowseryTools llama a <code>crypto.getRandomValues()</code> — una API nativa del navegador respaldada por el generador de números pseudoaleatorios criptográficamente seguro (CSPRNG) del sistema operativo. Esta es la misma fuente de entropía que usan los sistemas operativos para las claves criptográficas. La contraseña generada se calcula íntegramente en memoria y se te muestra. Nunca se envía a ninguna parte.
+        Cuando usas el <Link href="/tools/password-generator">generador de contraseñas</Link>, Pghpegh llama a <code>crypto.getRandomValues()</code> — una API nativa del navegador respaldada por el generador de números pseudoaleatorios criptográficamente seguro (CSPRNG) del sistema operativo. Esta es la misma fuente de entropía que usan los sistemas operativos para las claves criptográficas. La contraseña generada se calcula íntegramente en memoria y se te muestra. Nunca se envía a ninguna parte.
       </p>
 
       <h3>Hashing: SubtleCrypto de la Web Crypto API</h3>
@@ -143,7 +143,7 @@ export default function Content() {
             <tr style={{background: "rgba(99,102,241,0.1)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700"}}>Característica</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#ef4444"}}>Herramienta en la nube</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>BrowseryTools</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Pghpegh</th>
             </tr>
           </thead>
           <tbody>
@@ -201,25 +201,25 @@ export default function Content() {
       <h3>"¿Está este enfoque realmente probado para tareas de IA como la eliminación de fondos?"</h3>
 
       <p>
-        Sí. El ONNX Runtime para Web y TensorFlow.js han hecho posible ejecutar redes neuronales sofisticadas localmente. La aceleración por WebGPU (disponible en versiones recientes de Chrome y Firefox) puede acelerar drásticamente la inferencia del modelo. La calidad de la eliminación local de fondos de BrowseryTools iguala a la de muchos servicios en la nube precisamente porque el modelo subyacente es el mismo — solo difiere el entorno de ejecución.
+        Sí. El ONNX Runtime para Web y TensorFlow.js han hecho posible ejecutar redes neuronales sofisticadas localmente. La aceleración por WebGPU (disponible en versiones recientes de Chrome y Firefox) puede acelerar drásticamente la inferencia del modelo. La calidad de la eliminación local de fondos de Pghpegh iguala a la de muchos servicios en la nube precisamente porque el modelo subyacente es el mismo — solo difiere el entorno de ejecución.
       </p>
 
       <h3>"¿Cómo sé que no se están enviando datos en secreto?"</h3>
 
       <p>
-        Puedes verificarlo tú mismo. Abre las Herramientas para Desarrolladores de tu navegador (F12), ve a la pestaña Red y observa las peticiones mientras usas cualquier herramienta de BrowseryTools. No verás ninguna petición saliente que contenga tus datos. Esta transparencia es algo que ningún servicio en la nube de código cerrado puede ofrecer.
+        Puedes verificarlo tú mismo. Abre las Herramientas para Desarrolladores de tu navegador (F12), ve a la pestaña Red y observa las peticiones mientras usas cualquier herramienta de Pghpegh. No verás ninguna petición saliente que contenga tus datos. Esta transparencia es algo que ningún servicio en la nube de código cerrado puede ofrecer.
       </p>
 
-      <h2>Una nota sobre las propias prácticas de datos de BrowseryTools</h2>
+      <h2>Una nota sobre las propias prácticas de datos de Pghpegh</h2>
 
       <p>
-        BrowseryTools no usa cuentas de usuario, ni cookies de rastreo, ni analíticas de terceros que reciban los datos de tus archivos. El sitio usa registros de acceso de servidor web estándar (como cualquier sitio web) y puede usar analíticas respetuosas con la privacidad para entender el tráfico agregado — pero el contenido de tu trabajo, archivos, contraseñas y documentos nunca toca un servidor de BrowseryTools. Jamás.
+        Pghpegh no usa cuentas de usuario, ni cookies de rastreo, ni analíticas de terceros que reciban los datos de tus archivos. El sitio usa registros de acceso de servidor web estándar (como cualquier sitio web) y puede usar analíticas respetuosas con la privacidad para entender el tráfico agregado — pero el contenido de tu trabajo, archivos, contraseñas y documentos nunca toca un servidor de Pghpegh. Jamás.
       </p>
 
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1))", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>🔒</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Prueba BrowseryTools — Tus datos se quedan contigo</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Prueba Pghpegh — Tus datos se quedan contigo</h2>
         <p style={{margin: "0 0 20px", color: "inherit", opacity: 0.8, maxWidth: "480px", marginLeft: "auto", marginRight: "auto"}}>
           Más de 70 herramientas gratuitas — editores de imágenes, utilidades para desarrolladores, herramientas de texto, conversores y más — todas ejecutándose al 100% en tu navegador. Sin registro. Sin subidas. Sin anuncios.
         </p>

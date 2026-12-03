@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="jwt-decoder" variant="inline" />
       <p>
-        <a href="/tools/jwt-decoder">Decoder JWT BrowseryTools</a> memungkinkan Anda menempel token JWT apa
+        <a href="/tools/jwt-decoder">Decoder JWT Pghpegh</a> memungkinkan Anda menempel token JWT apa
         pun dan langsung melihat header, payload, dan status kedaluwarsa yang telah didekode — semua di
         browser Anda, dengan token tidak pernah meninggalkan perangkat Anda.
       </p>
@@ -186,7 +186,7 @@ export default function Content() {
         (hari atau minggu) lebih nyaman tetapi lebih berbahaya jika dikompromikan.
       </p>
       <p>
-        <a href="/tools/jwt-decoder">Decoder JWT BrowseryTools</a> secara otomatis membaca klaim{" "}
+        <a href="/tools/jwt-decoder">Decoder JWT Pghpegh</a> secara otomatis membaca klaim{" "}
         <code>exp</code>{" "}
         dan <code>iat</code> dan menampilkannya sebagai tanggal yang dapat dibaca manusia di samping
         timestamp Unix mentah, sehingga Anda tidak perlu melakukan matematika mental secara manual.
@@ -274,7 +274,7 @@ export default function Content() {
         klaim (seperti menampilkan nama pengguna di UI), tidak pernah untuk membuat keputusan otorisasi.
       </div>
 
-      <h2>Cara Menggunakan Decoder JWT BrowseryTools</h2>
+      <h2>Cara Menggunakan Decoder JWT Pghpegh</h2>
       <p>
         Buka <a href="/tools/jwt-decoder">Decoder JWT</a> dan tempel token Anda ke kolom input. Alat ini
         segera memisahkan token pada dua titik dan menampilkan:
@@ -308,7 +308,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Token Anda tetap privat:</strong> Token JWT sering mengandung ID pengguna, alamat email,
-        peran, dan data pribadi lainnya. Decoder JWT BrowseryTools memproses token Anda sepenuhnya di
+        peran, dan data pribadi lainnya. Decoder JWT Pghpegh memproses token Anda sepenuhnya di
         browser Anda — tidak pernah dikirim ke server mana pun, tidak pernah dicatat, dan tidak pernah
         disimpan. Anda dapat dengan aman menempel token produksi untuk memeriksanya tanpa khawatir tentang
         eksposur. Setelah Anda menutup tab, semuanya hilang.
@@ -319,7 +319,7 @@ export default function Content() {
         Baik Anda men-debug token yang kedaluwarsa, memeriksa klaim dari penyedia OAuth, memeriksa peran
         apa yang telah diberikan kepada pengguna, atau sekadar mencoba memahami apa yang sebenarnya
         diterbitkan sistem autentikasi Anda —{" "}
-        <a href="/tools/jwt-decoder">Decoder JWT BrowseryTools</a> memberi Anda jawabannya secara instan.
+        <a href="/tools/jwt-decoder">Decoder JWT Pghpegh</a> memberi Anda jawabannya secara instan.
         Tanpa registrasi, tanpa ekstensi yang perlu dipasang, tanpa data yang dikirim ke mana pun.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

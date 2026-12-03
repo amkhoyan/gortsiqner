@@ -24,7 +24,7 @@ export default function Content() {
         Il existe une option bien plus simple que presque personne ne connaît : votre navigateur peut déjà le
         faire, sur tous les systèmes d&apos;exploitation, sans aucune installation. C&apos;est toute
         l&apos;idée derrière l&apos;outil{" "}
-        <a href="/tools/keep-awake">Keep Awake de BrowseryTools</a> — un seul onglet à ouvrir et un seul
+        <a href="/tools/keep-awake">Keep Awake de Pghpegh</a> — un seul onglet à ouvrir et un seul
         bouton à presser pour empêcher votre écran de se mettre en veille, sans application, sans compte et
         sans configuration.
       </p>
@@ -73,7 +73,7 @@ export default function Content() {
       </p>
       <p>
         <strong>Respectueux de la vie privée.</strong> L&apos;outil{" "}
-        <a href="/tools/keep-awake">Keep Awake de BrowseryTools</a> s&apos;exécute à 100&nbsp;% dans votre
+        <a href="/tools/keep-awake">Keep Awake de Pghpegh</a> s&apos;exécute à 100&nbsp;% dans votre
         navigateur. Il n&apos;y a aucun suivi analytique de ce que vous faites, aucun compte à créer, aucun
         serveur qui sache quand vous l&apos;avez activé. C&apos;est une page statique qui dialogue
         directement avec l&apos;API Wake Lock de votre navigateur.
@@ -169,7 +169,7 @@ export default function Content() {
       <p>
         L&apos;autre subtilité est que le verrou d&apos;éveil est libéré automatiquement lorsque l&apos;onglet
         est masqué. C&apos;est une protection de confidentialité et de batterie intégrée à l&apos;API.
-        L&apos;outil Keep Awake de BrowseryTools écoute le retour à la visibilité de l&apos;onglet et
+        L&apos;outil Keep Awake de Pghpegh écoute le retour à la visibilité de l&apos;onglet et
         réacquiert le verrou automatiquement — ainsi, si vous changez d&apos;onglet ou d&apos;application et
         revenez, le maintien en éveil reprend de manière transparente. Le seul moyen de l&apos;interrompre
         est de fermer ou de réduire complètement l&apos;ensemble du navigateur.
@@ -177,7 +177,7 @@ export default function Content() {
 
       <h2>Pourquoi aucun téléchargement, aucune publicité, aucun suivi</h2>
       <p>
-        Chaque outil de BrowseryTools suit la même philosophie : s&apos;exécuter entièrement dans le
+        Chaque outil de Pghpegh suit la même philosophie : s&apos;exécuter entièrement dans le
         navigateur, ne jamais téléverser de données, ne jamais exiger de compte, ne jamais afficher de
         publicité. Keep Awake en est un exemple particulièrement épuré. Il n&apos;y a littéralement rien à
         envoyer où que ce soit. L&apos;outil demande une autorisation à votre navigateur, le navigateur la
@@ -202,7 +202,7 @@ export default function Content() {
         ajoutez-le aux favoris ou partagez le lien avec un ami qui a la même frustration.
       </p>
       <p>
-        Et tant que vous y êtes, jetez un œil autour de vous. BrowseryTools propose des dizaines
+        Et tant que vous y êtes, jetez un œil autour de vous. Pghpegh propose des dizaines
         d&apos;autres utilitaires gratuits et respectueux de la vie privée qui s&apos;exécutent entièrement
         dans votre navigateur — d&apos;un{" "}
         <a href="/tools/pomodoro">minuteur Pomodoro</a> à un <a href="/tools/json-formatter">formateur JSON</a>,

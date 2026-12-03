@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         Вы можете воспользоваться{" "}
-        <a href="/tools/expense-tracker">трекером расходов BrowseryTools</a> — бесплатно, без
+        <a href="/tools/expense-tracker">трекером расходов Pghpegh</a> — бесплатно, без
         регистрации, все данные остаются в вашем браузере.
       </p>
 

@@ -16,7 +16,7 @@ export default function Content() {
         Model Context Protocol (MCP) es la respuesta de Anthropic a este problema: un estándar abierto
         que da a los modelos de IA una interfaz única y consistente para herramientas, archivos, bases
         de datos y servicios. Puedes usar el{" "}
-        <a href="/tools/mcp-config">Generador de Configuración MCP de BrowseryTools</a> —gratis, sin
+        <a href="/tools/mcp-config">Generador de Configuración MCP de Pghpegh</a> —gratis, sin
         registro, todo se queda en tu navegador— para construir y validar archivos de configuración MCP
         sin escribir JSON a mano.
       </p>
@@ -198,11 +198,11 @@ claude mcp list`}
         <code>npx -y @modelcontextprotocol/server-name@latest</code>.</li>
       </ul>
 
-      <h2>Genera Tu Configuración con BrowseryTools</h2>
+      <h2>Genera Tu Configuración con Pghpegh</h2>
       <p>
         Escribir JSON de MCP a mano es tedioso y fácil de equivocar —una coma que falta o una ruta
         entre comillas incorrectas hace que toda la configuración falle silenciosamente. El{" "}
-        <a href="/tools/mcp-config">Generador de Configuración MCP de BrowseryTools</a> te permite
+        <a href="/tools/mcp-config">Generador de Configuración MCP de Pghpegh</a> te permite
         seleccionar tus servidores, rellenar los parámetros necesarios y obtener un JSON válido y
         formateado listo para pegar en tu archivo de configuración de Claude Desktop o{" "}
         <code>.mcp.json</code>. Todo se ejecuta en tu navegador y no se almacenan credenciales.

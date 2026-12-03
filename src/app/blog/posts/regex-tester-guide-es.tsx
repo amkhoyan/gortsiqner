@@ -16,7 +16,7 @@ export default function Content() {
         regulares, se enfoca en el 20% de la sintaxis que maneja el 80% de los casos de uso reales:
         clases de caracteres, cuantificadores, anclas, grupos y banderas. A lo largo del camino, puedes
         probar cada ejemplo en el{" "}
-        <a href="/tools/regex-tester">Probador de Expresiones Regulares de BrowseryTools</a> —gratis,
+        <a href="/tools/regex-tester">Probador de Expresiones Regulares de Pghpegh</a> —gratis,
         sin registro, todo se queda en tu navegador.
       </p>
 
@@ -201,7 +201,7 @@ export default function Content() {
       </p>
       <p>
         El{" "}
-        <a href="/tools/regex-tester">Probador de Expresiones Regulares de BrowseryTools</a> te
+        <a href="/tools/regex-tester">Probador de Expresiones Regulares de Pghpegh</a> te
         permite escribir un patrón, pegar cadenas de prueba y ver todas las coincidencias resaltadas
         al instante. Se ejecuta completamente en tu navegador, por lo que puedes probar con datos
         reales —registros, entradas de usuario, cadenas de producción— sin enviar nada a un servidor.

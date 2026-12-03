@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return { title: "Post Not Found" };
 
   return {
-    title: `${post.title} | BrowseryTools Blog`,
+    title: `${post.title} | Pghpegh Blog`,
     description: post.description,
     keywords: post.tags,
     authors: [{ name: post.author }],
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       publishedTime: post.date,
       authors: [post.author],
       tags: post.tags,
-      siteName: "BrowseryTools",
+      siteName: "Pghpegh",
       url: `${BASE_URL}/blog/${slug}`,
     },
     twitter: {
@@ -75,7 +75,7 @@ function buildBlogPostingJsonLd(post: ReturnType<typeof getBlogPost>, slug: stri
     datePublished: post.date,
     dateModified: post.date,
     author: { "@type": "Organization", name: post.author, url: BASE_URL },
-    publisher: { "@type": "Organization", name: "BrowseryTools", url: BASE_URL },
+    publisher: { "@type": "Organization", name: "Pghpegh", url: BASE_URL },
     keywords: post.tags.join(", "),
     url: `${BASE_URL}/blog/${slug}`,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${BASE_URL}/blog/${slug}` },

@@ -15,7 +15,7 @@ export default function Content() {
         Panduan ini memotong kebisingan. Daripada mengkatalog setiap fitur regex, ini berfokus pada
         20% sintaks yang menangani 80% kasus penggunaan dunia nyata: karakter class, quantifier, anchor,
         grup, dan flag. Sepanjang jalan, Anda dapat menguji setiap contoh dalam{" "}
-        <a href="/tools/regex-tester">BrowseryTools Regex Tester</a> — gratis, tanpa pendaftaran,
+        <a href="/tools/regex-tester">Pghpegh Regex Tester</a> — gratis, tanpa pendaftaran,
         semuanya tetap di browser Anda.
       </p>
 
@@ -196,7 +196,7 @@ export default function Content() {
         loop ini — Anda melihat kecocokan yang disorot secara real-time saat Anda mengetik.
       </p>
       <p>
-        <a href="/tools/regex-tester">BrowseryTools Regex Tester</a> memungkinkan Anda menulis pola,
+        <a href="/tools/regex-tester">Pghpegh Regex Tester</a> memungkinkan Anda menulis pola,
         menempel string test, dan melihat semua kecocokan yang disorot secara instan. Ia berjalan
         sepenuhnya di browser Anda, sehingga Anda dapat menguji terhadap data nyata — log, input
         pengguna, string produksi — tanpa mengirim apa pun ke server.

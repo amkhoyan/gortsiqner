@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="lorem-ipsum" variant="inline" />
       <p>
         Puedes generar cualquier cantidad de texto Lorem Ipsum al instante con el{" "}
-        <a href="/tools/lorem-ipsum">Generador de Lorem Ipsum de BrowseryTools</a> — gratuito, sin
+        <a href="/tools/lorem-ipsum">Generador de Lorem Ipsum de Pghpegh</a> — gratuito, sin
         registro, todo se ejecuta en tu navegador.
       </p>
 
@@ -161,7 +161,7 @@ export default function Content() {
         está bien para propósitos de maquetación.
       </p>
       <p>
-        El <a href="/tools/lorem-ipsum">Generador de Lorem Ipsum de BrowseryTools</a> te permite
+        El <a href="/tools/lorem-ipsum">Generador de Lorem Ipsum de Pghpegh</a> te permite
         controlar la salida especificando el número de palabras, oraciones o párrafos que necesitas.
         Genera una única oración para un marcador de título, algunas oraciones para la descripción
         de una tarjeta, o varios párrafos para la maquetación de un artículo completo — todo en tu

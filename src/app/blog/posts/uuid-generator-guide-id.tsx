@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="uuid-generator" variant="inline" />
       <p>
         Kamu bisa menghasilkan UUID dan ID unik lainnya secara instan dengan{" "}
-        <a href="/tools/uuid-generator">BrowseryTools UUID Generator</a> — gratis, tanpa daftar,
+        <a href="/tools/uuid-generator">Pghpegh UUID Generator</a> — gratis, tanpa daftar,
         semuanya dibuat secara lokal di browsermu.
       </p>
 
@@ -179,7 +179,7 @@ nanoid(10);    // → "IRFa-VaY2b"  (custom length)`}
         indeks UUID non-berkluster, penaltinya tidak terlalu parah tetapi tetap nyata pada skala
         besar. Solusi praktisnya: gunakan UUID v7 atau CUID2 (yang meningkat secara monoton) dan
         masalah fragmentasi sebagian besar akan hilang. Gunakan{" "}
-        <a href="/tools/uuid-generator">BrowseryTools UUID Generator</a> untuk menghasilkan UUID
+        <a href="/tools/uuid-generator">Pghpegh UUID Generator</a> untuk menghasilkan UUID
         v7 guna menguji skemamu sebelum berkomitmen pada suatu format.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

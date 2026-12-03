@@ -20,7 +20,7 @@ export default function Content() {
       <p>
         Existe una opción mucho más sencilla que casi nadie conoce: tu navegador ya puede hacer esto, en
         cualquier sistema operativo, sin instalar nada. Esa es exactamente la idea detrás de la herramienta{" "}
-        <a href="/tools/keep-awake">Mantener Activo de BrowseryTools</a> — una sola pestaña que abres y un único
+        <a href="/tools/keep-awake">Mantener Activo de Pghpegh</a> — una sola pestaña que abres y un único
         botón que pulsas para evitar que tu pantalla se suspenda, sin aplicación, sin cuenta y sin configuración.
       </p>
 
@@ -63,7 +63,7 @@ export default function Content() {
       </p>
       <p>
         <strong>Respetuosa con la privacidad.</strong> La herramienta{" "}
-        <a href="/tools/keep-awake">Mantener Activo de BrowseryTools</a> se ejecuta al 100% en tu navegador. No hay
+        <a href="/tools/keep-awake">Mantener Activo de Pghpegh</a> se ejecuta al 100% en tu navegador. No hay
         analíticas que rastreen lo que haces, ni cuenta a la que registrarse, ni servidor que sepa cuándo la activaste.
         Es una página estática que se comunica directamente con la API Wake Lock de tu navegador.
       </p>
@@ -147,7 +147,7 @@ export default function Content() {
       </p>
       <p>
         La otra sutileza es que el bloqueo de pantalla se libera automáticamente cuando la pestaña queda oculta. Esto
-        es una salvaguarda de privacidad y batería incorporada en la API. La herramienta Mantener Activo de BrowseryTools
+        es una salvaguarda de privacidad y batería incorporada en la API. La herramienta Mantener Activo de Pghpegh
         está atenta a que la pestaña vuelva a ser visible y vuelve a adquirir el bloqueo automáticamente — así que si cambias
         de pestaña o de aplicación y vuelves, el modo mantener activo se reanuda sin interrupciones. La única forma de romperlo
         es cerrar o minimizar por completo todo el navegador.
@@ -155,7 +155,7 @@ export default function Content() {
 
       <h2>Por qué sin descargas, sin anuncios, sin rastreo</h2>
       <p>
-        Cada herramienta de BrowseryTools sigue la misma filosofía: ejecutarse íntegramente en el navegador, nunca subir
+        Cada herramienta de Pghpegh sigue la misma filosofía: ejecutarse íntegramente en el navegador, nunca subir
         datos, nunca requerir una cuenta, nunca mostrar anuncios. Mantener Activo es un ejemplo especialmente limpio. Literalmente
         no hay nada que enviar a ninguna parte. La herramienta le pide a tu navegador un permiso, el navegador se lo pide
         a tu sistema operativo, y esa es toda la transacción. No hay datos que te identifiquen, ni evento de analítica,
@@ -175,7 +175,7 @@ export default function Content() {
         comparte el enlace con un amigo que tenga la misma frustración.
       </p>
       <p>
-        Y ya que estás aquí, echa un vistazo. BrowseryTools tiene decenas de otras utilidades gratuitas y
+        Y ya que estás aquí, echa un vistazo. Pghpegh tiene decenas de otras utilidades gratuitas y
         respetuosas con la privacidad que se ejecutan íntegramente en tu navegador — desde un{" "}
         <a href="/tools/pomodoro">temporizador Pomodoro</a> hasta un <a href="/tools/json-formatter">formateador de JSON</a>,
         un <a href="/tools/password-generator">generador de contraseñas</a>, un{" "}

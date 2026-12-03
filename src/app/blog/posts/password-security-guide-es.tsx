@@ -214,13 +214,13 @@ export default function Content() {
 
       <h2>Comprueba la fortaleza de tu contraseña actual al instante</h2>
       <p>
-        Antes de cambiar nada, conviene entender exactamente lo fuertes que son tus contraseñas actuales. BrowseryTools
+        Antes de cambiar nada, conviene entender exactamente lo fuertes que son tus contraseñas actuales. Pghpegh
         ofrece un verificador de fortaleza de contraseñas gratuito y privado que analiza tu contraseña localmente — los
         caracteres que escribes nunca salen de tu navegador.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Pruébalo ahora:</strong> ve al{" "}
-        <a href="/tools/password-strength">Verificador de fortaleza de contraseñas de BrowseryTools</a> para ver
+        <a href="/tools/password-strength">Verificador de fortaleza de contraseñas de Pghpegh</a> para ver
         exactamente qué puntuación obtienen tus contraseñas. La herramienta comprueba la longitud, la diversidad de
         caracteres, los patrones comunes y las coincidencias con el diccionario — y te dice cuánto tardaría realmente
         en descifrarse.
@@ -237,7 +237,7 @@ export default function Content() {
         predecibles. La solución es dejar que una máquina genere la aleatoriedad por ti.
       </p>
       <p>
-        El <a href="/tools/password-generator">Generador de contraseñas de BrowseryTools</a> crea contraseñas
+        El <a href="/tools/password-generator">Generador de contraseñas de Pghpegh</a> crea contraseñas
         criptográficamente aleatorias usando el generador seguro de números aleatorios integrado en tu navegador.
         Puedes personalizar:
       </p>
@@ -248,7 +248,7 @@ export default function Content() {
         <li>El número de contraseñas a generar a la vez</li>
       </ul>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Garantía de privacidad:</strong> el generador de contraseñas de BrowseryTools se ejecuta por completo
+        <strong>Garantía de privacidad:</strong> el generador de contraseñas de Pghpegh se ejecuta por completo
         en tu navegador usando la Web Crypto API. Ninguna contraseña se transmite jamás a ningún servidor. La generación
         ocurre en tu dispositivo, solo para tus ojos.
       </div>
@@ -317,7 +317,7 @@ export default function Content() {
       <h2>Empieza ahora mismo — solo lleva 2 minutos</h2>
       <p>
         No necesitas revisarlo todo de golpe. Empieza por tus cuentas más críticas: correo electrónico, banca y tus
-        redes sociales principales. Reemplaza esas contraseñas primero con el Generador de contraseñas de BrowseryTools,
+        redes sociales principales. Reemplaza esas contraseñas primero con el Generador de contraseñas de Pghpegh,
         y luego comprueba la fortaleza de las que ya tienes con el Verificador de fortaleza de contraseñas.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>
@@ -341,7 +341,7 @@ export default function Content() {
       </div>
       <p>
         Ambas herramientas se ejecutan por completo en tu navegador. Tus contraseñas nunca se transmiten, registran ni
-        almacenan en ningún lugar fuera de tu propio dispositivo. Esa es la promesa de BrowseryTools — herramientas
+        almacenan en ningún lugar fuera de tu propio dispositivo. Esa es la promesa de Pghpegh — herramientas
         potentes que respetan de verdad tu privacidad.
       </p>
       <ToolCTA slug="password-strength" variant="card" />

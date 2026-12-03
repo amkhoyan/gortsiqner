@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Existe um jeito mais simples. Você pode{" "}
         <a href="/tools/meme-generator">criar um meme online de graça</a> diretamente no seu navegador com o
-        Gerador de Memes do BrowseryTools — sem conta, sem envio, sem marca-d'água. Você insere uma imagem, digita
+        Gerador de Memes do Pghpegh — sem conta, sem envio, sem marca-d'água. Você insere uma imagem, digita
         seu texto, arrasta para onde quiser e baixa um PNG limpo. Tudo roda localmente no seu dispositivo, o que
         significa que sua imagem nunca sai do seu computador.
       </p>
@@ -72,7 +72,7 @@ export default function Content() {
         <strong>Nada é enviado.</strong> O maior motivo para fazer memes no navegador é a privacidade. Muitos
         criadores de memes online enviam silenciosamente sua imagem para os servidores deles para renderizar o
         texto, o que significa que uma captura de tela privada ou uma foto da sua equipe agora está na
-        infraestrutura de outra pessoa. O Gerador de Memes do BrowseryTools faz todo o desenho em um elemento{" "}
+        infraestrutura de outra pessoa. O Gerador de Memes do Pghpegh faz todo o desenho em um elemento{" "}
         <code>&lt;canvas&gt;</code> local. Sua imagem é lida na memória, composta na sua máquina e exportada na sua
         máquina. Nenhuma requisição de rede leva sua foto a lugar nenhum.
       </p>
@@ -125,7 +125,7 @@ export default function Content() {
         imagem, seu texto e um PNG limpo no final.
       </p>
       <p>
-        Já que está por aqui, explore o resto do BrowseryTools. Se precisar reduzir o tamanho do seu meme antes de
+        Já que está por aqui, explore o resto do Pghpegh. Se precisar reduzir o tamanho do seu meme antes de
         postar, experimente a ferramenta de <a href="/tools/image-compression">Compressão de Imagens</a>. Para
         mudar o formato dele, use o <a href="/tools/image-converter">Conversor de Formato</a>. Para
         redimensioná-lo para uma plataforma específica, o <a href="/tools/image-resizer">Redimensionador de

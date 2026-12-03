@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="calculator" variant="inline" />
       <p>
-        La <a href="/tools/calculator">calculatrice scientifique BrowseryTools</a> vous donne
+        La <a href="/tools/calculator">calculatrice scientifique Pghpegh</a> vous donne
         exactement cela : une calculatrice gratuite, dans le navigateur, avec les fonctions
         avancées dont vous avez besoin, sans installation ni inscription. Ce guide explique ce
         qu'une calculatrice scientifique apporte en plus d'une calculatrice basique, les boutons
@@ -93,7 +93,7 @@ export default function Content() {
         pas de piles, pas de recherche de l'appareil physique dans un tiroir. Elle fonctionne
         de manière identique sur votre ordinateur portable, votre téléphone et un ordinateur
         emprunté. Et comme tout s'exécute dans votre navigateur, rien de ce que vous tapez
-        n'est envoyé à un serveur. La même approche locale sous-tend chaque outil BrowseryTools ;
+        n'est envoyé à un serveur. La même approche locale sous-tend chaque outil Pghpegh ;
         pour un aperçu complet, consultez notre{" "}
         <a href="/blog/best-free-developer-tools-browser">guide des outils gratuits basés sur le navigateur</a>.
       </p>
@@ -123,7 +123,7 @@ export default function Content() {
       <p>
         Ouvrez la <a href="/tools/calculator">calculatrice scientifique</a> pour la trigonométrie,
         les logarithmes, les puissances et les constantes dans n'importe quel navigateur. Pour
-        les calculs du quotidien, BrowseryTools dispose également d'une{" "}
+        les calculs du quotidien, Pghpegh dispose également d'une{" "}
         <a href="/tools/percentage-calculator">calculatrice de pourcentages</a> et d'une{" "}
         <a href="/tools/loan-calculator">calculatrice de prêt</a> — et si vous avez besoin de
         décoder un chiffre romain, le{" "}

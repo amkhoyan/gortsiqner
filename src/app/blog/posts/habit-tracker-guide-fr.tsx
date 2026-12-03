@@ -289,9 +289,9 @@ export default function Content() {
         être hors ligne.
       </p>
 
-      <h2>Comment fonctionne le Suivi d'habitudes BrowseryTools</h2>
+      <h2>Comment fonctionne le Suivi d'habitudes Pghpegh</h2>
       <p>
-        Le <a href="/tools/habit-tracker">Suivi d'habitudes BrowseryTools</a> est conçu autour des
+        Le <a href="/tools/habit-tracker">Suivi d'habitudes Pghpegh</a> est conçu autour des
         principes ci-dessus — suffisamment simple pour que vous l'utilisiez réellement, suffisamment
         complet pour faire tout ce qu'un suivi d'habitudes doit faire.
       </p>
@@ -328,7 +328,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Vos données d'habitudes ne quittent jamais votre appareil.</strong> Le Suivi d'habitudes
-        BrowseryTools stocke tout dans le localStorage de votre navigateur. Rien n'est envoyé à un
+        Pghpegh stocke tout dans le localStorage de votre navigateur. Rien n'est envoyé à un
         quelconque serveur, aucun compte n'est requis, et personne — y compris nous — ne peut voir quelles
         habitudes vous suivez. Vos routines privées restent privées.
       </div>
