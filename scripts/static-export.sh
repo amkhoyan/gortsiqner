@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+# Builds a STATIC test copy of Pghpegh for plain static hosting (e.g. GitHub
+# Pages under a sub-path). The real app is server-rendered; this build trades
+# some features for zero-server hosting:
+#   - Armenian (default locale) pages only; other languages switch client-side
+#     on the same page, but /en/... style URLs are not generated
+#   - no blog, middleware, redirects, llms.txt, sitemap or per-tool OG images
+#   - ffmpeg and tesseract engines load from jsDelivr instead of being bundled
+#   - pages are marked noindex (testing deploy)
+#
+# Usage: BASE_PATH=/personalwebsite/pghpegh OUT=/path/to/out scripts/static-export.sh
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+BASE_PATH="${BASE_PATH:?set BASE_PATH, e.g. /personalwebsite/pghpegh}"
+OUT="${OUT:?set OUT to the output directory}"
+WORK="$(mktemp -d)"
+trap 'rm -rf "$WORK"' EXIT
+
+tar -C "$ROOT" --exclude=./node_modules --exclude=./.next --exclude=./.git --exclude=./out -cf - . | tar -C "$WORK" -xf -
+ln -s "$ROOT/node_modules" "$WORK/node_modules"
+cd "$WORK"
+
+# Server-only routes and features.
+rm -rf src/middleware.ts "src/app/[locale]" src/app/coffee src/app/gh src/app/x \
+  src/app/llms.txt src/app/llms-full.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts \
+  public/ffmpeg public/tesseract src/app/blog
+find src/app -name 'opengraph-image.tsx' -delete -o -name 'twitter-image.tsx' -delete
+
+# Request-time locale lookups become the default locale.
+python3 - "$BASE_PATH" <<'PY'
+import re, sys, pathlib
+base = sys.argv[1]
+def sub(path, pairs):
+    p = pathlib.Path(path); s = p.read_text()
+    for a, b in pairs:
+        if a not in s: sys.exit(f"static-export: pattern not found in {path}: {a}")
+        s = s.replace(a, b)
+    p.write_text(s)
+stub_cookies = '({ get: (_: string) => undefined as { value: string } | undefined })'
+sub("src/app/layout.tsx", [("await headers()", "new Headers()"), ("(await cookies())", stub_cookies),
+    ("  robots: {\n    index: true,\n    follow: true,", "  robots: {\n    index: false,\n    follow: false,")])
+sub("src/components/tool-seo/tool-seo-content.tsx", [("(await headers())", "new Headers()"), ("(await cookies())", stub_cookies)])
+sub("src/lib/cluster-chrome.ts", [("await cookies()", stub_cookies)])
+# Absolute public-asset URLs need the sub-path prefix.
+for f in ["src/components/PDFTools.tsx", "src/components/pdf-preview.tsx", "src/lib/pdf/layout/index.ts",
+          "src/lib/pdf/pdfjs-doc.ts", "src/lib/word/dictionary.ts", "src/lib/subtitles/jassub.ts",
+          "src/lib/subtitles/rasterize.ts", "src/lib/media/gif-encode.ts", "src/app/tools/phone-mockups/page.tsx"]:
+    p = pathlib.Path(f); s = p.read_text()
+    s2 = re.sub(r'(["\'`])/(pdf\.worker|wordlist|jassub|gif\.worker|mockup_templates)', lambda m: m.group(1) + base + "/" + m.group(2), s)
+    if s2 == s: sys.exit(f"static-export: no asset path rewritten in {f}")
+    p.write_text(s2)
+sub("src/lib/media/ffmpeg.ts", [('const baseURL = "/ffmpeg";', 'const baseURL = "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd";')])
+# No locale-prefixed pages exist in this build: switch language in place.
+sub("src/components/language-switcher.tsx", [("              router.push(hrefFor(code));\n", ""),
+    ("const searchParams = useSearchParams();", "const searchParams = null as URLSearchParams | null;")])
+# Legacy ?search= redirect needs request-time search params.
+sub("src/app/(home)/page.tsx", [("const params = await searchParams;", "void searchParams;\n  const params: { search?: string } = {};")])
+# useSearchParams() needs a Suspense boundary under static export; read the
+# query string directly instead (client-only component).
+sub("src/components/InvoiceGenerator.tsx", [("const searchParams = useSearchParams();",
+    "const [searchParams] = useState(() => new URLSearchParams(typeof window === \"undefined\" ? \"\" : window.location.search));")])
+sub("src/components/ImageToText.tsx", [('        workerPath: "/tesseract/worker.min.js",\n        corePath: "/tesseract/",\n', '')])
+PY
+
+# Static-export Next config (no headers/redirects; those need a server).
+python3 - "$BASE_PATH" <<'PY'
+import sys, pathlib
+p = pathlib.Path("next.config.ts"); s = p.read_text()
+start = s.index("  async headers()"); end = s.index("  productionBrowserSourceMaps")
+s = s[:start] + f'  output: "export",\n  basePath: "{sys.argv[1]}",\n  trailingSlash: true,\n' + s[end:]
+s = s.replace("  images: {", "  images: {\n    unoptimized: true,", 1)
+p.write_text(s)
+PY
+
+NEXT_TELEMETRY_DISABLED=1 npx next build --webpack
+rm -rf "$OUT" && mkdir -p "$OUT" && cp -r out/. "$OUT/"
+touch "$OUT/.nojekyll"
+echo "static export written to $OUT"

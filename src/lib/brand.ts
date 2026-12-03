@@ -8,5 +8,5 @@
 export const BRAND_NAME = "Պղպեղ";
 export const BRAND_LATIN = "Pghpegh";
 export const UPSTREAM_URL = "https://github.com/aghyad97/browserytools";
-// TODO: replace with this fork's public repository URL before deploying.
-export const SOURCE_URL = UPSTREAM_URL;
+// This fork's public source (AGPL-3.0 §13 source offer).
+export const SOURCE_URL = "https://github.com/amkhoyan/pghpegh";

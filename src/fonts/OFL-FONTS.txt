@@ -1,0 +1,3 @@
+Bricolage Grotesque, Unbounded and Noto Sans Armenian are licensed under the
+SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+Variable-weight subsets downloaded from Google Fonts and self-hosted here.

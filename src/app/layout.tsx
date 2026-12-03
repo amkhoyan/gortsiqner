@@ -1,10 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Bricolage_Grotesque,
-  IBM_Plex_Sans_Arabic,
-  Noto_Sans_Armenian,
-  Unbounded,
-} from "next/font/google";
+import { IBM_Plex_Sans_Arabic } from "next/font/google";
 import localFont from "next/font/local";
 import { cookies, headers } from "next/headers";
 import "./globals.css";
@@ -21,30 +16,31 @@ import {
 } from "@/lib/locales";
 import { loadMessages } from "@/lib/messages";
 
-// Pghpegh type system: Bricolage Grotesque (Latin body), Noto Sans Armenian
-// (Armenian glyphs for every weight), Unbounded (chunky Latin display face).
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin", "latin-ext"],
+// Pghpegh type system, self-hosted variable fonts (SIL OFL, see
+// src/fonts/OFL-FONTS.txt): Bricolage Grotesque (Latin body), Noto Sans
+// Armenian (Armenian glyphs), Unbounded (chunky Latin display face). No
+// metric-matched fallback font: it would claim Armenian glyphs from a system
+// font before Noto Sans Armenian gets a chance.
+const bricolage = localFont({
+  src: "../fonts/BricolageGrotesque-latin.woff2",
+  weight: "200 800",
   variable: "--font-body-latin",
   display: "swap",
-  // No metric-matched local fallback: it would claim Armenian glyphs from a
-  // system font before Noto Sans Armenian gets a chance.
   adjustFontFallback: false,
-  fallback: [],
 });
-const notoArmenian = Noto_Sans_Armenian({
-  subsets: ["armenian", "latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+const notoArmenian = localFont({
+  src: "../fonts/NotoSansArmenian-armenian.woff2",
+  weight: "100 900",
   variable: "--font-armenian",
   display: "swap",
+  adjustFontFallback: false,
 });
-const unbounded = Unbounded({
-  subsets: ["latin", "latin-ext"],
-  weight: ["500", "700", "900"],
+const unbounded = localFont({
+  src: "../fonts/Unbounded-latin.woff2",
+  weight: "200 900",
   variable: "--font-display-latin",
   display: "swap",
   adjustFontFallback: false,
-  fallback: [],
 });
 
 // Satoshi (Fontshare/ITF free license, self-hosted) — the wordmark face only.
