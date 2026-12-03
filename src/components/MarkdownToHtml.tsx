@@ -198,7 +198,7 @@ This converter supports **bold**, *italic*, ~~strikethrough~~, and \`inline code
 
 ### Links and Images
 
-[Visit ${tCommon("siteName")}](https://browserytools.com) — your favorite browser toolbox.
+[Visit ${tCommon("siteName")}](https://gortsiqner.xyz) — your favorite browser toolbox.
 
 ### Lists
 

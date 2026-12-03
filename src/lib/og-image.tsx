@@ -114,7 +114,7 @@ export function generateToolOgImage(slug: string): ImageResponse {
               marginLeft: 8,
             }}
           >
-            browserytools.com
+            gortsiqner.xyz
           </div>
         </div>
       </div>

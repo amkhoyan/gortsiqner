@@ -18,7 +18,7 @@ import {
   type ClusterMember,
 } from "@/lib/tool-clusters";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 function buildJsonLd({
   id,

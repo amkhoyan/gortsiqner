@@ -11,7 +11,7 @@ import { NETWORK_NOTES, dataProfileFor, touchesNetwork } from "@/lib/llms-data-p
 // for every tool. Generated from the live config — no backend.
 export const dynamic = "force-static";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 const DATA_PROFILE_LABEL: Record<string, string> = {
   "on-device": "on-device",

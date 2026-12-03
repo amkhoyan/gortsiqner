@@ -177,7 +177,7 @@ export function matchLocale(browserLang: string | undefined | null): Locale | nu
   return byPrefix ?? null;
 }
 
-export const SITE_URL = "https://browserytools.com";
+export const SITE_URL = "https://gortsiqner.xyz";
 
 /**
  * Request headers the middleware sets so server components (which cannot see

@@ -26,7 +26,7 @@ describe("/llms.txt", () => {
   it("lists every available, non-landing tool with its URL", async () => {
     const body = await textOf(getLlmsTxt());
     for (const tool of listedTools) {
-      expect(body, `missing ${tool.href}`).toContain(`https://browserytools.com${tool.href}`);
+      expect(body, `missing ${tool.href}`).toContain(`https://gortsiqner.xyz${tool.href}`);
       expect(body, `missing name for ${tool.href}`).toContain(tool.name);
     }
   });
@@ -43,7 +43,7 @@ describe("/llms.txt", () => {
     expect(body).toContain("## Collections");
     for (const cluster of TOOL_CLUSTERS) {
       expect(body, `missing hub ${cluster.id}`).toContain(
-        `https://browserytools.com${cluster.href}`,
+        `https://gortsiqner.xyz${cluster.href}`,
       );
     }
   });
@@ -70,7 +70,7 @@ describe("/llms.txt", () => {
     for (const slug of Object.keys(NETWORK_NOTES)) {
       const tool = listedTools.find((t) => t.href === `/tools/${slug}`);
       if (!tool) continue; // not in the public listing (shouldn't happen, but don't fail on it)
-      const lineStart = body.indexOf(`https://browserytools.com${tool.href})`);
+      const lineStart = body.indexOf(`https://gortsiqner.xyz${tool.href})`);
       expect(lineStart, `${slug} not found in body`).toBeGreaterThan(-1);
       const lineEnd = body.indexOf("\n", lineStart);
       const line = body.slice(lineStart, lineEnd === -1 ? undefined : lineEnd);
@@ -90,7 +90,7 @@ describe("/llms-full.txt", () => {
   it("lists every available, non-landing tool with its URL and data profile", async () => {
     const body = await textOf(getLlmsFullTxt());
     for (const tool of listedTools) {
-      expect(body, `missing ${tool.href}`).toContain(`https://browserytools.com${tool.href})`);
+      expect(body, `missing ${tool.href}`).toContain(`https://gortsiqner.xyz${tool.href})`);
     }
     expect(body).toContain("Data profile:");
   });
@@ -110,7 +110,7 @@ describe("/llms-full.txt", () => {
         expect(
           body,
           `cluster ${id} member ${member.slug} missing from llms-full.txt`,
-        ).toContain(`https://browserytools.com${member.href}`);
+        ).toContain(`https://gortsiqner.xyz${member.href}`);
       }
     }
   });

@@ -123,7 +123,7 @@ export default function OgImageGenerator() {
   const [subtitle, setSubtitle] = useState(
     "Create perfect 1200x630 Open Graph images right in your browser."
   );
-  const [author, setAuthor] = useState("browserytools.com");
+  const [author, setAuthor] = useState("gortsiqner.xyz");
   const [templateId, setTemplateId] = useState("midnight");
   const [background, setBackground] = useState<BackgroundKind>("gradient");
   // content value: default color-picker values (matching the "midnight"

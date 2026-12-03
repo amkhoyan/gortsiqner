@@ -4,7 +4,7 @@ import { getClusterChrome, getRequestLocale } from "./cluster-chrome";
 import { getLocaleConfig, hreflangLanguages, ogAlternateLocales } from "./locales";
 import { getCluster, type ClusterId } from "./tool-clusters";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 /**
  * Per-hub metadata.

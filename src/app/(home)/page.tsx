@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://browserytools.com",
+    url: "https://gortsiqner.xyz",
     title: "Browser Tools - Free Online Tools for Productivity",
     description:
       "Discover 30+ free browser-based tools for productivity. No servers, full privacy. Image tools, file converters, text utilities, and more.",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     images: ["/og-image.png"],
   },
   alternates: {
-    canonical: "https://browserytools.com",
+    canonical: "https://gortsiqner.xyz",
   },
   category: "technology",
 };

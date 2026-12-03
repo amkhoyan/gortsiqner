@@ -4,7 +4,7 @@ import { middleware } from "@/middleware";
 
 describe("middleware", () => {
   it("redirects the default-locale prefix", () => {
-    const res = middleware(new NextRequest("https://browserytools.com/hy/tools/depth-map"));
+    const res = middleware(new NextRequest("https://gortsiqner.xyz/hy/tools/depth-map"));
     expect(res.status).toBe(308);
     expect(new URL(res.headers.get("location")!).pathname).toBe("/tools/depth-map");
   });

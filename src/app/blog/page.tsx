@@ -7,7 +7,7 @@ export const metadata = {
   title: "Blog — Privacy, Security & Free Tool Guides | Gortsikner",
   description: "Learn how to protect your privacy online, use free browser tools without uploading data, and master essential developer and productivity tools.",
   alternates: {
-    canonical: "https://browserytools.com/blog",
+    canonical: "https://gortsiqner.xyz/blog",
     languages: hreflangLanguages("/blog"),
   },
 };

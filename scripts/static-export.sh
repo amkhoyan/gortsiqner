@@ -8,10 +8,14 @@
 #   - ffmpeg and tesseract engines load from jsDelivr instead of being bundled
 #   - pages are marked noindex (testing deploy)
 #
-# Usage: BASE_PATH=/personalwebsite/gortsiqner OUT=/path/to/out scripts/static-export.sh
+# Usage: OUT=/path/to/out [BASE_PATH=/sub/path] [CNAME=example.com] [INDEXABLE=1] scripts/static-export.sh
+#   BASE_PATH  empty (default) for a site at the domain root
+#   CNAME      writes a CNAME file for GitHub Pages custom domains
+#   INDEXABLE  set to 1 to let search engines index the site
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-BASE_PATH="${BASE_PATH:?set BASE_PATH, e.g. /personalwebsite/gortsiqner}"
+BASE_PATH="${BASE_PATH:-}"
+export INDEXABLE="${INDEXABLE:-0}"
 OUT="${OUT:?set OUT to the output directory}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
@@ -37,8 +41,11 @@ def sub(path, pairs):
         s = s.replace(a, b)
     p.write_text(s)
 stub_cookies = '({ get: (_: string) => undefined as { value: string } | undefined })'
-sub("src/app/layout.tsx", [("await headers()", "new Headers()"), ("(await cookies())", stub_cookies),
-    ("  robots: {\n    index: true,\n    follow: true,", "  robots: {\n    index: false,\n    follow: false,")])
+import os
+layout = [("await headers()", "new Headers()"), ("(await cookies())", stub_cookies)]
+if os.environ.get("INDEXABLE") != "1":
+    layout.append(("  robots: {\n    index: true,\n    follow: true,", "  robots: {\n    index: false,\n    follow: false,"))
+sub("src/app/layout.tsx", layout)
 sub("src/components/tool-seo/tool-seo-content.tsx", [("(await headers())", "new Headers()"), ("(await cookies())", stub_cookies)])
 sub("src/lib/cluster-chrome.ts", [("await cookies()", stub_cookies)])
 # Absolute public-asset URLs need the sub-path prefix.
@@ -47,7 +54,7 @@ for f in ["src/components/PDFTools.tsx", "src/components/pdf-preview.tsx", "src/
           "src/lib/subtitles/rasterize.ts", "src/lib/media/gif-encode.ts", "src/app/tools/phone-mockups/page.tsx"]:
     p = pathlib.Path(f); s = p.read_text()
     s2 = re.sub(r'(["\'`])/(pdf\.worker|wordlist|jassub|gif\.worker|mockup_templates)', lambda m: m.group(1) + base + "/" + m.group(2), s)
-    if s2 == s: sys.exit(f"static-export: no asset path rewritten in {f}")
+    if base and s2 == s: sys.exit(f"static-export: no asset path rewritten in {f}")
     p.write_text(s2)
 sub("src/lib/media/ffmpeg.ts", [('const baseURL = "/ffmpeg";', 'const baseURL = "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd";')])
 # No locale-prefixed pages exist in this build: switch language in place.
@@ -67,7 +74,8 @@ python3 - "$BASE_PATH" <<'PY'
 import sys, pathlib
 p = pathlib.Path("next.config.ts"); s = p.read_text()
 start = s.index("  async headers()"); end = s.index("  productionBrowserSourceMaps")
-s = s[:start] + f'  output: "export",\n  basePath: "{sys.argv[1]}",\n  trailingSlash: true,\n' + s[end:]
+base_line = f'  basePath: "{sys.argv[1]}",\n' if sys.argv[1] else ""
+s = s[:start] + '  output: "export",\n' + base_line + '  trailingSlash: true,\n' + s[end:]
 s = s.replace("  images: {", "  images: {\n    unoptimized: true,", 1)
 p.write_text(s)
 PY
@@ -75,4 +83,5 @@ PY
 NEXT_TELEMETRY_DISABLED=1 npx next build --webpack
 rm -rf "$OUT" && mkdir -p "$OUT" && cp -r out/. "$OUT/"
 touch "$OUT/.nojekyll"
+if [ -n "${CNAME:-}" ]; then echo "$CNAME" > "$OUT/CNAME"; fi
 echo "static export written to $OUT"

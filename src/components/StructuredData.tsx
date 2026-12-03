@@ -15,7 +15,7 @@ export default function StructuredData({
   toolCategory,
   toolUrl,
 }: StructuredDataProps) {
-  const baseUrl = "https://browserytools.com";
+  const baseUrl = "https://gortsiqner.xyz";
   const allTools = getCatalogTools().filter((tool) => tool.available);
 
   const getWebsiteStructuredData = () => ({

@@ -7,7 +7,7 @@ import { Clock, Calendar, Tag, ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import { JsonLdScript } from "@/components/JsonLdScript";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 // Dynamically import blog post content
 async function getBlogContent(slug: string): Promise<React.ComponentType | null> {

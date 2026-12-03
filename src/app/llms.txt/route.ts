@@ -11,7 +11,7 @@ import { touchesNetwork, dataProfileFor } from "@/lib/llms-data-profile";
 // Statically rendered at build time (no request-time work, no backend).
 export const dynamic = "force-static";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 /**
  * The public tool set in on-page category order: available, and excluding

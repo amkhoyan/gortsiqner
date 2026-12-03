@@ -13,7 +13,7 @@ export function generateToolMetadata(href: string): Metadata {
     };
   }
 
-  const baseUrl = "https://browserytools.com";
+  const baseUrl = "https://gortsiqner.xyz";
   const toolUrl = `${baseUrl}${href}`;
 
   // Short, natural title: tool name + a genuine differentiator (client-side,
@@ -88,7 +88,7 @@ export function generatePageMetadata(
   description: string,
   path: string = ""
 ): Metadata {
-  const baseUrl = "https://browserytools.com";
+  const baseUrl = "https://gortsiqner.xyz";
   const pageUrl = `${baseUrl}${path}`;
 
   // Callers already pass a complete, page-specific title/description (see

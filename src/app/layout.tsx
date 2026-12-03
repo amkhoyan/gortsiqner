@@ -96,7 +96,7 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://browserytools.com"),
+  metadataBase: new URL("https://gortsiqner.xyz"),
   alternates: {
     canonical: "/",
   },
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "hy_AM",
     alternateLocale: ogAlternateLocales(),
-    url: "https://browserytools.com",
+    url: "https://gortsiqner.xyz",
     title: "Գործիքներ Gortsikner | Անվճար գործիքներ բրաուզերում",
     description:
       "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",

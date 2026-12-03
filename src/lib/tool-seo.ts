@@ -10,7 +10,7 @@ import {
   type ToolContentLocale,
 } from "@/lib/tool-content";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 // Turn a slug like "svg-png" into a human label "Svg Png" as a last-resort name
 // when a tool isn't present in tools-config.

@@ -41,6 +41,7 @@ const MODEL_ASSET_SOURCES = [
 /** Hosts we serve ourselves; not third-party network traffic. */
 const IGNORED_URL_HOSTS = [
   "browserytools.com",
+  "gortsiqner.xyz",
   "schema.org",
   "www.w3.org",
   "localhost",

@@ -6,7 +6,7 @@ import { JsonLdScript } from "@/components/JsonLdScript";
 import { comparisons, getComparison } from "@/lib/comparisons";
 import { hreflangLanguages, ogAlternateLocales } from "@/lib/locales";
 
-const BASE_URL = "https://browserytools.com";
+const BASE_URL = "https://gortsiqner.xyz";
 
 export function generateStaticParams() {
   return comparisons.map((c) => ({ slug: c.slug }));
