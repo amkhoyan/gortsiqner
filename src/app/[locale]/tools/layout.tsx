@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/layout/app-shell";
 import { TopBar } from "@/components/layout/top-bar";
+import { ToolSidePanel } from "@/components/layout/tool-side-panel";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
 import s from "@/components/layout/app-shell.module.css";
@@ -34,7 +35,8 @@ export default function LocaleToolsLayout({
     <>
       <NavigationTracker />
       <AppShell />
-      <div className={s.contentScroll}>
+      <ToolSidePanel />
+      <div className={`${s.contentScroll} ${s.contentWithPanel}`}>
         <TopBar />
         <main className="py-2">
           {children}

@@ -68,3 +68,13 @@
   :global([data-testid="tool-seo-content"]) {
   max-width: 64rem;
 }
+
+/* Tool pages: clear the fixed ToolSidePanel (272px, see tool-side-panel.module.css). */
+.contentWithPanel {
+  margin-inline-start: 272px;
+}
+@media (max-width: 900px) {
+  .contentWithPanel {
+    margin-inline-start: 0;
+  }
+}

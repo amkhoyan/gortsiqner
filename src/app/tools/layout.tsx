@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/layout/app-shell";
 import { TopBar } from "@/components/layout/top-bar";
+import { ToolSidePanel } from "@/components/layout/tool-side-panel";
 import { ToolTitle } from "@/components/layout/tool-title";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
@@ -14,7 +15,8 @@ export default function ToolsLayout({
     <>
       <NavigationTracker />
       <AppShell />
-      <div className={s.contentScroll}>
+      <ToolSidePanel />
+      <div className={`${s.contentScroll} ${s.contentWithPanel}`}>
         <TopBar />
         <main className="py-2">
           {/* Per-tool <h1> (the retired Header's title function, spec §6.4). */}

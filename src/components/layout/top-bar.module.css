@@ -171,15 +171,6 @@
   text-decoration: none;
   flex-shrink: 0;
 }
-.brandGlyph {
-  display: inline-flex;
-  transition: transform 260ms var(--bt-ease-out);
-}
-@media (hover: hover) and (pointer: fine) {
-  .brand:hover .brandGlyph {
-    transform: rotate(-14deg) scale(1.1);
-  }
-}
 .wordmark {
   font-family: var(--font-armenian), sans-serif;
   font-size: 26px;

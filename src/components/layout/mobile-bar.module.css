@@ -31,7 +31,7 @@
 }
 
 .glyph {
-  width: 28px;
+  width: auto;
   height: 28px;
   color: var(--bt-ink);
   display: flex;
@@ -99,4 +99,17 @@
 
 @media (prefers-reduced-motion: reduce) {
   .search, .menu { transition: none; }
+}
+
+/* Text wordmark (replaces the old glyph mark). */
+.wordmark {
+  font-family: var(--font-armenian), sans-serif;
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  background: var(--sp-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }

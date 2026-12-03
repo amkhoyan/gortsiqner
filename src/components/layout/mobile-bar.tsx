@@ -18,7 +18,7 @@ import { useTranslations } from "next-intl";
 import { useLanguageStore } from "@/store/language-store";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Rail } from "./rail";
-import { BrandGlyph } from "./brand-glyph";
+import { BRAND_NAME } from "@/lib/brand";
 import s from "./mobile-bar.module.css";
 
 export function MobileBar({
@@ -39,7 +39,7 @@ export function MobileBar({
   return (
     <div className={s.bar} data-testid="mobile-bar">
       <Link href="/" className={s.glyph} aria-label={tCommon("siteName")}>
-        <BrandGlyph size={22} />
+        <span className={s.wordmark}>{BRAND_NAME}</span>
       </Link>
 
       <button className={s.search} onClick={onSearch}>

@@ -22,7 +22,6 @@ import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { SoundSwitcher } from "@/components/sound-switcher";
 import { openCommandPalette } from "./command-palette";
-import { BrandGlyph } from "./brand-glyph";
 import { BRAND_NAME, SOURCE_URL } from "@/lib/brand";
 import s from "./top-bar.module.css";
 
@@ -36,9 +35,6 @@ export function TopBar() {
   return (
     <div className={s.bar} data-testid="top-bar">
       <Link href="/" className={s.brand} aria-label={BRAND_NAME}>
-        <span className={s.brandGlyph}>
-          <BrandGlyph size={30} />
-        </span>
         <span className={s.wordmark}>{BRAND_NAME}</span>
       </Link>
       <button

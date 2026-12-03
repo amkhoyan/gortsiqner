@@ -25,7 +25,6 @@ import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { SoundSwitcher } from "@/components/sound-switcher";
 import { playCue } from "@/lib/ui-sound";
-import { BrandGlyph } from "./brand-glyph";
 import { BRAND_NAME, SOURCE_URL } from "@/lib/brand";
 import s from "./rail.module.css";
 
@@ -144,9 +143,6 @@ export function Rail({
   return (
     <aside className={variant === "sheet" ? s.railSheet : s.rail}>
       <Link href="/" aria-label={tCommon("siteName")} className={s.railBrand}>
-        <span className={s.railGlyphBare}>
-          <BrandGlyph size={22} />
-        </span>
         {/* Brand wordmark stays English in every locale (user ruling 2026-07-13);
             the aria-label above remains localized. */}
         <span className={s.railWordmark}>{BRAND_NAME}</span>
