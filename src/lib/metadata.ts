@@ -1,15 +1,25 @@
 import { Metadata } from "next";
 import { findToolByHref } from "./tools-config";
 import { getSeoOverride } from "./seo-overrides";
-import { hreflangLanguages, ogAlternateLocales } from "./locales";
+import { hreflangLanguages, ogAlternateLocales, getLocaleConfig, defaultLocale } from "./locales";
+import { BRAND_NAME, SOURCE_URL } from "./brand";
+import hyMessages from "../../messages/hy.json";
+
+/* Unprefixed routes serve the default locale (Armenian), so their metadata is
+   Armenian too. English metadata lives on the /en/… routes (locale-metadata.ts),
+   which is also where the English-only SEO overrides apply. */
+const HY_TOOLS = (hyMessages as { ToolsConfig: { tools: Record<string, { name?: string; description?: string }> } }).ToolsConfig.tools;
+const OG_LOCALE = getLocaleConfig(defaultLocale).ogLocale;
+const ORG = [{ name: BRAND_NAME, url: SOURCE_URL }];
 
 export function generateToolMetadata(href: string): Metadata {
   const tool = findToolByHref(href);
 
   if (!tool) {
     return {
-      title: "Tool Not Found - Browser Tools",
-      description: "The requested tool could not be found.",
+      title: "Գործիքը չի գտնվել",
+      description: "Պահանջվող գործիքը չի գտնվել։",
+      robots: { index: false, follow: true },
     };
   }
 
@@ -20,27 +30,34 @@ export function generateToolMetadata(href: string): Metadata {
   // no signup needed). The site-name suffix is appended by the root layout's
   // title template, so this stays well under typical SERP truncation.
   const slug = href.split("/tools/")[1]?.split("/")[0] ?? "";
-  const override = getSeoOverride(slug);
-  const seoTitle = override?.title ?? `${tool.name} - Free Browser Tool`;
+  const hy = HY_TOOLS[slug] ?? {};
+  const isArmenian = defaultLocale === "hy" && !!hy.name;
+  const override = isArmenian ? undefined : getSeoOverride(slug);
+  const name = hy.name || tool.name;
+  const description = hy.description || tool.description;
+  const seoTitle = isArmenian
+    ? `${name} — անվճար առցանց գործիք`
+    : override?.title ?? `${tool.name} - Free Browser Tool`;
 
-  // Description is the tool's own copy plus one brief, honest clause. Kept
-  // short and distinct from common description wording ("browser", "runs
-  // entirely...") so it doesn't repeat what the tool's own copy already
-  // says. Not every tool runs fully offline (e.g. Currency Converter
-  // fetches live exchange rates), so the claim is conditioned on
-  // `onDevice` rather than asserted uniformly.
+  // Description is the tool's own copy plus one brief, honest clause. Not
+  // every tool runs fully offline (e.g. Currency Converter fetches live
+  // exchange rates), so the claim is conditioned on `onDevice`.
   const runsOnDevice = tool.onDevice !== false;
-  const templatedDescription = runsOnDevice
-    ? `${tool.description} Free, with no signup or uploads.`
-    : `${tool.description} Free, with no signup required.`;
+  const templatedDescription = isArmenian
+    ? runsOnDevice
+      ? `${description} Անվճար է, առանց գրանցման և առանց ֆայլերի վերբեռնման։`
+      : `${description} Անվճար է և առանց գրանցման։`
+    : runsOnDevice
+      ? `${tool.description} Free, with no signup or uploads.`
+      : `${tool.description} Free, with no signup required.`;
   const seoDescription = override?.description ?? templatedDescription;
 
   return {
     title: seoTitle,
     description: seoDescription,
-    authors: [{ name: "Browser Tools" }],
-    creator: "Browser Tools",
-    publisher: "Browser Tools",
+    authors: ORG,
+    creator: BRAND_NAME,
+    publisher: BRAND_NAME,
     robots: {
       index: true,
       follow: true,
@@ -54,12 +71,12 @@ export function generateToolMetadata(href: string): Metadata {
     },
     openGraph: {
       type: "website",
-      locale: "en_US",
+      locale: OG_LOCALE,
       alternateLocale: ogAlternateLocales(),
       url: toolUrl,
       title: seoTitle,
       description: seoDescription,
-      siteName: "Գործիքներ",
+      siteName: BRAND_NAME,
       // No `images` here on purpose: the file-based `opengraph-image.tsx`
       // at the tools route segment generates a per-tool branded image.
       // Hardcoding a static image would override that generated route.
@@ -69,8 +86,6 @@ export function generateToolMetadata(href: string): Metadata {
       title: seoTitle,
       description: seoDescription,
       // Twitter image is also provided by the file-based `twitter-image.tsx`.
-      creator: "@browserytools",
-      site: "@browserytools",
     },
     alternates: {
       canonical: toolUrl,
@@ -100,9 +115,9 @@ export function generatePageMetadata(
   return {
     title: seoPageTitle,
     description: seoPageDescription,
-    authors: [{ name: "Browser Tools" }],
-    creator: "Browser Tools",
-    publisher: "Browser Tools",
+    authors: ORG,
+    creator: BRAND_NAME,
+    publisher: BRAND_NAME,
     robots: {
       index: true,
       follow: true,
@@ -116,12 +131,12 @@ export function generatePageMetadata(
     },
     openGraph: {
       type: "website",
-      locale: "en_US",
+      locale: OG_LOCALE,
       alternateLocale: ogAlternateLocales(),
       url: pageUrl,
       title: seoPageTitle,
       description: seoPageDescription,
-      siteName: "Գործիքներ",
+      siteName: BRAND_NAME,
       images: [
         {
           url: "/og-image.png",
@@ -136,8 +151,6 @@ export function generatePageMetadata(
       title: seoPageTitle,
       description: seoPageDescription,
       images: ["/og-image.png"],
-      creator: "@browserytools",
-      site: "@browserytools",
     },
     alternates: {
       canonical: pageUrl,

@@ -69,28 +69,22 @@ export const metadata: Metadata = {
   description:
     "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
   keywords: [
-    "browser tools",
-    "productivity tools",
-    "file converter",
-    "image compression",
-    "password generator",
-    "code formatter",
-    "base64 converter",
-    "QR code generator",
-    "privacy-focused",
-    "client-side tools",
-    "no server required",
-    "free online tools",
-    // Armenian keywords
     "Գործիքներ",
-    "անվճար գործիքներ",
+    "անվճար առցանց գործիքներ",
+    "առցանց գործիքներ հայերեն",
     "նկարի սեղմում",
+    "նկարի չափափոխում",
     "PDF գործիքներ",
+    "PDF միավորել",
+    "վիդեոյի սեղմում",
     "գաղտնաբառի գեներատոր",
+    "QR կոդի գեներատոր",
+    "ֆայլերի փոխարկիչ",
+    "Gortsikner",
   ],
-  authors: [{ name: "aghyadev" }],
-  creator: "aghyadev",
-  publisher: "aghyadev",
+  authors: [{ name: "Գործիքներ", url: "https://github.com/amkhoyan/gortsiqner" }],
+  creator: "Գործիքներ",
+  publisher: "Գործիքներ",
   formatDetection: {
     email: false,
     address: false,
@@ -114,7 +108,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Gortsikner - Essential Browser-Based Productivity Tools",
+        alt: "«Գործիքներ»՝ անվճար գործիքներ անմիջապես բրաուզերում",
       },
     ],
   },
@@ -124,8 +118,6 @@ export const metadata: Metadata = {
     description:
       "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
     images: ["/og-image.png"],
-    creator: "@aghyadev",
-    site: "@aghyadev",
   },
   robots: {
     index: true,
@@ -139,7 +131,7 @@ export const metadata: Metadata = {
     },
   },
   category: "technology",
-  classification: "Productivity Tools",
+  classification: "Առցանց գործիքներ",
   referrer: "origin-when-cross-origin",
   icons: {
     icon: [
@@ -164,8 +156,6 @@ export const metadata: Metadata = {
   other: {
     "msapplication-TileColor": "#161615",
     "msapplication-config": "/browserconfig.xml",
-    github: "https://github.com/aghyad97",
-    x: "https://twitter.com/aghyadev",
   },
 };
 

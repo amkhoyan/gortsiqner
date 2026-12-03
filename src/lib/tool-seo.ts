@@ -77,9 +77,10 @@ export function resolveTool(slug: string): ResolvedTool | null {
 export function buildJsonLd(
   tool: ResolvedTool,
   content: ToolContentLocale,
-  isBespoke: boolean
+  isBespoke: boolean,
+  locale: Locale = "en"
 ): Record<string, unknown>[] {
-  const toolUrl = `${BASE_URL}${tool.href}`;
+  const toolUrl = `${BASE_URL}${localePath(tool.href, locale)}`;
   const graphs: Record<string, unknown>[] = [];
 
   // 1) SoftwareApplication — no fake ratings/reviews.
@@ -113,14 +114,14 @@ export function buildJsonLd(
       {
         "@type": "ListItem",
         position: 1,
-        name: "Home",
-        item: BASE_URL,
+        name: locale === "hy" ? "Գլխավոր" : "Home",
+        item: `${BASE_URL}${localePath("/", locale)}`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: tool.category,
-        item: `${BASE_URL}/`,
+        item: `${BASE_URL}${localePath("/", locale)}`,
       },
       {
         "@type": "ListItem",
@@ -270,7 +271,7 @@ export function resolveSeoBlock({
     tool,
     content,
     isBespoke,
-    jsonLd: buildJsonLd(tool, content, isBespoke),
+    jsonLd: buildJsonLd(tool, content, isBespoke, locale),
     related,
   };
 }

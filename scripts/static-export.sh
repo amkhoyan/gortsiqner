@@ -68,6 +68,15 @@ sub("src/app/(home)/page.tsx", [("const params = await searchParams;", "void sea
 # query string directly instead (client-only component).
 sub("src/components/InvoiceGenerator.tsx", [("const searchParams = useSearchParams();",
     "const [searchParams] = useState(() => new URLSearchParams(typeof window === \"undefined\" ? \"\" : window.location.search));")])
+# Only Armenian pages exist here: hreflang/og alternates must not point at
+# /en/… etc. URLs that would 404.
+sub("src/lib/locales.ts", [
+    ("  return {\n    \"x-default\": canonicalEn,\n    ...Object.fromEntries(\n      localeCodes.map((c) => [c, `${SITE_URL}${localePath(path, c)}`])\n    ),\n  };",
+     "  return { \"x-default\": canonicalEn, [defaultLocale]: canonicalEn };"),
+    ("  return LOCALES.filter((l) => l.code !== current).map((l) => l.ogLocale);", "  void current;\n  return [];"),
+])
+# Vercel Analytics posts to /_vercel/insights, which a static host doesn't serve.
+sub("src/providers/providers.tsx", [("<Analytics />", "")])
 sub("src/components/ImageToText.tsx", [('        workerPath: "/tesseract/worker.min.js",\n        corePath: "/tesseract/",\n', '')])
 PY
 
@@ -85,5 +94,34 @@ PY
 NEXT_TELEMETRY_DISABLED=1 npx next build --webpack
 rm -rf "$OUT" && mkdir -p "$OUT" && cp -r out/. "$OUT/"
 touch "$OUT/.nojekyll"
+
+# robots.txt + sitemap.xml from the pages actually exported.
+SITE="https://${CNAME:-gortsiqner.xyz}${BASE_PATH}"
+python3 - "$OUT" "$SITE" <<'PY'
+import os, sys, datetime
+out, site = sys.argv[1], sys.argv[2].rstrip("/")
+today = datetime.date.today().isoformat()
+skip = {"404", "_not-found", "_next"}
+urls = []
+for d, dirs, files in os.walk(out):
+    rel = os.path.relpath(d, out)
+    if rel.split(os.sep)[0] in skip: dirs[:] = []; continue
+    if "index.html" in files:
+        path = "/" if rel == "." else "/" + rel.replace(os.sep, "/") + "/"
+        html = open(os.path.join(d, "index.html"), encoding="utf-8").read(20000)
+        if 'name="robots" content="noindex' in html: continue
+        urls.append(path)
+def prio(p): return "1.0" if p == "/" else "0.8" if p.startswith("/tools/") else "0.5"
+urls.sort(key=lambda p: (p != "/", not p.startswith("/tools/"), p))
+with open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8") as f:
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+    for p in urls:
+        f.write(f"  <url><loc>{site}{p}</loc><lastmod>{today}</lastmod><priority>{prio(p)}</priority></url>\n")
+    f.write("</urlset>\n")
+indexable = os.environ.get("INDEXABLE") == "1"
+with open(os.path.join(out, "robots.txt"), "w") as f:
+    f.write("User-agent: *\n" + ("Allow: /\n" if indexable else "Disallow: /\n") + f"\nSitemap: {site}/sitemap.xml\n")
+print(f"sitemap: {len(urls)} urls")
+PY
 if [ -n "${CNAME:-}" ]; then echo "$CNAME" > "$OUT/CNAME"; fi
 echo "static export written to $OUT"
