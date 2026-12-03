@@ -5,7 +5,7 @@
 #   - Armenian (default locale) pages only; other languages switch client-side
 #     on the same page, but /en/... style URLs are not generated
 #   - no blog, middleware, redirects, llms.txt, sitemap or per-tool OG images
-#   - ffmpeg and tesseract engines load from jsDelivr instead of being bundled
+#   - the tesseract (OCR) engine loads from its default CDN instead of being bundled
 #   - pages are marked noindex (testing deploy)
 #
 # Usage: OUT=/path/to/out [BASE_PATH=/sub/path] [CNAME=example.com] [INDEXABLE=1] scripts/static-export.sh
@@ -27,7 +27,7 @@ cd "$WORK"
 # Server-only routes and features.
 rm -rf src/middleware.ts "src/app/[locale]" src/app/coffee src/app/gh src/app/x \
   src/app/llms.txt src/app/llms-full.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts \
-  public/ffmpeg public/tesseract src/app/blog
+  public/tesseract src/app/blog
 find src/app -name 'opengraph-image.tsx' -delete -o -name 'twitter-image.tsx' -delete
 
 # Request-time locale lookups become the default locale.
@@ -56,7 +56,9 @@ for f in ["src/components/PDFTools.tsx", "src/components/pdf-preview.tsx", "src/
     s2 = re.sub(r'(["\'`])/(pdf\.worker|wordlist|jassub|gif\.worker|mockup_templates)', lambda m: m.group(1) + base + "/" + m.group(2), s)
     if base and s2 == s: sys.exit(f"static-export: no asset path rewritten in {f}")
     p.write_text(s2)
-sub("src/lib/media/ffmpeg.ts", [('const baseURL = "/ffmpeg";', 'const baseURL = "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd";')])
+# ffmpeg core is served from this site (public/ffmpeg, ~32 MB), not a CDN.
+if base:
+    sub("src/lib/media/ffmpeg.ts", [('const baseURL = "/ffmpeg";', f'const baseURL = "{base}/ffmpeg";')])
 # No locale-prefixed pages exist in this build: switch language in place.
 sub("src/components/language-switcher.tsx", [("              router.push(hrefFor(code));\n", ""),
     ("const searchParams = useSearchParams();", "const searchParams = null as URLSearchParams | null;")])
