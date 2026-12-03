@@ -98,6 +98,12 @@ describe("resolveSeoBlock", () => {
 
   it("lists only available related tools", () => {
     const b = resolveSeoBlock({ slug: "json-formatter", locale: "en" });
+    // English is a prefixed locale in this fork; links stay in the section.
+    expect(b?.related.map((r) => r.href)).toContain("/en/tools/base64");
+  });
+
+  it("keeps related links unprefixed for the default locale", () => {
+    const b = resolveSeoBlock({ slug: "json-formatter", locale: "hy" });
     expect(b?.related.map((r) => r.href)).toContain("/tools/base64");
   });
 

@@ -11,13 +11,15 @@ async function faqJsonLd(page: Page): Promise<string> {
   return blocks.find((b) => b.includes('"FAQPage"')) ?? "";
 }
 
-test("SEO block follows an in-app navigation (unprefixed)", async ({ page }) => {
-  await page.goto("/tools/json-formatter");
+// English is a prefixed locale in this fork (Armenian is the unprefixed
+// default), and only en/ar have the bespoke prose these assertions check.
+test("SEO block follows an in-app navigation (English)", async ({ page }) => {
+  await page.goto("/en/tools/json-formatter");
   const block = page.locator("[data-seo-content]");
   await expect(block.getByText(/About JSON Formatter/i)).toBeVisible();
 
-  await block.locator('a[href="/tools/base64"]').first().click();
-  await page.waitForURL("**/tools/base64");
+  await block.locator('a[href="/en/tools/base64"]').first().click();
+  await page.waitForURL("**/en/tools/base64");
 
   await expect(block.getByText(/About Base64/i)).toBeVisible();
   await expect(block.getByText(/About JSON Formatter/i)).toHaveCount(0);

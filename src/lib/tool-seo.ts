@@ -1,7 +1,7 @@
 import "server-only";
 
 import { findToolByHref, getAllTools, tools } from "@/lib/tools-config";
-import type { Locale } from "@/lib/locales";
+import { localePath, type Locale } from "@/lib/locales";
 import {
   buildFallbackContent,
   getToolDataProfile,
@@ -260,7 +260,8 @@ export function resolveSeoBlock({
     .map((slug) => allTools.find((tl) => tl.href === `/tools/${slug}`))
     .filter((tl): tl is NonNullable<typeof tl> => Boolean(tl && tl.available))
     .map((tl) => ({
-      href: tl.href,
+      // Keep the visitor in their language section (/en/tools/x, not /tools/x).
+      href: localePath(tl.href, locale),
       icon: tl.icon,
       name: lookup(`tools.${tl.href.split("/").pop()}.name`, tl.name),
     }));

@@ -225,7 +225,7 @@ describe("ToolSeoContent", () => {
     const links = screen
       .getAllByRole("link")
       .map((a) => a.getAttribute("href"));
-    expect(links).toContain("/tools/base64");
+    expect(links).toContain("/en/tools/base64");
   });
 
   it("renders the Russian bespoke prose and emits FAQPage on /ru/tools/compress-image-to-1mb", async () => {
