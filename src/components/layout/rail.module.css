@@ -318,5 +318,6 @@
 }
 
 /* Gortsikner: the desktop side rail is retired in favour of the top header
-   (top-bar.tsx). The sheet variant still powers the mobile drawer. */
-.rail { display: none; }
+   (top-bar.tsx). The sheet variant (which composes .rail) still powers the
+   mobile drawer, so it must stay visible. */
+.rail:not(.railSheet) { display: none; }

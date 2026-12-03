@@ -154,3 +154,31 @@
     display: none;
   }
 }
+
+/* Mobile drawer variant: same content, static, fills the sheet. */
+.panelSheet {
+  composes: panel;
+  position: static;
+  inline-size: 100%;
+  block-size: 100%;
+  border-inline-end: 0;
+  background: transparent;
+}
+@media (max-width: 900px) {
+  .panelSheet {
+    display: flex;
+  }
+}
+.panelSheet .head {
+  padding-inline: 4px;
+  padding-block-start: 4px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 4px 4px;
+  border-block-start: 2px solid var(--bt-line);
+}

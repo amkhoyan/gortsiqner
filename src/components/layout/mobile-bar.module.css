@@ -113,3 +113,24 @@
   background-clip: text;
   color: transparent;
 }
+
+/* Drawer footer on tool pages: source link + switchers. */
+.source {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--bt-ink);
+  text-decoration: none;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.switchers {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}

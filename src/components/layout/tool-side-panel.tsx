@@ -35,7 +35,18 @@ const GROUPS = tools
 
 const TOOL_COUNT = GROUPS.reduce((n, g) => n + g.items.length, 0);
 
-export function ToolSidePanel() {
+export function ToolSidePanel({
+  variant = "fixed",
+  onNavigate,
+  footer,
+}: {
+  /** "fixed" = desktop side column; "sheet" = static content of the mobile drawer. */
+  variant?: "fixed" | "sheet";
+  /** Called when a tool link is followed (the drawer closes itself). */
+  onNavigate?: () => void;
+  /** Extra content pinned under the list (the drawer's switchers row). */
+  footer?: React.ReactNode;
+} = {}) {
   const locale = useLocale() as Locale;
   const tc = useTranslations("ToolsConfig");
   const tSidebar = useTranslations("Sidebar");
@@ -95,9 +106,12 @@ export function ToolSidePanel() {
     });
 
   return (
-    <aside className={s.panel} data-testid="tool-side-panel">
+    <aside
+      className={variant === "sheet" ? s.panelSheet : s.panel}
+      data-testid={variant === "sheet" ? "tool-side-panel-sheet" : "tool-side-panel"}
+    >
       <div className={s.head}>
-        <Link href={localePath("/", locale)} className={s.title}>
+        <Link href={localePath("/", locale)} className={s.title} onClick={onNavigate}>
           {tLanding("allTools", { count: TOOL_COUNT })}
         </Link>
         <label className={s.search}>
@@ -146,6 +160,7 @@ export function ToolSidePanel() {
                           href={localePath(i.href, locale)}
                           className={active ? s.itemActive : s.item}
                           aria-current={active ? "page" : undefined}
+                          onClick={onNavigate}
                         >
                           <Icon size={15} aria-hidden className={s.icon} />
                           <span>{i.name}</span>
@@ -159,6 +174,7 @@ export function ToolSidePanel() {
           );
         })}
       </nav>
+      {footer && <div className={s.footer}>{footer}</div>}
     </aside>
   );
 }

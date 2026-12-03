@@ -13,12 +13,18 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { SearchIcon, MenuIcon } from "lucide-react";
+import { SearchIcon, MenuIcon, CodeIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useLanguageStore } from "@/store/language-store";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { usePathname } from "next/navigation";
 import { Rail } from "./rail";
-import { BRAND_NAME } from "@/lib/brand";
+import { ToolSidePanel } from "./tool-side-panel";
+import { LanguageSwitcher } from "@/components/language-switcher";
+import { ThemeSwitcher } from "@/components/theme-switcher";
+import { SoundSwitcher } from "@/components/sound-switcher";
+import { splitLocalePath } from "@/lib/locales";
+import { BRAND_NAME, SOURCE_URL } from "@/lib/brand";
 import s from "./mobile-bar.module.css";
 
 export function MobileBar({
@@ -35,6 +41,9 @@ export function MobileBar({
   const tCommon = useTranslations("Common");
   const { dir } = useLanguageStore();
   const [menuOpen, setMenuOpen] = useState(false);
+  // On a tool page the drawer lists the tools (same as the desktop side panel);
+  // elsewhere it shows the category rail.
+  const onToolPage = splitLocalePath(usePathname() || "/").path.startsWith("/tools/");
 
   return (
     <div className={s.bar} data-testid="mobile-bar">
@@ -58,6 +67,25 @@ export function MobileBar({
           side={dir === "rtl" ? "right" : "left"}
           className={s.sheet}
         >
+          {onToolPage ? (
+            <ToolSidePanel
+              variant="sheet"
+              onNavigate={() => setMenuOpen(false)}
+              footer={
+                <>
+                  <a className={s.source} href={SOURCE_URL} target="_blank" rel="noreferrer">
+                    <CodeIcon size={13} />
+                    {t("github")}
+                  </a>
+                  <span className={s.switchers}>
+                    <ThemeSwitcher />
+                    <SoundSwitcher />
+                    <LanguageSwitcher />
+                  </span>
+                </>
+              }
+            />
+          ) : (
           <Rail
             variant="sheet"
             activeCategory={activeCategory}
@@ -70,6 +98,7 @@ export function MobileBar({
                 : undefined
             }
           />
+          )}
         </SheetContent>
       </Sheet>
     </div>
