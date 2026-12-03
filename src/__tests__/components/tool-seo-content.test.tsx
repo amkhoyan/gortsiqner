@@ -42,7 +42,8 @@ function setRequest(
   // Tests describe the request as a URL; the component takes only the slug
   // (each page passes it explicitly) and the locale from header/cookie.
   reqSlug = pathname.match(/\/tools\/([^/]+)/)?.[1] ?? "";
-  reqLocaleHeader = opts.locale === undefined ? null : opts.locale;
+  // These cases assert the English copy; the fork's default locale is hy.
+  reqLocaleHeader = opts.locale === undefined ? "en" : opts.locale;
   reqCookie = opts.cookie;
 }
 
@@ -275,7 +276,7 @@ describe("ToolSeoContent", () => {
   });
 
   it("falls back to the locale cookie when the header is absent", async () => {
-    setRequest("/tools/compress-image-to-1mb", { cookie: "ru" });
+    setRequest("/tools/compress-image-to-1mb", { locale: null, cookie: "ru" });
     await renderBlock();
     expect(screen.getByText("Зачем сжимать до 1 МБ?")).toBeInTheDocument();
   });

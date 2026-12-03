@@ -1,3 +1,19 @@
+# 🌶️ Պղպեղ (Pghpegh)
+
+**Pghpegh** is an Armenian-first fork of [BrowseryTools](https://github.com/aghyad97/browserytools)
+by Aghyad, redesigned with a bright "spicy" look. Armenian (`hy`) is the default
+language; all other upstream languages remain available.
+
+- Licensed under **AGPL-3.0**, like the original. If you run this as a website,
+  you must offer its source code to your users (the header and footer link to it;
+  set `SOURCE_URL` in `src/lib/brand.ts`).
+- Armenian strings live in `messages/hy/`. Run `python3 scripts/build-hy-messages.py`
+  to regenerate `messages/hy.json`; untranslated keys fall back to English.
+
+---
+
+_Original README follows._
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://browserytools.com/icon-dark.svg">

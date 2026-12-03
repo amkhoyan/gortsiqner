@@ -70,12 +70,8 @@ describe("Rail", () => {
     expect(dots[0].closest("button")).toHaveTextContent("Image");
   });
 
-  it("renders the maker's real apps in the sponsor slot", () => {
+  it("shows no sponsor slot (the fork promotes no upstream apps)", () => {
     render(<Rail />);
-    // SPONSORS carries real house apps (spec §3: live products, honest copy);
-    // the rotor shows one at a time under the "From the maker" eyebrow.
-    expect(screen.getByTestId("rail-sponsor")).toBeInTheDocument();
-    expect(screen.getByText("From the maker")).toBeInTheDocument();
-    expect(screen.getByText("KashfBank")).toBeInTheDocument();
+    expect(screen.queryByTestId("rail-sponsor")).not.toBeInTheDocument();
   });
 });
