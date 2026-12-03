@@ -155,7 +155,6 @@
   "trustedDependencies": [
     "@parcel/watcher",
     "core-js",
-    "onnxruntime-node",
     "protobufjs",
     "tesseract.js",
     "unrs-resolver"
