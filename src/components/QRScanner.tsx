@@ -32,8 +32,10 @@ import { toast } from "sonner";
 import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { OutputPanel } from "@/components/shared/OutputPanel";
+import { useLiteral } from "@/lib/use-literal";
 
 export default function QRScanner() {
+  const L = useLiteral();
   const t = useTranslations("Tools.QRScanner");
   const tc = useTranslations("ToolsConfig");
   const [scannedData, setScannedData] = useState<string>("");
@@ -600,7 +602,7 @@ export default function QRScanner() {
                         <strong>{t("privacyNote")}</strong> {t("privacyNoteDesc")}
                       </p>
                       <p className="text-xs text-muted-foreground">
-                        Permission Status: {permissionStatus} | Browser:{" "}
+                        {L("Permission status:")} {permissionStatus} | {L("Browser:")}{" "}
                         {browserName}
                       </p>
                     </div>
@@ -716,7 +718,7 @@ export default function QRScanner() {
             </div>
 
             <div className="flex flex-wrap gap-2">
-              {isUrl(scannedData) && <Badge variant="secondary">URL</Badge>}
+              {isUrl(scannedData) && <Badge variant="secondary">{L("URL")}</Badge>}
               <Badge variant="outline">{t("charCount", { count: scannedData.length })}</Badge>
             </div>
 

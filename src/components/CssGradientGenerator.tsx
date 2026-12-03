@@ -31,6 +31,7 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { SliderRow } from "@/components/shared/SliderRow";
 import { OutputPanel } from "@/components/shared/OutputPanel";
+import { useLiteral } from "@/lib/use-literal";
 
 interface ColorStop {
   id: string;
@@ -118,6 +119,7 @@ function buildGradientCSS(
 
 export default function CssGradientGenerator() {
   const t = useTranslations("Tools.CssGradientGenerator");
+  const L = useLiteral();
   const tc = useTranslations("ToolsConfig");
   const [gradientType, setGradientType] = useState<GradientType>("linear");
   const [angle, setAngle] = useState(135);
@@ -202,7 +204,7 @@ export default function CssGradientGenerator() {
     setGradientType(preset.type);
     setAngle(preset.angle);
     setStops(preset.stops.map((s) => ({ ...s, id: uid() })));
-    toast.success(`${t("loaded")}: ${preset.name}`);
+    toast.success(`${t("loaded")}: ${L(preset.name)}`);
   }, [t]);
 
   return (
@@ -323,11 +325,11 @@ export default function CssGradientGenerator() {
                   ? `radial-gradient(circle at center, ${stopStr})`
                   : `conic-gradient(from 0deg at center, ${stopStr})`;
                 return (
-                  <button key={preset.name} onClick={() => loadPreset(preset)} className="group relative h-20 rounded-lg border overflow-hidden hover:ring-2 hover:ring-primary transition-shadow" style={{ background: bg }} title={preset.name}>
+                  <button key={preset.name} onClick={() => loadPreset(preset)} className="group relative h-20 rounded-lg border overflow-hidden hover:ring-2 hover:ring-primary transition-shadow" style={{ background: bg }} title={L(preset.name)}>
                     <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                      <span className="text-white text-xs font-medium text-center px-2 leading-tight">{preset.name}</span>
+                      <span className="text-white text-xs font-medium text-center px-2 leading-tight">{L(preset.name)}</span>
                     </div>
-                    <span className="sr-only">{preset.name}</span>
+                    <span className="sr-only">{L(preset.name)}</span>
                   </button>
                 );
               })}

@@ -2,8 +2,8 @@ import { generatePageMetadata } from "@/lib/metadata";
 import { LegalDocument } from "@/components/legal/legal-document";
 
 export const metadata = generatePageMetadata(
-  "Terms of Use",
-  "Gortsikner is free, AGPL-3.0 licensed software provided as-is, with no warranty.",
+  "Օգտագործման պայմաններ",
+  "«Գործիքներ»-ը անվճար, AGPL-3.0 լիցենզիայով ծրագիր է, որը տրամադրվում է «ինչպես կա»՝ առանց երաշխիքի։",
   "/terms"
 );
 

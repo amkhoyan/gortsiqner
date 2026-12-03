@@ -1,0 +1,7 @@
+{
+  "Tools": {
+    "TextCaseConverter": { "upper": "ՄԵԾԱՏԱՌ" },
+    "WorldClock": { "countries": { "UAE": "ԱՄԷ" } },
+    "TypingTest": { "wpm": "Բառ/րոպե" }
+  }
+}

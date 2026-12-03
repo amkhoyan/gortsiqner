@@ -5485,5 +5485,6 @@
         "metaDescription": "Trzynaście narzędzi, które pobierają model uczenia maszynowego do przeglądarki i tam go uruchamiają: transkrypcja Whisper, tłumaczenie bez API, streszczanie, klasyfikacja, wykrywanie danych osobowych, neuronowa synteza mowy, usuwanie tła, powiększanie i szacowanie głębi."
       }
     }
-  }
+  },
+  "Literal": {}
 }

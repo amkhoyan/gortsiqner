@@ -12,6 +12,7 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { CopyButton } from "@/components/shared/CopyButton";
 import { downloadBlob } from "@/lib/download";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
+import { useLiteral } from "@/lib/use-literal";
 
 interface HashResult {
   algorithm: string;
@@ -21,6 +22,7 @@ interface HashResult {
 
 export default function HashGenerator() {
   const t = useTranslations("Tools.HashGenerator");
+  const L = useLiteral();
   const tc = useTranslations("ToolsConfig");
   const [inputText, setInputText] = useState<string>("");
   const [hashResults, setHashResults] = useState<HashResult[]>([]);
@@ -276,7 +278,7 @@ export default function HashGenerator() {
                     <div>
                       <div className="font-medium">{alg.name}</div>
                       <div className="text-sm text-muted-foreground">
-                        {alg.description}
+                        {L(alg.description)}
                       </div>
                     </div>
                     <Badge variant="outline">

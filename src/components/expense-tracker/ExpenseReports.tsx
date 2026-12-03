@@ -33,8 +33,10 @@ import {
   eachMonthOfInterval,
 } from "date-fns";
 import NumberFlow from "@number-flow/react";
+import { useLiteral } from "@/lib/use-literal";
 
 export default function ExpenseReports() {
+  const L = useLiteral();
   const [reportType, setReportType] = useState("summary");
   const [timeRange, setTimeRange] = useState("6");
   const [selectedCategory, setSelectedCategory] = useState("all");
@@ -223,61 +225,53 @@ ${filteredExpenses
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-2xl font-bold">Expense Reports</h2>
-          <p className="text-muted-foreground">
-            Generate comprehensive reports and export your expense data
-          </p>
+          <h2 className="text-2xl font-bold">{L("Expense Reports")}</h2>
+          <p className="text-muted-foreground">{L("Generate comprehensive reports and export your expense data")}</p>
         </div>
         <div className="flex gap-2">
           <Button onClick={exportToCSV} variant="outline">
-            <DownloadIcon className="h-4 w-4 me-2" />
-            Export CSV
-          </Button>
+            <DownloadIcon className="h-4 w-4 me-2" />{L("Export CSV")}</Button>
           <Button onClick={exportToJSON} variant="outline">
-            <DownloadIcon className="h-4 w-4 me-2" />
-            Export JSON
-          </Button>
+            <DownloadIcon className="h-4 w-4 me-2" />{L("Export JSON")}</Button>
           <Button onClick={generateTextReport} variant="outline">
-            <FileTextIcon className="h-4 w-4 me-2" />
-            Export TXT
-          </Button>
+            <FileTextIcon className="h-4 w-4 me-2" />{L("Export TXT")}</Button>
         </div>
       </div>
 
       {/* Report Controls */}
       <Card>
         <CardHeader>
-          <CardTitle>Report Settings</CardTitle>
-          <CardDescription>Configure your report parameters</CardDescription>
+          <CardTitle>{L("Report Settings")}</CardTitle>
+          <CardDescription>{L("Configure your report parameters")}</CardDescription>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium">Time Range</label>
+              <label className="text-sm font-medium">{L("Time Range")}</label>
               <Select value={timeRange} onValueChange={setTimeRange}>
                 <SelectTrigger>
-                  <SelectValue placeholder="Select time range" />
+                  <SelectValue placeholder={L("Select time range")} />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="3">Last 3 months</SelectItem>
-                  <SelectItem value="6">Last 6 months</SelectItem>
-                  <SelectItem value="12">Last 12 months</SelectItem>
-                  <SelectItem value="24">Last 2 years</SelectItem>
+                  <SelectItem value="3">{L("Last 3 months")}</SelectItem>
+                  <SelectItem value="6">{L("Last 6 months")}</SelectItem>
+                  <SelectItem value="12">{L("Last 12 months")}</SelectItem>
+                  <SelectItem value="24">{L("Last 2 years")}</SelectItem>
                 </SelectContent>
               </Select>
             </div>
 
             <div className="space-y-2">
-              <label className="text-sm font-medium">Category Filter</label>
+              <label className="text-sm font-medium">{L("Category Filter")}</label>
               <Select
                 value={selectedCategory}
                 onValueChange={setSelectedCategory}
               >
                 <SelectTrigger>
-                  <SelectValue placeholder="Select category" />
+                  <SelectValue placeholder={L("Select category")} />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="all">All Categories</SelectItem>
+                  <SelectItem value="all">{L("All Categories")}</SelectItem>
                   {categories.map((category) => (
                     <SelectItem key={category} value={category}>
                       {category}
@@ -288,15 +282,15 @@ ${filteredExpenses
             </div>
 
             <div className="space-y-2">
-              <label className="text-sm font-medium">Report Type</label>
+              <label className="text-sm font-medium">{L("Report Type")}</label>
               <Select value={reportType} onValueChange={setReportType}>
                 <SelectTrigger>
-                  <SelectValue placeholder="Select report type" />
+                  <SelectValue placeholder={L("Select report type")} />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="summary">Summary Report</SelectItem>
-                  <SelectItem value="detailed">Detailed Report</SelectItem>
-                  <SelectItem value="budget">Budget Analysis</SelectItem>
+                  <SelectItem value="summary">{L("Summary Report")}</SelectItem>
+                  <SelectItem value="detailed">{L("Detailed Report")}</SelectItem>
+                  <SelectItem value="budget">{L("Budget Analysis")}</SelectItem>
                 </SelectContent>
               </Select>
             </div>
@@ -311,18 +305,16 @@ ${filteredExpenses
         className="space-y-6"
       >
         <TabsList className="grid w-full grid-cols-3">
-          <TabsTrigger value="summary">Summary</TabsTrigger>
-          <TabsTrigger value="detailed">Detailed</TabsTrigger>
-          <TabsTrigger value="budget">Budget Analysis</TabsTrigger>
+          <TabsTrigger value="summary">{L("Summary")}</TabsTrigger>
+          <TabsTrigger value="detailed">{L("Detailed")}</TabsTrigger>
+          <TabsTrigger value="budget">{L("Budget Analysis")}</TabsTrigger>
         </TabsList>
 
         <TabsContent value="summary" className="space-y-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <Card>
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-                <CardTitle className="text-sm font-medium">
-                  Total Expenses
-                </CardTitle>
+                <CardTitle className="text-sm font-medium">{L("Total Expenses")}</CardTitle>
                 <BarChart3Icon className="h-4 w-4 text-muted-foreground" />
               </CardHeader>
               <CardContent>
@@ -345,9 +337,7 @@ ${filteredExpenses
 
             <Card>
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-                <CardTitle className="text-sm font-medium">
-                  Average Monthly
-                </CardTitle>
+                <CardTitle className="text-sm font-medium">{L("Average Monthly")}</CardTitle>
                 <CalendarIcon className="h-4 w-4 text-muted-foreground" />
               </CardHeader>
               <CardContent>
@@ -362,34 +352,28 @@ ${filteredExpenses
                     }}
                   />
                 </div>
-                <p className="text-xs text-muted-foreground">
-                  Per month average
-                </p>
+                <p className="text-xs text-muted-foreground">{L("Per month average")}</p>
               </CardContent>
             </Card>
 
             <Card>
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-                <CardTitle className="text-sm font-medium">
-                  Total Transactions
-                </CardTitle>
+                <CardTitle className="text-sm font-medium">{L("Total Transactions")}</CardTitle>
                 <FileTextIcon className="h-4 w-4 text-muted-foreground" />
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold">
                   <NumberFlow value={filteredExpenses.length} />
                 </div>
-                <p className="text-xs text-muted-foreground">Expense entries</p>
+                <p className="text-xs text-muted-foreground">{L("Expense entries")}</p>
               </CardContent>
             </Card>
           </div>
 
           <Card>
             <CardHeader>
-              <CardTitle>Category Breakdown</CardTitle>
-              <CardDescription>
-                Spending distribution across categories
-              </CardDescription>
+              <CardTitle>{L("Category Breakdown")}</CardTitle>
+              <CardDescription>{L("Spending distribution across categories")}</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
@@ -433,8 +417,8 @@ ${filteredExpenses
         <TabsContent value="detailed" className="space-y-6">
           <Card>
             <CardHeader>
-              <CardTitle>Monthly Breakdown</CardTitle>
-              <CardDescription>Detailed monthly expense data</CardDescription>
+              <CardTitle>{L("Monthly Breakdown")}</CardTitle>
+              <CardDescription>{L("Detailed monthly expense data")}</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
@@ -469,16 +453,13 @@ ${filteredExpenses
         <TabsContent value="budget" className="space-y-6">
           <Card>
             <CardHeader>
-              <CardTitle>Budget Analysis</CardTitle>
-              <CardDescription>Track your budget performance</CardDescription>
+              <CardTitle>{L("Budget Analysis")}</CardTitle>
+              <CardDescription>{L("Track your budget performance")}</CardDescription>
             </CardHeader>
             <CardContent>
               {Object.keys(budgetStatus).length === 0 ? (
                 <div className="text-center py-8">
-                  <p className="text-muted-foreground">
-                    No budgets set up. Create budgets to track your spending
-                    limits.
-                  </p>
+                  <p className="text-muted-foreground">{L("No budgets set up. Create budgets to track your spending limits.")}</p>
                 </div>
               ) : (
                 <div className="space-y-4">

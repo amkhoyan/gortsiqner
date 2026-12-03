@@ -19,6 +19,7 @@ import { TwoPane } from "@/components/shared/TwoPane";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { ModePicker } from "@/components/shared/ModePicker";
 import { downloadBlob } from "@/lib/download";
+import { useLiteral } from "@/lib/use-literal";
 
 // ─── Markdown Parser ────────────────────────────────────────────────────────
 
@@ -190,6 +191,7 @@ export default function MarkdownToHtml() {
   const t = useTranslations("Tools.MarkdownToHtml");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
+  const L = useLiteral();
   const sampleMarkdown = useMemo(() => `# Welcome to Markdown to HTML
 
 ## Features
@@ -368,7 +370,7 @@ Paragraphs are separated by blank lines and rendered correctly.
                     [&_em]:italic
                     [&_del]:line-through [&_del]:text-muted-foreground
                     [&_img]:max-w-full [&_img]:rounded"
-                  dangerouslySetInnerHTML={{ __html: html || "<p class='text-muted-foreground text-sm'>Preview will appear here...</p>" }}
+                  dangerouslySetInnerHTML={{ __html: html || `<p class='text-muted-foreground text-sm'>${L("Preview will appear here...")}</p>` }}
                 />
               ) : (
                 <Textarea

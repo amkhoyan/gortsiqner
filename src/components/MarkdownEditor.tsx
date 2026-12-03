@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { useTranslations } from "next-intl";
+import { useLiteral } from "@/lib/use-literal";
 
 const SAMPLE_MARKDOWN = `# Welcome to the Markdown Editor
 
@@ -115,7 +116,8 @@ export default function MarkdownEditor() {
   const t = useTranslations("Tools.MarkdownEditor");
   const tc = useTranslations("ToolsConfig");
   const tCommon = useTranslations("Common");
-  const [markdown, setMarkdown] = useState(SAMPLE_MARKDOWN);
+  const L = useLiteral();
+  const [markdown, setMarkdown] = useState(() => L(SAMPLE_MARKDOWN));
   const [viewMode, setViewMode] = useState<ViewMode>("split");
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const splitTextareaRef = useRef<HTMLTextAreaElement>(null);
@@ -210,7 +212,7 @@ export default function MarkdownEditor() {
   };
 
   const handleLoadSample = () => {
-    setMarkdown(SAMPLE_MARKDOWN);
+    setMarkdown(L(SAMPLE_MARKDOWN));
     toast.success(t("sampleLoaded"));
   };
 
@@ -294,7 +296,7 @@ export default function MarkdownEditor() {
                   key={action.label}
                   variant="ghost"
                   size="sm"
-                  title={action.label}
+                  title={t(`toolbar${action.label.replace(/ /g, "")}` as never)}
                   onClick={() => insertMarkdown(action)}
                   className="h-8 px-2 hover:bg-background"
                 >

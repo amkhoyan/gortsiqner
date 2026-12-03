@@ -6,6 +6,7 @@ import { getDir, matchLocale, type Locale } from "@/lib/locales";
 import { loadMessages } from "@/lib/messages";
 import { useEffect, useRef, useState } from "react";
 import { Toaster } from "sonner";
+import { useLiteral } from "@/lib/use-literal";
 
 interface LanguageProviderProps {
   children: React.ReactNode;
@@ -114,7 +115,19 @@ export function LanguageProvider({
   return (
     <NextIntlClientProvider locale={active.locale} messages={active.messages} timeZone="UTC">
       {children}
-      <Toaster richColors position={getDir(active.locale) === "rtl" ? "top-left" : "top-right"} />
+      <LocalizedToaster rtl={getDir(active.locale) === "rtl"} />
     </NextIntlClientProvider>
+  );
+}
+
+/** Toast region; its screen-reader label goes through the active locale. */
+function LocalizedToaster({ rtl }: { rtl: boolean }) {
+  const L = useLiteral();
+  return (
+    <Toaster
+      richColors
+      position={rtl ? "top-left" : "top-right"}
+      containerAriaLabel={L("Notifications")}
+    />
   );
 }

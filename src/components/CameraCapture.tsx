@@ -19,6 +19,7 @@ import {
   FlipHorizontal,
 } from "lucide-react";
 import { toast } from "sonner";
+import { useLiteral } from "@/lib/use-literal";
 
 interface CameraCaptureProps {
   isScanning: boolean;
@@ -40,6 +41,7 @@ const CameraCapture = forwardRef<CameraCaptureRef, CameraCaptureProps>(
     { isScanning, onScanningChange, onError, overlayElement, className },
     ref
   ) => {
+    const L = useLiteral();
     const [cameraStream, setCameraStream] = useState<MediaStream | null>(null);
     const [permissionStatus, setPermissionStatus] = useState<
       "unknown" | "granted" | "denied" | "prompt"
@@ -279,25 +281,19 @@ const CameraCapture = forwardRef<CameraCaptureRef, CameraCaptureProps>(
                           size="sm"
                           variant="outline"
                         >
-                          <Settings className="h-4 w-4 mr-2" />
-                          Open Settings
-                        </Button>
+                          <Settings className="h-4 w-4 mr-2" />{L("Open Settings")}</Button>
                         <Button
                           onClick={testCameraAccess}
                           size="sm"
                           variant="outline"
                         >
-                          <Camera className="h-4 w-4 mr-2" />
-                          Test Camera
-                        </Button>
+                          <Camera className="h-4 w-4 mr-2" />{L("Test Camera")}</Button>
                         <Button
                           onClick={() => window.location.reload()}
                           size="sm"
                           variant="outline"
                         >
-                          <RefreshCw className="h-4 w-4 mr-2" />
-                          Refresh Page
-                        </Button>
+                          <RefreshCw className="h-4 w-4 mr-2" />{L("Refresh Page")}</Button>
                       </>
                     ) : (
                       <>
@@ -318,9 +314,7 @@ const CameraCapture = forwardRef<CameraCaptureRef, CameraCaptureProps>(
                           size="sm"
                           variant="outline"
                         >
-                          <Camera className="h-4 w-4 mr-2" />
-                          Test Camera
-                        </Button>
+                          <Camera className="h-4 w-4 mr-2" />{L("Test Camera")}</Button>
                       </>
                     )}
                   </div>
@@ -334,9 +328,7 @@ const CameraCapture = forwardRef<CameraCaptureRef, CameraCaptureProps>(
         {!isScanning && permissionStatus === "granted" && (
           <div className="text-center py-8">
             <Camera className="h-16 w-16 mx-auto mb-4 text-muted-foreground" />
-            <p className="text-muted-foreground mb-4">
-              Camera access granted! Click the button below to start scanning
-            </p>
+            <p className="text-muted-foreground mb-4">{L("Camera access granted! Click the button below to start scanning")}</p>
             <Button
               onClick={startCamera}
               size="lg"
@@ -382,9 +374,7 @@ const CameraCapture = forwardRef<CameraCaptureRef, CameraCaptureProps>(
                   <FlipHorizontal className="h-4 w-4" />
                   {isFlipped ? "Normal" : "Flip"}
                 </Button>
-                <Button onClick={stopCamera} variant="outline">
-                  Stop Scanning
-                </Button>
+                <Button onClick={stopCamera} variant="outline">{L("Stop Scanning")}</Button>
               </div>
             </div>
           </div>
@@ -397,12 +387,9 @@ const CameraCapture = forwardRef<CameraCaptureRef, CameraCaptureProps>(
             <AlertDescription>
               <div className="space-y-2">
                 <p>
-                  <strong>Privacy Note:</strong> Your camera feed is processed
-                  locally in your browser. No images or video are sent to any
-                  server.
-                </p>
+                  <strong>{L("Privacy Note:")}</strong> {L("Your camera feed is processed locally in your browser. No images or video are sent to any server.")}</p>
                 <p className="text-xs text-muted-foreground">
-                  Permission Status: {permissionStatus} | Browser:{" "}
+                  {L("Permission status:")} {permissionStatus} | {L("Browser:")}{" "}
                   {navigator.userAgent.includes("Chrome")
                     ? "Chrome"
                     : navigator.userAgent.includes("Firefox")

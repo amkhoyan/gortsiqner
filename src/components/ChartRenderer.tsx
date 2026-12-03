@@ -36,6 +36,7 @@ import {
   PolarAngleAxis,
   PolarRadiusAxis,
 } from "recharts";
+import { useLiteral } from "@/lib/use-literal";
 
 interface ChartRendererProps {
   chartType: ChartType;
@@ -48,6 +49,7 @@ export function ChartRenderer({
   data,
   settings,
 }: ChartRendererProps) {
+  const L = useLiteral();
   // Determine category and numeric series keys to make charts robust to arbitrary data shapes
   const categoryKey = useMemo(() => {
     if (settings.categoryKey && settings.categoryKey in (data[0] || {})) {
@@ -363,7 +365,7 @@ export function ChartRenderer({
       case "radial":
         return renderRadialChart();
       default:
-        return <div>Unsupported chart type</div>;
+        return <div>{L("Unsupported chart type")}</div>;
     }
   };
 
@@ -371,10 +373,8 @@ export function ChartRenderer({
     return (
       <div className="flex items-center justify-center h-96">
         <div className="text-center">
-          <h3 className="text-lg font-semibold mb-2">No Data Available</h3>
-          <p className="text-muted-foreground">
-            Please add some data to create your chart
-          </p>
+          <h3 className="text-lg font-semibold mb-2">{L("No Data Available")}</h3>
+          <p className="text-muted-foreground">{L("Please add some data to create your chart")}</p>
         </div>
       </div>
     );

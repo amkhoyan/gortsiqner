@@ -5485,5 +5485,6 @@
         "metaDescription": "Tarayıcınıza bir makine öğrenmesi modeli indirip orada çalıştıran on üç araç: Whisper ile transkripsiyon, API'siz çeviri, özetleme, sınıflandırma, kişisel veri tespiti, sinirsel metinden konuşmaya, arka plan kaldırma, görsel büyütme ve derinlik tahmini."
       }
     }
-  }
+  },
+  "Literal": {}
 }

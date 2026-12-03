@@ -65,10 +65,12 @@ import {
   Underline,
   Undo2,
 } from "lucide-react";
+import { useLiteral } from "@/lib/use-literal";
 
 type BlockType = "paragraph" | "h1" | "h2" | "h3" | "quote" | "ul" | "ol";
 
 export function Toolbar() {
+  const L = useLiteral();
   const [editor] = useLexicalComposerContext();
   const [isBold, setIsBold] = useState(false);
   const [isItalic, setIsItalic] = useState(false);
@@ -250,44 +252,30 @@ export function Toolbar() {
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" className="w-48">
-          <DropdownMenuItem onClick={() => applyBlockType("paragraph")}>
-            Paragraph
-          </DropdownMenuItem>
+          <DropdownMenuItem onClick={() => applyBlockType("paragraph")}>{L("Paragraph")}</DropdownMenuItem>
           <DropdownMenuItem onClick={() => applyBlockType("h1")}>
             <div className="flex items-center gap-2">
-              <Heading1 className="h-4 w-4" />
-              Heading 1
-            </div>
+              <Heading1 className="h-4 w-4" />{L("Heading 1")}</div>
           </DropdownMenuItem>
           <DropdownMenuItem onClick={() => applyBlockType("h2")}>
             <div className="flex items-center gap-2">
-              <Heading2 className="h-4 w-4" />
-              Heading 2
-            </div>
+              <Heading2 className="h-4 w-4" />{L("Heading 2")}</div>
           </DropdownMenuItem>
           <DropdownMenuItem onClick={() => applyBlockType("h3")}>
             <div className="flex items-center gap-2">
-              <Heading3 className="h-4 w-4" />
-              Heading 3
-            </div>
+              <Heading3 className="h-4 w-4" />{L("Heading 3")}</div>
           </DropdownMenuItem>
           <DropdownMenuItem onClick={() => applyBlockType("quote")}>
             <div className="flex items-center gap-2">
-              <Quote className="h-4 w-4" />
-              Quote
-            </div>
+              <Quote className="h-4 w-4" />{L("Quote")}</div>
           </DropdownMenuItem>
           <DropdownMenuItem onClick={() => applyBlockType("ul")}>
             <div className="flex items-center gap-2">
-              <ListIcon className="h-4 w-4" />
-              Bulleted List
-            </div>
+              <ListIcon className="h-4 w-4" />{L("Bulleted List")}</div>
           </DropdownMenuItem>
           <DropdownMenuItem onClick={() => applyBlockType("ol")}>
             <div className="flex items-center gap-2">
-              <ListOrdered className="h-4 w-4" />
-              Numbered List
-            </div>
+              <ListOrdered className="h-4 w-4" />{L("Numbered List")}</div>
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
@@ -299,7 +287,7 @@ export function Toolbar() {
         () =>
           editor.dispatchCommand(FORMAT_TEXT_COMMAND, "bold" as TextFormatType),
         isBold,
-        "Bold"
+        L("Bold")
       )}
       {toolbarButton(
         <Italic className="h-4 w-4" />,
@@ -309,7 +297,7 @@ export function Toolbar() {
             "italic" as TextFormatType
           ),
         isItalic,
-        "Italic"
+        L("Italic")
       )}
       {toolbarButton(
         <Underline className="h-4 w-4" />,
@@ -319,7 +307,7 @@ export function Toolbar() {
             "underline" as TextFormatType
           ),
         isUnderline,
-        "Underline"
+        L("Underline")
       )}
       {toolbarButton(
         <Strikethrough className="h-4 w-4" />,
@@ -329,14 +317,14 @@ export function Toolbar() {
             "strikethrough" as TextFormatType
           ),
         isStrike,
-        "Strikethrough"
+        L("Strikethrough")
       )}
       {toolbarButton(
         <Code className="h-4 w-4" />,
         () =>
           editor.dispatchCommand(FORMAT_TEXT_COMMAND, "code" as TextFormatType),
         false,
-        "Code"
+        L("Code")
       )}
 
       <Separator orientation="vertical" className="h-8" />
@@ -362,19 +350,19 @@ export function Toolbar() {
         <AlignLeft className="h-4 w-4" />,
         () => align("left"),
         elementFormat === "left",
-        "Align Left"
+        L("Align Left")
       )}
       {toolbarButton(
         <AlignCenter className="h-4 w-4" />,
         () => align("center"),
         elementFormat === "center",
-        "Align Center"
+        L("Align Center")
       )}
       {toolbarButton(
         <AlignRight className="h-4 w-4" />,
         () => align("right"),
         elementFormat === "right",
-        "Align Right"
+        L("Align Right")
       )}
 
       <Separator orientation="vertical" className="h-8" />
@@ -383,7 +371,7 @@ export function Toolbar() {
         <Link2 className="h-4 w-4" />,
         toggleLink,
         false,
-        "Insert Link"
+        L("Insert Link")
       )}
 
       <Separator orientation="vertical" className="h-8" />
@@ -393,17 +381,15 @@ export function Toolbar() {
           <Undo2 className="h-4 w-4" />,
           () => editor.dispatchCommand("history-undo" as any, undefined),
           false,
-          "Undo"
+          L("Undo")
         )}
         {toolbarButton(
           <Redo2 className="h-4 w-4" />,
           () => editor.dispatchCommand("history-redo" as any, undefined),
           false,
-          "Redo"
+          L("Redo")
         )}
-        <Button variant="outline" size="sm" onClick={clearFormatting}>
-          Clear formatting
-        </Button>
+        <Button variant="outline" size="sm" onClick={clearFormatting}>{L("Clear formatting")}</Button>
       </div>
 
       {/* Mount required plugins used by toolbar */}

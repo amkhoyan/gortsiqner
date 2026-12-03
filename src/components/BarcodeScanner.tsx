@@ -42,8 +42,10 @@ import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { downloadText } from "@/lib/download";
+import { useLiteral } from "@/lib/use-literal";
 
 export default function BarcodeScanner() {
+  const L = useLiteral();
   const t = useTranslations("Tools.BarcodeScanner");
   const tc = useTranslations("ToolsConfig");
   const [scannedData, setScannedData] = useState<string>("");
@@ -648,13 +650,11 @@ export default function BarcodeScanner() {
                     {error}
                     {permissionStatus === "denied" && (
                       <div className="mt-2 space-y-2">
-                        <p className="text-sm">To fix this:</p>
+                        <p className="text-sm">{L("To fix this:")}</p>
                         <ol className="text-sm list-decimal list-inside space-y-1">
-                          <li>
-                            Click the camera icon in your browser's address bar
-                          </li>
-                          <li>Select "Allow" for camera access</li>
-                          <li>Refresh this page</li>
+                          <li>{L("Click the camera icon in your browser's address bar")}</li>
+                          <li>{L("Select \"Allow\" for camera access")}</li>
+                          <li>{L("Refresh this page")}</li>
                         </ol>
                       </div>
                     )}
@@ -669,12 +669,9 @@ export default function BarcodeScanner() {
                   <AlertDescription>
                     <div className="space-y-2">
                       <p>
-                        <strong>Privacy Note:</strong> Your camera feed is
-                        processed locally in your browser. No images or video
-                        are sent to any server.
-                      </p>
+                        <strong>{L("Privacy Note:")}</strong> {L("Your camera feed is processed locally in your browser. No images or video are sent to any server.")}</p>
                       <p className="text-xs text-muted-foreground">
-                        Permission Status: {permissionStatus} | Browser:{" "}
+                        {L("Permission status:")} {permissionStatus} | {L("Browser:")}{" "}
                         {browserName}
                       </p>
                     </div>
@@ -688,20 +685,16 @@ export default function BarcodeScanner() {
                   <Info className="h-4 w-4" />
                   <AlertDescription>
                     <div className="space-y-2">
-                      <p className="font-medium">Troubleshooting Tips:</p>
+                      <p className="font-medium">{L("Troubleshooting Tips:")}</p>
                       <ul className="text-sm space-y-1 list-disc list-inside">
                         <li>
                           Make sure you're using HTTPS (required for camera
                           access)
                         </li>
-                        <li>Check if other websites can access your camera</li>
-                        <li>Try restarting your browser</li>
-                        <li>
-                          Ensure no other applications are using the camera
-                        </li>
-                        <li>
-                          Check your operating system's camera privacy settings
-                        </li>
+                        <li>{L("Check if other websites can access your camera")}</li>
+                        <li>{L("Try restarting your browser")}</li>
+                        <li>{L("Ensure no other applications are using the camera")}</li>
+                        <li>{L("Check your operating system's camera privacy settings")}</li>
                       </ul>
                     </div>
                   </AlertDescription>

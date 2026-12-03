@@ -18,6 +18,7 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { CopyButton } from "@/components/shared/CopyButton";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { TwoPane } from "@/components/shared/TwoPane";
+import { useLiteral } from "@/lib/use-literal";
 
 interface TimeZoneInfo {
   timezone: string;
@@ -28,6 +29,7 @@ interface TimeZoneInfo {
 }
 
 export default function TimeZoneConverter() {
+  const L = useLiteral();
   const t = useTranslations("Tools.TimeZoneConverter");
   const tc = useTranslations("ToolsConfig");
   const [fromTimeZone, setFromTimeZone] = useState<string>("");
@@ -366,37 +368,37 @@ export default function TimeZoneConverter() {
             <div>
               <h4 className="font-semibold mb-2">{t("americas")}</h4>
               <ul className="space-y-1 text-muted-foreground">
-                <li>New York: EST/EDT</li>
-                <li>Chicago: CST/CDT</li>
-                <li>Denver: MST/MDT</li>
-                <li>Los Angeles: PST/PDT</li>
+                <li>{L("New York: EST/EDT")}</li>
+                <li>{L("Chicago: CST/CDT")}</li>
+                <li>{L("Denver: MST/MDT")}</li>
+                <li>{L("Los Angeles: PST/PDT")}</li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-2">{t("europe")}</h4>
               <ul className="space-y-1 text-muted-foreground">
-                <li>London: GMT/BST</li>
-                <li>Paris: CET/CEST</li>
-                <li>Berlin: CET/CEST</li>
-                <li>Madrid: CET/CEST</li>
+                <li>{L("London: GMT/BST")}</li>
+                <li>{L("Paris: CET/CEST")}</li>
+                <li>{L("Berlin: CET/CEST")}</li>
+                <li>{L("Madrid: CET/CEST")}</li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-2">{t("asia")}</h4>
               <ul className="space-y-1 text-muted-foreground">
-                <li>Tokyo: JST</li>
-                <li>Shanghai: CST</li>
-                <li>Hong Kong: HKT</li>
-                <li>Singapore: SGT</li>
+                <li>{L("Tokyo: JST")}</li>
+                <li>{L("Shanghai: CST")}</li>
+                <li>{L("Hong Kong: HKT")}</li>
+                <li>{L("Singapore: SGT")}</li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-2">{t("oceania")}</h4>
               <ul className="space-y-1 text-muted-foreground">
-                <li>Sydney: AEST/AEDT</li>
-                <li>Melbourne: AEST/AEDT</li>
-                <li>Auckland: NZST/NZDT</li>
-                <li>Perth: AWST</li>
+                <li>{L("Sydney: AEST/AEDT")}</li>
+                <li>{L("Melbourne: AEST/AEDT")}</li>
+                <li>{L("Auckland: NZST/NZDT")}</li>
+                <li>{L("Perth: AWST")}</li>
               </ul>
             </div>
           </div>

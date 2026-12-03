@@ -17,6 +17,7 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { ModePicker } from "@/components/shared/ModePicker";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { TwoPane } from "@/components/shared/TwoPane";
+import { useLiteral } from "@/lib/use-literal";
 
 interface ConversionUnit {
   name: string;
@@ -106,6 +107,7 @@ const conversionCategories: ConversionCategory[] = [
 ];
 
 export default function UnitConverter() {
+  const L = useLiteral();
   const t = useTranslations("Tools.UnitConverter");
   const tc = useTranslations("ToolsConfig");
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -455,32 +457,32 @@ export default function UnitConverter() {
             dir="ltr"
           >
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">Length</p>
+              <p className="font-medium">{L("Length")}</p>
               <p>1 meter = 3.281 feet</p>
               <p>1 kilometer = 0.621 miles</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">Weight</p>
+              <p className="font-medium">{L("Weight")}</p>
               <p>1 kilogram = 2.205 pounds</p>
               <p>1 pound = 0.454 kilograms</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">Temperature</p>
+              <p className="font-medium">{L("Temperature")}</p>
               <p>0°C = 32°F</p>
               <p>100°C = 212°F</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">Area</p>
-              <p>1 square meter = 10.764 square feet</p>
-              <p>1 acre = 4,047 square meters</p>
+              <p className="font-medium">{L("Area")}</p>
+              <p>{L("1 square meter = 10.764 square feet")}</p>
+              <p>{L("1 acre = 4,047 square meters")}</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">Volume</p>
+              <p className="font-medium">{L("Volume")}</p>
               <p>1 liter = 0.264 gallons</p>
               <p>1 gallon = 3.785 liters</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">Speed</p>
+              <p className="font-medium">{L("Speed")}</p>
               <p>1 m/s = 3.6 km/h</p>
               <p>1 mph = 1.609 km/h</p>
             </div>

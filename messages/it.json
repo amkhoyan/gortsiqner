@@ -5485,5 +5485,6 @@
         "metaDescription": "Tredici strumenti che scaricano un modello di machine learning nel browser e lo eseguono lì: trascrizione con Whisper, traduzione senza API, riassunto, classificazione, rilevamento di dati personali, sintesi vocale neurale, rimozione dello sfondo, upscaling e stima della profondità."
       }
     }
-  }
+  },
+  "Literal": {}
 }

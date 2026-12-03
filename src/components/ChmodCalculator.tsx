@@ -6,12 +6,14 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { StatStrip } from "@/components/shared/StatStrip";
 import { OutputPanel } from "@/components/shared/OutputPanel";
+import { useLiteral } from "@/lib/use-literal";
 
 interface Perms { r: boolean; w: boolean; x: boolean }
 function toBits(p: Perms) { return (p.r ? 4 : 0) + (p.w ? 2 : 0) + (p.x ? 1 : 0); }
 function toSymbolic(p: Perms) { return `${p.r ? "r" : "-"}${p.w ? "w" : "-"}${p.x ? "x" : "-"}`; }
 
 export default function ChmodCalculator() {
+  const L = useLiteral();
   const t = useTranslations("Tools.ChmodCalculator");
   const tc = useTranslations("ToolsConfig");
   const [owner, setOwner] = useState<Perms>({ r: true, w: true, x: false });
@@ -73,7 +75,7 @@ export default function ChmodCalculator() {
       />
 
       <SettingsCard>
-        <OptionRow label="Enter octal:" htmlFor="chmod-octal-entry">
+        <OptionRow label={L("Enter octal:")} htmlFor="chmod-octal-entry">
           <input id="chmod-octal-entry" type="text" maxLength={3} defaultValue={octal} onChange={(e) => handleOctalInput(e.target.value)}
             className="font-mono text-xl w-16 text-center border rounded px-2 py-1 bg-background" placeholder="644" />
         </OptionRow>

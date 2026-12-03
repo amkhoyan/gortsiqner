@@ -18,6 +18,7 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { SliderRow } from "@/components/shared/SliderRow";
 import { downloadDataUrl } from "@/lib/download";
+import { useLiteral } from "@/lib/use-literal";
 
 // Barcode types supported by JsBarcode
 const BARCODE_TYPES = [
@@ -65,6 +66,7 @@ const SAMPLE_DATA = {
 
 export default function BarcodeGenerator() {
   const t = useTranslations("Tools.BarcodeGenerator");
+  const L = useLiteral();
   const tc = useTranslations("ToolsConfig");
   const [inputText, setInputText] = useState("");
   const [barcodeType, setBarcodeType] = useState("CODE128");
@@ -194,7 +196,7 @@ export default function BarcodeGenerator() {
                       <div>
                         <div className="font-medium">{type.label}</div>
                         <div className="text-xs text-muted-foreground">
-                          {type.description}
+                          {L(type.description)}
                         </div>
                       </div>
                     </SelectItem>
@@ -322,7 +324,7 @@ export default function BarcodeGenerator() {
               {BARCODE_TYPES.map((type) => (
                 <div key={type.value}>
                   <p className="font-medium mb-1">{type.label}</p>
-                  <p>{type.description}</p>
+                  <p>{L(type.description)}</p>
                 </div>
               ))}
             </div>

@@ -33,6 +33,7 @@ import {
 import { useExpenseStore } from "@/store/expense-store";
 import { format, subMonths, eachMonthOfInterval } from "date-fns";
 import NumberFlow from "@number-flow/react";
+import { useLiteral } from "@/lib/use-literal";
 
 interface ExpenseChartsProps {
   type?: "overview" | "full";
@@ -52,6 +53,7 @@ const COLORS = [
 ];
 
 export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
+  const L = useLiteral();
   const [timeRange, setTimeRange] = useState("6");
   const { getFilteredExpenses, getCategoryTotals, getMonthlyExpenses } =
     useExpenseStore();
@@ -126,8 +128,8 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
         {/* Category Distribution */}
         <Card>
           <CardHeader>
-            <CardTitle>Spending by Category</CardTitle>
-            <CardDescription>Your expense distribution</CardDescription>
+            <CardTitle>{L("Spending by Category")}</CardTitle>
+            <CardDescription>{L("Your expense distribution")}</CardDescription>
           </CardHeader>
           <CardContent>
             <ResponsiveContainer width="100%" height={300}>
@@ -157,8 +159,8 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
         {/* Monthly Trend */}
         <Card>
           <CardHeader>
-            <CardTitle>Monthly Spending</CardTitle>
-            <CardDescription>Last 6 months trend</CardDescription>
+            <CardTitle>{L("Monthly Spending")}</CardTitle>
+            <CardDescription>{L("Last 6 months trend")}</CardDescription>
           </CardHeader>
           <CardContent>
             <ResponsiveContainer width="100%" height={300}>
@@ -186,35 +188,33 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-2xl font-bold">Expense Analytics</h2>
-          <p className="text-muted-foreground">
-            Visualize your spending patterns and trends
-          </p>
+          <h2 className="text-2xl font-bold">{L("Expense Analytics")}</h2>
+          <p className="text-muted-foreground">{L("Visualize your spending patterns and trends")}</p>
         </div>
         <Select value={timeRange} onValueChange={setTimeRange}>
           <SelectTrigger className="w-[180px]">
-            <SelectValue placeholder="Select time range" />
+            <SelectValue placeholder={L("Select time range")} />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="3">Last 3 months</SelectItem>
-            <SelectItem value="6">Last 6 months</SelectItem>
-            <SelectItem value="12">Last 12 months</SelectItem>
+            <SelectItem value="3">{L("Last 3 months")}</SelectItem>
+            <SelectItem value="6">{L("Last 6 months")}</SelectItem>
+            <SelectItem value="12">{L("Last 12 months")}</SelectItem>
           </SelectContent>
         </Select>
       </div>
 
       <Tabs defaultValue="trend" className="space-y-6">
         <TabsList className="grid w-full grid-cols-4">
-          <TabsTrigger value="trend">Spending Trend</TabsTrigger>
-          <TabsTrigger value="categories">Categories</TabsTrigger>
-          <TabsTrigger value="monthly">Monthly View</TabsTrigger>
-          <TabsTrigger value="comparison">Comparison</TabsTrigger>
+          <TabsTrigger value="trend">{L("Spending Trend")}</TabsTrigger>
+          <TabsTrigger value="categories">{L("Categories")}</TabsTrigger>
+          <TabsTrigger value="monthly">{L("Monthly View")}</TabsTrigger>
+          <TabsTrigger value="comparison">{L("Comparison")}</TabsTrigger>
         </TabsList>
 
         <TabsContent value="trend" className="space-y-6">
           <Card>
             <CardHeader>
-              <CardTitle>Spending Trend</CardTitle>
+              <CardTitle>{L("Spending Trend")}</CardTitle>
               <CardDescription>
                 Your expense pattern over the last {timeRange} months
               </CardDescription>
@@ -243,10 +243,8 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <Card>
               <CardHeader>
-                <CardTitle>Category Distribution</CardTitle>
-                <CardDescription>
-                  How you spend across different categories
-                </CardDescription>
+                <CardTitle>{L("Category Distribution")}</CardTitle>
+                <CardDescription>{L("How you spend across different categories")}</CardDescription>
               </CardHeader>
               <CardContent>
                 <ResponsiveContainer width="100%" height={400}>
@@ -275,8 +273,8 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
 
             <Card>
               <CardHeader>
-                <CardTitle>Category Breakdown</CardTitle>
-                <CardDescription>Detailed category spending</CardDescription>
+                <CardTitle>{L("Category Breakdown")}</CardTitle>
+                <CardDescription>{L("Detailed category spending")}</CardDescription>
               </CardHeader>
               <CardContent>
                 <ResponsiveContainer width="100%" height={400}>
@@ -296,10 +294,8 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
         <TabsContent value="monthly" className="space-y-6">
           <Card>
             <CardHeader>
-              <CardTitle>Monthly Spending</CardTitle>
-              <CardDescription>
-                Bar chart view of your monthly expenses
-              </CardDescription>
+              <CardTitle>{L("Monthly Spending")}</CardTitle>
+              <CardDescription>{L("Bar chart view of your monthly expenses")}</CardDescription>
             </CardHeader>
             <CardContent>
               <ResponsiveContainer width="100%" height={400}>
@@ -318,20 +314,13 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
         <TabsContent value="comparison" className="space-y-6">
           <Card>
             <CardHeader>
-              <CardTitle>Spending Comparison</CardTitle>
-              <CardDescription>
-                Compare different time periods and categories
-              </CardDescription>
+              <CardTitle>{L("Spending Comparison")}</CardTitle>
+              <CardDescription>{L("Compare different time periods and categories")}</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="text-center py-8">
-                <p className="text-muted-foreground">
-                  Advanced comparison charts coming soon!
-                </p>
-                <p className="text-sm text-muted-foreground mt-2">
-                  This will include year-over-year comparisons, category trends,
-                  and more.
-                </p>
+                <p className="text-muted-foreground">{L("Advanced comparison charts coming soon!")}</p>
+                <p className="text-sm text-muted-foreground mt-2">{L("This will include year-over-year comparisons, category trends, and more.")}</p>
               </div>
             </CardContent>
           </Card>

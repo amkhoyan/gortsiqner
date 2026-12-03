@@ -12,6 +12,7 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { ModePicker } from "@/components/shared/ModePicker";
+import { useLiteral } from "@/lib/use-literal";
 
 // Data pools
 const FIRST_NAMES = ["Alice", "Bob", "Charlie", "Diana", "Eve", "Frank", "Grace", "Henry", "Isabella", "James", "Kate", "Liam", "Mia", "Noah", "Olivia", "Paul", "Quinn", "Rachel", "Sam", "Tina", "Uma", "Victor", "Wendy", "Xander", "Yara", "Zoe"];
@@ -47,6 +48,7 @@ interface FieldConfig {
 
 export default function FakeDataGenerator() {
   const t = useTranslations("Tools.FakeDataGenerator");
+  const L = useLiteral();
   const tc = useTranslations("ToolsConfig");
   const [count, setCount] = useState(10);
   const [format, setFormat] = useState<"json" | "csv">("json");
@@ -149,7 +151,7 @@ export default function FakeDataGenerator() {
                       checked={field.enabled}
                       onCheckedChange={() => toggleField(field.key)}
                     />
-                    <label htmlFor={field.key} className="text-sm cursor-pointer">{field.label}</label>
+                    <label htmlFor={field.key} className="text-sm cursor-pointer">{L(field.label)}</label>
                   </div>
                 ))}
               </div>

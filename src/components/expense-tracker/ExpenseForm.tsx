@@ -33,6 +33,7 @@ import { cn } from "@/lib/utils";
 import { useExpenseStore } from "@/store/expense-store";
 import { toast } from "sonner";
 import { useTranslations } from "next-intl";
+import { useLiteral } from "@/lib/use-literal";
 
 interface ExpenseFormData {
   description: string;
@@ -56,6 +57,7 @@ export default function ExpenseForm({
   editMode = false,
   expenseId,
 }: ExpenseFormProps) {
+  const L = useLiteral();
   const t = useTranslations("Tools.ExpenseTracker");
   const [isOpen, setIsOpen] = useState(false);
   const [newTag, setNewTag] = useState("");
@@ -214,12 +216,12 @@ export default function ExpenseForm({
     <form onSubmit={onSubmit} className="space-y-6">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="space-y-2">
-          <Label htmlFor="description">Description *</Label>
+          <Label htmlFor="description">{L("Description *")}</Label>
           <Input
             id="description"
             value={formData.description}
             onChange={(e) => handleInputChange("description", e.target.value)}
-            placeholder="Enter expense description"
+            placeholder={L("Enter expense description")}
             className={errors.description ? "border-red-500" : ""}
           />
           {errors.description && (
@@ -228,7 +230,7 @@ export default function ExpenseForm({
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="amount">Amount *</Label>
+          <Label htmlFor="amount">{L("Amount *")}</Label>
           <Input
             id="amount"
             type="number"
@@ -249,7 +251,7 @@ export default function ExpenseForm({
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="space-y-2">
-          <Label htmlFor="category">Category *</Label>
+          <Label htmlFor="category">{L("Category *")}</Label>
           <div className="flex gap-2">
             <Select
               value={formData.category || undefined}
@@ -258,7 +260,7 @@ export default function ExpenseForm({
               <SelectTrigger
                 className={errors.category ? "border-red-500" : ""}
               >
-                <SelectValue placeholder="Select category" />
+                <SelectValue placeholder={L("Select category")} />
               </SelectTrigger>
               <SelectContent>
                 {categories.map((category) => (
@@ -287,7 +289,7 @@ export default function ExpenseForm({
         </div>
 
         <div className="space-y-2">
-          <Label>Date *</Label>
+          <Label>{L("Date *")}</Label>
           <Popover open={isOpen} onOpenChange={setIsOpen}>
             <PopoverTrigger asChild>
               <Button
@@ -315,7 +317,7 @@ export default function ExpenseForm({
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="tags">Tags</Label>
+        <Label htmlFor="tags">{L("Tags")}</Label>
         <div className="space-y-2">
           <Popover open={tagOpen} onOpenChange={setTagOpen}>
             <PopoverTrigger asChild>
@@ -324,7 +326,7 @@ export default function ExpenseForm({
                 variant="outline"
                 className="w-full justify-start font-normal"
               >
-                {newTag ? newTag : "Search or create tag"}
+                {newTag ? newTag : L("Search or create tag")}
               </Button>
             </PopoverTrigger>
             <PopoverContent className="p-0 w-[320px]" align="start">
@@ -332,9 +334,9 @@ export default function ExpenseForm({
                 <CommandInput
                   value={newTag}
                   onValueChange={setNewTag}
-                  placeholder="Type to search tags..."
+                  placeholder={L("Type to search tags...")}
                 />
-                <CommandEmpty>No tags found</CommandEmpty>
+                <CommandEmpty>{L("No tags found")}</CommandEmpty>
                 <CommandGroup heading="Existing tags">
                   {existingTags
                     .filter((t) => !formData.tags.includes(t))
@@ -383,12 +385,12 @@ export default function ExpenseForm({
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="notes">Notes</Label>
+        <Label htmlFor="notes">{L("Notes")}</Label>
         <Textarea
           id="notes"
           value={formData.notes || ""}
           onChange={(e) => handleInputChange("notes", e.target.value)}
-          placeholder="Additional notes (optional)"
+          placeholder={L("Additional notes (optional)")}
           rows={3}
         />
       </div>
@@ -399,12 +401,10 @@ export default function ExpenseForm({
             ? "Saving..."
             : editMode
             ? "Update Expense"
-            : "Add Expense"}
+            : L("Add Expense")}
         </Button>
         {editMode && (
-          <Button type="button" variant="outline" onClick={onSuccess}>
-            Cancel
-          </Button>
+          <Button type="button" variant="outline" onClick={onSuccess}>{L("Cancel")}</Button>
         )}
       </div>
     </form>

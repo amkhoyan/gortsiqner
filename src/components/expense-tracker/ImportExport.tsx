@@ -45,8 +45,10 @@ import {
 } from "@/lib/csv-utils";
 import { toast } from "sonner";
 import { useTranslations } from "next-intl";
+import { useLiteral } from "@/lib/use-literal";
 
 export default function ImportExport() {
+  const L = useLiteral();
   const t = useTranslations("Tools.ExpenseTracker");
   const [isImporting, setIsImporting] = useState(false);
   const [importType, setImportType] = useState<"expenses" | "budgets">(
@@ -227,27 +229,20 @@ export default function ImportExport() {
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
-            <FileTextIcon className="h-5 w-5" />
-            Import & Export Data
-          </CardTitle>
-          <CardDescription>
-            Import expenses and budgets from CSV files or export your data for
-            backup
-          </CardDescription>
+            <FileTextIcon className="h-5 w-5" />{L("Import & Export Data")}</CardTitle>
+          <CardDescription>{L("Import expenses and budgets from CSV files or export your data for backup")}</CardDescription>
         </CardHeader>
         <CardContent>
           <Tabs defaultValue="import" className="w-full">
             <TabsList className="grid w-full grid-cols-2">
-              <TabsTrigger value="import">Import</TabsTrigger>
-              <TabsTrigger value="export">Export</TabsTrigger>
+              <TabsTrigger value="import">{L("Import")}</TabsTrigger>
+              <TabsTrigger value="export">{L("Export")}</TabsTrigger>
             </TabsList>
 
             <TabsContent value="import" className="space-y-4">
               <div className="space-y-4">
                 <div>
-                  <label className="text-sm font-medium mb-2 block">
-                    Select data type to import
-                  </label>
+                  <label className="text-sm font-medium mb-2 block">{L("Select data type to import")}</label>
                   <div className="flex gap-2">
                     <Button
                       variant={
@@ -255,21 +250,17 @@ export default function ImportExport() {
                       }
                       onClick={() => setImportType("expenses")}
                       className="flex-1"
-                    >
-                      Expenses
-                    </Button>
+                    >{L("Expenses")}</Button>
                     <Button
                       variant={importType === "budgets" ? "default" : "outline"}
                       onClick={() => setImportType("budgets")}
                       className="flex-1"
-                    >
-                      Budgets
-                    </Button>
+                    >{L("Budgets")}</Button>
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-sm font-medium">Upload CSV file</label>
+                  <label className="text-sm font-medium">{L("Upload CSV file")}</label>
                   <div className="flex gap-2">
                     <input
                       ref={fileInputRef}
@@ -290,9 +281,7 @@ export default function ImportExport() {
                       variant="outline"
                       onClick={() => handleDownloadTemplate(importType)}
                     >
-                      <FileIcon className="h-4 w-4 me-2" />
-                      Download Template
-                    </Button>
+                      <FileIcon className="h-4 w-4 me-2" />{L("Download Template")}</Button>
                   </div>
                 </div>
 
@@ -320,23 +309,20 @@ export default function ImportExport() {
                 )}
 
                 <div className="text-sm text-muted-foreground">
-                  <p className="font-medium mb-1">CSV Format Requirements:</p>
+                  <p className="font-medium mb-1">{L("CSV Format Requirements:")}</p>
                   <ul className="list-disc list-inside space-y-1">
                     {importType === "expenses" ? (
                       <>
-                        <li>
-                          Headers: Date, Description, Amount, Category, Notes,
-                          Tags
-                        </li>
-                        <li>Date format: YYYY-MM-DD</li>
+                        <li>{L("Headers: Date, Description, Amount, Category, Notes, Tags")}</li>
+                        <li>{L("Date format: YYYY-MM-DD")}</li>
                         <li>Amount: Decimal number (e.g., 25.50)</li>
-                        <li>Tags: Comma-separated values</li>
+                        <li>{L("Tags: Comma-separated values")}</li>
                       </>
                     ) : (
                       <>
-                        <li>Headers: Category, Limit, Period</li>
+                        <li>{L("Headers: Category, Limit, Period")}</li>
                         <li>Limit: Decimal number (e.g., 500.00)</li>
-                        <li>Period: weekly, monthly, or yearly</li>
+                        <li>{L("Period: weekly, monthly, or yearly")}</li>
                       </>
                     )}
                   </ul>
@@ -348,10 +334,8 @@ export default function ImportExport() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <Card>
                   <CardHeader className="pb-3">
-                    <CardTitle className="text-base">Export Expenses</CardTitle>
-                    <CardDescription>
-                      Download all expenses as CSV
-                    </CardDescription>
+                    <CardTitle className="text-base">{L("Export Expenses")}</CardTitle>
+                    <CardDescription>{L("Download all expenses as CSV")}</CardDescription>
                   </CardHeader>
                   <CardContent className="pt-0">
                     <div className="space-y-2">
@@ -364,19 +348,15 @@ export default function ImportExport() {
                         disabled={expenses.length === 0}
                         className="w-full"
                       >
-                        <DownloadIcon className="h-4 w-4 me-2" />
-                        Export Expenses
-                      </Button>
+                        <DownloadIcon className="h-4 w-4 me-2" />{L("Export Expenses")}</Button>
                     </div>
                   </CardContent>
                 </Card>
 
                 <Card>
                   <CardHeader className="pb-3">
-                    <CardTitle className="text-base">Export Budgets</CardTitle>
-                    <CardDescription>
-                      Download all budgets as CSV
-                    </CardDescription>
+                    <CardTitle className="text-base">{L("Export Budgets")}</CardTitle>
+                    <CardDescription>{L("Download all budgets as CSV")}</CardDescription>
                   </CardHeader>
                   <CardContent className="pt-0">
                     <div className="space-y-2">
@@ -389,9 +369,7 @@ export default function ImportExport() {
                         disabled={budgets.length === 0}
                         className="w-full"
                       >
-                        <DownloadIcon className="h-4 w-4 me-2" />
-                        Export Budgets
-                      </Button>
+                        <DownloadIcon className="h-4 w-4 me-2" />{L("Export Budgets")}</Button>
                     </div>
                   </CardContent>
                 </Card>
@@ -401,12 +379,8 @@ export default function ImportExport() {
                 <Card className="border-red-200">
                   <CardHeader className="pb-3">
                     <CardTitle className="text-base text-red-600 flex items-center gap-2">
-                      <TrashIcon className="h-4 w-4" />
-                      Danger Zone
-                    </CardTitle>
-                    <CardDescription>
-                      Permanently delete all data
-                    </CardDescription>
+                      <TrashIcon className="h-4 w-4" />{L("Danger Zone")}</CardTitle>
+                    <CardDescription>{L("Permanently delete all data")}</CardDescription>
                   </CardHeader>
                   <CardContent className="pt-0">
                     <AlertDialog
@@ -416,29 +390,19 @@ export default function ImportExport() {
                     >
                       <AlertDialogTrigger asChild>
                         <Button variant="destructive" className="w-full">
-                          <TrashIcon className="h-4 w-4 me-2" />
-                          Clear All Data
-                        </Button>
+                          <TrashIcon className="h-4 w-4 me-2" />{L("Clear All Data")}</Button>
                       </AlertDialogTrigger>
                       <AlertDialogContent>
                         <AlertDialogHeader>
-                          <AlertDialogTitle>
-                            Are you absolutely sure?
-                          </AlertDialogTitle>
-                          <AlertDialogDescription>
-                            This action cannot be undone. This will permanently
-                            delete all your expenses, budgets, and categories
-                            from the application.
-                          </AlertDialogDescription>
+                          <AlertDialogTitle>{L("Are you absolutely sure?")}</AlertDialogTitle>
+                          <AlertDialogDescription>{L("This action cannot be undone. This will permanently delete all your expenses, budgets, and categories from the application.")}</AlertDialogDescription>
                         </AlertDialogHeader>
                         <AlertDialogFooter>
-                          <AlertDialogCancel>Cancel</AlertDialogCancel>
+                          <AlertDialogCancel>{L("Cancel")}</AlertDialogCancel>
                           <AlertDialogAction
                             onClick={handleClearAllData}
                             className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
-                          >
-                            Yes, clear all data
-                          </AlertDialogAction>
+                          >{L("Yes, clear all data")}</AlertDialogAction>
                         </AlertDialogFooter>
                       </AlertDialogContent>
                     </AlertDialog>

@@ -5485,5 +5485,6 @@
         "metaDescription": "Treize outils qui téléchargent un modèle d'apprentissage automatique dans votre navigateur et l'y exécutent : transcription Whisper, traduction sans API, résumé, classification, détection de données personnelles, voix neuronale, détourage, agrandissement et estimation de profondeur."
       }
     }
-  }
+  },
+  "Literal": {}
 }

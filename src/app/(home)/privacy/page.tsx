@@ -2,8 +2,8 @@ import { generatePageMetadata } from "@/lib/metadata";
 import { LegalDocument } from "@/components/legal/legal-document";
 
 export const metadata = generatePageMetadata(
-  "Privacy Policy",
-  "How Gortsikner handles your data: no accounts, on-device processing, and aggregate analytics only.",
+  "Գաղտնիության քաղաքականություն",
+  "Ինչպես է «Գործիքներ»-ը վերաբերվում ձեր տվյալներին․ առանց հաշիվների, մշակում ձեր սարքում, ֆայլերը չեն վերբեռնվում։",
   "/privacy"
 );
 

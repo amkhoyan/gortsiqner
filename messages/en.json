@@ -5493,5 +5493,6 @@
         "metaDescription": "Thirteen tools that download a machine-learning model into your browser and run it there: Whisper transcription, translation with no API, summarisation, classification, PII detection, neural text-to-speech, background removal, upscaling and depth estimation."
       }
     }
-  }
+  },
+  "Literal": {}
 }

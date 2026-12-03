@@ -59,6 +59,7 @@ import ExpenseForm from "./ExpenseForm";
 import { toast } from "sonner";
 import NumberFlow from "@number-flow/react";
 import { useTranslations } from "next-intl";
+import { useLiteral } from "@/lib/use-literal";
 
 interface ExpenseListProps {
   limit?: number;
@@ -69,6 +70,7 @@ export default function ExpenseList({
   limit,
   showActions = true,
 }: ExpenseListProps) {
+  const L = useLiteral();
   const t = useTranslations("Tools.ExpenseTracker");
   const [searchTerm, setSearchTerm] = useState("");
   const [categoryFilter, setCategoryFilter] = useState("all");
@@ -191,8 +193,8 @@ export default function ExpenseList({
     return (
       <Card>
         <CardHeader>
-          <CardTitle>Edit Expense</CardTitle>
-          <CardDescription>Update the expense details</CardDescription>
+          <CardTitle>{L("Edit Expense")}</CardTitle>
+          <CardDescription>{L("Update the expense details")}</CardDescription>
         </CardHeader>
         <CardContent>
           <ExpenseForm
@@ -211,7 +213,7 @@ export default function ExpenseList({
       <div className="text-center py-8">
         <p className="text-muted-foreground">
           {expenses.length === 0
-            ? "No expenses yet. Add your first expense to get started!"
+            ? L("No expenses yet. Add your first expense to get started!")
             : "No expenses match your current filters."}
         </p>
       </div>
@@ -236,7 +238,7 @@ export default function ExpenseList({
             <SelectValue placeholder={t("filterByCategoryPlaceholder")} />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="all">All Categories</SelectItem>
+            <SelectItem value="all">{L("All Categories")}</SelectItem>
             {categories.map((category) => (
               <SelectItem key={category} value={category}>
                 {category}
@@ -251,13 +253,13 @@ export default function ExpenseList({
         <Table>
           <TableHeader>
             <TableRow>
-              <TableHead>Description</TableHead>
-              <TableHead>Category</TableHead>
-              <TableHead>Amount</TableHead>
-              <TableHead>Date</TableHead>
-              <TableHead>Tags</TableHead>
+              <TableHead>{L("Description")}</TableHead>
+              <TableHead>{L("Category")}</TableHead>
+              <TableHead>{L("Amount")}</TableHead>
+              <TableHead>{L("Date")}</TableHead>
+              <TableHead>{L("Tags")}</TableHead>
               {showActions && (
-                <TableHead className="w-[50px]">Actions</TableHead>
+                <TableHead className="w-[50px]">{L("Actions")}</TableHead>
               )}
             </TableRow>
           </TableHeader>
@@ -319,16 +321,12 @@ export default function ExpenseList({
                           className="cursor-pointer"
                           onClick={() => handleEdit(expense)}
                         >
-                          <EditIcon className="me-2 h-4 w-4" />
-                          Edit
-                        </DropdownMenuItem>
+                          <EditIcon className="me-2 h-4 w-4" />{L("Edit")}</DropdownMenuItem>
                         <DropdownMenuItem
                           className="text-red-600 cursor-pointer"
                           onClick={() => handleDelete(expense.id)}
                         >
-                          <TrashIcon className="me-2 h-4 w-4" />
-                          Delete
-                        </DropdownMenuItem>
+                          <TrashIcon className="me-2 h-4 w-4" />{L("Delete")}</DropdownMenuItem>
                       </DropdownMenuContent>
                     </DropdownMenu>
                   </TableCell>
@@ -399,9 +397,7 @@ export default function ExpenseList({
                     onClick={() => handleEdit(expense)}
                     className="flex-1"
                   >
-                    <EditIcon className="me-2 h-4 w-4" />
-                    Edit
-                  </Button>
+                    <EditIcon className="me-2 h-4 w-4" />{L("Edit")}</Button>
                   <AlertDialog
                     key={`delete-mobile-${expense.id}-${
                       deleteDialogOpen === expense.id
@@ -413,26 +409,19 @@ export default function ExpenseList({
                   >
                     <AlertDialogTrigger asChild>
                       <Button variant="outline" size="sm" className="flex-1">
-                        <TrashIcon className="me-2 h-4 w-4" />
-                        Delete
-                      </Button>
+                        <TrashIcon className="me-2 h-4 w-4" />{L("Delete")}</Button>
                     </AlertDialogTrigger>
                     <AlertDialogContent>
                       <AlertDialogHeader>
-                        <AlertDialogTitle>Are you sure?</AlertDialogTitle>
-                        <AlertDialogDescription>
-                          This action cannot be undone. This will permanently
-                          delete the expense.
-                        </AlertDialogDescription>
+                        <AlertDialogTitle>{L("Are you sure?")}</AlertDialogTitle>
+                        <AlertDialogDescription>{L("This action cannot be undone. This will permanently delete the expense.")}</AlertDialogDescription>
                       </AlertDialogHeader>
                       <AlertDialogFooter>
-                        <AlertDialogCancel>Cancel</AlertDialogCancel>
+                        <AlertDialogCancel>{L("Cancel")}</AlertDialogCancel>
                         <AlertDialogAction
                           onClick={() => handleDelete(expense.id)}
                           className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
-                        >
-                          Delete
-                        </AlertDialogAction>
+                        >{L("Delete")}</AlertDialogAction>
                       </AlertDialogFooter>
                     </AlertDialogContent>
                   </AlertDialog>

@@ -11,6 +11,7 @@ import { ModePicker } from "@/components/shared/ModePicker";
 import { TwoPane } from "@/components/shared/TwoPane";
 import { OutputPanel as SharedOutputPanel } from "@/components/shared/OutputPanel";
 import { formatPercent } from "@/lib/format";
+import { useLiteral } from "@/lib/use-literal";
 
 // content value: sample CSS source text loaded into the input on demand
 const SAMPLE_CSS = `/* Main layout styles */
@@ -243,6 +244,7 @@ function beautifyCss(css: string): string {
 // ── Component ─────────────────────────────────────────────────────────────────
 
 export default function CssMinifier() {
+  const L = useLiteral();
   const t = useTranslations("Tools.CssMinifier");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
@@ -361,7 +363,7 @@ export default function CssMinifier() {
                 readOnly
                 placeholder={tab === "minify" ? t("minifiedPlaceholder") : t("beautifiedPlaceholder")}
                 className="w-full min-h-[50vh] font-mono text-sm resize-none bg-transparent outline-none leading-5 pt-2"
-                aria-label="CSS output"
+                aria-label={L("CSS output")}
               />
             </SharedOutputPanel>
           }
@@ -390,6 +392,7 @@ function InputPanel({
   linesLabel: string;
   charsLabel: string;
 }) {
+  const L = useLiteral();
   return (
     <Card>
       <CardHeader className="pb-2">
@@ -418,7 +421,7 @@ function InputPanel({
             placeholder={placeholder}
             className="flex-1 min-h-[50vh] font-mono text-sm resize-none bg-transparent outline-none leading-5 pt-2 text-left rtl:text-left"
             spellCheck={false}
-            aria-label="CSS input"
+            aria-label={L("CSS input")}
           />
         </div>
       </CardContent>

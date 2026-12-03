@@ -19,6 +19,7 @@ import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { ModePicker } from "@/components/shared/ModePicker";
 import { TwoPane } from "@/components/shared/TwoPane";
 import { OutputPanel } from "@/components/shared/OutputPanel";
+import { useLiteral } from "@/lib/use-literal";
 
 // ── Sample ────────────────────────────────────────────────────────────────────
 
@@ -247,6 +248,7 @@ function minifySql(sql: string): string {
 type Dialect = "standard" | "mysql" | "postgresql" | "sqlite";
 
 export default function SqlFormatter() {
+  const L = useLiteral();
   const t = useTranslations("Tools.SqlFormatter");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
@@ -321,10 +323,10 @@ export default function SqlFormatter() {
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="standard">Standard SQL</SelectItem>
-                    <SelectItem value="mysql">MySQL</SelectItem>
-                    <SelectItem value="postgresql">PostgreSQL</SelectItem>
-                    <SelectItem value="sqlite">SQLite</SelectItem>
+                    <SelectItem value="standard">{L("Standard SQL")}</SelectItem>
+                    <SelectItem value="mysql">{L("MySQL")}</SelectItem>
+                    <SelectItem value="postgresql">{L("PostgreSQL")}</SelectItem>
+                    <SelectItem value="sqlite">{L("SQLite")}</SelectItem>
                   </SelectContent>
                 </Select>
               </OptionRow>
@@ -379,7 +381,7 @@ export default function SqlFormatter() {
                   placeholder={t("sqlInputPlaceholder")}
                   className="w-full min-h-[50vh] font-mono text-sm resize-none bg-transparent outline-none leading-5 text-left rtl:text-left"
                   spellCheck={false}
-                  aria-label="SQL input"
+                  aria-label={L("SQL input")}
                 />
               </CardContent>
             </Card>
@@ -412,7 +414,7 @@ export default function SqlFormatter() {
                 readOnly
                 placeholder={t("sqlOutputPlaceholder")}
                 className="w-full min-h-[50vh] font-mono text-sm resize-none bg-transparent outline-none leading-5 text-left rtl:text-left"
-                aria-label="SQL output"
+                aria-label={L("SQL output")}
               />
             </OutputPanel>
           }

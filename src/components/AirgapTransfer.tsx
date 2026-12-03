@@ -40,10 +40,12 @@ import {
   computeChecksum,
   type AirgapMeta,
 } from "@/lib/airgap-protocol";
+import { useLiteral } from "@/lib/use-literal";
 
 type TransferMode = "send" | "receive" | "pair";
 
 export default function AirgapTransfer() {
+  const L = useLiteral();
   const [mode, setMode] = useState<TransferMode>("send");
 
   // --- Sender State ---
@@ -355,8 +357,8 @@ export default function AirgapTransfer() {
   return (
     <ToolShell
       slug="airgap-transfer"
-      title="Airgap QR File Transfer"
-      sub="Stream files securely between offline devices over animated QR codes — zero network, zero radio."
+      title={L("Airgap QR File Transfer")}
+      sub={L("Stream files securely between offline devices over animated QR codes — zero network, zero radio.")}
     >
       <div className="space-y-6">
         {/* Mode Switcher in Stage Header */}
@@ -364,14 +366,14 @@ export default function AirgapTransfer() {
           options={[
             { value: "send", label: "Sender (Stream)" },
             { value: "receive", label: "Receiver (Camera)" },
-            { value: "pair", label: "Pair Device" },
+            { value: "pair", label: L("Pair Device") },
           ]}
           value={mode}
           onChange={(val) => {
             setMode(val);
             if (val !== "receive") stopCamera();
           }}
-          aria-label="Transfer Mode"
+          aria-label={L("Transfer Mode")}
         />
 
         {/* ================= SENDER MODE ================= */}
@@ -380,8 +382,8 @@ export default function AirgapTransfer() {
             <div className="space-y-4 md:col-span-5">
               <FileDropzone
                 onFiles={handleFileSelect}
-                title="Drop file to transmit"
-                subtitle="Files are compressed and streamed optically"
+                title={L("Drop file to transmit")}
+                subtitle={L("Files are compressed and streamed optically")}
               />
 
               {meta && (
@@ -404,9 +406,9 @@ export default function AirgapTransfer() {
                 />
               )}
 
-              <SettingsCard title="Stream Transmission">
+              <SettingsCard title={L("Stream Transmission")}>
                 <SliderRow
-                  label="Frames / Sec"
+                  label={L("Frames / Sec")}
                   value={fps}
                   min={2}
                   max={25}
@@ -415,8 +417,8 @@ export default function AirgapTransfer() {
                   onChange={setFps}
                 />
                 <OptionRow
-                  label="Chunk Density"
-                  hint="Larger chunks increase speed but require a clear camera focus."
+                  label={L("Chunk Density")}
+                  hint={L("Larger chunks increase speed but require a clear camera focus.")}
                   htmlFor="chunk-density-select"
                 >
                   <Select
@@ -432,7 +434,7 @@ export default function AirgapTransfer() {
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="250">Low Density (250B - Best for low-res cameras)</SelectItem>
-                      <SelectItem value="450">Medium Density (450B - Recommended)</SelectItem>
+                      <SelectItem value="450">{L("Medium Density (450B - Recommended)")}</SelectItem>
                       <SelectItem value="800">High Density (800B - High speed)</SelectItem>
                     </SelectContent>
                   </Select>
@@ -461,8 +463,7 @@ export default function AirgapTransfer() {
                         className="mt-4"
                         onClick={() => setIsFullscreen(false)}
                       >
-                        <Minimize2 className="mr-2 h-4 w-4" /> Exit Fullscreen
-                      </Button>
+                        <Minimize2 className="mr-2 h-4 w-4" /> {L("Exit Fullscreen")}</Button>
                     )}
                   </div>
 
@@ -485,19 +486,17 @@ export default function AirgapTransfer() {
                     >
                       {isSending ? (
                         <>
-                          <Square className="mr-2 h-4 w-4" /> Pause Loop
-                        </>
+                          <Square className="mr-2 h-4 w-4" /> {L("Pause Loop")}</>
                       ) : (
                         <>
-                          <Play className="mr-2 h-4 w-4" /> Start Streaming
-                        </>
+                          <Play className="mr-2 h-4 w-4" /> {L("Start Streaming")}</>
                       )}
                     </Button>
                     <Button
                       variant="outline"
                       size="icon"
                       onClick={() => setIsFullscreen(!isFullscreen)}
-                      title="Fullscreen QR"
+                      title={L("Fullscreen QR")}
                     >
                       <Maximize2 className="h-4 w-4" />
                     </Button>
@@ -506,7 +505,7 @@ export default function AirgapTransfer() {
               ) : (
                 <div className="flex flex-col items-center justify-center py-16 text-center text-muted-foreground">
                   <QrCode className="mb-3 h-16 w-16 opacity-30" />
-                  <p className="text-sm">Select a file above to generate the QR optical stream.</p>
+                  <p className="text-sm">{L("Select a file above to generate the QR optical stream.")}</p>
                 </div>
               )}
             </div>
@@ -537,10 +536,9 @@ export default function AirgapTransfer() {
                 {!isReceiving && !cameraError && (
                   <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/70 p-4 text-center text-white">
                     <Camera className="mb-3 h-12 w-12 opacity-60" />
-                    <p className="mb-4 text-sm">Point your camera at the sender's screen.</p>
+                    <p className="mb-4 text-sm">{L("Point your camera at the sender's screen.")}</p>
                     <Button onClick={startCamera}>
-                      <Camera className="mr-2 h-4 w-4" /> Open Camera & Scan
-                    </Button>
+                      <Camera className="mr-2 h-4 w-4" /> {L("Open Camera & Scan")}</Button>
                   </div>
                 )}
 
@@ -549,8 +547,7 @@ export default function AirgapTransfer() {
                     <AlertCircle className="mb-2 h-8 w-8 text-destructive" />
                     <p className="text-sm font-medium text-destructive">{cameraError}</p>
                     <Button className="mt-4" variant="outline" onClick={startCamera}>
-                      <RefreshCw className="mr-2 h-4 w-4" /> Retry Camera
-                    </Button>
+                      <RefreshCw className="mr-2 h-4 w-4" /> {L("Retry Camera")}</Button>
                   </div>
                 )}
               </div>
@@ -558,15 +555,14 @@ export default function AirgapTransfer() {
               {isReceiving && (
                 <div className="flex justify-end">
                   <Button variant="outline" size="sm" onClick={stopCamera}>
-                    <Square className="mr-2 h-4 w-4" /> Stop Camera
-                  </Button>
+                    <Square className="mr-2 h-4 w-4" /> {L("Stop Camera")}</Button>
                 </div>
               )}
             </div>
 
             <div className="space-y-4 md:col-span-5">
               <div className="rounded-xl border bg-card p-5">
-                <h3 className="mb-3 font-semibold">Incoming Transmission</h3>
+                <h3 className="mb-3 font-semibold">{L("Incoming Transmission")}</h3>
                 {incomingMeta ? (
                   <div className="space-y-4">
                     <div>
@@ -618,9 +614,7 @@ export default function AirgapTransfer() {
                     </div>
                   </div>
                 ) : (
-                  <div className="py-8 text-center text-sm text-muted-foreground">
-                    Waiting for incoming optical signal...
-                  </div>
+                  <div className="py-8 text-center text-sm text-muted-foreground">{L("Waiting for incoming optical signal...")}</div>
                 )}
               </div>
 
@@ -629,7 +623,7 @@ export default function AirgapTransfer() {
                   <div className="flex items-center space-x-3">
                     <CheckCircle2 className="h-6 w-6 text-primary" />
                     <div>
-                      <p className="text-sm font-medium">Transfer Complete!</p>
+                      <p className="text-sm font-medium">{L("Transfer Complete!")}</p>
                       <p className="text-xs text-muted-foreground">{completedBlob.fileName}</p>
                     </div>
                   </div>
@@ -637,8 +631,7 @@ export default function AirgapTransfer() {
                     size="sm"
                     onClick={() => downloadBlob(completedBlob.blob, completedBlob.fileName)}
                   >
-                    <Download className="mr-2 h-4 w-4" /> Save File
-                  </Button>
+                    <Download className="mr-2 h-4 w-4" /> {L("Save File")}</Button>
                 </div>
               )}
             </div>
@@ -648,19 +641,15 @@ export default function AirgapTransfer() {
         {/* ================= PAIR DEVICE ================= */}
         {mode === "pair" && (
           <div className="flex flex-col items-center justify-center space-y-4 rounded-xl border bg-card p-8 text-center">
-            <h3 className="text-lg font-semibold">Scan to Open Receiver on Another Device</h3>
-            <p className="max-w-md text-sm text-muted-foreground">
-              Scan this QR code with your phone or second computer to open the receiver mode directly.
-            </p>
+            <h3 className="text-lg font-semibold">{L("Scan to Open Receiver on Another Device")}</h3>
+            <p className="max-w-md text-sm text-muted-foreground">{L("Scan this QR code with your phone or second computer to open the receiver mode directly.")}</p>
             {pairUrlQr && (
               <div className="rounded-lg border bg-white p-4 shadow-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={pairUrlQr} alt="Pairing QR" className="h-56 w-56" />
               </div>
             )}
-            <Badge variant="outline" className="font-mono text-xs">
-              No internet connection required once page is loaded
-            </Badge>
+            <Badge variant="outline" className="font-mono text-xs">{L("No internet connection required once page is loaded")}</Badge>
           </div>
         )}
       </div>

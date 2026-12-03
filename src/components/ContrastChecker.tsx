@@ -10,6 +10,7 @@ import { ArrowLeftRight, CheckCircle, XCircle } from "lucide-react";
 import { ToolShell } from "@/components/template/tool-shell";
 import { CopyButton } from "@/components/shared/CopyButton";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
+import { useLiteral } from "@/lib/use-literal";
 
 function hexToRgb(hex: string): { r: number; g: number; b: number } | null {
   const clean = hex.trim().replace(/^#/, "");
@@ -51,6 +52,7 @@ const PRESETS = [
 
 export default function ContrastChecker() {
   const t = useTranslations("Tools.ContrastChecker");
+  const L = useLiteral();
   const tc = useTranslations("ToolsConfig");
   // content value: default fg/bg color-picker seeds, independent of app theme.
   const [fg, setFg] = useState("#1D4ED8");
@@ -264,7 +266,7 @@ export default function ContrastChecker() {
                     <div className="w-5 h-5 rounded-l border" style={{ backgroundColor: p.fg }} />
                     <div className="w-5 h-5 rounded-r border-t border-r border-b" style={{ backgroundColor: p.bg }} />
                   </div>
-                  <span className="text-xs font-medium truncate">{p.label}</span>
+                  <span className="text-xs font-medium truncate">{L(p.label)}</span>
                 </button>
               ))}
             </div>

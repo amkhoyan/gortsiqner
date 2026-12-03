@@ -5485,5 +5485,6 @@
         "metaDescription": "Dreizehn Tools, die ein Machine-Learning-Modell in den Browser laden und dort ausführen: Whisper-Transkription, Übersetzung ohne API, Zusammenfassung, Klassifikation, Erkennung personenbezogener Daten, neuronale Sprachausgabe, Freistellen, Hochskalieren und Tiefenschätzung."
       }
     }
-  }
+  },
+  "Literal": {}
 }

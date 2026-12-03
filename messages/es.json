@@ -5485,5 +5485,6 @@
         "metaDescription": "Trece herramientas que descargan un modelo de aprendizaje automático a tu navegador y lo ejecutan ahí: transcripción con Whisper, traducción sin API, resumen, clasificación, detección de datos personales, voz neuronal, eliminación de fondo, escalado y estimación de profundidad."
       }
     }
-  }
+  },
+  "Literal": {}
 }

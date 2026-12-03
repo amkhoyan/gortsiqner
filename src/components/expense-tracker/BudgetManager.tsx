@@ -50,6 +50,7 @@ import { Budget } from "@/store/expense-store";
 import { toast } from "sonner";
 import NumberFlow from "@number-flow/react";
 import { useTranslations } from "next-intl";
+import { useLiteral } from "@/lib/use-literal";
 
 interface BudgetFormData {
   category: string | undefined;
@@ -58,6 +59,7 @@ interface BudgetFormData {
 }
 
 export default function BudgetManager() {
+  const L = useLiteral();
   const t = useTranslations("Tools.ExpenseTracker");
   const [editingBudget, setEditingBudget] = useState<Budget | null>(null);
   const [showForm, setShowForm] = useState(false);
@@ -228,7 +230,7 @@ export default function BudgetManager() {
           <form onSubmit={onSubmit} className="space-y-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-2">
-                <Label htmlFor="category">Category *</Label>
+                <Label htmlFor="category">{L("Category *")}</Label>
                 <Select
                   value={formData.category || undefined}
                   onValueChange={(value) =>
@@ -238,7 +240,7 @@ export default function BudgetManager() {
                   <SelectTrigger
                     className={errors.category ? "border-red-500" : ""}
                   >
-                    <SelectValue placeholder="Select category" />
+                    <SelectValue placeholder={L("Select category")} />
                   </SelectTrigger>
                   <SelectContent>
                     {categories.map((category) => (
@@ -254,7 +256,7 @@ export default function BudgetManager() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="period">Period *</Label>
+                <Label htmlFor="period">{L("Period *")}</Label>
                 <Select
                   value={formData.period}
                   onValueChange={(value) => handleInputChange("period", value)}
@@ -262,12 +264,12 @@ export default function BudgetManager() {
                   <SelectTrigger
                     className={errors.period ? "border-red-500" : ""}
                   >
-                    <SelectValue placeholder="Select period" />
+                    <SelectValue placeholder={L("Select period")} />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="weekly">Weekly</SelectItem>
-                    <SelectItem value="monthly">Monthly</SelectItem>
-                    <SelectItem value="yearly">Yearly</SelectItem>
+                    <SelectItem value="weekly">{L("Weekly")}</SelectItem>
+                    <SelectItem value="monthly">{L("Monthly")}</SelectItem>
+                    <SelectItem value="yearly">{L("Yearly")}</SelectItem>
                   </SelectContent>
                 </Select>
                 {errors.period && (
@@ -277,7 +279,7 @@ export default function BudgetManager() {
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="limit">Budget Limit *</Label>
+              <Label htmlFor="limit">{L("Budget Limit *")}</Label>
               <Input
                 id="limit"
                 type="number"
@@ -303,9 +305,7 @@ export default function BudgetManager() {
                   ? "Update Budget"
                   : "Create Budget"}
               </Button>
-              <Button type="button" variant="outline" onClick={handleCancel}>
-                Cancel
-              </Button>
+              <Button type="button" variant="outline" onClick={handleCancel}>{L("Cancel")}</Button>
             </div>
           </form>
         </CardContent>
@@ -317,28 +317,19 @@ export default function BudgetManager() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-2xl font-bold">Budget Manager</h2>
-          <p className="text-muted-foreground">
-            Set and track spending limits for different categories
-          </p>
+          <h2 className="text-2xl font-bold">{L("Budget Manager")}</h2>
+          <p className="text-muted-foreground">{L("Set and track spending limits for different categories")}</p>
         </div>
         <Button onClick={() => setShowForm(true)}>
-          <PlusIcon className="h-4 w-4 me-2" />
-          Create Budget
-        </Button>
+          <PlusIcon className="h-4 w-4 me-2" />{L("Create Budget")}</Button>
       </div>
 
       {budgets.length === 0 ? (
         <Card>
           <CardContent className="text-center py-8">
-            <p className="text-muted-foreground mb-4">
-              No budgets created yet. Create your first budget to start tracking
-              your spending limits.
-            </p>
+            <p className="text-muted-foreground mb-4">{L("No budgets created yet. Create your first budget to start tracking your spending limits.")}</p>
             <Button onClick={() => setShowForm(true)}>
-              <PlusIcon className="h-4 w-4 me-2" />
-              Create Your First Budget
-            </Button>
+              <PlusIcon className="h-4 w-4 me-2" />{L("Create Your First Budget")}</Button>
           </CardContent>
         </Card>
       ) : (
@@ -367,21 +358,17 @@ export default function BudgetManager() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent align="end">
                         <DropdownMenuItem onClick={() => handleEdit(budget)}>
-                          <EditIcon className="me-2 h-4 w-4" />
-                          Edit
-                        </DropdownMenuItem>
+                          <EditIcon className="me-2 h-4 w-4" />{L("Edit")}</DropdownMenuItem>
                         <AlertDialog>
                           <AlertDialogTrigger asChild>
                             <DropdownMenuItem
                               onSelect={(e) => e.preventDefault()}
                             >
-                              <TrashIcon className="me-2 h-4 w-4" />
-                              Delete
-                            </DropdownMenuItem>
+                              <TrashIcon className="me-2 h-4 w-4" />{L("Delete")}</DropdownMenuItem>
                           </AlertDialogTrigger>
                           <AlertDialogContent>
                             <AlertDialogHeader>
-                              <AlertDialogTitle>Are you sure?</AlertDialogTitle>
+                              <AlertDialogTitle>{L("Are you sure?")}</AlertDialogTitle>
                               <AlertDialogDescription>
                                 This action cannot be undone. This will
                                 permanently delete the budget for{" "}
@@ -389,13 +376,11 @@ export default function BudgetManager() {
                               </AlertDialogDescription>
                             </AlertDialogHeader>
                             <AlertDialogFooter>
-                              <AlertDialogCancel>Cancel</AlertDialogCancel>
+                              <AlertDialogCancel>{L("Cancel")}</AlertDialogCancel>
                               <AlertDialogAction
                                 onClick={() => handleDelete(budget.id)}
                                 className="bg-destructive text-destructive-foreground hover:bg-destructive/90"
-                              >
-                                Delete
-                              </AlertDialogAction>
+                              >{L("Delete")}</AlertDialogAction>
                             </AlertDialogFooter>
                           </AlertDialogContent>
                         </AlertDialog>
@@ -411,7 +396,7 @@ export default function BudgetManager() {
                 <CardContent className="space-y-4">
                   <div className="space-y-2">
                     <div className="flex justify-between text-sm">
-                      <span>Spent</span>
+                      <span>{L("Spent")}</span>
                       <span className={getBudgetStatusColor(status)}>
                         <NumberFlow
                           value={status.spent}
@@ -425,7 +410,7 @@ export default function BudgetManager() {
                       </span>
                     </div>
                     <div className="flex justify-between text-sm">
-                      <span>Limit</span>
+                      <span>{L("Limit")}</span>
                       <span>
                         <NumberFlow
                           value={status.limit}
@@ -440,7 +425,7 @@ export default function BudgetManager() {
                     </div>
                     <Progress value={percentage} className="h-2" />
                     <div className="flex justify-between text-sm">
-                      <span>Remaining</span>
+                      <span>{L("Remaining")}</span>
                       <span className={getBudgetStatusColor(status)}>
                         <NumberFlow
                           value={status.remaining}

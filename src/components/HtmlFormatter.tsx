@@ -13,6 +13,7 @@ import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { TwoPane } from "@/components/shared/TwoPane";
 import { OutputPanel } from "@/components/shared/OutputPanel";
+import { useLiteral } from "@/lib/use-literal";
 
 const SAMPLE_HTML = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Sample</title></head><body><h1>Hello World</h1><p>This is a <strong>sample</strong> HTML document.</p><ul><li>Item 1</li><li>Item 2</li></ul></body></html>`;
 
@@ -77,6 +78,7 @@ function minifyHtml(html: string): string {
 }
 
 export default function HtmlFormatter() {
+  const L = useLiteral();
   const t = useTranslations("Tools.HtmlFormatter");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
@@ -175,7 +177,7 @@ export default function HtmlFormatter() {
                   onChange={(e) => setInput(e.target.value)}
                   placeholder={t("htmlInputPlaceholder")}
                   className="min-h-[50vh] font-mono text-sm resize-none text-left rtl:text-left"
-                  aria-label="HTML input"
+                  aria-label={L("HTML input")}
                 />
               </CardContent>
             </Card>
@@ -198,7 +200,7 @@ export default function HtmlFormatter() {
                   readOnly
                   placeholder={t("htmlOutputPlaceholder")}
                   className="min-h-[50vh] font-mono text-sm resize-none text-left rtl:text-left border-0 rounded-none"
-                  aria-label="HTML output"
+                  aria-label={L("HTML output")}
                 />
               )}
             </OutputPanel>

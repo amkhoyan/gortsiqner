@@ -4,7 +4,9 @@
 # some features for zero-server hosting:
 #   - Armenian (default locale) pages only; other languages switch client-side
 #     on the same page, but /en/... style URLs are not generated
-#   - no blog, middleware, redirects, llms.txt, sitemap or per-tool OG images
+#   - no blog, middleware, redirects, llms.txt or per-tool OG images
+#   - no /alternatives or /collections (long-form English-only editorial;
+#     nothing else links to them)
 #   - the tesseract (OCR) engine loads from its default CDN instead of being bundled
 #   - pages are marked noindex (testing deploy)
 #
@@ -27,7 +29,8 @@ cd "$WORK"
 # Server-only routes and features.
 rm -rf src/middleware.ts "src/app/[locale]" src/app/coffee src/app/gh src/app/x \
   src/app/llms.txt src/app/llms-full.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts \
-  public/tesseract src/app/blog
+  public/tesseract src/app/blog \
+  src/app/alternatives src/app/collections
 find src/app -name 'opengraph-image.tsx' -delete -o -name 'twitter-image.tsx' -delete
 
 # Request-time locale lookups become the default locale.

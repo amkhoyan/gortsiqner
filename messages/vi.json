@@ -5485,5 +5485,6 @@
         "metaDescription": "Mười ba công cụ tải một mô hình học máy về trình duyệt và chạy nó ngay tại đó: phiên âm bằng Whisper, dịch thuật không cần API, tóm tắt, phân loại, phát hiện thông tin cá nhân (PII), chuyển văn bản thành giọng nói neural, xoá nền, nâng cấp độ phân giải và ước lượng độ sâu."
       }
     }
-  }
+  },
+  "Literal": {}
 }
