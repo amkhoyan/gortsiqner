@@ -378,10 +378,10 @@ cron(0 0 1 * ? *)           # First day of every month at midnight`}</pre>
         ser inválida (o significar algo diferente) en AWS EventBridge, Quartz o un contexto de node-cron.
       </div>
 
-      <h2>Cómo usar el Analizador de cron de Pghpegh</h2>
+      <h2>Cómo usar el Analizador de cron de Gortsikner</h2>
       <p>
         Escribir una expresión cron desde cero es una habilidad — validar que la escribiste correctamente es otra. El
-        <a href="/tools/cron-parser">Analizador de cron de Pghpegh</a> hace que sea trivial verificar cualquier
+        <a href="/tools/cron-parser">Analizador de cron de Gortsikner</a> hace que sea trivial verificar cualquier
         expresión antes de que se acerque a producción.
       </p>
       <p>Pega cualquier expresión cron de 5 campos (o de 6 campos) en la herramienta y obtén al instante:</p>

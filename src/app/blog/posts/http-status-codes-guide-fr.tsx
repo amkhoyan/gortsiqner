@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="http-status" variant="inline" />
       <p>
         Vous pouvez consulter n'importe quel code de statut HTTP avec la{" "}
-        <a href="/tools/http-status">Référence des codes de statut HTTP Pghpegh</a> — gratuit,
+        <a href="/tools/http-status">Référence des codes de statut HTTP Gortsikner</a> — gratuit,
         sans inscription, tout s'exécute dans votre navigateur.
       </p>
 
@@ -183,7 +183,7 @@ Authorization: Bearer <valid-regular-user-token>
       </p>
       <p>
         Lorsque vous rencontrez un code de statut inconnu, la{" "}
-        <a href="/tools/http-status">Référence des codes de statut HTTP Pghpegh</a> vous donne
+        <a href="/tools/http-status">Référence des codes de statut HTTP Gortsikner</a> vous donne
         la description officielle, la RFC dont il provient et des notes sur l'usage courant — sans
         avoir à quitter votre onglet navigateur.
       </p>

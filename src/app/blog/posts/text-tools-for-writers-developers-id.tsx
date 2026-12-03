@@ -5,7 +5,7 @@ export default function Content() {
         Teks adalah bahan baku dari hampir semua yang dibuat di komputer — kode, konten, dokumentasi,
         email, spesifikasi desain, teks pemasaran, penulisan teknis, dan segalanya. Namun kebanyakan orang
         merangkai alur kerja teks mereka dari campuran editor desktop yang berat, aplikasi web yang lambat,
-        dan proses manual yang bisa dengan mudah diotomatisasi. Pghpegh menawarkan rangkaian lengkap
+        dan proses manual yang bisa dengan mudah diotomatisasi. Gortsikner menawarkan rangkaian lengkap
         alat teks gratis berbasis browser yang mencakup setiap tugas teks umum yang dihadapi penulis,
         pengembang, dan pembuat konten setiap hari.
       </p>
@@ -19,7 +19,7 @@ export default function Content() {
       <p>
         Pemformatan huruf adalah salah satu tugas kecil yang sering muncul dalam konteks pengembangan dan
         penulisan tetapi tidak memiliki pintasan keyboard yang memuaskan di sebagian besar editor.{" "}
-        <a href="/tools/text-case">Konverter Huruf Teks Pghpegh</a> menangani setiap transformasi
+        <a href="/tools/text-case">Konverter Huruf Teks Gortsikner</a> menangani setiap transformasi
         huruf umum dalam satu tempat:
       </p>
       <ul>
@@ -49,7 +49,7 @@ export default function Content() {
       <p>
         Markdown telah menjadi lingua franca dari dokumentasi teknis, file README, posting blog, catatan,
         dan di mana pun teks membutuhkan pemformatan ringan tanpa overhead prosesor kata penuh.{" "}
-        <a href="/tools/markdown-editor">Editor Markdown Pghpegh</a> menyediakan antarmuka panel
+        <a href="/tools/markdown-editor">Editor Markdown Gortsikner</a> menyediakan antarmuka panel
         terpisah: tulis Markdown mentah di sebelah kiri, lihat pratinjau HTML yang diformat di sebelah
         kanan, secara real time.
       </p>
@@ -75,7 +75,7 @@ export default function Content() {
         terganggu oleh konten daripada mengevaluasi tata letak.
       </p>
       <p>
-        <a href="/tools/lorem-ipsum">Generator Lorem Ipsum Pghpegh</a> memungkinkan Anda menentukan
+        <a href="/tools/lorem-ipsum">Generator Lorem Ipsum Gortsikner</a> memungkinkan Anda menentukan
         persis berapa banyak teks placeholder yang Anda butuhkan — berdasarkan paragraf, kalimat, atau
         kata — dan menghasilkannya secara instan. Salin langsung ke alat desain, mockup, atau template
         pengembangan Anda.
@@ -94,7 +94,7 @@ export default function Content() {
         SMS memiliki batas 160 karakter. Bab buku dievaluasi berdasarkan perkiraan kata dan halaman.
       </p>
       <p>
-        <a href="/tools/text-counter">Penghitung Teks Pghpegh</a> memberi Anda hitungan langsung
+        <a href="/tools/text-counter">Penghitung Teks Gortsikner</a> memberi Anda hitungan langsung
         di setiap dimensi secara bersamaan: karakter (dengan dan tanpa spasi), kata, kalimat, dan paragraf.
         Tempelkan teks Anda dan semua hitungan diperbarui secara instan — tanpa pengiriman, tanpa reload,
         tanpa menunggu.
@@ -109,7 +109,7 @@ export default function Content() {
       <p>
         Membandingkan dua versi dokumen, file konfigurasi, klausa hukum, atau blok teks apa pun adalah
         tugas yang sering muncul dalam pengeditan, tinjauan kode, dan manajemen konten.{" "}
-        <a href="/tools/text-diff">Penampil Diff Teks Pghpegh</a> mengambil dua input teks,
+        <a href="/tools/text-diff">Penampil Diff Teks Gortsikner</a> mengambil dua input teks,
         membandingkannya baris per baris, dan menyoroti penambahan, penghapusan, dan perubahan dengan
         kode warna yang jelas.
       </p>
@@ -128,7 +128,7 @@ export default function Content() {
       </ul>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Pengingat privasi:</strong> Alat Text Diff, seperti semua alat Pghpegh, memproses
+        <strong>Pengingat privasi:</strong> Alat Text Diff, seperti semua alat Gortsikner, memproses
         semuanya secara lokal di browser Anda. Teks hukum rahasia, file konfigurasi proprietary, dan
         dokumen bisnis sensitif dapat di-diff tanpa data apa pun meninggalkan mesin Anda. Ini adalah
         keunggulan bermakna dibandingkan alat diff berbasis cloud yang memproses teks Anda di server mereka.
@@ -142,7 +142,7 @@ export default function Content() {
         indentasi yang tidak konsisten dan sulit untuk diurai.
       </p>
       <p>
-        <a href="/tools/html-formatter">HTML Formatter Pghpegh</a> bekerja dalam dua arah:
+        <a href="/tools/html-formatter">HTML Formatter Gortsikner</a> bekerja dalam dua arah:
       </p>
       <ul>
         <li><strong>Format/Prettify:</strong> Mengambil HTML yang di-minify atau berantakan dan menghasilkannya dengan indentasi dan jeda baris yang konsisten, membuat strukturnya langsung dapat dibaca</li>
@@ -158,7 +158,7 @@ export default function Content() {
       <p>
         Terkadang Anda tidak memerlukan dokumen yang diformat atau alat terstruktur — Anda hanya butuh
         tempat untuk menempatkan teks sekarang juga.{" "}
-        <a href="/tools/notepad">Notepad Pghpegh</a> adalah area teks biasa yang menyimpan otomatis
+        <a href="/tools/notepad">Notepad Gortsikner</a> adalah area teks biasa yang menyimpan otomatis
         semua yang Anda ketik ke localStorage. Tutup browser, buka kembali, dan teks Anda masih ada.
       </p>
       <p>
@@ -177,7 +177,7 @@ export default function Content() {
         siapa pun yang menghabiskan banyak waktu di keyboard.
       </p>
       <p>
-        <a href="/tools/typing-test">Tes Mengetik Pghpegh</a> mengukur kata per menit dan akurasi
+        <a href="/tools/typing-test">Tes Mengetik Gortsikner</a> mengukur kata per menit dan akurasi
         Anda terhadap teks standar. Ini memberi Anda tolok ukur jujur tentang posisi Anda dan, jika Anda
         menguji secara teratur, pandangan yang jelas apakah latihan meningkatkan kecepatan dan akurasi Anda.
       </p>
@@ -192,7 +192,7 @@ export default function Content() {
       <p>
         Tidak semua orang nyaman dengan Markdown atau HTML, dan tidak setiap konteks memerlukan pemformatan
         teknis.{" "}
-        <a href="/tools/rich-editor">Editor Teks Kaya Pghpegh</a> menyediakan antarmuka bergaya
+        <a href="/tools/rich-editor">Editor Teks Kaya Gortsikner</a> menyediakan antarmuka bergaya
         word-processor yang familiar — tebal, miring, garis bawah, heading, daftar, tautan — di mana Anda
         melihat hasil yang diformat saat Anda mengetik, tanpa perlu mengetahui sintaks markup apa pun.
       </p>
@@ -205,7 +205,7 @@ export default function Content() {
 
       <h2>Mengapa Satu Rangkaian Daripada Sembilan Situs Web Berbeda</h2>
       <p>
-        Alternatif umum untuk Pghpegh adalah mencari setiap alat secara individual ketika Anda
+        Alternatif umum untuk Gortsikner adalah mencari setiap alat secara individual ketika Anda
         membutuhkannya — "alat diff teks online", "generator lorem ipsum", "HTML formatter" — dan berakhir
         di situs web berbeda setiap kali. Situs web tersebut biasanya membawa iklan, mungkin memberlakukan
         batasan jumlah kata, sering memerlukan pembuatan akun untuk fitur tertentu, dan sangat bervariasi
@@ -217,7 +217,7 @@ export default function Content() {
         semuanya diproses secara lokal, tidak ada risiko privasi terlepas dari teks apa yang Anda tempelkan.
       </p>
       <p>
-        Bookmark Pghpegh, atau sematkan beberapa tab, dan alat-alat ini akan siap begitu Anda
+        Bookmark Gortsikner, atau sematkan beberapa tab, dan alat-alat ini akan siap begitu Anda
         membutuhkannya — yang, jika Anda menulis kode atau konten untuk mencari nafkah, mungkin beberapa
         kali hari ini.
       </p>

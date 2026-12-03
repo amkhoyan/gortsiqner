@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="uuid-generator" variant="inline" />
       <p>
         Puedes generar UUIDs y otros IDs únicos al instante con el{" "}
-        <a href="/tools/uuid-generator">Generador de UUID de Pghpegh</a> — gratuito, sin
+        <a href="/tools/uuid-generator">Generador de UUID de Gortsikner</a> — gratuito, sin
         registro, todo se genera localmente en tu navegador.
       </p>
 
@@ -178,7 +178,7 @@ nanoid(10);    // → "IRFa-VaY2b"  (longitud personalizada)`}
         con un índice UUID no agrupado, la penalización es menos severa pero sigue siendo real a gran
         escala. La solución práctica: usa UUID v7 o CUID2 (que son monótonamente crecientes) y el
         problema de fragmentación desaparece en gran medida. Usa el{" "}
-        <a href="/tools/uuid-generator">Generador de UUID de Pghpegh</a> para generar UUID v7 y
+        <a href="/tools/uuid-generator">Generador de UUID de Gortsikner</a> para generar UUID v7 y
         probar tu esquema antes de comprometerte con un formato.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

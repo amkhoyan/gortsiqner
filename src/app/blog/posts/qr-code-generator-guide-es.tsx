@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Sin embargo, para la mayoría de la gente, generar un código QR sigue implicando encontrar un sitio web, lidiar
         con anuncios o muros de pago, preguntarse si el servicio almacena el código o la URL que codifica y, a menudo,
-        descubrir que la personalización requiere un plan de pago. Pghpegh resuelve todo eso. El{" "}
+        descubrir que la personalización requiere un plan de pago. Gortsikner resuelve todo eso. El{" "}
         <a href="/tools/qr-generator">Generador de códigos QR</a> es gratuito, se ejecuta en tu navegador, no requiere
         cuenta y genera códigos que nunca se envían ni se almacenan en ningún servidor.
       </p>
@@ -45,7 +45,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Nota sobre privacidad:</strong> algunos generadores de QR online actúan como acortadores de URL — el
         código QR apunta a su servidor, que luego redirige a tu URL real. Esto significa que el generador puede
-        rastrear cada escaneo. Pghpegh genera códigos QR estáticos que codifican tu contenido directamente, sin
+        rastrear cada escaneo. Gortsikner genera códigos QR estáticos que codifican tu contenido directamente, sin
         redirección y sin seguimiento. Lo que codificas es lo que ven los escáneres.
       </div>
 
@@ -100,7 +100,7 @@ export default function Content() {
         personas escanearon un código de un folleto o anuncio de revista concreto consultando tu analítica web.
       </p>
 
-      <h2>Cómo usar el Generador de códigos QR de Pghpegh</h2>
+      <h2>Cómo usar el Generador de códigos QR de Gortsikner</h2>
       <p>
         Abre el <a href="/tools/qr-generator">Generador de códigos QR</a> y verás un campo de entrada limpio. Introduce
         cualquier contenido que quieras codificar:
@@ -141,7 +141,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Todo se queda en local:</strong> el código QR lo genera por completo el JavaScript que se ejecuta en tu
         navegador. El contenido que codificas — ya sea una URL, una contraseña de WiFi o una vCard — nunca se transmite
-        a los servidores de Pghpegh ni a ningún servicio externo. No se registra ni almacena ningún código en
+        a los servidores de Gortsikner ni a ningún servicio externo. No se registra ni almacena ningún código en
         ningún lugar fuera de tu dispositivo.
       </div>
 
@@ -187,11 +187,11 @@ export default function Content() {
         app de cámara falló o porque quiere compartirla de viva voz) pueda hacerlo sin confusión.
       </p>
 
-      <h2>Escanear códigos QR: el Escáner de QR de Pghpegh</h2>
+      <h2>Escanear códigos QR: el Escáner de QR de Gortsikner</h2>
       <p>
         Cuando recibes un código QR y quieres decodificar su contenido sin apuntar un teléfono hacia él — quizá
         recibiste una imagen de código QR por correo o encontraste uno en una página web — el{" "}
-        <a href="/tools/qr-scanner">Escáner de QR de Pghpegh</a> te permite subir una imagen del código y
+        <a href="/tools/qr-scanner">Escáner de QR de Gortsikner</a> te permite subir una imagen del código y
         decodificarla al instante en el navegador.
       </p>
       <p>
@@ -204,7 +204,7 @@ export default function Content() {
       <p>
         Los códigos QR son una de las piezas de infraestructura más prácticas que conectan los espacios físicos y
         digitales en 2026, y generar uno debería llevar menos de un minuto. El{" "}
-        <a href="/tools/qr-generator">Generador de códigos QR de Pghpegh</a> lo hace rápido, gratuito, privado y
+        <a href="/tools/qr-generator">Generador de códigos QR de Gortsikner</a> lo hace rápido, gratuito, privado y
         totalmente personalizable.
       </p>
       <p>

@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="claude-md-generator" variant="inline" />
       <p>
         File <code>CLAUDE.md</code> mengatasi ini. Anda dapat menggunakan{" "}
-        <a href="/tools/claude-md-generator">Pghpegh CLAUDE.md Generator</a> — gratis, tanpa
+        <a href="/tools/claude-md-generator">Gortsikner CLAUDE.md Generator</a> — gratis, tanpa
         pendaftaran, semuanya tetap di browser Anda — untuk membangun file konteks yang terstruktur
         dengan baik untuk proyek Anda dalam hitungan menit.
       </p>
@@ -173,7 +173,7 @@ which wrap supabase-js queries. Never call supabase directly in components.
       <p>
         Menulis <code>CLAUDE.md</code> dari awal berarti mengingat untuk mencakup setiap bagian penting
         dan mengisinya secara konsisten.{" "}
-        <a href="/tools/claude-md-generator">Pghpegh CLAUDE.md Generator</a> menyediakan formulir
+        <a href="/tools/claude-md-generator">Gortsikner CLAUDE.md Generator</a> menyediakan formulir
         terstruktur yang memandu Anda melalui setiap bagian — tech stack, perintah, arsitektur, konvensi,
         file utama — dan menghasilkan file Markdown yang bersih dan terformat yang langsung bisa Anda
         drop ke root proyek. Membutuhkan sekitar lima menit dan manfaatnya dalam kualitas saran AI

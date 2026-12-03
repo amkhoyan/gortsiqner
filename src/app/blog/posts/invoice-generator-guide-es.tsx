@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         Puedes usar el{" "}
-        <a href="/tools/invoice">Generador de Facturas de Pghpegh</a> — gratuito, sin
+        <a href="/tools/invoice">Generador de Facturas de Gortsikner</a> — gratuito, sin
         registro, todo permanece en tu navegador.
       </p>
 
@@ -203,7 +203,7 @@ export default function Content() {
       </p>
       <p>
         El{" "}
-        <a href="/tools/invoice">Generador de Facturas de Pghpegh</a> hace exactamente eso —
+        <a href="/tools/invoice">Generador de Facturas de Gortsikner</a> hace exactamente eso —
         sin cuenta, sin suscripción y sin que nada se almacene en ningún servidor. Rellena tus datos,
         añade líneas de detalle, establece tus condiciones de pago y descarga un PDF limpio. Los datos
         de tu factura permanecen en tu navegador.

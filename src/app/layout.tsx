@@ -16,7 +16,7 @@ import {
 } from "@/lib/locales";
 import { loadMessages } from "@/lib/messages";
 
-// Pghpegh type system, self-hosted variable fonts (SIL OFL, see
+// Gortsikner type system, self-hosted variable fonts (SIL OFL, see
 // src/fonts/OFL-FONTS.txt): Bricolage Grotesque (Latin body), Noto Sans
 // Armenian (Armenian glyphs), Unbounded (chunky Latin display face). No
 // metric-matched fallback font: it would claim Armenian glyphs from a system
@@ -63,8 +63,8 @@ const ibmPlexSansArabic = IBM_Plex_Sans_Arabic({
 
 export const metadata: Metadata = {
   title: {
-    default: "Պղպեղ Pghpegh | Անվճար գործիքներ բրաուզերում",
-    template: "%s | Պղպեղ",
+    default: "Գործիքներ Gortsikner | Անվճար գործիքներ բրաուզերում",
+    template: "%s | Գործիքներ",
   },
   description:
     "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     "no server required",
     "free online tools",
     // Armenian keywords
-    "Պղպեղ",
+    "Գործիքներ",
     "անվճար գործիքներ",
     "նկարի սեղմում",
     "PDF գործիքներ",
@@ -105,22 +105,22 @@ export const metadata: Metadata = {
     locale: "hy_AM",
     alternateLocale: ogAlternateLocales(),
     url: "https://browserytools.com",
-    title: "Պղպեղ Pghpegh | Անվճար գործիքներ բրաուզերում",
+    title: "Գործիքներ Gortsikner | Անվճար գործիքներ բրաուզերում",
     description:
       "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
-    siteName: "Պղպեղ",
+    siteName: "Գործիքներ",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Pghpegh - Essential Browser-Based Productivity Tools",
+        alt: "Gortsikner - Essential Browser-Based Productivity Tools",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Պղպեղ Pghpegh | Անվճար գործիքներ բրաուզերում",
+    title: "Գործիքներ Gortsikner | Անվճար գործիքներ բրաուզերում",
     description:
       "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների, լիարժեք գաղտնիություն։ Փոխարկեք ֆայլեր, սեղմեք նկարներ, ստեղծեք գաղտնաբառեր և ավելին։",
     images: ["/og-image.png"],
@@ -159,7 +159,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Pghpegh",
+    title: "Gortsikner",
   },
   other: {
     "msapplication-TileColor": "#161615",

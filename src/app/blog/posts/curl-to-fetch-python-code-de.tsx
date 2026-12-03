@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        Der <a href="/tools/curl-converter">Pghpegh cURL-Konverter</a> erledigt das sofort —
+        Der <a href="/tools/curl-converter">Gortsikner cURL-Konverter</a> erledigt das sofort —
         fügen Sie einen cURL-Befehl ein und erhalten Sie sauberen Code in JavaScript <code>fetch</code>,
         Python <code>requests</code>, Node.js und mehr, alles in Ihrem Browser ohne Upload. Dieser
         Leitfaden zeigt die Flag-zu-Code-Zuordnung, damit Sie die Ausgabe lesen und ihr vertrauen

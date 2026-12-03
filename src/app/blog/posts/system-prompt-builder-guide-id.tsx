@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="system-prompt-builder" variant="inline" />
       <p>
         Anda dapat menggunakan{" "}
-        <a href="/tools/system-prompt-builder">Pghpegh System Prompt Builder</a> — gratis, tanpa
+        <a href="/tools/system-prompt-builder">Gortsikner System Prompt Builder</a> — gratis, tanpa
         pendaftaran, semuanya tetap di browser Anda — untuk membuat draf, menyusun, dan mengiterasi
         system prompt untuk kasus penggunaan apa pun.
       </p>
@@ -180,7 +180,7 @@ Always include a specific, actionable takeaway at the end of each response.`}
 
       <h2>Bangun Milik Anda dengan System Prompt Builder</h2>
       <p>
-        <a href="/tools/system-prompt-builder">Pghpegh System Prompt Builder</a> memandu Anda
+        <a href="/tools/system-prompt-builder">Gortsikner System Prompt Builder</a> memandu Anda
         melalui setiap lapisan struktur system prompt — peran, konteks, batasan, format output, contoh —
         dan merakitnya menjadi prompt yang bersih dan siap disalin. Ini adalah cara tercepat untuk
         beralih dari halaman kosong ke system prompt yang terstruktur dengan baik yang benar-benar

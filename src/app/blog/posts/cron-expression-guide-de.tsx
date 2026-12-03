@@ -373,10 +373,10 @@ cron(0 0 1 * ? *)           # First day of every month at midnight`}</pre>
         in AWS EventBridge, Quartz oder einem node-cron-Kontext ungültig sein (oder etwas anderes bedeuten).
       </div>
 
-      <h2>So nutzen Sie den Pghpegh Cron-Parser</h2>
+      <h2>So nutzen Sie den Gortsikner Cron-Parser</h2>
       <p>
         Einen Cron-Ausdruck von Grund auf zu schreiben, ist die eine Fähigkeit — zu validieren, dass Sie ihn korrekt
-        geschrieben haben, ist eine andere. Der <a href="/tools/cron-parser">Pghpegh Cron-Parser</a> macht es
+        geschrieben haben, ist eine andere. Der <a href="/tools/cron-parser">Gortsikner Cron-Parser</a> macht es
         trivial, jeden Ausdruck zu überprüfen, bevor er auch nur in die Nähe der Produktion kommt.
       </p>
       <p>Fügen Sie einen beliebigen 5-Feld- (oder 6-Feld-) Cron-Ausdruck in das Tool ein und erhalten Sie sofort:</p>

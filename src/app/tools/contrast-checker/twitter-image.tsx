@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "contrast-checker | Pghpegh";
+export const alt = "contrast-checker | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="system-prompt-builder" variant="inline" />
       <p>
         Воспользуйтесь{" "}
-        <a href="/tools/system-prompt-builder">Конструктором системных промптов Pghpegh</a> —
+        <a href="/tools/system-prompt-builder">Конструктором системных промптов Gortsikner</a> —
         бесплатно, без регистрации, всё остаётся в браузере — чтобы набросать, структурировать
         и итерировать системные промпты для любого сценария использования.
       </p>
@@ -188,7 +188,7 @@ Always include a specific, actionable takeaway at the end of each response.`}
 
       <h2>Создайте свой с помощью Конструктора системных промптов</h2>
       <p>
-        <a href="/tools/system-prompt-builder">Конструктор системных промптов Pghpegh</a>{" "}
+        <a href="/tools/system-prompt-builder">Конструктор системных промптов Gortsikner</a>{" "}
         проведёт вас через каждый слой структуры системного промпта — роль, контекст,
         ограничения, формат вывода, примеры — и соберёт их в чистый, готовый к копированию
         промпт. Это самый быстрый способ перейти от чистого листа к хорошо структурированному

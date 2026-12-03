@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "pii-redactor | Pghpegh";
+export const alt = "pii-redactor | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

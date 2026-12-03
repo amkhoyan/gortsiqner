@@ -16,7 +16,7 @@ export default function Content() {
         Model Context Protocol (MCP) ist Anthropics Antwort auf dieses Problem: ein offener Standard,
         der KI-Modellen eine einheitliche, konsistente Schnittstelle zu Tools, Dateien, Datenbanken
         und Diensten gibt. Mit dem{" "}
-        <a href="/tools/mcp-config">Pghpegh MCP-Konfigurations-Generator</a> – kostenlos,
+        <a href="/tools/mcp-config">Gortsikner MCP-Konfigurations-Generator</a> – kostenlos,
         keine Anmeldung, alles bleibt im Browser – können MCP-Konfigurationsdateien erstellt und
         validiert werden, ohne JSON von Hand zu schreiben.
       </p>
@@ -200,12 +200,12 @@ claude mcp list`}
         <code>npx -y @modelcontextprotocol/server-name@latest</code> ausgeführt wird.</li>
       </ul>
 
-      <h2>Konfiguration mit Pghpegh generieren</h2>
+      <h2>Konfiguration mit Gortsikner generieren</h2>
       <p>
         MCP-JSON von Hand zu schreiben ist mühsam und leicht fehleranfällig – ein fehlendes Komma
         oder ein falsch quoted Pfad lässt die gesamte Konfiguration stillschweigend scheitern.
         Der{" "}
-        <a href="/tools/mcp-config">Pghpegh MCP-Konfigurations-Generator</a> ermöglicht es,
+        <a href="/tools/mcp-config">Gortsikner MCP-Konfigurations-Generator</a> ermöglicht es,
         Server auszuwählen, die erforderlichen Parameter auszufüllen und eine gültige, formatierte
         JSON-Konfiguration zu erhalten, die in die Claude-Desktop-Konfigurationsdatei oder{" "}
         <code>.mcp.json</code> eingefügt werden kann. Alles läuft im Browser und keine

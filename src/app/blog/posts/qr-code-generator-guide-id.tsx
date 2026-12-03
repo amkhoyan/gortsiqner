@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Namun bagi sebagian besar orang, membuat kode QR masih melibatkan pencarian situs web, berurusan
         dengan iklan atau paywall, bertanya-tanya apakah layanan menyimpan kode atau URL yang dikodekannya,
-        dan sering menemukan bahwa kustomisasi memerlukan paket berbayar. Pghpegh memecahkan semua
+        dan sering menemukan bahwa kustomisasi memerlukan paket berbayar. Gortsikner memecahkan semua
         itu.{" "}
         <a href="/tools/qr-generator">Generator Kode QR</a> ini gratis, berjalan di browser Anda, tidak
         memerlukan akun, dan menghasilkan kode yang tidak pernah dikirim ke atau disimpan di server mana pun.
@@ -44,7 +44,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Catatan privasi:</strong> Beberapa generator QR online bertindak sebagai pemendek URL —
         kode QR mengarah ke server mereka, yang kemudian mengarahkan ke URL sebenarnya Anda. Ini berarti
-        generator dapat melacak setiap pemindaian. Pghpegh menghasilkan kode QR statis yang mengkodekan
+        generator dapat melacak setiap pemindaian. Gortsikner menghasilkan kode QR statis yang mengkodekan
         konten Anda secara langsung, tanpa redirect dan tanpa pelacakan. Apa yang Anda kodekan itulah yang
         dilihat oleh pemindai.
       </div>
@@ -100,7 +100,7 @@ export default function Content() {
         Anda.
       </p>
 
-      <h2>Cara Menggunakan Generator Kode QR Pghpegh</h2>
+      <h2>Cara Menggunakan Generator Kode QR Gortsikner</h2>
       <p>
         Buka <a href="/tools/qr-generator">Generator Kode QR</a> dan Anda akan melihat kolom input yang
         bersih. Masukkan konten apa pun yang ingin Anda kodekan:
@@ -141,7 +141,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Semua tetap lokal:</strong> Kode QR dihasilkan sepenuhnya oleh JavaScript yang berjalan
         di browser Anda. Konten yang Anda kodekan — baik itu URL, kata sandi WiFi, atau vCard — tidak
-        pernah dikirimkan ke server Pghpegh atau layanan pihak ketiga mana pun. Tidak ada kode yang
+        pernah dikirimkan ke server Gortsikner atau layanan pihak ketiga mana pun. Tidak ada kode yang
         dicatat atau disimpan di mana pun di luar perangkat Anda.
       </div>
 
@@ -188,11 +188,11 @@ export default function Content() {
         mereka ingin berbagi secara lisan) dapat melakukannya tanpa kebingungan.
       </p>
 
-      <h2>Memindai Kode QR: QR Scanner Pghpegh</h2>
+      <h2>Memindai Kode QR: QR Scanner Gortsikner</h2>
       <p>
         Ketika Anda menerima kode QR dan ingin mendekode isinya tanpa mengarahkan ponsel ke sana —
         mungkin Anda menerima gambar kode QR melalui email atau menemukannya di halaman web —{" "}
-        <a href="/tools/qr-scanner">QR Scanner Pghpegh</a> memungkinkan Anda mengunggah gambar
+        <a href="/tools/qr-scanner">QR Scanner Gortsikner</a> memungkinkan Anda mengunggah gambar
         kode dan mendekodenya secara instan di browser.
       </p>
       <p>
@@ -205,7 +205,7 @@ export default function Content() {
       <p>
         Kode QR adalah salah satu infrastruktur paling praktis yang menghubungkan ruang fisik dan digital
         pada tahun 2026, dan membuatnya hanya membutuhkan waktu kurang dari satu menit.{" "}
-        <a href="/tools/qr-generator">Generator Kode QR Pghpegh</a> membuatnya cepat, gratis,
+        <a href="/tools/qr-generator">Generator Kode QR Gortsikner</a> membuatnya cepat, gratis,
         privat, dan sepenuhnya dapat dikustomisasi.
       </p>
       <p>

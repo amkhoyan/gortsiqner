@@ -65,7 +65,7 @@ export default function Content() {
         how long.
       </p>
       <p>
-        Pghpegh does none of that. The PDF rendering, the signature you draw, and the final
+        Gortsikner does none of that. The PDF rendering, the signature you draw, and the final
         embedding all happen <strong>locally in your browser tab</strong>. Your document and your
         signature never leave your device — there is no upload, no server round-trip, and nothing for
         a company to store. For documents that are personal or confidential by nature, which is most

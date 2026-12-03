@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="image-upscaler" variant="inline" />
       <p>
         You can{" "}
-        <a href="/tools/image-upscaler">upscale an image online for free</a> with the Pghpegh
+        <a href="/tools/image-upscaler">upscale an image online for free</a> with the Gortsikner
         Image Upscaler. It runs a super-resolution AI model entirely in your browser — no upload, no
         account, and no watermark. Your image never leaves your device.
       </p>
@@ -28,7 +28,7 @@ export default function Content() {
         high-resolution version, restoring sharp edges, texture, and structure.
       </p>
       <p>
-        The Pghpegh Image Upscaler uses a Swin2SR super-resolution model that doubles the
+        The Gortsikner Image Upscaler uses a Swin2SR super-resolution model that doubles the
         dimensions of your image (2x), turning a 500×500 picture into a 1000×1000 one with noticeably
         cleaner detail.
       </p>
@@ -86,7 +86,7 @@ export default function Content() {
 
       <h2>Is It Really Free and Private?</h2>
       <p>
-        Yes. Every Pghpegh tool runs entirely in your browser, and the Image Upscaler is no
+        Yes. Every Gortsikner tool runs entirely in your browser, and the Image Upscaler is no
         exception. The AI model is downloaded from a public CDN and cached on your device, then runs
         on-device. Your images are never uploaded, stored, or seen by anyone — including us. There is no
         sign-up, no subscription, and no per-image limit.

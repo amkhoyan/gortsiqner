@@ -12,7 +12,7 @@ export default function Content() {
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
         You can compress any video file right now using the{" "}
-        <a href="/tools/compress-video">Pghpegh Video Compressor</a> — free, no sign-up, and the entire
+        <a href="/tools/compress-video">Gortsikner Video Compressor</a> — free, no sign-up, and the entire
         process runs locally in your browser. Your footage never leaves your device.
       </p>
 
@@ -186,7 +186,7 @@ export default function Content() {
       </ul>
       <p>
         For quick compression without configuring a full editing environment, the{" "}
-        <a href="/tools/compress-video">Pghpegh Video Compressor</a> handles the settings for you and
+        <a href="/tools/compress-video">Gortsikner Video Compressor</a> handles the settings for you and
         processes everything in your browser — no uploads, no waiting, no third-party access to your footage.
       </p>
 

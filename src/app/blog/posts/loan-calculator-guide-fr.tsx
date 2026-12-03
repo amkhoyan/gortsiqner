@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Vous pouvez utiliser le{" "}
-        <a href="/tools/loan-calculator">Pghpegh Loan Calculator</a> — gratuit, sans inscription,
+        <a href="/tools/loan-calculator">Gortsikner Loan Calculator</a> — gratuit, sans inscription,
         tout reste dans votre navigateur.
       </p>
 
@@ -50,7 +50,7 @@ export default function Content() {
       </p>
       <p>
         Vous n'avez pas besoin de calculer cela à la main. Le{" "}
-        <a href="/tools/loan-calculator">Pghpegh Loan Calculator</a> effectue le calcul
+        <a href="/tools/loan-calculator">Gortsikner Loan Calculator</a> effectue le calcul
         instantanément — mais comprendre ce que fait la formule vous aide à interpréter les
         résultats intelligemment.
       </p>
@@ -198,7 +198,7 @@ export default function Content() {
       </p>
       <p>
         Faites les calculs avant de refinancer. Le{" "}
-        <a href="/tools/loan-calculator">Pghpegh Loan Calculator</a> vous permet de comparer
+        <a href="/tools/loan-calculator">Gortsikner Loan Calculator</a> vous permet de comparer
         des scénarios côte à côte — ajustez la durée et voyez l'impact exact sur les intérêts
         totaux avant toute décision.
       </p>

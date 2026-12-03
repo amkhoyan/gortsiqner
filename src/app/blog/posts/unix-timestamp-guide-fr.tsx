@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="unix-timestamp" variant="inline" />
       <p>
         Vous pouvez convertir n'importe quel timestamp Unix en date lisible (et inversement) grâce au{" "}
-        <a href="/tools/unix-timestamp">Convertisseur de timestamp Unix Pghpegh</a> — gratuit,
+        <a href="/tools/unix-timestamp">Convertisseur de timestamp Unix Gortsikner</a> — gratuit,
         sans inscription, tout reste dans votre navigateur.
       </p>
 
@@ -200,7 +200,7 @@ new Intl.DateTimeFormat("en-US", {
       <h2>Référence rapide : conversions de timestamps</h2>
       <p>
         Pour des conversions rapides et précises entre timestamps Unix et dates lisibles, utilisez le{" "}
-        <a href="/tools/unix-timestamp">Convertisseur de timestamp Unix Pghpegh</a>. Collez un
+        <a href="/tools/unix-timestamp">Convertisseur de timestamp Unix Gortsikner</a>. Collez un
         timestamp pour voir la date UTC et locale correspondante, ou saisissez une date pour obtenir son
         timestamp. Tout s'exécute dans le navigateur — pas de serveur, pas de traçage.
       </p>

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds a STATIC test copy of Pghpegh for plain static hosting (e.g. GitHub
+# Builds a STATIC test copy of Gortsikner for plain static hosting (e.g. GitHub
 # Pages under a sub-path). The real app is server-rendered; this build trades
 # some features for zero-server hosting:
 #   - Armenian (default locale) pages only; other languages switch client-side
@@ -8,10 +8,10 @@
 #   - ffmpeg and tesseract engines load from jsDelivr instead of being bundled
 #   - pages are marked noindex (testing deploy)
 #
-# Usage: BASE_PATH=/personalwebsite/pghpegh OUT=/path/to/out scripts/static-export.sh
+# Usage: BASE_PATH=/personalwebsite/gortsiqner OUT=/path/to/out scripts/static-export.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-BASE_PATH="${BASE_PATH:?set BASE_PATH, e.g. /personalwebsite/pghpegh}"
+BASE_PATH="${BASE_PATH:?set BASE_PATH, e.g. /personalwebsite/gortsiqner}"
 OUT="${OUT:?set OUT to the output directory}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT

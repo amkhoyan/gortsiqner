@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="lorem-ipsum" variant="inline" />
       <p>
         Kamu bisa menghasilkan teks Lorem Ipsum dalam jumlah berapa pun secara instan menggunakan{" "}
-        <a href="/tools/lorem-ipsum">Pghpegh Lorem Ipsum Generator</a> — gratis, tanpa daftar,
+        <a href="/tools/lorem-ipsum">Gortsikner Lorem Ipsum Generator</a> — gratis, tanpa daftar,
         semuanya tetap di browsermu.
       </p>
 
@@ -160,7 +160,7 @@ export default function Content() {
         pembuatan — yang tidak masalah untuk tujuan tata letak.
       </p>
       <p>
-        <a href="/tools/lorem-ipsum">Pghpegh Lorem Ipsum Generator</a> memungkinkanmu
+        <a href="/tools/lorem-ipsum">Gortsikner Lorem Ipsum Generator</a> memungkinkanmu
         mengontrol output dengan menentukan jumlah kata, kalimat, atau paragraf yang kamu butuhkan.
         Hasilkan satu kalimat untuk placeholder headline, beberapa kalimat untuk deskripsi kartu,
         atau beberapa paragraf untuk tata letak artikel lengkap — sepenuhnya di browsermu tanpa

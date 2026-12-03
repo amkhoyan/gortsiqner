@@ -15,7 +15,7 @@ export default function Content() {
         An <strong>online signature maker</strong> removes every step of that. Instead of printing and
         scanning, you create your signature directly in the browser and drop it onto the document as an image.
         The{" "}
-        <a href="/tools/signature-maker">Pghpegh Signature Maker</a> does exactly this — and because it
+        <a href="/tools/signature-maker">Gortsikner Signature Maker</a> does exactly this — and because it
         runs entirely on your device, your signature never touches a server.
       </p>
 
@@ -127,7 +127,7 @@ export default function Content() {
         seconds — ready to drop onto any document. No printing, no scanning, no uploads, no account.
       </p>
       <p>
-        While you are here, explore the rest of Pghpegh: a{" "}
+        While you are here, explore the rest of Gortsikner: a{" "}
         <a href="/tools/pdf">PDF toolkit</a> for merging and editing the documents you are signing, an{" "}
         <a href="/tools/image-resizer">image resizer</a> to size your signature precisely, and dozens of other
         free, privacy-respecting utilities that run entirely in your browser.

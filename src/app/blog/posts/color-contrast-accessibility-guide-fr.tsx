@@ -13,7 +13,7 @@ export default function Content() {
         l'accessibilité web les plus impactants et les plus souvent enfreints, et c'est aussi l'un des
         plus faciles à corriger une fois les règles comprises. Ce guide explique la norme, la formule
         mathématique, les erreurs courantes et comment utiliser le{" "}
-        <a href="/tools/contrast-checker">Vérificateur de contraste des couleurs Pghpegh</a> pour
+        <a href="/tools/contrast-checker">Vérificateur de contraste des couleurs Gortsikner</a> pour
         vérifier instantanément n'importe quelle paire de couleurs dans votre navigateur.
       </p>
 
@@ -392,9 +392,9 @@ L = 0.2126 × R_linear + 0.7152 × G_linear + 0.0722 × B_linear`}
         <li>Toute personne sous charge cognitive — fatiguée ou distraite, un fort contraste réduit les erreurs de lecture</li>
       </ul>
 
-      <h2>Comment utiliser le Vérificateur de contraste des couleurs Pghpegh</h2>
+      <h2>Comment utiliser le Vérificateur de contraste des couleurs Gortsikner</h2>
       <p>
-        Le <a href="/tools/contrast-checker">Vérificateur de contraste des couleurs Pghpegh</a> rend
+        Le <a href="/tools/contrast-checker">Vérificateur de contraste des couleurs Gortsikner</a> rend
         triviale la vérification de toute combinaison de couleurs par rapport aux normes WCAG :
       </p>
       <ul>

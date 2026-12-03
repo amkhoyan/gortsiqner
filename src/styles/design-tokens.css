@@ -1,4 +1,4 @@
-/* Pghpegh ("pepper") spicy design tokens, forked from Pghpegh. Light is default; dark-mode class overrides. */
+/* Gortsikner spicy design tokens, forked from BrowseryTools. Light is default; dark-mode class overrides. */
 :root {
   /* Spice palette — brand accents used by the hero, chips and wordmark. */
   --sp-chili: #ff3d2e;

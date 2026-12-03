@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="calculator" variant="inline" />
       <p>
-        <a href="/tools/calculator">Pghpegh scientific calculator</a> memberi kamu tepat itu:
+        <a href="/tools/calculator">Gortsikner scientific calculator</a> memberi kamu tepat itu:
         kalkulator gratis dalam browser dengan fungsi lanjutan yang kamu butuhkan, tanpa instalasi
         dan tanpa daftar. Panduan ini menjelaskan apa yang dilakukan kalkulator ilmiah, tombol fungsi
         yang sering salah dipahami orang, dan cara menghindari kesalahan klasik yang menghasilkan
@@ -89,7 +89,7 @@ export default function Content() {
         yang perlu dipasang, tidak ada baterai, tidak perlu mencari perangkat fisik di laci. Ini
         berfungsi identik di laptop, ponsel, dan komputer yang dipinjam. Dan karena semuanya
         berjalan di browsermu, tidak ada yang kamu ketik yang dikirim ke server. Pendekatan
-        local-first yang sama mendasari setiap utilitas Pghpegh; untuk lebih lengkap tentang
+        local-first yang sama mendasari setiap utilitas Gortsikner; untuk lebih lengkap tentang
         keseluruhan set, lihat{" "}
         <a href="/blog/best-free-developer-tools-browser">panduan alat browser gratis</a> kami.
       </p>
@@ -118,7 +118,7 @@ export default function Content() {
       <h2>Mulai Hitung</h2>
       <p>
         Buka <a href="/tools/calculator">scientific calculator</a> untuk trigonometri, log, pangkat,
-        dan konstanta di browser apa pun. Untuk matematika sehari-hari, Pghpegh juga memiliki{" "}
+        dan konstanta di browser apa pun. Untuk matematika sehari-hari, Gortsikner juga memiliki{" "}
         <a href="/tools/percentage-calculator">kalkulator persentase</a> dan{" "}
         <a href="/tools/loan-calculator">kalkulator pinjaman</a> — dan jika kamu perlu mendekode
         angka Romawi, <a href="/blog/roman-numeral-converter-guide">panduan angka Romawi</a> siap

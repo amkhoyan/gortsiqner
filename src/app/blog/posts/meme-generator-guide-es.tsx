@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Hay una manera más sencilla. Puedes{" "}
         <a href="/tools/meme-generator">crear un meme en línea gratis</a> directamente en tu navegador con el
-        Generador de Memes de Pghpegh — sin cuenta, sin subida de archivos, sin marca de agua. Insertas una imagen, escribes tu
+        Generador de Memes de Gortsikner — sin cuenta, sin subida de archivos, sin marca de agua. Insertas una imagen, escribes tu
         texto, lo arrastras donde quieras y descargas un PNG limpio. Todo el proceso se ejecuta localmente en tu
         dispositivo, lo que significa que tu imagen nunca sale de tu ordenador.
       </p>
@@ -69,7 +69,7 @@ export default function Content() {
         <strong>No se sube nada.</strong> La mayor razón para crear memes en el navegador es la privacidad.
         Muchos creadores de memes en línea suben silenciosamente tu imagen a sus servidores para renderizar el texto, lo que significa que una
         captura de pantalla privada o una foto de tu equipo acaba en la infraestructura de otra persona. El
-        Generador de Memes de Pghpegh realiza todo su dibujado en un elemento <code>&lt;canvas&gt;</code> local.
+        Generador de Memes de Gortsikner realiza todo su dibujado en un elemento <code>&lt;canvas&gt;</code> local.
         Tu imagen se lee en memoria, se compone en tu máquina y se exporta en tu máquina. Ninguna petición
         de red transporta tu imagen a ninguna parte.
       </p>
@@ -121,7 +121,7 @@ export default function Content() {
         tu texto y un PNG limpio al final.
       </p>
       <p>
-        Ya que estás aquí, explora el resto de Pghpegh. Si necesitas reducir tu meme antes de publicarlo,
+        Ya que estás aquí, explora el resto de Gortsikner. Si necesitas reducir tu meme antes de publicarlo,
         prueba la herramienta de <a href="/tools/image-compression">Compresión de Imágenes</a>. Para cambiar su formato, usa el{" "}
         <a href="/tools/image-converter">Conversor de Formatos</a>. Para redimensionarlo para una plataforma específica, el{" "}
         <a href="/tools/image-resizer">Redimensionador de Imágenes</a> te tiene cubierto. Todo es gratis, todo es

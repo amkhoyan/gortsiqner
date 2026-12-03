@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="text-encryption" variant="inline" />
       <p>
         Kamu bisa mengenkripsi dan mendekripsi teks apa pun langsung di browsermu menggunakan{" "}
-        <a href="/tools/text-encryption">Pghpegh Text Encryption tool</a> — gratis, tanpa
+        <a href="/tools/text-encryption">Gortsikner Text Encryption tool</a> — gratis, tanpa
         daftar, datamu tidak pernah meninggalkan perangkatmu.
       </p>
 
@@ -129,7 +129,7 @@ export default function Content() {
         hanya jika kamu memilih untuk mengirimkannya.
       </p>
       <p>
-        <a href="/tools/text-encryption">Pghpegh Text Encryption tool</a> lebih jauh lagi:
+        <a href="/tools/text-encryption">Gortsikner Text Encryption tool</a> lebih jauh lagi:
         tidak ada yang dikirimkan sama sekali. Seluruh operasi bersifat lokal. Kamu dapat
         memverifikasi ini dengan membuka Developer Tools browser, beralih ke tab Network, dan
         mengamati bahwa tidak ada request yang dibuat saat kamu mengenkripsi atau mendekripsi.

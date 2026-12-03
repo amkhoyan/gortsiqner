@@ -9,7 +9,7 @@ export default function Content() {
         makes sense for a mature product with stable categories and an ML team. It is wildly overkill when you
         just want to sort a list of support tickets into <em>urgent</em>, <em>billing</em>, and{" "}
         <em>feedback</em>, or tag a backlog of feature requests by theme. Zero-shot text classification skips
-        the training step entirely — and the Pghpegh{" "}
+        the training step entirely — and the Gortsikner{" "}
         <a href="/tools/zero-shot-classifier">Zero-Shot Text Classifier</a> runs it directly in your browser,
         with no upload and no account.
       </p>

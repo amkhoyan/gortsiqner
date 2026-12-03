@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "reorder-pdf-pages | Pghpegh";
+export const alt = "reorder-pdf-pages | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

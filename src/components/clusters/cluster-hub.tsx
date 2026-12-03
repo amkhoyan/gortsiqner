@@ -44,7 +44,7 @@ function buildJsonLd({
     inLanguage: locale,
     isPartOf: {
       "@type": "WebSite",
-      name: "Pghpegh",
+      name: "Gortsikner",
       url: BASE_URL,
     },
     breadcrumb: {

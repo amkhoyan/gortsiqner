@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="claude-md-generator" variant="inline" />
       <p>
         Файл <code>CLAUDE.md</code> решает эту проблему. Воспользуйтесь{" "}
-        <a href="/tools/claude-md-generator">Генератором CLAUDE.md Pghpegh</a> — бесплатно,
+        <a href="/tools/claude-md-generator">Генератором CLAUDE.md Gortsikner</a> — бесплатно,
         без регистрации, всё остаётся в браузере — чтобы создать хорошо структурированный
         файл контекста для вашего проекта за несколько минут.
       </p>
@@ -173,7 +173,7 @@ which wrap supabase-js queries. Never call supabase directly in components.
       <p>
         Написание <code>CLAUDE.md</code> с нуля требует помнить, что охватить в каждой важной
         секции, и заполнять их последовательно.{" "}
-        <a href="/tools/claude-md-generator">Генератор CLAUDE.md Pghpegh</a> предоставляет
+        <a href="/tools/claude-md-generator">Генератор CLAUDE.md Gortsikner</a> предоставляет
         структурированную форму, проводящую через каждую секцию — технологический стек, команды,
         архитектуру, соглашения, ключевые файлы — и создающую чистый, хорошо отформатированный
         файл Markdown, который можно немедленно поместить в корень проекта. Это занимает около

@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="text-diff" variant="inline" />
       <p>
         Puedes comparar dos bloques de texto al instante con la{" "}
-        <a href="/tools/text-diff">Herramienta de Diferencias de Texto de Pghpegh</a> — gratuita,
+        <a href="/tools/text-diff">Herramienta de Diferencias de Texto de Gortsikner</a> — gratuita,
         sin registro, todo se ejecuta en tu navegador.
       </p>
 
@@ -118,7 +118,7 @@ export default function Content() {
         </li>
       </ul>
       <p>
-        La <a href="/tools/text-diff">Herramienta de Diferencias de Texto de Pghpegh</a> resalta
+        La <a href="/tools/text-diff">Herramienta de Diferencias de Texto de Gortsikner</a> resalta
         las diferencias en línea, facilitando detectar los cambios de un vistazo sin leer manualmente
         el formato de diff unificado.
       </p>
@@ -176,7 +176,7 @@ git diff --stat               # resumen: archivos cambiados, inserciones, elimin
         <li><strong>vimdiff</strong> — diff en paralelo basado en terminal dentro de Vim. Potente para comparaciones rápidas sin salir del terminal; curva de aprendizaje pronunciada.</li>
         <li><strong>Beyond Compare</strong> — herramienta de escritorio comercial con sincronización de carpetas, diff binario y fusión a tres vías. El estándar de oro para la comparación de documentos no técnicos.</li>
         <li><strong>Meld</strong> — herramienta GUI de diff gratuita y multiplataforma con soporte de fusión a tres vías. La mejor alternativa gratuita a Beyond Compare.</li>
-        <li><strong>Pghpegh Text Diff</strong> — instantáneo, basado en navegador, sin instalación. Ideal para comparaciones puntuales rápidas, especialmente para texto que no querrías pegar en un servicio en línea.</li>
+        <li><strong>Gortsikner Text Diff</strong> — instantáneo, basado en navegador, sin instalación. Ideal para comparaciones puntuales rápidas, especialmente para texto que no querrías pegar en un servicio en línea.</li>
       </ul>
       <ToolCTA slug="text-diff" variant="card" />
     </div>

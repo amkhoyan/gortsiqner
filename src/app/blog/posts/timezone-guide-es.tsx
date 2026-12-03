@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         Puedes usar el{" "}
-        <a href="/tools/timezone-converter">Conversor de Zonas Horarias de Pghpegh</a> —
+        <a href="/tools/timezone-converter">Conversor de Zonas Horarias de Gortsikner</a> —
         gratuito, sin registro, todo permanece en tu navegador.
       </p>
 
@@ -126,7 +126,7 @@ export default function Content() {
           <strong>Usa herramientas que muestren múltiples zonas horarias simultáneamente.</strong>
           Un reloj mundial que muestre UTC, la hora local actual de cada miembro del equipo y el
           desplazamiento facilita la comprobación a simple vista sin aritmética mental. El{" "}
-          <a href="/tools/timezone-converter">Conversor de Zonas Horarias de Pghpegh</a> te
+          <a href="/tools/timezone-converter">Conversor de Zonas Horarias de Gortsikner</a> te
           permite comparar múltiples ciudades al instante.
         </li>
         <li>

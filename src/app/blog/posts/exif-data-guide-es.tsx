@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="exif-viewer" variant="inline" />
       <p>
         Puedes inspeccionar los metadatos EXIF de cualquier foto con el{" "}
-        <a href="/tools/exif-viewer">Visor EXIF de Pghpegh</a> — gratuito, sin registro, y la
+        <a href="/tools/exif-viewer">Visor EXIF de Gortsikner</a> — gratuito, sin registro, y la
         imagen nunca sale de tu navegador.
       </p>
 
@@ -174,7 +174,7 @@ export default function Content() {
       <ul>
         <li>
           <strong>En tu navegador</strong> — el{" "}
-          <a href="/tools/exif-viewer">Visor EXIF de Pghpegh</a> muestra todas las etiquetas
+          <a href="/tools/exif-viewer">Visor EXIF de Gortsikner</a> muestra todas las etiquetas
           EXIF en un formato legible. Arrastra tu foto y verás de inmediato todos los campos,
           incluidas las coordenadas GPS. Nada se sube.
         </li>
@@ -199,7 +199,7 @@ export default function Content() {
       </p>
       <ul>
         <li>
-          <strong>Visor EXIF de Pghpegh</strong> — el{" "}
+          <strong>Visor EXIF de Gortsikner</strong> — el{" "}
           <a href="/tools/exif-viewer">Visor EXIF</a> te permite ver y eliminar los datos EXIF de
           fotos completamente en tu navegador. Sin subidas, sin cuenta requerida.
         </li>

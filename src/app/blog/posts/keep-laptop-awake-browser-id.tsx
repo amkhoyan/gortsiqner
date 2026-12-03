@@ -21,7 +21,7 @@ export default function Content() {
       <p>
         Ada opsi yang jauh lebih sederhana yang hampir tidak diketahui siapa pun: browser Anda sudah bisa
         melakukannya, di setiap sistem operasi, tanpa instalasi sama sekali. Itulah inti dari tool{" "}
-        <a href="/tools/keep-awake">Keep Awake Pghpegh</a> — satu tab yang Anda buka dan satu tombol yang
+        <a href="/tools/keep-awake">Keep Awake Gortsikner</a> — satu tab yang Anda buka dan satu tombol yang
         Anda tekan untuk mencegah layar Anda masuk mode sleep, tanpa aplikasi, tanpa akun, dan tanpa pengaturan.
       </p>
 
@@ -65,7 +65,7 @@ export default function Content() {
       </p>
       <p>
         <strong>Menghormati privasi.</strong> Tool{" "}
-        <a href="/tools/keep-awake">Keep Awake Pghpegh</a> berjalan 100% di browser Anda. Tidak ada
+        <a href="/tools/keep-awake">Keep Awake Gortsikner</a> berjalan 100% di browser Anda. Tidak ada
         analitik yang melacak apa yang Anda lakukan, tidak ada akun untuk didaftarkan, tidak ada server yang tahu
         kapan Anda mengaktifkannya. Ini adalah halaman statis yang berbicara langsung dengan Wake Lock API
         browser Anda.
@@ -151,7 +151,7 @@ export default function Content() {
       </p>
       <p>
         Kehalusan lainnya adalah wake lock dilepaskan otomatis ketika tab menjadi tersembunyi. Ini adalah
-        pengaman privasi dan baterai yang terpasang di dalam API. Tool Keep Awake Pghpegh mendengarkan
+        pengaman privasi dan baterai yang terpasang di dalam API. Tool Keep Awake Gortsikner mendengarkan
         ketika tab kembali terlihat dan memperoleh kembali lock secara otomatis — jadi jika Anda beralih tab atau
         aplikasi lalu kembali, keep-awake berlanjut dengan mulus. Satu-satunya cara untuk memutusnya adalah
         menutup atau meminimalkan seluruh browser sepenuhnya.
@@ -159,7 +159,7 @@ export default function Content() {
 
       <h2>Mengapa Tanpa Unduhan, Tanpa Iklan, Tanpa Pelacakan</h2>
       <p>
-        Setiap tool di Pghpegh mengikuti filosofi yang sama: berjalan sepenuhnya di browser, tidak pernah
+        Setiap tool di Gortsikner mengikuti filosofi yang sama: berjalan sepenuhnya di browser, tidak pernah
         mengunggah data, tidak pernah memerlukan akun, tidak pernah menampilkan iklan. Keep Awake adalah contoh
         yang sangat bersih. Benar-benar tidak ada yang perlu dikirim ke mana pun. Tool meminta izin kepada
         browser Anda, browser meminta sistem operasi Anda, dan itulah seluruh transaksinya. Tidak ada data yang
@@ -181,7 +181,7 @@ export default function Content() {
         bookmark-lah atau bagikan tautannya dengan teman yang punya keluhan yang sama.
       </p>
       <p>
-        Dan selagi Anda di sini, lihat-lihatlah sekitar. Pghpegh punya lusinan utilitas gratis lain yang
+        Dan selagi Anda di sini, lihat-lihatlah sekitar. Gortsikner punya lusinan utilitas gratis lain yang
         menghormati privasi dan berjalan sepenuhnya di browser Anda — mulai dari{" "}
         <a href="/tools/pomodoro">timer Pomodoro</a> hingga <a href="/tools/json-formatter">JSON formatter</a>,
         sebuah <a href="/tools/password-generator">password generator</a>, sebuah{" "}

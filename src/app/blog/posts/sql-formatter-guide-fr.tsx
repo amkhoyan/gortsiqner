@@ -20,7 +20,7 @@ export default function Content() {
         en quelques minutes. Une requête non formatée peut faire perdre des heures.
       </p>
       <p>
-        Le <a href="/tools/sql-formatter">Formateur SQL Pghpegh</a> vous permet de coller n'importe
+        Le <a href="/tools/sql-formatter">Formateur SQL Gortsikner</a> vous permet de coller n'importe
         quelle requête SQL et de la formater instantanément avec une indentation appropriée, des mots-clés
         en majuscules et une séparation des clauses — le tout traité localement dans votre navigateur,
         sans qu'aucune requête ne soit jamais envoyée à un serveur.
@@ -155,7 +155,7 @@ LIMIT 20;`}
       </ul>
       <p>
         Les deux sont valides. Choisissez-en un et utilisez-le de façon cohérente dans un projet. Le
-        Formateur SQL Pghpegh utilise les virgules finales par défaut, ce qui est conforme à la
+        Formateur SQL Gortsikner utilise les virgules finales par défaut, ce qui est conforme à la
         majorité des guides de style et à la convention que la plupart des lecteurs attendent.
       </p>
 
@@ -382,7 +382,7 @@ LIMIT 20;`}
         de <code>GROUP BY</code>, des fonctions de fenêtrage et des fonctions de chaîne.
       </div>
 
-      <h2>Comment utiliser le Formateur SQL Pghpegh</h2>
+      <h2>Comment utiliser le Formateur SQL Gortsikner</h2>
       <p>
         L'utilisation du formateur se fait en trois étapes :
       </p>
@@ -414,7 +414,7 @@ LIMIT 20;`}
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Vos requêtes restent privées :</strong> Les requêtes SQL contiennent fréquemment des détails
         de schéma, de la logique métier et des données qui ne devraient pas quitter votre environnement. Le
-        Formateur SQL Pghpegh s'exécute à 100 % dans votre navigateur — vos requêtes ne sont jamais
+        Formateur SQL Gortsikner s'exécute à 100 % dans votre navigateur — vos requêtes ne sont jamais
         envoyées à un quelconque serveur, jamais journalisées, jamais stockées. Collez des requêtes de
         production en toute confiance.
       </div>

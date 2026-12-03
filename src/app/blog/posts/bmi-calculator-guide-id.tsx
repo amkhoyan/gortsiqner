@@ -10,7 +10,7 @@ export default function Content() {
         mereka hanya memiliki gambaran samar tentang apa yang sebenarnya diukurnya, bagaimana cara
         menghitungnya, dan — yang terpenting — apa yang tidak dapat diceritakannya. Panduan ini mencakup
         semuanya: rumus, kategori, sejarah, keterbatasan nyata, dan cara menggunakan{" "}
-        <a href="/tools/bmi-calculator">Kalkulator BMI Pghpegh</a> untuk mendapatkan hasil Anda
+        <a href="/tools/bmi-calculator">Kalkulator BMI Gortsikner</a> untuk mendapatkan hasil Anda
         secara instan dan privat di browser.
       </p>
 
@@ -249,7 +249,7 @@ Upper bound = 24.9 × 3.0625 = 76.3 kg`}
       <p>
         Jadi untuk seseorang yang tingginya 1,75 m, BMI Normal sesuai dengan berat badan antara sekitar
         56,7 kg dan 76,3 kg — kisaran hampir 20 kg. <a href="/tools/bmi-calculator">Kalkulator BMI
-        Pghpegh</a> menampilkan kisaran sehat ini secara otomatis di bawah hasil Anda, sehingga
+        Gortsikner</a> menampilkan kisaran sehat ini secara otomatis di bawah hasil Anda, sehingga
         Anda dapat melihat dengan tepat di mana Anda berdiri relatif terhadap kategori Normal untuk
         tinggi badan spesifik Anda.
       </p>
@@ -277,9 +277,9 @@ Upper bound = 24.9 × 3.0625 = 76.3 kg`}
         kisaran Normal.
       </p>
 
-      <h2>Cara Menggunakan Kalkulator BMI Pghpegh</h2>
+      <h2>Cara Menggunakan Kalkulator BMI Gortsikner</h2>
       <p>
-        <a href="/tools/bmi-calculator">Kalkulator BMI Pghpegh</a> dirancang untuk memberikan
+        <a href="/tools/bmi-calculator">Kalkulator BMI Gortsikner</a> dirancang untuk memberikan
         hasil instan yang jelas dengan konteks yang berguna:
       </p>
       <ul>
@@ -305,7 +305,7 @@ Upper bound = 24.9 × 3.0625 = 76.3 kg`}
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "28px 0"}}>
         <strong>Data Anda tidak pernah meninggalkan perangkat Anda.</strong> Kalkulator BMI berjalan
         sepenuhnya di browser Anda. Nilai tinggi dan berat badan yang Anda masukkan hanya digunakan untuk
-        perhitungan di layar dan tidak pernah dikirimkan ke server Pghpegh, disimpan di database
+        perhitungan di layar dan tidak pernah dikirimkan ke server Gortsikner, disimpan di database
         mana pun, atau dibagikan kepada pihak ketiga mana pun. Tidak ada yang dicatat. Menutup tab
         membuang semuanya.
       </div>
@@ -315,7 +315,7 @@ Upper bound = 24.9 × 3.0625 = 76.3 kg`}
           Penafian Medis
         </p>
         <p style={{marginTop: 0, marginBottom: 0, fontSize: "0.95rem"}}>
-          Kalkulator BMI Pghpegh adalah alat informasi saja. BMI adalah metrik skrining, bukan
+          Kalkulator BMI Gortsikner adalah alat informasi saja. BMI adalah metrik skrining, bukan
           ukuran diagnostik. Hasil yang diberikannya bukan saran medis dan tidak boleh digunakan untuk
           membuat keputusan tentang kesehatan, diet, atau pengobatan Anda tanpa berkonsultasi dengan
           profesional kesehatan yang berkualifikasi. Jika Anda memiliki kekhawatiran tentang berat badan,

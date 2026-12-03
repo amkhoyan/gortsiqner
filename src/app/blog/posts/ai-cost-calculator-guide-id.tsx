@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="ai-cost-calculator" variant="inline" />
       <p>
         Anda dapat menggunakan{" "}
-        <a href="/tools/ai-cost-calculator">Pghpegh AI Cost Calculator</a> — gratis, tanpa
+        <a href="/tools/ai-cost-calculator">Gortsikner AI Cost Calculator</a> — gratis, tanpa
         pendaftaran, semuanya tetap di browser Anda — untuk memodelkan biaya Anda di seluruh GPT-4,
         Claude, Gemini, dan model utama lainnya sebelum Anda menulis satu baris kode pun.
       </p>
@@ -163,7 +163,7 @@ daily_cost = (800 × $0.003 + 300 × $0.015) per 1K tokens × 5000
       <p>
         Sebelum Anda berkomitmen pada model, arsitektur, atau tingkatan harga, modelkan biaya Anda
         dengan angka nyata. {" "}
-        <a href="/tools/ai-cost-calculator">Pghpegh AI Cost Calculator</a> memungkinkan Anda
+        <a href="/tools/ai-cost-calculator">Gortsikner AI Cost Calculator</a> memungkinkan Anda
         memasukkan jumlah token, volume permintaan, dan pilihan model untuk melihat perkiraan
         pengeluaran bulanan berdampingan di seluruh penyedia. Hanya butuh dua menit dan dapat
         menghemat berbulan-bulan kejutan tagihan yang menyakitkan.

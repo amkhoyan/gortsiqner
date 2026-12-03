@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="calculator" variant="inline" />
       <p>
-        The <a href="/tools/calculator">Pghpegh scientific calculator</a> gives you exactly that:
+        The <a href="/tools/calculator">Gortsikner scientific calculator</a> gives you exactly that:
         a free, in-browser calculator with the advanced functions you need, no install and no sign-up.
         This guide covers what a scientific calculator does, the function buttons people get wrong, and
         how to avoid the classic mistakes that produce wrong answers.
@@ -81,7 +81,7 @@ export default function Content() {
         A web calculator opens in the time it takes to load a tab — no app to install, no batteries, no
         hunting for the physical device in a drawer. It works identically on your laptop, phone, and a
         borrowed computer. And because everything runs in your browser, nothing you type is sent to a
-        server. The same local-first approach underpins every Pghpegh utility; for more on the
+        server. The same local-first approach underpins every Gortsikner utility; for more on the
         full set, see our{" "}
         <a href="/blog/best-free-developer-tools-browser">guide to free browser-based tools</a>.
       </p>
@@ -110,7 +110,7 @@ export default function Content() {
       <h2>Start Calculating</h2>
       <p>
         Open the <a href="/tools/calculator">scientific calculator</a> for trig, logs, powers, and
-        constants in any browser. For everyday math, Pghpegh also has a{" "}
+        constants in any browser. For everyday math, Gortsikner also has a{" "}
         <a href="/tools/percentage-calculator">percentage calculator</a> and a{" "}
         <a href="/tools/loan-calculator">loan calculator</a> — and if you ever need to decode a Roman
         numeral, the <a href="/blog/roman-numeral-converter-guide">Roman numeral guide</a> has you

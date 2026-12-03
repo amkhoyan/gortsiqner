@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Você pode usar a{" "}
-        <a href="/tools/loan-calculator">Pghpegh Calculadora de Empréstimos</a> — gratuita,
+        <a href="/tools/loan-calculator">Gortsikner Calculadora de Empréstimos</a> — gratuita,
         sem cadastro, tudo fica no seu navegador.
       </p>
 
@@ -50,7 +50,7 @@ export default function Content() {
       </p>
       <p>
         Você não precisa calcular isso à mão. A{" "}
-        <a href="/tools/loan-calculator">Pghpegh Calculadora de Empréstimos</a> resolve a
+        <a href="/tools/loan-calculator">Gortsikner Calculadora de Empréstimos</a> resolve a
         fórmula instantaneamente — mas entender o que a fórmula faz ajuda a interpretar os
         resultados de forma inteligente.
       </p>
@@ -200,7 +200,7 @@ export default function Content() {
       </p>
       <p>
         Faça as contas antes de refinanciar. A{" "}
-        <a href="/tools/loan-calculator">Pghpegh Calculadora de Empréstimos</a> permite
+        <a href="/tools/loan-calculator">Gortsikner Calculadora de Empréstimos</a> permite
         comparar cenários lado a lado — ajuste o prazo e veja o impacto exato no total de juros
         pagos antes de tomar qualquer decisão.
       </p>

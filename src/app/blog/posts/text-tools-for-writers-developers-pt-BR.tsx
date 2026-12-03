@@ -5,7 +5,7 @@ export default function Content() {
         O texto é a matéria-prima de quase tudo o que se cria em um computador — código, conteúdo, documentação,
         e-mail, especificações de design, textos de marketing, redação técnica e tudo o que está entre essas coisas. Ainda assim, a maioria das pessoas
         improvisa seu fluxo de trabalho com texto a partir de uma mistura de editores de desktop pesados, aplicativos web lentos e
-        processos manuais que poderiam ser facilmente automatizados. O Pghpegh oferece um conjunto completo de ferramentas de texto
+        processos manuais que poderiam ser facilmente automatizados. O Gortsikner oferece um conjunto completo de ferramentas de texto
         gratuitas e baseadas no navegador, cobrindo todas as tarefas comuns de texto que escritores, desenvolvedores e criadores
         de conteúdo enfrentam diariamente.
       </p>
@@ -19,7 +19,7 @@ export default function Content() {
       <p>
         A formatação de caixa (maiúsculas e minúsculas) é uma daquelas pequenas tarefas que aparecem constantemente em contextos de
         desenvolvimento e escrita, mas não tem um atalho de teclado satisfatório na maioria dos editores. O{" "}
-        <a href="/tools/text-case">Conversor de Caixa de Texto do Pghpegh</a> lida com todas as transformações de caixa
+        <a href="/tools/text-case">Conversor de Caixa de Texto do Gortsikner</a> lida com todas as transformações de caixa
         comuns em um só lugar:
       </p>
       <ul>
@@ -49,7 +49,7 @@ export default function Content() {
       <p>
         O Markdown se tornou a língua franca da documentação técnica, arquivos README, posts de blog, anotações
         e qualquer lugar em que o texto precise de formatação leve sem o peso de um processador de texto completo.
-        O <a href="/tools/markdown-editor">Editor Markdown do Pghpegh</a> oferece uma interface
+        O <a href="/tools/markdown-editor">Editor Markdown do Gortsikner</a> oferece uma interface
         de painel dividido: escreva Markdown bruto à esquerda e veja a pré-visualização do HTML formatado à direita, em tempo real.
       </p>
       <p>
@@ -74,7 +74,7 @@ export default function Content() {
         com o conteúdo em vez de avaliar o layout.
       </p>
       <p>
-        O <a href="/tools/lorem-ipsum">Gerador de Lorem Ipsum do Pghpegh</a> permite especificar exatamente
+        O <a href="/tools/lorem-ipsum">Gerador de Lorem Ipsum do Gortsikner</a> permite especificar exatamente
         quanto texto provisório você precisa — por parágrafos, frases ou palavras — e gera o texto
         instantaneamente. Copie-o diretamente para sua ferramenta de design, mockup ou modelo de desenvolvimento.
       </p>
@@ -92,7 +92,7 @@ export default function Content() {
         caracteres. Capítulos de livros são avaliados por estimativas de palavras e páginas.
       </p>
       <p>
-        O <a href="/tools/text-counter">Contador de Texto do Pghpegh</a> oferece contagens em tempo real em
+        O <a href="/tools/text-counter">Contador de Texto do Gortsikner</a> oferece contagens em tempo real em
         todas as dimensões simultaneamente: caracteres (com e sem espaços), palavras, frases e
         parágrafos. Cole seu texto e todas as contagens são atualizadas instantaneamente — sem envio, sem recarregar, sem espera.
       </p>
@@ -106,7 +106,7 @@ export default function Content() {
       <p>
         Comparar duas versões de um documento, um arquivo de configuração, uma cláusula jurídica ou qualquer bloco de texto
         é uma tarefa que surge constantemente na edição, na revisão de código e na gestão de conteúdo. O{" "}
-        <a href="/tools/text-diff">Visualizador de Diferenças de Texto do Pghpegh</a> recebe duas entradas de texto, compara-as
+        <a href="/tools/text-diff">Visualizador de Diferenças de Texto do Gortsikner</a> recebe duas entradas de texto, compara-as
         linha por linha e destaca adições, exclusões e alterações com uma codificação de cores clara.
       </p>
       <p>
@@ -123,7 +123,7 @@ export default function Content() {
       </ul>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Lembrete de privacidade:</strong> A ferramenta de Diff de Texto, como todas as ferramentas do Pghpegh, processa
+        <strong>Lembrete de privacidade:</strong> A ferramenta de Diff de Texto, como todas as ferramentas do Gortsikner, processa
         tudo localmente no seu navegador. Textos jurídicos confidenciais, arquivos de configuração proprietários e
         documentos empresariais sensíveis podem ser comparados sem que nenhum dado saia da sua máquina. Esta é uma
         vantagem significativa sobre as ferramentas de diff baseadas na nuvem, que processam seu texto em seus servidores.
@@ -136,7 +136,7 @@ export default function Content() {
         o HTML escrito à mão ou exportado de uma ferramenta pode ter indentação inconsistente e ser difícil de interpretar.
       </p>
       <p>
-        O <a href="/tools/html-formatter">Formatador de HTML do Pghpegh</a> funciona nas duas direções:
+        O <a href="/tools/html-formatter">Formatador de HTML do Gortsikner</a> funciona nas duas direções:
       </p>
       <ul>
         <li><strong>Formatar/Embelezar:</strong> Pega um HTML minificado ou bagunçado e o gera com indentação e quebras de linha consistentes, tornando a estrutura imediatamente legível</li>
@@ -151,7 +151,7 @@ export default function Content() {
       <h2>Bloco de Notas — O rascunho sempre pronto</h2>
       <p>
         Às vezes você não precisa de um documento formatado nem de uma ferramenta estruturada — você só precisa de algum lugar para
-        colocar texto agora mesmo. O <a href="/tools/notepad">Bloco de Notas do Pghpegh</a> é uma área de texto simples
+        colocar texto agora mesmo. O <a href="/tools/notepad">Bloco de Notas do Gortsikner</a> é uma área de texto simples
         que salva automaticamente tudo o que você digita no localStorage. Feche o navegador, reabra-o e seu texto
         continuará lá.
       </p>
@@ -169,7 +169,7 @@ export default function Content() {
         escritores, analistas, equipe de suporte e qualquer outra pessoa que passe um tempo significativo no teclado.
       </p>
       <p>
-        O <a href="/tools/typing-test">Teste de Digitação do Pghpegh</a> mede suas palavras por minuto
+        O <a href="/tools/typing-test">Teste de Digitação do Gortsikner</a> mede suas palavras por minuto
         e sua precisão em relação a um trecho padrão. Ele dá a você um parâmetro honesto de onde você está e,
         se você testar regularmente, uma visão clara de se a prática está melhorando sua velocidade e precisão.
       </p>
@@ -182,7 +182,7 @@ export default function Content() {
       <h2>Editor de Texto Rico — Edição WYSIWYG no navegador</h2>
       <p>
         Nem todo mundo se sente confortável com Markdown ou HTML, e nem todo contexto exige formatação
-        técnica. O <a href="/tools/rich-editor">Editor de Texto Rico do Pghpegh</a> oferece uma
+        técnica. O <a href="/tools/rich-editor">Editor de Texto Rico do Gortsikner</a> oferece uma
         interface familiar no estilo de processador de texto — negrito, itálico, sublinhado, cabeçalhos, listas, links — onde
         você vê o resultado formatado conforme digita, sem precisar conhecer nenhuma sintaxe de marcação.
       </p>
@@ -195,7 +195,7 @@ export default function Content() {
 
       <h2>Por que um único conjunto em vez de nove sites diferentes</h2>
       <p>
-        A alternativa comum ao Pghpegh é pesquisar cada ferramenta individualmente quando você precisa dela —
+        A alternativa comum ao Gortsikner é pesquisar cada ferramenta individualmente quando você precisa dela —
         "ferramenta de diff de texto online", "gerador de lorem ipsum", "formatador de HTML" — e cair em um site
         diferente a cada vez. Esses sites normalmente exibem anúncios, podem impor limites de contagem de palavras, muitas vezes exigem
         criação de conta para certos recursos e variam muito em qualidade e confiabilidade.
@@ -206,7 +206,7 @@ export default function Content() {
         tudo é processado localmente, não há risco de privacidade independentemente do texto que você cole.
       </p>
       <p>
-        Adicione o Pghpegh aos favoritos, ou fixe algumas abas, e essas ferramentas estarão prontas no momento em que você precisar
+        Adicione o Gortsikner aos favoritos, ou fixe algumas abas, e essas ferramentas estarão prontas no momento em que você precisar
         delas — o que, se você escreve código ou conteúdo para viver, provavelmente é várias vezes hoje.
       </p>
     </div>

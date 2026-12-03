@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="claude-md-generator" variant="inline" />
       <p>
         Eine <code>CLAUDE.md</code>-Datei löst dieses Problem. Mit dem{" "}
-        <a href="/tools/claude-md-generator">Pghpegh CLAUDE.md-Generator</a> – kostenlos,
+        <a href="/tools/claude-md-generator">Gortsikner CLAUDE.md-Generator</a> – kostenlos,
         keine Anmeldung, alles bleibt im Browser – kann in Minuten eine gut strukturierte
         Kontextdatei für das eigene Projekt erstellt werden.
       </p>
@@ -176,7 +176,7 @@ which wrap supabase-js queries. Never call supabase directly in components.
       <p>
         Eine <code>CLAUDE.md</code> von Grund auf zu schreiben bedeutet, sich daran zu erinnern,
         jeden wichtigen Abschnitt abzudecken und sie konsistent auszufüllen. Der{" "}
-        <a href="/tools/claude-md-generator">Pghpegh CLAUDE.md-Generator</a> bietet ein
+        <a href="/tools/claude-md-generator">Gortsikner CLAUDE.md-Generator</a> bietet ein
         strukturiertes Formular, das durch jeden Abschnitt führt – Tech Stack, Befehle, Architektur,
         Konventionen, wichtige Dateien – und produziert eine saubere, gut formatierte Markdown-Datei,
         die sofort in das Projektstammverzeichnis abgelegt werden kann. Das dauert etwa fünf Minuten

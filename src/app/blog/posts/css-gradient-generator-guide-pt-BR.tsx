@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Este guia cobre tudo o que você precisa saber sobre gradientes CSS — os três tipos, o sistema de ângulos,
         casos de uso reais com código pronto para copiar, erros comuns e como usar o{" "}
-        <a href="/tools/css-gradient">Gerador de Gradiente CSS do Pghpegh</a> para construir exatamente o que você precisa
+        <a href="/tools/css-gradient">Gerador de Gradiente CSS do Gortsikner</a> para construir exatamente o que você precisa
         sem escrever uma única linha do zero.
       </p>
 
@@ -308,7 +308,7 @@ background: repeating-linear-gradient(
         contraste suficiente em toda a sua extensão.
       </div>
 
-      <h2>Usando o Gerador de Gradiente CSS do Pghpegh</h2>
+      <h2>Usando o Gerador de Gradiente CSS do Gortsikner</h2>
       <p>
         O <a href="/tools/css-gradient">Gerador de Gradiente CSS</a> oferece uma pré-visualização visual ao vivo enquanto você
         configura cada parâmetro. Veja como usá-lo de forma eficaz:

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "css-gradient | Pghpegh";
+export const alt = "css-gradient | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

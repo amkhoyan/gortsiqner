@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         Вы можете воспользоваться{" "}
-        <a href="/tools/currency-converter">конвертером валют Pghpegh</a> — бесплатно,
+        <a href="/tools/currency-converter">конвертером валют Gortsikner</a> — бесплатно,
         без регистрации, все данные остаются в вашем браузере — чтобы сверить текущий
         среднерыночный курс перед любым обменом.
       </p>
@@ -71,7 +71,7 @@ export default function Content() {
         <li>
           <strong>Среднерыночный курс</strong> — Реальный межбанковский курс. Доступен
           для справки на финансовых сайтах и в{" "}
-          <a href="/tools/currency-converter">конвертере Pghpegh</a>. Для розничных
+          <a href="/tools/currency-converter">конвертере Gortsikner</a>. Для розничных
           транзакций недоступен, но полезен как ориентир: позволяет измерить, сколько вы
           теряете при обмене.
         </li>

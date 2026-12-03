@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="svg" variant="inline" />
       <p>
         Kamu bisa melihat, memeriksa, dan mengoptimalkan file SVG apa pun menggunakan{" "}
-        <a href="/tools/svg">Pghpegh SVG Tool</a> — gratis, tanpa daftar, semuanya berjalan
+        <a href="/tools/svg">Gortsikner SVG Tool</a> — gratis, tanpa daftar, semuanya berjalan
         di browsermu.
       </p>
 
@@ -187,7 +187,7 @@ export default function Content() {
       </p>
       <p>
         {" "}
-        <a href="/tools/svg">Pghpegh SVG Tool</a> menerapkan optimasi SVG di browsermu,
+        <a href="/tools/svg">Gortsikner SVG Tool</a> menerapkan optimasi SVG di browsermu,
         memberikan output yang dioptimalkan tanpa menginstal alat command-line apa pun.
       </p>
 
@@ -271,7 +271,7 @@ export default function Content() {
       </p>
       <p>
         {" "}
-        <a href="/tools/svg">Pghpegh SVG Tool</a> dapat merender SVG ke PNG pada resolusi
+        <a href="/tools/svg">Gortsikner SVG Tool</a> dapat merender SVG ke PNG pada resolusi
         yang kamu pilih, menangani konversi di dalam browser tanpa upload server apa pun. Berguna
         ketika kamu memiliki SVG dari alat desain dan membutuhkan PNG untuk konteks yang tidak
         menerima SVG.

@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         Você pode usar o{" "}
-        <a href="/tools/timezone-converter">Pghpegh Conversor de Fuso Horário</a> —
+        <a href="/tools/timezone-converter">Gortsikner Conversor de Fuso Horário</a> —
         gratuito, sem cadastro, tudo fica no seu navegador.
       </p>
 
@@ -128,7 +128,7 @@ export default function Content() {
           <strong>Use ferramentas que exibam múltiplos fusos horários simultaneamente.</strong>{" "}
           Um relógio mundial mostrando UTC, o horário local atual de cada membro da equipe e o
           offset facilita a verificação rápida sem aritmética mental. O{" "}
-          <a href="/tools/timezone-converter">Pghpegh Conversor de Fuso Horário</a> permite
+          <a href="/tools/timezone-converter">Gortsikner Conversor de Fuso Horário</a> permite
           comparar várias cidades instantaneamente.
         </li>
         <li>

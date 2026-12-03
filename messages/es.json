@@ -44,7 +44,7 @@
     "new": "Nuevo",
     "addToFavorites": "Añadir a favoritos",
     "removeFromFavorites": "Quitar de favoritos",
-    "siteName": "Pghpegh",
+    "siteName": "Gortsikner",
     "siteTagline": "Herramientas de productividad esenciales que funcionan en tu navegador",
     "siteDescription": "Herramientas esenciales basadas en el navegador para tu productividad. Sin servidores. Privacidad total.",
     "modelDownloadSize": "Descarga un modelo de IA de {size} la primera vez que usas esta herramienta; luego queda guardado en tu navegador."
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "Buscar herramientas...",
-    "logoAlt": "Pghpegh",
+    "logoAlt": "Gortsikner",
     "comingSoon": "Próximamente",
     "noToolsFound": "No se encontraron herramientas"
   },
@@ -74,8 +74,8 @@
     "starProject": "Dale una estrella al proyecto en GitHub",
     "faq": {
       "title": "Preguntas frecuentes",
-      "q1": "¿Qué es Pghpegh?",
-      "a1": "Pghpegh es una colección de utilidades gratuitas, de código abierto y basadas en el navegador para imágenes, archivos, texto, audio/video y mucho más, sin registro ni servidores.",
+      "q1": "¿Qué es Gortsikner?",
+      "a1": "Gortsikner es una colección de utilidades gratuitas, de código abierto y basadas en el navegador para imágenes, archivos, texto, audio/video y mucho más, sin registro ni servidores.",
       "q2": "¿Mis archivos salen de mi dispositivo?",
       "a2": "No. Todo el procesamiento se realiza localmente en tu navegador usando APIs web como WebAssembly y Web Workers. Tus archivos no se suben a ningún servidor.",
       "q3": "¿Es realmente gratis?",
@@ -85,8 +85,8 @@
       "a4_link": "página de GitHub",
       "q5": "¿Funciona sin conexión?",
       "a5": "Muchas herramientas siguen funcionando tras la carga inicial, pero el soporte completo sin conexión depende del almacenamiento en caché de tu navegador. Lo estamos mejorando con el tiempo.",
-      "q6": "¿Pghpegh es de código abierto?",
-      "a6_pre": "Sí. Pghpegh es totalmente de código abierto. Puedes ver el código, reportar problemas y contribuir en nuestro",
+      "q6": "¿Gortsikner es de código abierto?",
+      "a6_pre": "Sí. Gortsikner es totalmente de código abierto. Puedes ver el código, reportar problemas y contribuir en nuestro",
       "a6_link": "repositorio de GitHub"
     }
   },
@@ -3589,7 +3589,7 @@
       "copiedToClipboard": "Copiado al portapapeles"
     },
     "Footer": {
-      "copyright": "© {year} Pghpegh. Todos los derechos reservados.",
+      "copyright": "© {year} Gortsikner. Todos los derechos reservados.",
       "source": "Código fuente"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "Blog de Pghpegh",
+    "blogTitle": "Blog de Gortsikner",
     "backToTools": "Volver a las herramientas",
-    "footerNote": "Todas las herramientas de Pghpegh se ejecutan por completo en tu navegador: sin subir archivos, sin cuentas, sin anuncios.",
+    "footerNote": "Todas las herramientas de Gortsikner se ejecutan por completo en tu navegador: sin subir archivos, sin cuentas, sin anuncios.",
     "privacyTitle": "Todos tus datos permanecen en tu dispositivo",
-    "privacyDesc": "Cada herramienta de Pghpegh se ejecuta por completo en tu navegador. No se sube ningún archivo a ningún servidor. Sin cuentas. Sin anuncios. Gratis para siempre.",
+    "privacyDesc": "Cada herramienta de Gortsikner se ejecuta por completo en tu navegador. No se sube ningún archivo a ningún servidor. Sin cuentas. Sin anuncios. Gratis para siempre.",
     "exploreTools": "Explorar todas las herramientas →",
     "featured": "Destacado",
     "allPosts": "Todas las publicaciones",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "Suelta cualquier archivo aquí",
     "dropSuggest": "Te sugerimos la herramienta adecuada; las imágenes se comprimen en tu dispositivo.",
     "starLead": "{count}+ herramientas. Sin anuncios, sin cuenta, nada subido.",
-    "starBody": "Pghpegh es gratis y seguirá siéndolo. Si te ahorró tiempo, la forma más rápida de ayudar es una estrella en GitHub.",
+    "starBody": "Gortsikner es gratis y seguirá siéndolo. Si te ahorró tiempo, la forma más rápida de ayudar es una estrella en GitHub.",
     "starCta": "Dar una estrella en GitHub"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "Política de privacidad",
-      "intro": "Pghpegh está diseñado para que tus archivos nunca tengan motivo para salir de tu dispositivo. Esta página explica, en términos simples, qué significa eso y qué poco recopilamos.",
+      "intro": "Gortsikner está diseñado para que tus archivos nunca tengan motivo para salir de tu dispositivo. Esta página explica, en términos simples, qué significa eso y qué poco recopilamos.",
       "noAccountsHeading": "Sin cuentas, sin inicio de sesión",
       "noAccountsBody": "No hay nada que registrar. No pedimos tu nombre, correo ni datos de pago, y no creamos ningún perfil tuyo en ningún sitio.",
       "onDeviceHeading": "Tus archivos nunca salen de tu dispositivo",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "Términos de uso",
-      "intro": "Pghpegh es software libre. Al usarlo, esto es lo que aceptas — y es más breve de lo que imaginas.",
+      "intro": "Gortsikner es software libre. Al usarlo, esto es lo que aceptas — y es más breve de lo que imaginas.",
       "licenseHeading": "Licencia de código abierto",
       "licenseBody": "El código está licenciado bajo la GNU Affero General Public License v3.0 (AGPL-3.0). Eres libre de leerlo, bifurcarlo y ejecutar tu propia copia, conforme a los términos de esa licencia.",
       "freeHeading": "Gratis para todos",
       "freeBody": "Todas las herramientas son gratuitas, tanto para proyectos personales como comerciales. Sin muros de pago, sin límites de uso, sin un plan premium que esconda lo bueno.",
       "warrantyHeading": "Sin garantía",
-      "warrantyBody": "Pghpegh se ofrece tal cual, sin garantía de ningún tipo. Trabajamos para que cada herramienta sea precisa y fiable, pero eres responsable de verificar los resultados antes de confiar en ellos para algo importante.",
+      "warrantyBody": "Gortsikner se ofrece tal cual, sin garantía de ningún tipo. Trabajamos para que cada herramienta sea precisa y fiable, pero eres responsable de verificar los resultados antes de confiar en ellos para algo importante.",
       "acceptableUseHeading": "Uso aceptable",
       "acceptableUseBody": "Usa las herramientas con fines lícitos. Eres responsable del contenido que procesas y de cumplir las leyes que le apliquen.",
       "changesHeading": "Cambios en estos términos",
-      "changesBody": "Podemos actualizar estos términos a medida que el proyecto evoluciona. Si sigues usando Pghpegh después de un cambio, aceptas los nuevos términos.",
+      "changesBody": "Podemos actualizar estos términos a medida que el proyecto evoluciona. Si sigues usando Gortsikner después de un cambio, aceptas los nuevos términos.",
       "contactHeading": "Preguntas",
       "contactBody": "Las preguntas sobre estos términos son bienvenidas — contáctanos en GitHub."
     }
   },
   "Comparisons": {
     "sectionLabel": "Comparativa",
-    "tableCaption": "{competitor} comparado con Pghpegh",
+    "tableCaption": "{competitor} comparado con Gortsikner",
     "colAspect": "Lo que importa",
-    "colUs": "Pghpegh",
+    "colUs": "Gortsikner",
     "colThem": "{competitor}",
-    "edgeUs": "Ventaja: Pghpegh",
+    "edgeUs": "Ventaja: Gortsikner",
     "edgeThem": "Ventaja: {competitor}",
     "edgeMixed": "Depende del trabajo",
     "theirEdgeTitle": "En qué es {competitor} realmente mejor",

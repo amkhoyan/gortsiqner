@@ -9,7 +9,7 @@ export default function Content() {
         a maioria das pessoas que conhece seu número de IMC tem apenas uma noção vaga do que ele realmente mede, como
         é calculado e — fundamentalmente — o que ele não consegue dizer. Este guia cobre tudo isso: a fórmula,
         as categorias, a história, as limitações genuínas e como usar a{" "}
-        <a href="/tools/bmi-calculator">Calculadora de IMC do Pghpegh</a> para obter seu resultado instantaneamente e
+        <a href="/tools/bmi-calculator">Calculadora de IMC do Gortsikner</a> para obter seu resultado instantaneamente e
         de forma privada no seu navegador.
       </p>
 
@@ -239,7 +239,7 @@ Limite superior = 24,9 × 3,0625 = 76,3 kg`}
       <p>
         Assim, para uma pessoa de 1,75 m de altura, um IMC Normal corresponde a um peso corporal entre aproximadamente
         56,7 kg e 76,3 kg — uma faixa de quase 20 kg. A <a href="/tools/bmi-calculator">Calculadora de IMC
-        do Pghpegh</a> exibe essa faixa saudável automaticamente abaixo do seu resultado, para que você veja
+        do Gortsikner</a> exibe essa faixa saudável automaticamente abaixo do seu resultado, para que você veja
         exatamente onde está em relação à categoria Normal para a sua altura específica.
       </p>
 
@@ -266,9 +266,9 @@ Limite superior = 24,9 × 3,0625 = 76,3 kg`}
         Normal.
       </p>
 
-      <h2>Como usar a Calculadora de IMC do Pghpegh</h2>
+      <h2>Como usar a Calculadora de IMC do Gortsikner</h2>
       <p>
-        A <a href="/tools/bmi-calculator">Calculadora de IMC do Pghpegh</a> foi projetada para lhe dar
+        A <a href="/tools/bmi-calculator">Calculadora de IMC do Gortsikner</a> foi projetada para lhe dar
         um resultado instantâneo e claro com contexto útil:
       </p>
       <ul>
@@ -293,7 +293,7 @@ Limite superior = 24,9 × 3,0625 = 76,3 kg`}
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "28px 0"}}>
         <strong>Seus dados nunca saem do seu dispositivo.</strong> A Calculadora de IMC roda inteiramente no seu
         navegador. Os valores de altura e peso que você insere são usados apenas para o cálculo na tela e
-        nunca são transmitidos aos servidores do Pghpegh, armazenados em qualquer banco de dados ou compartilhados com qualquer
+        nunca são transmitidos aos servidores do Gortsikner, armazenados em qualquer banco de dados ou compartilhados com qualquer
         terceiro. Nada é registrado. Fechar a aba descarta tudo.
       </div>
 
@@ -302,7 +302,7 @@ Limite superior = 24,9 × 3,0625 = 76,3 kg`}
           Aviso médico
         </p>
         <p style={{marginTop: 0, marginBottom: 0, fontSize: "0.95rem"}}>
-          A Calculadora de IMC do Pghpegh é apenas uma ferramenta informativa. O IMC é uma métrica de rastreamento, não
+          A Calculadora de IMC do Gortsikner é apenas uma ferramenta informativa. O IMC é uma métrica de rastreamento, não
           uma medida de diagnóstico. O resultado que ela fornece não é orientação médica e não deve ser usado para
           tomar decisões sobre sua saúde, dieta ou tratamento sem consultar um profissional de saúde
           qualificado. Se você tem preocupações sobre seu peso, sua composição corporal ou condições de saúde

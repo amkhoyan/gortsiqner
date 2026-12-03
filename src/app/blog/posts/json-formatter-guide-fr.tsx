@@ -16,7 +16,7 @@ export default function Content() {
         Ce guide couvre tout, des fondamentaux de la syntaxe JSON au débogage des erreurs d'analyse
         courantes, en passant par les stratégies de formatage et le travail avec des structures
         profondément imbriquées. Collez n'importe quel JSON dans le{" "}
-        <a href="/tools/json-formatter">Formateur JSON Pghpegh</a> pour le valider et le mettre
+        <a href="/tools/json-formatter">Formateur JSON Gortsikner</a> pour le valider et le mettre
         en forme instantanément — gratuit, sans inscription, tout reste dans votre navigateur.
       </p>
 
@@ -117,7 +117,7 @@ export default function Content() {
       <p>
         En JavaScript : <code>JSON.stringify(data, null, 2)</code> met en forme avec 2 espaces
         d'indentation. <code>JSON.stringify(data)</code> minifie. Le{" "}
-        <a href="/tools/json-formatter">Formateur JSON Pghpegh</a> fait les deux — collez votre
+        <a href="/tools/json-formatter">Formateur JSON Gortsikner</a> fait les deux — collez votre
         JSON et basculez entre les vues mises en forme et minifiées instantanément.
       </p>
 
@@ -205,7 +205,7 @@ curl https://api.example.com/users | jq '.[] | select(.active == true) | .name'`
         strictes, pas de commentaires, pas de virgules finales — les contraintes sont petites et le
         format est sans ambiguïté. Quand quelque chose tourne mal, c'est presque toujours l'une d'une
         poignée d'erreurs de syntaxe prévisibles. Collez votre JSON cassé dans le{" "}
-        <a href="/tools/json-formatter">Formateur JSON Pghpegh</a> et l'erreur sera immédiatement
+        <a href="/tools/json-formatter">Formateur JSON Gortsikner</a> et l'erreur sera immédiatement
         visible avec la position exacte surlignée.
       </p>
       <ToolCTA slug="json-formatter" variant="card" />

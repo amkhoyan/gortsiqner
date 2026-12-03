@@ -8,7 +8,7 @@ export default function Content() {
         هذا الدليل يشرح المخاطر الحقيقية ويقدم خطوات عملية قابلة للتطبيق الفوري.
       </p>
       <p>
-        يمكنك الاستعانة بأدوات Pghpegh المجانية —{" "}
+        يمكنك الاستعانة بأدوات Gortsikner المجانية —{" "}
         <a href="/tools/text-encryption">تشفير النصوص</a> و{" "}
         <a href="/tools/hash-generator">توليد الـ Hash</a> و{" "}
         <a href="/tools/password-generator">توليد كلمات المرور</a> — مجانية تمامًا، بدون تسجيل، وتعمل في متصفحك.

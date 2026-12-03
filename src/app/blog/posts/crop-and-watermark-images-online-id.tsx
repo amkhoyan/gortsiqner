@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="image-resizer" variant="inline" />
       <p>
-        <a href="/tools/image-resizer">Pghpegh image resizer</a> menangani pemotongan,
+        <a href="/tools/image-resizer">Gortsikner image resizer</a> menangani pemotongan,
         pengubahan ukuran, dan pemberian watermark sepenuhnya di browsermu. Tanpa unggahan, tanpa
         akun, tanpa watermark yang dipaksakan ke gambarmu oleh alat itu sendiri. Panduan ini
         menjelaskan cara memotong ke rasio aspek yang tepat, mengubah ukuran tanpa distorsi, dan
@@ -101,7 +101,7 @@ export default function Content() {
         browser menyimpan file di perangkatmu sepanjang waktu: dibaca ke halaman, diedit oleh
         browsermu sendiri, dan diekspor secara lokal. Tidak ada yang diunggah, alat tidak menambahkan
         watermark miliknya sendiri, dan tidak ada batas ukuran di balik paywall. Ini adalah model
-        local-first yang sama di balik setiap utilitas Pghpegh, seperti yang dijelaskan di{" "}
+        local-first yang sama di balik setiap utilitas Gortsikner, seperti yang dijelaskan di{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           mengapa alat berbasis browser menjaga privasi datamu
         </a>

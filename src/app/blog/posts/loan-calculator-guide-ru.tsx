@@ -19,7 +19,7 @@ export default function Content() {
       </p>
       <p>
         Вы можете воспользоваться{" "}
-        <a href="/tools/loan-calculator">кредитным калькулятором Pghpegh</a> — бесплатно,
+        <a href="/tools/loan-calculator">кредитным калькулятором Gortsikner</a> — бесплатно,
         без регистрации, все данные остаются в вашем браузере.
       </p>
 
@@ -48,7 +48,7 @@ export default function Content() {
       </p>
       <p>
         Считать вручную не нужно.{" "}
-        <a href="/tools/loan-calculator">Кредитный калькулятор Pghpegh</a> применяет
+        <a href="/tools/loan-calculator">Кредитный калькулятор Gortsikner</a> применяет
         формулу мгновенно — но понимание того, что она делает, помогает осмысленно интерпретировать
         результаты.
       </p>
@@ -190,7 +190,7 @@ export default function Content() {
       </p>
       <p>
         Просчитайте цифры перед рефинансированием.{" "}
-        <a href="/tools/loan-calculator">Кредитный калькулятор Pghpegh</a> позволяет
+        <a href="/tools/loan-calculator">Кредитный калькулятор Gortsikner</a> позволяет
         сравнивать сценарии: измените срок и увидите точное влияние на суммарные проценты
         до принятия любых решений.
       </p>

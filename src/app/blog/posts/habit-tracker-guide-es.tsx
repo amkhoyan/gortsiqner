@@ -285,10 +285,10 @@ export default function Content() {
         en una cabaña o en cualquier circunstancia en que puedas estar sin conexión.
       </p>
 
-      <h2>Cómo Funciona el Rastreador de Hábitos de Pghpegh</h2>
+      <h2>Cómo Funciona el Rastreador de Hábitos de Gortsikner</h2>
       <p>
         El{" "}
-        <a href="/tools/habit-tracker">Rastreador de Hábitos de Pghpegh</a> está diseñado en torno
+        <a href="/tools/habit-tracker">Rastreador de Hábitos de Gortsikner</a> está diseñado en torno
         a los principios anteriores —lo suficientemente simple para que realmente lo uses, lo
         suficientemente completo para hacer todo lo que un rastreador de hábitos necesita hacer.
       </p>
@@ -323,7 +323,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Tus datos de hábitos nunca salen de tu dispositivo.</strong> El Rastreador de Hábitos
-        de Pghpegh almacena todo en el localStorage de tu navegador. Nada se envía a ningún
+        de Gortsikner almacena todo en el localStorage de tu navegador. Nada se envía a ningún
         servidor, no se requiere cuenta y nadie —incluyendo nosotros— puede ver qué hábitos estás
         rastreando. Tus rutinas privadas se mantienen privadas.
       </div>

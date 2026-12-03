@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="jwt-decoder" variant="inline" />
       <p>
-        Mit dem <a href="/tools/jwt-decoder">Pghpegh JWT-Decoder</a> können Sie jedes JWT-Token einfügen und
+        Mit dem <a href="/tools/jwt-decoder">Gortsikner JWT-Decoder</a> können Sie jedes JWT-Token einfügen und
         sofort dessen dekodierten Header, die Nutzlast und den Ablaufstatus sehen — alles in Ihrem Browser, wobei das
         Token niemals Ihr Gerät verlässt.
       </p>
@@ -184,7 +184,7 @@ export default function Content() {
         Längerlebige Tokens (Tage oder Wochen) sind bequemer, aber gefährlicher, wenn sie kompromittiert werden.
       </p>
       <p>
-        Der <a href="/tools/jwt-decoder">Pghpegh JWT-Decoder</a> liest automatisch die <code>exp</code>-{" "}
+        Der <a href="/tools/jwt-decoder">Gortsikner JWT-Decoder</a> liest automatisch die <code>exp</code>-{" "}
         und <code>iat</code>-Claims aus und zeigt sie neben den rohen Unix-Zeitstempeln als menschenlesbare Daten an,
         sodass Sie die Kopfrechnung niemals manuell durchführen müssen.
       </p>
@@ -268,7 +268,7 @@ export default function Content() {
         Benutzeroberfläche), niemals zum Treffen von Autorisierungsentscheidungen.
       </div>
 
-      <h2>So nutzen Sie den Pghpegh JWT-Decoder</h2>
+      <h2>So nutzen Sie den Gortsikner JWT-Decoder</h2>
       <p>
         Öffnen Sie den <a href="/tools/jwt-decoder">JWT-Decoder</a> und fügen Sie Ihr Token in das Eingabefeld ein. Das
         Tool teilt das Token sofort an den beiden Punkten auf und zeigt Folgendes an:
@@ -301,7 +301,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Ihre Tokens bleiben privat:</strong> JWT-Tokens enthalten häufig Benutzer-IDs, E-Mail-Adressen, Rollen
-        und andere persönliche Daten. Der Pghpegh JWT-Decoder verarbeitet Ihr Token vollständig in Ihrem Browser —
+        und andere persönliche Daten. Der Gortsikner JWT-Decoder verarbeitet Ihr Token vollständig in Ihrem Browser —
         es wird niemals an einen Server gesendet, niemals protokolliert und niemals gespeichert. Sie können
         Produktions-Tokens gefahrlos einfügen, um sie zu untersuchen, ohne sich um Offenlegung sorgen zu müssen. Sobald
         Sie den Tab schließen, ist es weg.
@@ -311,7 +311,7 @@ export default function Content() {
       <p>
         Ob Sie ein abgelaufenes Token debuggen, Claims von einem OAuth-Anbieter untersuchen, prüfen, welche Rollen einem
         Benutzer gewährt wurden, oder einfach verstehen möchten, was Ihr Authentifizierungssystem tatsächlich
-        ausstellt — der <a href="/tools/jwt-decoder">Pghpegh JWT-Decoder</a> liefert Ihnen die Antworten sofort.
+        ausstellt — der <a href="/tools/jwt-decoder">Gortsikner JWT-Decoder</a> liefert Ihnen die Antworten sofort.
         Keine Registrierung, keine zu installierenden Erweiterungen, keine Daten, die irgendwohin gesendet werden.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

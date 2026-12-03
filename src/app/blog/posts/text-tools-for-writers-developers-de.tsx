@@ -6,7 +6,7 @@ export default function Content() {
         Dokumentation, E-Mails, Design-Spezifikationen, Marketingtexte, technische Dokumentation und alles dazwischen.
         Dennoch flicken die meisten Menschen ihren Text-Workflow aus einer Mischung aus schwergewichtigen
         Desktop-Editoren, langsamen Web-Apps und manuellen Abläufen zusammen, die sich leicht automatisieren ließen.
-        Pghpegh bietet einen kompletten Satz kostenloser, browserbasierter Text-Tools, der jede gängige
+        Gortsikner bietet einen kompletten Satz kostenloser, browserbasierter Text-Tools, der jede gängige
         Textaufgabe abdeckt, mit der Autoren, Entwickler und Content-Ersteller täglich konfrontiert sind.
       </p>
       <p>
@@ -20,7 +20,7 @@ export default function Content() {
         Die Formatierung der Groß- und Kleinschreibung ist eine jener kleinen Aufgaben, die in Entwicklungs- und
         Schreibkontexten ständig auftauchen, aber in den meisten Editoren über kein zufriedenstellendes
         Tastaturkürzel verfügen. Der{" "}
-        <a href="/tools/text-case">Pghpegh Textumwandler für Groß- und Kleinschreibung</a> erledigt jede gängige
+        <a href="/tools/text-case">Gortsikner Textumwandler für Groß- und Kleinschreibung</a> erledigt jede gängige
         Schreibweisen-Umwandlung an einem Ort:
       </p>
       <ul>
@@ -50,7 +50,7 @@ export default function Content() {
       <p>
         Markdown ist zur Lingua franca der technischen Dokumentation, von README-Dateien, Blogbeiträgen, Notizen und
         überall dort geworden, wo Text eine leichtgewichtige Formatierung ohne den Overhead einer vollwertigen
-        Textverarbeitung benötigt. Der <a href="/tools/markdown-editor">Pghpegh Markdown-Editor</a> bietet eine
+        Textverarbeitung benötigt. Der <a href="/tools/markdown-editor">Gortsikner Markdown-Editor</a> bietet eine
         Oberfläche mit geteilten Bereichen: Links schreiben Sie reines Markdown, rechts sehen Sie die formatierte
         HTML-Vorschau, in Echtzeit.
       </p>
@@ -76,7 +76,7 @@ export default function Content() {
         vom Inhalt ablenken lassen, statt das Layout zu beurteilen.
       </p>
       <p>
-        Mit dem <a href="/tools/lorem-ipsum">Pghpegh Lorem-ipsum-Generator</a> können Sie genau angeben, wie viel
+        Mit dem <a href="/tools/lorem-ipsum">Gortsikner Lorem-ipsum-Generator</a> können Sie genau angeben, wie viel
         Platzhaltertext Sie benötigen — nach Absätzen, Sätzen oder Wörtern — und ihn sofort erzeugen. Kopieren Sie ihn
         direkt in Ihr Designtool, Ihr Mockup oder Ihre Entwicklungsvorlage.
       </p>
@@ -94,7 +94,7 @@ export default function Content() {
         Zeichen. Buchkapitel werden anhand von Wort- und Seitenschätzungen bewertet.
       </p>
       <p>
-        Der <a href="/tools/text-counter">Pghpegh Textzähler</a> liefert Ihnen Live-Zählungen über jede Dimension
+        Der <a href="/tools/text-counter">Gortsikner Textzähler</a> liefert Ihnen Live-Zählungen über jede Dimension
         gleichzeitig: Zeichen (mit und ohne Leerzeichen), Wörter, Sätze und Absätze. Fügen Sie Ihren Text ein, und alle
         Zählungen aktualisieren sich sofort — keine Übermittlung, kein Neuladen, kein Warten.
       </p>
@@ -109,7 +109,7 @@ export default function Content() {
         Zwei Versionen eines Dokuments, einer Konfigurationsdatei, einer Rechtsklausel oder eines beliebigen Textblocks
         zu vergleichen, ist eine Aufgabe, die beim Lektorat, beim Code-Review und im Content-Management ständig auftaucht.
         Der{" "}
-        <a href="/tools/text-diff">Pghpegh Text-Diff-Betrachter</a> nimmt zwei Texteingaben, vergleicht sie Zeile
+        <a href="/tools/text-diff">Gortsikner Text-Diff-Betrachter</a> nimmt zwei Texteingaben, vergleicht sie Zeile
         für Zeile und hebt Hinzufügungen, Löschungen und Änderungen mit klarer Farbcodierung hervor.
       </p>
       <p>
@@ -126,7 +126,7 @@ export default function Content() {
       </ul>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Datenschutzerinnerung:</strong> Das Text-Diff-Tool verarbeitet, wie alle Pghpegh-Tools, alles
+        <strong>Datenschutzerinnerung:</strong> Das Text-Diff-Tool verarbeitet, wie alle Gortsikner-Tools, alles
         lokal in Ihrem Browser. Vertraulicher Rechtstext, geschützte Konfigurationsdateien und sensible
         Geschäftsdokumente können verglichen werden, ohne dass Daten Ihren Rechner verlassen. Das ist ein bedeutender
         Vorteil gegenüber cloudbasierten Diff-Tools, die Ihren Text auf ihren Servern verarbeiten.
@@ -140,7 +140,7 @@ export default function Content() {
         sein.
       </p>
       <p>
-        Der <a href="/tools/html-formatter">Pghpegh HTML-Formatierer</a> funktioniert in beide Richtungen:
+        Der <a href="/tools/html-formatter">Gortsikner HTML-Formatierer</a> funktioniert in beide Richtungen:
       </p>
       <ul>
         <li><strong>Formatieren/Verschönern:</strong> Nimmt minifiziertes oder unordentliches HTML und gibt es mit einheitlicher Einrückung und Zeilenumbrüchen aus, sodass die Struktur sofort lesbar wird</li>
@@ -155,7 +155,7 @@ export default function Content() {
       <h2>Notizblock — der stets bereite Notizzettel</h2>
       <p>
         Manchmal brauchen Sie kein formatiertes Dokument oder ein strukturiertes Tool — Sie brauchen einfach irgendwo,
-        wo Sie jetzt sofort Text ablegen können. Der <a href="/tools/notepad">Pghpegh Notizblock</a> ist ein
+        wo Sie jetzt sofort Text ablegen können. Der <a href="/tools/notepad">Gortsikner Notizblock</a> ist ein
         einfaches Textfeld, das alles, was Sie tippen, automatisch im localStorage speichert. Schließen Sie den Browser,
         öffnen Sie ihn erneut, und Ihr Text ist immer noch da.
       </p>
@@ -174,7 +174,7 @@ export default function Content() {
         gilt für Autoren, Analysten, Support-Mitarbeiter und alle anderen, die viel Zeit an einer Tastatur verbringen.
       </p>
       <p>
-        Der <a href="/tools/typing-test">Pghpegh Tipptest</a> misst Ihre Wörter pro Minute und Ihre Genauigkeit
+        Der <a href="/tools/typing-test">Gortsikner Tipptest</a> misst Ihre Wörter pro Minute und Ihre Genauigkeit
         anhand eines Standardtextes. Er gibt Ihnen eine ehrliche Standortbestimmung und, wenn Sie regelmäßig testen,
         einen klaren Überblick darüber, ob Übung Ihre Geschwindigkeit und Genauigkeit verbessert.
       </p>
@@ -187,7 +187,7 @@ export default function Content() {
       <h2>Rich-Text-Editor — WYSIWYG-Bearbeitung im Browser</h2>
       <p>
         Nicht jeder fühlt sich mit Markdown oder HTML wohl, und nicht jeder Kontext erfordert eine technische
-        Formatierung. Der <a href="/tools/rich-editor">Pghpegh Rich-Text-Editor</a> bietet eine vertraute
+        Formatierung. Der <a href="/tools/rich-editor">Gortsikner Rich-Text-Editor</a> bietet eine vertraute
         Oberfläche im Stil einer Textverarbeitung — fett, kursiv, unterstrichen, Überschriften, Listen, Links —, bei der
         Sie das formatierte Ergebnis beim Tippen sehen, ohne irgendeine Markup-Syntax kennen zu müssen.
       </p>
@@ -200,7 +200,7 @@ export default function Content() {
 
       <h2>Warum eine Sammlung statt neun verschiedener Websites</h2>
       <p>
-        Die übliche Alternative zu Pghpegh besteht darin, jedes Tool einzeln zu suchen, wenn man es braucht —
+        Die übliche Alternative zu Gortsikner besteht darin, jedes Tool einzeln zu suchen, wenn man es braucht —
         „Text-Diff-Tool online", „Lorem-ipsum-Generator", „HTML-Formatierer" — und jedes Mal auf einer anderen Website zu
         landen. Diese Websites tragen typischerweise Werbung, können Wortanzahlbeschränkungen auferlegen, erfordern für
         bestimmte Funktionen oft eine Kontoerstellung und schwanken stark in Qualität und Zuverlässigkeit.
@@ -211,7 +211,7 @@ export default function Content() {
         lokal verarbeitet wird, besteht unabhängig davon, welchen Text Sie einfügen, kein Datenschutzrisiko.
       </p>
       <p>
-        Setzen Sie ein Lesezeichen auf Pghpegh oder pinnen Sie ein paar Tabs an, und diese Tools sind in dem
+        Setzen Sie ein Lesezeichen auf Gortsikner oder pinnen Sie ein paar Tabs an, und diese Tools sind in dem
         Moment bereit, in dem Sie sie brauchen — was, wenn Sie beruflich Code oder Inhalte schreiben, wahrscheinlich
         mehrmals am heutigen Tag der Fall ist.
       </p>

@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "tip-calculator | Pghpegh";
+export const alt = "tip-calculator | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

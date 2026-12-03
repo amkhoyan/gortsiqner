@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="text-diff" variant="inline" />
       <p>
         Você pode comparar quaisquer dois blocos de texto instantaneamente usando a{" "}
-        <a href="/tools/text-diff">Ferramenta de Diff de Texto do Pghpegh</a> — gratuita, sem
+        <a href="/tools/text-diff">Ferramenta de Diff de Texto do Gortsikner</a> — gratuita, sem
         cadastro, tudo fica no seu navegador.
       </p>
 
@@ -99,7 +99,7 @@ export default function Content() {
         </li>
       </ul>
       <p>
-        A <a href="/tools/text-diff">Ferramenta de Diff de Texto do Pghpegh</a> destaca as
+        A <a href="/tools/text-diff">Ferramenta de Diff de Texto do Gortsikner</a> destaca as
         diferenças inline, facilitando a identificação de mudanças num relance sem ler o formato de
         diff unificado manualmente.
       </p>
@@ -158,7 +158,7 @@ git diff --stat               # summary: files changed, insertions, deletions`}
         <li><strong>vimdiff</strong> — diff lado a lado baseado em terminal dentro do Vim. Poderoso para comparações rápidas sem sair do terminal; curva de aprendizado íngreme.</li>
         <li><strong>Beyond Compare</strong> — ferramenta de desktop comercial com sincronização de pastas, diff binário e merge de três vias. O padrão ouro para comparação de documentos não-desenvolvedor.</li>
         <li><strong>Meld</strong> — ferramenta de diff GUI gratuita e multiplataforma com suporte a merge de três vias. A melhor alternativa gratuita ao Beyond Compare.</li>
-        <li><strong>Pghpegh Text Diff</strong> — instantâneo, baseado em navegador, sem instalação. Melhor para comparações únicas rápidas, especialmente para texto que você não gostaria de colar em um serviço online.</li>
+        <li><strong>Gortsikner Text Diff</strong> — instantâneo, baseado em navegador, sem instalação. Melhor para comparações únicas rápidas, especialmente para texto que você não gostaria de colar em um serviço online.</li>
       </ul>
       <ToolCTA slug="text-diff" variant="card" />
     </div>

@@ -15,7 +15,7 @@ export default function Content() {
         Dieser Leitfaden bricht das Wesentliche herunter. Statt jeden Regex-Feature zu katalogisieren,
         konzentriert er sich auf die 20 % der Syntax, die 80 % der realen Anwendungsfälle abdecken:
         Zeichenklassen, Quantoren, Anker, Gruppen und Flags. Jedes Beispiel kann unterwegs im{" "}
-        <a href="/tools/regex-tester">Pghpegh Regex-Tester</a> getestet werden – kostenlos,
+        <a href="/tools/regex-tester">Gortsikner Regex-Tester</a> getestet werden – kostenlos,
         keine Anmeldung, alles bleibt im Browser.
       </p>
 
@@ -202,7 +202,7 @@ export default function Content() {
       </p>
       <p>
         Der{" "}
-        <a href="/tools/regex-tester">Pghpegh Regex-Tester</a> ermöglicht es, ein Muster
+        <a href="/tools/regex-tester">Gortsikner Regex-Tester</a> ermöglicht es, ein Muster
         zu schreiben, Testzeichenketten einzufügen und alle Übereinstimmungen sofort hervorgehoben
         zu sehen. Er läuft vollständig im Browser, sodass man gegen echte Daten – Logs,
         Nutzereingaben, Produktionszeichenketten – testen kann, ohne etwas an einen Server zu senden.

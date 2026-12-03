@@ -6,7 +6,7 @@ export default function Content() {
         dengan fokus dan niat. Baik Anda seorang pekerja remote, mahasiswa, freelancer, atau manajer yang
         mengurus selusin prioritas, alat yang Anda gunakan setiap hari membentuk seberapa banyak yang
         benar-benar Anda selesaikan. Kabar baiknya: Anda tidak memerlukan langganan mahal atau aplikasi
-        desktop yang berat. Pghpegh menawarkan rangkaian lengkap alat produktivitas yang berjalan
+        desktop yang berat. Gortsikner menawarkan rangkaian lengkap alat produktivitas yang berjalan
         langsung di browser Anda, menyimpan data Anda secara lokal, dan tidak pernah meminta Anda membuat
         akun atau menonton iklan.
       </p>
@@ -24,7 +24,7 @@ export default function Content() {
         melatih otak Anda untuk mengasosiasikan jendela waktu tertentu dengan konsentrasi mendalam.
       </p>
       <p>
-        <a href="/tools/pomodoro">Timer Pomodoro Pghpegh</a> mengimplementasikan teknik ini dengan
+        <a href="/tools/pomodoro">Timer Pomodoro Gortsikner</a> mengimplementasikan teknik ini dengan
         antarmuka yang bersih dan bebas gangguan. Ini melacak berapa banyak Pomodoro yang Anda selesaikan
         setiap sesi, memungkinkan Anda menyesuaikan panjang interval sesuai alur kerja Anda, dan memainkan
         isyarat audio lembut ketika setiap sesi berakhir. Karena berjalan sepenuhnya di tab browser, tidak
@@ -39,7 +39,7 @@ export default function Content() {
       <h2>2. Daftar Tugas — Tangkap, Organisir, dan Benar-Benar Selesaikan Tugas</h2>
       <p>
         Daftar tugas hanya berguna jika Anda mempercayainya dan benar-benar menggunakannya.{" "}
-        <a href="/tools/todo">Daftar Tugas Pghpegh</a> dibangun di sekitar prinsip itu. Tugas
+        <a href="/tools/todo">Daftar Tugas Gortsikner</a> dibangun di sekitar prinsip itu. Tugas
         diorganisir di tiga tab — Semua, Aktif, dan Selesai — sehingga Anda selalu tahu persis apa yang
         masih tertunda dan apa yang sudah Anda selesaikan. Mencentang item terasa memuaskan, dan tab
         selesai memberi Anda catatan visual dari kemajuan Anda sepanjang hari.
@@ -56,7 +56,7 @@ export default function Content() {
         Jika Anda berkolaborasi dengan rekan, klien, atau kontraktor di zona waktu berbeda, Anda tahu
         betapa mudahnya menjadwalkan panggilan pukul 9 pagi waktu Anda hanya untuk menyadari bahwa itu
         pukul 2 pagi bagi orang lain.{" "}
-        <a href="/tools/world-clock">Jam Dunia Pghpegh</a> memungkinkan Anda menambahkan beberapa
+        <a href="/tools/world-clock">Jam Dunia Gortsikner</a> memungkinkan Anda menambahkan beberapa
         kota dan melihat waktu lokal mereka saat ini secara berdampingan, sehingga mudah menemukan jendela
         tumpang tindih untuk rapat atau mengetahui apakah sekarang saat yang tepat untuk mengirim pesan
         mendesak.
@@ -72,7 +72,7 @@ export default function Content() {
         Kejelasan finansial adalah kekuatan super produktivitas. Ketika Anda mengetahui pola pengeluaran
         Anda, Anda membuat keputusan yang lebih baik dan menghabiskan lebih sedikit energi mental untuk
         mempertanyakan pembelian.{" "}
-        <a href="/tools/expense-tracker">Pelacak Pengeluaran Pghpegh</a> memungkinkan Anda mencatat
+        <a href="/tools/expense-tracker">Pelacak Pengeluaran Gortsikner</a> memungkinkan Anda mencatat
         pengeluaran berdasarkan kategori, melihat pengeluaran Anda secara sekilas, dan mengidentifikasi
         di mana Anda melebihi anggaran — tanpa menyerahkan data keuangan Anda ke aplikasi pihak ketiga
         atau layanan cloud apa pun.
@@ -87,7 +87,7 @@ export default function Content() {
       <h2>5. Timer — Hitung Mundur untuk Apa Pun yang Punya Tenggat Waktu</h2>
       <p>
         Timer hitung mundur adalah salah satu alat produktivitas paling serbaguna yang bisa Anda miliki.{" "}
-        <a href="/tools/timer">Timer Pghpegh</a> ideal untuk presentasi (jaga agar pembicaraan Anda
+        <a href="/tools/timer">Timer Gortsikner</a> ideal untuk presentasi (jaga agar pembicaraan Anda
         dalam batas waktu yang ditentukan), memasak (jangan pernah merebus pasta terlalu lama), interval
         olahraga (siklus kerja/istirahat untuk HIIT), agenda rapat (alokasikan waktu per item agenda),
         dan blok kerja fokus apa pun yang bukan merupakan panjang Pomodoro standar.
@@ -101,7 +101,7 @@ export default function Content() {
       <p>
         Ide-ide itu rapuh. Pikiran cepat saat rapat, cuplikan kode yang ingin Anda simpan, frasa yang
         Anda dengar di podcast — hal-hal ini menguap jika Anda tidak segera menangkapnya.{" "}
-        <a href="/tools/notepad">Notepad Pghpegh</a> menyimpan otomatis semua yang Anda ketik
+        <a href="/tools/notepad">Notepad Gortsikner</a> menyimpan otomatis semua yang Anda ketik
         menggunakan localStorage, sehingga bahkan jika Anda tidak sengaja menutup tab, catatan Anda
         menunggu Anda saat Anda kembali.
       </p>
@@ -112,7 +112,7 @@ export default function Content() {
       </p>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Mengapa tidak ada iklan, tidak ada akun, tidak ada gangguan?</strong> Setiap alat Pghpegh
+        <strong>Mengapa tidak ada iklan, tidak ada akun, tidak ada gangguan?</strong> Setiap alat Gortsikner
         dirancang untuk tidak menghalangi Anda. Tidak ada pop-up, tidak ada prompt upgrade, tidak ada dinding
         login, dan tidak ada skrip pelacakan yang mengumpulkan perilaku Anda. Buka alat, gunakan, tutup.
         Itulah seluruh pengalamannya.
@@ -122,7 +122,7 @@ export default function Content() {
       <p>
         Berapa ons dalam satu kilogram? Berapa suhu 72°F dalam Celsius? Berapa mil jarak 10 kilometer?
         Ini adalah jenis konversi cepat yang mengganggu alur kerja Anda ketika harus Googling.{" "}
-        <a href="/tools/unit-converter">Konverter Satuan Pghpegh</a> menangani panjang, berat,
+        <a href="/tools/unit-converter">Konverter Satuan Gortsikner</a> menangani panjang, berat,
         suhu, volume, luas, kecepatan, dan lainnya — semua dalam satu alat.
       </p>
       <p>
@@ -134,7 +134,7 @@ export default function Content() {
       <p>
         Menghitung usia yang tepat terdengar mudah sampai Anda membutuhkan jumlah tahun, bulan, dan hari
         yang tepat antara dua tanggal.{" "}
-        <a href="/tools/age-calculator">Kalkulator Usia Pghpegh</a> berguna bagi profesional HR yang
+        <a href="/tools/age-calculator">Kalkulator Usia Gortsikner</a> berguna bagi profesional HR yang
         memverifikasi tanggal kelayakan karyawan, manajer proyek yang menghitung tenggat waktu, guru yang
         bekerja dengan jendela pendaftaran siswa, atau siapa pun yang merencanakan perayaan ulang tahun
         kejutan dengan presisi.
@@ -148,7 +148,7 @@ export default function Content() {
       <p>
         Sebelum menandatangani perjanjian pinjaman apa pun, Anda harus mengetahui persis berapa pembayaran
         bulanan Anda dan berapa total bunga yang akan Anda bayar selama masa pinjaman.{" "}
-        <a href="/tools/loan-calculator">Kalkulator Pinjaman Pghpegh</a> memungkinkan Anda memasukkan
+        <a href="/tools/loan-calculator">Kalkulator Pinjaman Gortsikner</a> memungkinkan Anda memasukkan
         pokok, suku bunga, dan jangka waktu dan segera melihat rincian amortisasi Anda.
       </p>
       <p>
@@ -161,7 +161,7 @@ export default function Content() {
       <p>
         Persentase muncul terus-menerus: diskon, tip, pajak, tingkat pertumbuhan, margin laba, konversi
         nilai.{" "}
-        <a href="/tools/percentage-calculator">Kalkulator Persentase Pghpegh</a>{" "}
+        <a href="/tools/percentage-calculator">Kalkulator Persentase Gortsikner</a>{" "}
         menangani pertanyaan persentase yang paling umum — Berapa X% dari Y? X adalah berapa persen dari Y?
         Berapa perubahan persentase dari X ke Y? — sehingga Anda dapat mendapatkan jawaban dalam hitungan
         detik dan melanjutkan.
@@ -179,7 +179,7 @@ export default function Content() {
         ketika mereka ditutup atau mengubah harga mereka.
       </p>
       <p>
-        Alat berbasis browser seperti yang ada di Pghpegh menempati kategori yang sama sekali
+        Alat berbasis browser seperti yang ada di Gortsikner menempati kategori yang sama sekali
         berbeda. Mereka tersedia secara instan di perangkat apa pun dengan browser. Data Anda disimpan
         di localStorage — artinya berada di mesin Anda, bukan di server mana pun. Tidak ada pembuatan
         akun, tidak ada kata sandi untuk diingat, tidak ada langganan yang perlu dibatalkan. Mereka
@@ -209,7 +209,7 @@ export default function Content() {
         memulai kebiasaan tersebut jauh lebih mudah.
       </p>
       <p>
-        Semua alat tersedia gratis di Pghpegh, tanpa pendaftaran yang diperlukan. Jelajahi rangkaian
+        Semua alat tersedia gratis di Gortsikner, tanpa pendaftaran yang diperlukan. Jelajahi rangkaian
         lengkap dan bangun alur kerja bebas gangguan yang telah lama Anda cari.
       </p>
     </div>

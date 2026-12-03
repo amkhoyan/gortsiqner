@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="word-frequency" variant="inline" />
       <p>
         Sie können die Wortfrequenz jedes Textes sofort mit dem{" "}
-        <a href="/tools/word-frequency">Pghpegh Wortfrequenz-Analysator</a> analysieren —
+        <a href="/tools/word-frequency">Gortsikner Wortfrequenz-Analysator</a> analysieren —
         kostenlos, ohne Anmeldung, alles läuft in Ihrem Browser.
       </p>
 
@@ -118,7 +118,7 @@ IDF = log(total documents / documents containing term)`}
       </ul>
       <p>
         Versuchen Sie, einen eigenen Textentwurf in den{" "}
-        <a href="/tools/word-frequency">Pghpegh Wortfrequenz-Analysator</a> einzufügen. Die
+        <a href="/tools/word-frequency">Gortsikner Wortfrequenz-Analysator</a> einzufügen. Die
         20 häufigsten inhaltlichen Wörter nach Stoppwort-Filterung sollten die Kernkonzepte des
         Textes genau widerspiegeln. Wenn nicht, braucht der Entwurf wahrscheinlich strukturelle Arbeit.
       </p>

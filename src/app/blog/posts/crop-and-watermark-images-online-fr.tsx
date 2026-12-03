@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="image-resizer" variant="inline" />
       <p>
-        Le <a href="/tools/image-resizer">redimensionneur d'images Pghpegh</a> gère le
+        Le <a href="/tools/image-resizer">redimensionneur d'images Gortsikner</a> gère le
         recadrage, le redimensionnement et l'ajout de filigrane entièrement dans votre navigateur.
         Sans envoi, sans compte, sans filigrane imposé par l'outil lui-même. Ce guide explique
         comment recadrer à un rapport d'aspect précis, redimensionner sans distorsion, et ajouter
@@ -101,7 +101,7 @@ export default function Content() {
         L'édition dans le navigateur garde le fichier sur votre appareil en permanence : il est
         lu dans la page, édité par votre propre navigateur, et exporté localement. Rien n'est
         uploadé, l'outil n'ajoute pas de filigrane lui-même, et il n'y a pas de limite de taille
-        derrière un payant. C'est le même modèle local d'abord derrière chaque outil Pghpegh,
+        derrière un payant. C'est le même modèle local d'abord derrière chaque outil Gortsikner,
         comme expliqué dans{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           pourquoi les outils basés sur le navigateur protègent vos données

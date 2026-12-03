@@ -15,7 +15,7 @@ export default function Content() {
         Diese Übersetzung ist mühsam und fehleranfällig. Header, Authentifizierungsschemata,
         Request-Bodies und URL-Kodierung müssen alle auf die richtigen Methodenaufrufe in der
         richtigen Sprache abgebildet werden. Der{" "}
-        <a href="/tools/curl-converter">Pghpegh cURL-Konverter</a> macht das automatisch –
+        <a href="/tools/curl-converter">Gortsikner cURL-Konverter</a> macht das automatisch –
         einen cURL-Befehl einfügen und äquivalenten Code in JavaScript fetch, Python requests,
         Node.js axios und mehr erhalten. Kostenlos, keine Anmeldung, alles bleibt im Browser.
       </p>
@@ -177,7 +177,7 @@ const data = response.data;`}
         Das ist unschätzbar für Debugging: Wenn die Browser-Anfrage funktioniert, aber die
         Code-Anfrage scheitert, beide in ein Diff einfügen und den Header- oder Body-Unterschied
         finden. Man kann das kopierte cURL auch direkt in den{" "}
-        <a href="/tools/curl-converter">Pghpegh cURL-Konverter</a> einfügen, um äquivalenten
+        <a href="/tools/curl-converter">Gortsikner cURL-Konverter</a> einfügen, um äquivalenten
         Code in der bevorzugten Sprache zu erhalten – der Konverter übernimmt automatisch das
         gesamte Escaping, Quoting und die Flag-Übersetzung.
       </p>
@@ -189,7 +189,7 @@ const data = response.data;`}
         fließend lesen zu können – und es präzise in die jeweilige Arbeitssprache übersetzen zu
         können – ist eine praktische Fähigkeit, die sich jedes Mal auszahlt, wenn man eine neue
         API integriert. Die mühsame manuelle Übersetzung überspringen und den{" "}
-        <a href="/tools/curl-converter">Pghpegh cURL-Konverter</a> verwenden, um in Sekunden
+        <a href="/tools/curl-converter">Gortsikner cURL-Konverter</a> verwenden, um in Sekunden
         sauberen, ausführbaren Code zu erhalten.
       </p>
       <ToolCTA slug="curl-converter" variant="card" />

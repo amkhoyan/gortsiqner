@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "yaml-json | Pghpegh";
+export const alt = "yaml-json | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

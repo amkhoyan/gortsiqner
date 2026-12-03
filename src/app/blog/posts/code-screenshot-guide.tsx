@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         The tool that popularized this was Carbon. It is excellent, but it runs on a remote server and
         has accumulated trackers and ads over the years. The good news is that you do not need it. The{" "}
-        <a href="/tools/code-screenshot">Pghpegh Code Screenshot tool</a> is a free Carbon
+        <a href="/tools/code-screenshot">Gortsikner Code Screenshot tool</a> is a free Carbon
         alternative that runs entirely in your browser — your code never leaves your device, there are no
         ads, no accounts, and no upload step.
       </p>

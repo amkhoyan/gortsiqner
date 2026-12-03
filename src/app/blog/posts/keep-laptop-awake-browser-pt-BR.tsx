@@ -21,7 +21,7 @@ export default function Content() {
       <p>
         Existe uma opção muito mais simples que quase ninguém conhece: o seu navegador já consegue fazer isso, em
         qualquer sistema operacional, sem nenhuma instalação. Essa é toda a ideia por trás da ferramenta{" "}
-        <a href="/tools/keep-awake">Keep Awake do Pghpegh</a> — uma única aba que você abre e um único
+        <a href="/tools/keep-awake">Keep Awake do Gortsikner</a> — uma única aba que você abre e um único
         botão que você pressiona para impedir que sua tela entre em suspensão, sem aplicativo, sem conta e sem
         configuração.
       </p>
@@ -65,7 +65,7 @@ export default function Content() {
       </p>
       <p>
         <strong>Respeita a privacidade.</strong> A ferramenta{" "}
-        <a href="/tools/keep-awake">Keep Awake do Pghpegh</a> roda 100% no seu navegador. Não há
+        <a href="/tools/keep-awake">Keep Awake do Gortsikner</a> roda 100% no seu navegador. Não há
         rastreamento de análise do que você faz, nenhuma conta para cadastrar, nenhum servidor que saiba quando você
         a ativou. É uma página estática que conversa diretamente com a Wake Lock API do seu navegador.
       </p>
@@ -152,7 +152,7 @@ export default function Content() {
       </p>
       <p>
         A outra sutileza é que o bloqueio de tela é liberado automaticamente quando a aba é ocultada. Essa é uma
-        proteção de privacidade e bateria embutida na API. A ferramenta Keep Awake do Pghpegh fica atenta à
+        proteção de privacidade e bateria embutida na API. A ferramenta Keep Awake do Gortsikner fica atenta à
         aba voltar a ficar visível e readquire o bloqueio automaticamente — então, se você trocar de aba ou
         aplicativo e voltar, o keep-awake retoma de forma transparente. A única maneira de interrompê-lo é fechar
         totalmente ou minimizar o navegador inteiro.
@@ -160,7 +160,7 @@ export default function Content() {
 
       <h2>Por que sem downloads, sem anúncios, sem rastreamento</h2>
       <p>
-        Toda ferramenta do Pghpegh segue a mesma filosofia: rodar inteiramente no navegador, nunca enviar
+        Toda ferramenta do Gortsikner segue a mesma filosofia: rodar inteiramente no navegador, nunca enviar
         dados, nunca exigir uma conta, nunca exibir anúncios. O Keep Awake é um exemplo particularmente limpo.
         Literalmente não há nada para enviar a lugar nenhum. A ferramenta pede uma permissão ao seu navegador, o
         navegador pede ao seu sistema operacional, e essa é toda a transação. Não há dados de identificação do
@@ -182,7 +182,7 @@ export default function Content() {
         favoritos ou compartilhe o link com um amigo que tem a mesma frustração.
       </p>
       <p>
-        E, já que está por aqui, dê uma olhada ao redor. O Pghpegh tem dezenas de outros utilitários
+        E, já que está por aqui, dê uma olhada ao redor. O Gortsikner tem dezenas de outros utilitários
         gratuitos e que respeitam a privacidade, rodando inteiramente no seu navegador — de um{" "}
         <a href="/tools/pomodoro">cronômetro Pomodoro</a> a um <a href="/tools/json-formatter">formatador de JSON</a>,
         um <a href="/tools/password-generator">gerador de senhas</a>, um{" "}

@@ -15,7 +15,7 @@ export default function Content() {
         Cette traduction est fastidieuse et sujette aux erreurs. Les en-têtes, les schémas
         d'authentification, les corps de requête et l'encodage d'URL doivent tous être mappés aux bons
         appels de méthode dans le bon langage. Le{" "}
-        <a href="/tools/curl-converter">Convertisseur cURL Pghpegh</a> fait cela automatiquement —
+        <a href="/tools/curl-converter">Convertisseur cURL Gortsikner</a> fait cela automatiquement —
         collez une commande cURL et obtenez le code équivalent en JavaScript fetch, Python requests,
         Node.js axios et plus encore. Gratuit, sans inscription, tout reste dans votre navigateur.
       </p>
@@ -177,7 +177,7 @@ const data = response.data;`}
         C'est inestimable pour le débogage : si la requête du navigateur fonctionne mais que la requête
         de votre code échoue, collez les deux dans un outil de diff et trouvez la différence d'en-tête
         ou de corps. Vous pouvez aussi coller le cURL copié directement dans le{" "}
-        <a href="/tools/curl-converter">Convertisseur cURL Pghpegh</a> pour obtenir le code
+        <a href="/tools/curl-converter">Convertisseur cURL Gortsikner</a> pour obtenir le code
         équivalent dans votre langage préféré — le convertisseur gère automatiquement tout l'échappement,
         les guillemets et la traduction des drapeaux.
       </p>
@@ -189,7 +189,7 @@ const data = response.data;`}
         à lire cURL couramment — et à le traduire précisément dans le langage dans lequel vous travaillez
         — est une compétence pratique qui porte ses fruits chaque fois que vous intégrez une nouvelle
         API. Passez-vous de la traduction manuelle fastidieuse et utilisez le{" "}
-        <a href="/tools/curl-converter">Convertisseur cURL Pghpegh</a> pour obtenir du code
+        <a href="/tools/curl-converter">Convertisseur cURL Gortsikner</a> pour obtenir du code
         propre et fonctionnel en quelques secondes.
       </p>
       <ToolCTA slug="curl-converter" variant="card" />

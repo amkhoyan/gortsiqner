@@ -9,7 +9,7 @@ export default function Content() {
         avez déjà voulu écouter un article plutôt que de le lire, relire une rédaction à l&apos;oreille, ou
         générer une voix off rapide pour un brouillon, votre navigateur possède déjà le moteur pour le
         faire — et l&apos;outil{" "}
-        <a href="/tools/text-to-speech">Text to Speech de Pghpegh</a> transforme ce moteur en une
+        <a href="/tools/text-to-speech">Text to Speech de Gortsikner</a> transforme ce moteur en une
         interface simple et gratuite que vous pouvez utiliser en quelques secondes.
       </p>
 
@@ -127,7 +127,7 @@ export default function Content() {
       <p>
         Ouvrez l&apos;<a href="/tools/text-to-speech">outil Text to Speech</a>, collez un peu de texte,
         choisissez une voix et appuyez sur lecture. C&apos;est gratuit, privé et instantané. Tant que vous
-        êtes là, explorez le reste de Pghpegh — d&apos;un{" "}
+        êtes là, explorez le reste de Gortsikner — d&apos;un{" "}
         <a href="/tools/text-counter">compteur de texte</a> et d&apos;un{" "}
         <a href="/tools/text-case">convertisseur de casse</a> à un{" "}
         <a href="/tools/markdown-editor">éditeur Markdown</a> — tous s&apos;exécutant entièrement dans votre

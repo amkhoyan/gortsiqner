@@ -363,10 +363,10 @@ cron(0 0 1 * ? *)           # First day of every month at midnight`}</pre>
         mean something different) in AWS EventBridge, Quartz, or a node-cron context.
       </div>
 
-      <h2>How to Use the Pghpegh Cron Parser</h2>
+      <h2>How to Use the Gortsikner Cron Parser</h2>
       <p>
         Writing a cron expression from scratch is one skill — validating that you wrote it correctly is another.
-        The <a href="/tools/cron-parser">Pghpegh Cron Parser</a> makes it trivial to verify any expression
+        The <a href="/tools/cron-parser">Gortsikner Cron Parser</a> makes it trivial to verify any expression
         before it goes anywhere near production.
       </p>
       <p>Paste any 5-field (or 6-field) cron expression into the tool and instantly get:</p>

@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        <a href="/tools/curl-converter">Конвертер cURL от Pghpegh</a> делает это мгновенно:
+        <a href="/tools/curl-converter">Конвертер cURL от Gortsikner</a> делает это мгновенно:
         вставьте cURL-команду и получите чистый код на JavaScript <code>fetch</code>, Python{" "}
         <code>requests</code>, Node.js и других языках — прямо в браузере, без загрузки данных.
         Это руководство показывает соответствие флагов и кода, чтобы вы могли читать и доверять

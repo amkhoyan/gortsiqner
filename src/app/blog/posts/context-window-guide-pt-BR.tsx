@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="context-window" variant="inline" />
       <p>
         Você pode usar a{" "}
-        <a href="/tools/context-window">ferramenta de Janela de Contexto do Pghpegh</a> —
+        <a href="/tools/context-window">ferramenta de Janela de Contexto do Gortsikner</a> —
         gratuita, sem cadastro, tudo fica no seu navegador — para visualizar quanto da janela de
         contexto de um modelo seu conteúdo ocupa antes de enviá-lo a uma API.
       </p>
@@ -182,7 +182,7 @@ export default function Content() {
       </p>
       <p>
         Para verificações antes de enviar uma requisição, use a{" "}
-        <a href="/tools/context-window">ferramenta de Janela de Contexto do Pghpegh</a>{" "}
+        <a href="/tools/context-window">ferramenta de Janela de Contexto do Gortsikner</a>{" "}
         para colar seu prompt e ver exatamente quantos tokens ele ocupa e qual porcentagem da
         janela de contexto de cada modelo isso representa. Isso é especialmente útil ao construir
         prompts de sistema ou projetar estratégias de recuperação RAG — você pode ver o impacto

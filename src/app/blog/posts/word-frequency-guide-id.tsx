@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="word-frequency" variant="inline" />
       <p>
         Kamu bisa menganalisis frekuensi kata teks apa pun secara instan menggunakan{" "}
-        <a href="/tools/word-frequency">Pghpegh Word Frequency Analyzer</a> — gratis, tanpa
+        <a href="/tools/word-frequency">Gortsikner Word Frequency Analyzer</a> — gratis, tanpa
         daftar, semuanya tetap di browsermu.
       </p>
 
@@ -119,7 +119,7 @@ IDF = log(total documents / documents containing term)`}
       </ul>
       <p>
         Coba tempel draf tulisanmu sendiri ke{" "}
-        <a href="/tools/word-frequency">Pghpegh Word Frequency Analyzer</a>. 20 kata konten
+        <a href="/tools/word-frequency">Gortsikner Word Frequency Analyzer</a>. 20 kata konten
         teratas, setelah pemfilteran stop word, seharusnya erat mencerminkan konsep inti tulisan.
         Jika tidak, draf tersebut mungkin membutuhkan pekerjaan struktural.
       </p>

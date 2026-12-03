@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         The good news is you no longer need Adobe Acrobat, a desktop scanner suite, or a paid web service to
         do this. You can <strong>extract text from an image</strong> entirely inside your browser, for free,
-        with the <a href="/tools/image-to-text">Pghpegh Image to Text tool</a>. Drag in a picture, pick
+        with the <a href="/tools/image-to-text">Gortsikner Image to Text tool</a>. Drag in a picture, pick
         a language, and get clean, editable, copyable text back — no upload, no account, no watermark.
       </p>
 
@@ -80,7 +80,7 @@ export default function Content() {
       <p>
         This is the part that matters most for receipts, contracts, ID documents, and anything sensitive. With
         a typical online OCR website, you upload your image to a remote server, it gets processed there, and
-        you have to trust that company not to store or leak it. With the Pghpegh tool, the recognition
+        you have to trust that company not to store or leak it. With the Gortsikner tool, the recognition
         engine runs <strong>on your device</strong>. Your image never leaves your browser.
       </p>
       <p>

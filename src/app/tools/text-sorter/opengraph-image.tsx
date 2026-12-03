@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "text-sorter | Pghpegh";
+export const alt = "text-sorter | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

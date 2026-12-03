@@ -49,7 +49,7 @@ export async function generateMetadata({
       url,
       title: metaTitle,
       description: metaDescription,
-      siteName: "Պղպեղ",
+      siteName: "Գործիքներ",
       images: [
         {
           url: "/og-image.png",
@@ -104,7 +104,7 @@ export default async function Page({
       inLanguage: "en",
       isPartOf: {
         "@type": "WebSite",
-        name: "Pghpegh",
+        name: "Gortsikner",
         url: BASE_URL,
       },
       about: {
@@ -113,7 +113,7 @@ export default async function Page({
       },
       publisher: {
         "@type": "Organization",
-        name: "Pghpegh",
+        name: "Gortsikner",
         url: BASE_URL,
       },
     },

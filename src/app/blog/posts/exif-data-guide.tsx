@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="exif-viewer" variant="inline" />
       <p>
         You can inspect the EXIF metadata in any photo using the{" "}
-        <a href="/tools/exif-viewer">Pghpegh EXIF Viewer</a> — free, no sign-up, and the image
+        <a href="/tools/exif-viewer">Gortsikner EXIF Viewer</a> — free, no sign-up, and the image
         never leaves your browser.
       </p>
 
@@ -164,7 +164,7 @@ export default function Content() {
       <ul>
         <li>
           <strong>In your browser</strong> — The{" "}
-          <a href="/tools/exif-viewer">Pghpegh EXIF Viewer</a> displays all EXIF tags in a
+          <a href="/tools/exif-viewer">Gortsikner EXIF Viewer</a> displays all EXIF tags in a
           readable format. Drop your photo in, and you immediately see every field including GPS
           coordinates. Nothing is uploaded.
         </li>
@@ -188,7 +188,7 @@ export default function Content() {
       </p>
       <ul>
         <li>
-          <strong>Pghpegh EXIF Viewer</strong> — The{" "}
+          <strong>Gortsikner EXIF Viewer</strong> — The{" "}
           <a href="/tools/exif-viewer">EXIF Viewer</a> allows you to view and strip EXIF data from
           photos entirely in your browser. No upload, no account required.
         </li>

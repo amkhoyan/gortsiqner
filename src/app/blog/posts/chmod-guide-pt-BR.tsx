@@ -16,7 +16,7 @@ export default function Content() {
       <p>
         Você pode calcular valores de permissão e converter entre notação octal e simbólica instantaneamente
         com a{" "}
-        <a href="/tools/chmod">Calculadora chmod do Pghpegh</a> — gratuita, sem cadastro, tudo
+        <a href="/tools/chmod">Calculadora chmod do Gortsikner</a> — gratuita, sem cadastro, tudo
         roda no seu navegador.
       </p>
 
@@ -89,7 +89,7 @@ chmod 600 → proprietário: 6 (rw-), grupo: 0 (---), outros: 0 (---)`}
       </pre>
       <p>
         Você nunca precisa memorizar cada combinação — use a{" "}
-        <a href="/tools/chmod">Calculadora chmod do Pghpegh</a> para verificar o que qualquer
+        <a href="/tools/chmod">Calculadora chmod do Gortsikner</a> para verificar o que qualquer
         valor octal significa ou para construir o valor certo para sua situação.
       </p>
 
@@ -165,7 +165,7 @@ chmod +x deploy.sh`}
       </pre>
       <p>
         Quando não tiver certeza de qual valor octal usar, a{" "}
-        <a href="/tools/chmod">Calculadora chmod do Pghpegh</a> permite clicar em checkboxes para
+        <a href="/tools/chmod">Calculadora chmod do Gortsikner</a> permite clicar em checkboxes para
         as permissões de proprietário, grupo e outros e imediatamente ver o valor octal e a notação
         simbólica resultantes.
       </p>

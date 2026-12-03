@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="svg-blob-generator" variant="inline" />
       <p>
-        The <a href="/tools/svg-blob-generator">Pghpegh SVG Blob Generator</a> solves this in your
+        The <a href="/tools/svg-blob-generator">Gortsikner SVG Blob Generator</a> solves this in your
         browser. It is an organic shape maker that produces a smooth, closed bézier path from a set of
         randomized points around a center, and it hands you clean, copy-paste-ready SVG. No account, no
         upload, no watermark — every shape is computed locally with a little geometry and a seeded random
@@ -79,7 +79,7 @@ export default function Content() {
 
       <h2>Everything stays on your device</h2>
       <p>
-        Like all <a href="/">Pghpegh</a> utilities, the SVG Blob Generator runs entirely in your
+        Like all <a href="/">Gortsikner</a> utilities, the SVG Blob Generator runs entirely in your
         browser. The points, the curves, the gradient — all computed in JavaScript on your machine. Nothing
         is uploaded, nothing is logged, and there is no sign-up wall between you and a finished shape. Open
         it, generate a blob or a wave, copy the markup, and get back to designing.

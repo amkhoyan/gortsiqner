@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Dieser Leitfaden behandelt alles, was Sie über CSS-Farbverläufe wissen müssen — die drei Typen, das
         Winkelsystem, praxisnahe Anwendungsfälle mit kopierfertigem Code, häufige Fehler und wie Sie den{" "}
-        <a href="/tools/css-gradient">Pghpegh CSS-Verlaufsgenerator</a> nutzen, um genau das zu erstellen, was Sie
+        <a href="/tools/css-gradient">Gortsikner CSS-Verlaufsgenerator</a> nutzen, um genau das zu erstellen, was Sie
         brauchen, ohne eine einzige Zeile von Grund auf zu schreiben.
       </p>
 
@@ -311,7 +311,7 @@ background: repeating-linear-gradient(
         Verlaufsbereich, der über seine gesamte Spanne ausreichenden Kontrast bewahrt.
       </div>
 
-      <h2>So nutzen Sie den Pghpegh CSS-Verlaufsgenerator</h2>
+      <h2>So nutzen Sie den Gortsikner CSS-Verlaufsgenerator</h2>
       <p>
         Der <a href="/tools/css-gradient">CSS-Verlaufsgenerator</a> gibt Ihnen eine Live-Vorschau, während Sie jeden
         Parameter konfigurieren. So nutzen Sie ihn wirksam:

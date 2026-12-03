@@ -7,7 +7,7 @@ export default function Content() {
         Remover o fundo de uma imagem costumava ser uma tarefa reservada a designers profissionais. Hoje, leva
         cerca de 5 segundos — e você pode fazê-lo inteiramente no seu navegador, sem uploads, sem conta, sem marcas d'água
         e sem custo. Este guia explica como a tecnologia funciona, por que as alternativas populares têm desvantagens
-        significativas e como obter resultados perfeitos sempre usando o Pghpegh.
+        significativas e como obter resultados perfeitos sempre usando o Gortsikner.
       </p>
 
       <ToolCTA slug="bg-removal" variant="inline" />
@@ -64,9 +64,9 @@ export default function Content() {
         é um risco significativo e, muitas vezes, desnecessário.
       </div>
 
-      <h2>A abordagem do Pghpegh: IA que roda no seu dispositivo</h2>
+      <h2>A abordagem do Gortsikner: IA que roda no seu dispositivo</h2>
       <p>
-        A Remoção de Fundo do Pghpegh funciona de forma fundamentalmente diferente de todos os serviços descritos acima. O
+        A Remoção de Fundo do Gortsikner funciona de forma fundamentalmente diferente de todos os serviços descritos acima. O
         modelo de IA roda inteiramente dentro do seu navegador, usando o poder de processamento do seu próprio computador. Suas imagens nunca
         saem do seu dispositivo.
       </p>
@@ -123,9 +123,9 @@ export default function Content() {
         </div>
       </div>
 
-      <h2>Como remover um fundo usando o Pghpegh</h2>
+      <h2>Como remover um fundo usando o Gortsikner</h2>
       <p>
-        A <a href="/tools/bg-removal">ferramenta de Remoção de Fundo do Pghpegh</a> foi projetada para ser o mais
+        A <a href="/tools/bg-removal">ferramenta de Remoção de Fundo do Gortsikner</a> foi projetada para ser o mais
         direta possível. Veja o processo completo, passo a passo:
       </p>
       <ol>
@@ -149,7 +149,7 @@ export default function Content() {
         </li>
       </ol>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Zero uploads, zero contas:</strong> O Pghpegh processa suas imagens inteiramente no seu próprio
+        <strong>Zero uploads, zero contas:</strong> O Gortsikner processa suas imagens inteiramente no seu próprio
         dispositivo. Nenhum dado de imagem é enviado a qualquer servidor em momento algum. Você não precisa criar uma conta, verificar
         um endereço de e-mail nem fornecer qualquer informação pessoal. Basta abrir a ferramenta e usá-la.
       </div>
@@ -190,7 +190,7 @@ export default function Content() {
       <p>
         A Amazon, o Shopify e a maioria dos marketplaces exigem ou recomendam fortemente imagens de produtos com fundo branco. Em vez
         de contratar um fotógrafo com estrutura de estúdio ou pagar por um serviço de retoque, você pode fotografar produtos sobre qualquer
-        superfície neutra e remover o fundo em segundos com o Pghpegh. Processe um catálogo de produtos inteiro
+        superfície neutra e remover o fundo em segundos com o Gortsikner. Processe um catálogo de produtos inteiro
         sem enviar uma única imagem a um serviço de terceiros.
       </p>
 
@@ -218,18 +218,18 @@ export default function Content() {
       <h3>Trabalho com clientes e confidencialidade</h3>
       <p>
         Se você trabalha com imagens de clientes — fotos de produtos, retratos, materiais proprietários — a última coisa que você
-        quer é enviar esses arquivos a um servidor de terceiros. Com o Pghpegh, as imagens dos clientes ficam na sua
+        quer é enviar esses arquivos a um servidor de terceiros. Com o Gortsikner, as imagens dos clientes ficam na sua
         máquina. Ponto final.
       </p>
 
-      <h2>Comparação direta: Pghpegh vs. as alternativas</h2>
+      <h2>Comparação direta: Gortsikner vs. as alternativas</h2>
 
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "0.9rem"}}>
           <thead>
             <tr style={{background: "rgba(99,102,241,0.15)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Recurso</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Pghpegh</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Gortsikner</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Remove.bg</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Canva Pro</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Photoshop</th>
@@ -284,7 +284,7 @@ export default function Content() {
 
       <h2>Remoção de fundo em lote</h2>
       <p>
-        Se você tem um lote de imagens de produtos para processar, o Pghpegh também suporta a remoção de fundo em lote. Você
+        Se você tem um lote de imagens de produtos para processar, o Gortsikner também suporta a remoção de fundo em lote. Você
         pode enviar várias imagens de uma vez e processá-las sequencialmente sem sair da ferramenta nem configurar nenhum
         script de lote. Para vendedores de e-commerce ou criadores de conteúdo com grandes bibliotecas, isso torna a ferramenta
         genuinamente prática para fluxos de trabalho reais — não apenas para tarefas pontuais.
@@ -292,7 +292,7 @@ export default function Content() {
 
       <h2>O que acontece com as suas imagens?</h2>
       <p>
-        Nada sai do seu dispositivo. Quando você envia uma imagem para a ferramenta de Remoção de Fundo do Pghpegh, o
+        Nada sai do seu dispositivo. Quando você envia uma imagem para a ferramenta de Remoção de Fundo do Gortsikner, o
         JavaScript da página lê o arquivo usando a File API do navegador e o passa diretamente para o runtime do ONNX
         rodando em um Web Worker. O modelo de segmentação roda localmente, o PNG de saída é gerado na
         memória e você o baixa. Em nenhum momento qualquer dado de imagem trafega por uma conexão de rede.
@@ -302,7 +302,7 @@ export default function Content() {
         Após o download inicial do modelo, você verá zero requisições de rede ao processar uma imagem.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Transparência por design:</strong> O Pghpegh é construído sobre o princípio de que seus dados pertencem a
+        <strong>Transparência por design:</strong> O Gortsikner é construído sobre o princípio de que seus dados pertencem a
         você. O processamento de IA baseado no navegador não é uma gambiarra — é a escolha arquitetural correta para ferramentas que
         lidam com conteúdo pessoal ou sensível.
       </div>

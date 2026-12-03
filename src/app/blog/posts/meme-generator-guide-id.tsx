@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Ada cara yang lebih sederhana. Anda bisa{" "}
         <a href="/tools/meme-generator">membuat meme online gratis</a> langsung di browser Anda dengan Meme
-        Generator Pghpegh — tanpa akun, tanpa unggahan, tanpa watermark. Anda menaruh gambar, mengetik
+        Generator Gortsikner — tanpa akun, tanpa unggahan, tanpa watermark. Anda menaruh gambar, mengetik
         teks Anda, menyeretnya ke posisi yang Anda inginkan, dan mengunduh PNG yang bersih. Semuanya berjalan
         secara lokal di perangkat Anda, yang berarti gambar Anda tidak pernah meninggalkan komputer Anda.
       </p>
@@ -72,7 +72,7 @@ export default function Content() {
         <strong>Tidak ada yang diunggah.</strong> Alasan terbesar untuk membuat meme di browser adalah privasi.
         Banyak pembuat meme online diam-diam mengunggah gambar Anda ke server mereka untuk merender teks, yang
         berarti tangkapan layar pribadi atau foto tim Anda kini berada di infrastruktur orang lain. Meme
-        Generator Pghpegh melakukan semua penggambarannya pada elemen <code>&lt;canvas&gt;</code> lokal.
+        Generator Gortsikner melakukan semua penggambarannya pada elemen <code>&lt;canvas&gt;</code> lokal.
         Gambar Anda dibaca ke memori, disusun di mesin Anda, dan diekspor di mesin Anda. Tidak ada permintaan
         jaringan yang membawa gambar Anda ke mana pun.
       </p>
@@ -126,7 +126,7 @@ export default function Content() {
         watermark — hanya gambar Anda, teks Anda, dan PNG yang bersih di akhir.
       </p>
       <p>
-        Selagi Anda di sini, jelajahi Pghpegh lainnya. Jika Anda perlu mengecilkan meme Anda sebelum
+        Selagi Anda di sini, jelajahi Gortsikner lainnya. Jika Anda perlu mengecilkan meme Anda sebelum
         memposting, coba tool <a href="/tools/image-compression">Kompresi Gambar</a>. Untuk mengubah formatnya,
         gunakan <a href="/tools/image-converter">Konverter Format</a>. Untuk mengubah ukurannya bagi platform
         tertentu, <a href="/tools/image-resizer">Image Resizer</a> siap membantu. Semuanya gratis, semuanya

@@ -23,7 +23,7 @@ export default function Content() {
       </p>
       <p>
         Sie können den{" "}
-        <a href="/tools/expense-tracker">Pghpegh Ausgaben-Tracker</a> verwenden — kostenlos,
+        <a href="/tools/expense-tracker">Gortsikner Ausgaben-Tracker</a> verwenden — kostenlos,
         ohne Anmeldung, alles bleibt in Ihrem Browser.
       </p>
 

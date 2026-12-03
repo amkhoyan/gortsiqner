@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="audio-transcriber" variant="inline" />
       <p>
-        The <a href="/tools/audio-transcriber">Pghpegh Audio &amp; Video Transcriber</a> runs
+        The <a href="/tools/audio-transcriber">Gortsikner Audio &amp; Video Transcriber</a> runs
         OpenAI&apos;s Whisper speech-recognition model entirely on your own machine. You drop in an
         audio or video file, the tool converts the speech to text, and it generates subtitle files —
         SRT and VTT — that you can use anywhere. No account, no upload, no per-minute fee.
@@ -112,7 +112,7 @@ export default function Content() {
         nothing, and your recording stays on your device the entire time.
       </p>
       <p>
-        Every tool on Pghpegh follows the same philosophy — run locally, upload nothing, require
+        Every tool on Gortsikner follows the same philosophy — run locally, upload nothing, require
         no account, show no ads. The transcriber is one of the clearest examples of why that approach
         is worth it.
       </p>
@@ -122,7 +122,7 @@ export default function Content() {
         Open the <a href="/tools/audio-transcriber">Audio &amp; Video Transcriber</a>, drop in a file,
         and click Transcribe. In a moment you will have the full text plus downloadable SRT and VTT
         subtitles — all generated on your own device, for free. While you are there, explore the rest
-        of Pghpegh: a <a href="/tools/sentiment-analyzer">sentiment analyzer</a>, a{" "}
+        of Gortsikner: a <a href="/tools/sentiment-analyzer">sentiment analyzer</a>, a{" "}
         <a href="/tools/notepad">notepad</a>, and dozens of other private, in-browser utilities.
       </p>
       <ToolCTA slug="audio-transcriber" variant="card" />

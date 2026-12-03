@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        The <a href="/tools/curl-converter">Pghpegh cURL Converter</a> does it instantly —
+        The <a href="/tools/curl-converter">Gortsikner cURL Converter</a> does it instantly —
         paste a cURL command and get clean code in JavaScript <code>fetch</code>, Python{" "}
         <code>requests</code>, Node.js, and more, all in your browser with nothing uploaded. This
         guide shows the flag-to-code mapping so you can read and trust the output.

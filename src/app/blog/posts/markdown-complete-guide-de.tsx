@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="markdown-editor" variant="inline" />
       <p>
         Sie können Markdown sofort schreiben und in der Vorschau anzeigen mit dem{" "}
-        <a href="/tools/markdown-editor">Pghpegh Markdown-Editor</a> — kostenlos, ohne Anmeldung,
+        <a href="/tools/markdown-editor">Gortsikner Markdown-Editor</a> — kostenlos, ohne Anmeldung,
         alles läuft in Ihrem Browser.
       </p>
 
@@ -219,7 +219,7 @@ function greet(name) {
         <li><strong>Annahme, dass erweiterte Syntax universell ist</strong> — Tabellen und Aufgabenlisten sind GFM-Funktionen, die nicht von allen Prozessoren unterstützt werden; prüfen Sie Ihre Zielumgebung</li>
       </ul>
       <p>
-        Der <a href="/tools/markdown-editor">Pghpegh Markdown-Editor</a> bietet eine
+        Der <a href="/tools/markdown-editor">Gortsikner Markdown-Editor</a> bietet eine
         Live-Vorschau, damit Sie Darstellungsprobleme sofort beim Schreiben erkennen können, ohne
         Text in ein anderes Tool kopieren zu müssen. Fügen Sie Ihr Markdown ein und sehen Sie die
         gerenderte HTML-Ausgabe nebeneinander.

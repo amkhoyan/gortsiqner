@@ -81,7 +81,7 @@ function openGraphFor(
     url: `${SITE_URL}${localePath(path, locale)}`,
     title,
     description,
-    siteName: "Պղպեղ",
+    siteName: "Գործիքներ",
     images,
   };
 }
@@ -158,7 +158,7 @@ export async function generateLocalizedHomeMetadata(locale: Locale): Promise<Met
 
 export async function generateLocalizedBlogMetadata(locale: Locale): Promise<Metadata> {
   const blog = (await bundle(locale)).Blog;
-  const title = blog?.blogTitle || "Pghpegh Blog";
+  const title = blog?.blogTitle || "Gortsikner Blog";
   const description =
     blog?.privacyDesc ||
     "Guides and tutorials for free browser-based tools that respect your privacy.";

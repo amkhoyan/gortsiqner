@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         There is a simpler way. You can{" "}
         <a href="/tools/meme-generator">make a meme online free</a> directly in your browser with the
-        Pghpegh Meme Generator — no account, no upload, no watermark. You drop in an image, type your
+        Gortsikner Meme Generator — no account, no upload, no watermark. You drop in an image, type your
         text, drag it where you want it, and download a clean PNG. The whole thing runs locally on your
         device, which means your image never leaves your computer.
       </p>
@@ -69,7 +69,7 @@ export default function Content() {
         <strong>Nothing uploads.</strong> The single biggest reason to make memes in the browser is privacy.
         Many online meme makers quietly upload your image to their servers to render the text, which means a
         private screenshot or a photo of your team is now sitting on someone else's infrastructure. The
-        Pghpegh Meme Generator does all of its drawing on a local <code>&lt;canvas&gt;</code> element.
+        Gortsikner Meme Generator does all of its drawing on a local <code>&lt;canvas&gt;</code> element.
         Your image is read into memory, composited on your machine, and exported on your machine. No network
         request carries your picture anywhere.
       </p>
@@ -121,7 +121,7 @@ export default function Content() {
         your text, and a clean PNG at the end.
       </p>
       <p>
-        While you are here, explore the rest of Pghpegh. If you need to shrink your meme before posting,
+        While you are here, explore the rest of Gortsikner. If you need to shrink your meme before posting,
         try the <a href="/tools/image-compression">Image Compression</a> tool. To change its format, use the{" "}
         <a href="/tools/image-converter">Format Converter</a>. To resize it for a specific platform, the{" "}
         <a href="/tools/image-resizer">Image Resizer</a> has you covered. Everything is free, everything is

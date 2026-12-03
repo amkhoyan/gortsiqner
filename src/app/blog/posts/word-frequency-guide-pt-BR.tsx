@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="word-frequency" variant="inline" />
       <p>
         Você pode analisar a frequência de palavras de qualquer texto instantaneamente usando o{" "}
-        <a href="/tools/word-frequency">Analisador de Frequência de Palavras do Pghpegh</a> —
+        <a href="/tools/word-frequency">Analisador de Frequência de Palavras do Gortsikner</a> —
         gratuito, sem cadastro, tudo fica no seu navegador.
       </p>
 
@@ -108,7 +108,7 @@ IDF = log(total documents / documents containing term)`}
       </ul>
       <p>
         Tente colar um rascunho da sua própria escrita no{" "}
-        <a href="/tools/word-frequency">Analisador de Frequência de Palavras do Pghpegh</a>. As
+        <a href="/tools/word-frequency">Analisador de Frequência de Palavras do Gortsikner</a>. As
         20 palavras de conteúdo mais frequentes, após a filtragem de stop words, devem refletir
         proximamente os conceitos centrais do texto. Se não refletirem, o rascunho provavelmente precisa
         de trabalho estrutural.

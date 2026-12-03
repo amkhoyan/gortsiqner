@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        O <a href="/tools/curl-converter">Pghpegh cURL Converter</a> faz isso
+        O <a href="/tools/curl-converter">Gortsikner cURL Converter</a> faz isso
         instantaneamente — cole um comando cURL e obtenha código limpo em JavaScript{" "}
         <code>fetch</code>, Python <code>requests</code>, Node.js e mais, tudo no seu navegador
         sem nada ser enviado. Este guia mostra o mapeamento de flag para código para que você

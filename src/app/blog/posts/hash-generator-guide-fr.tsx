@@ -13,7 +13,7 @@ export default function Content() {
       <p>
         Ce guide explique ce que sont les fonctions de hachage, comment fonctionne chaque algorithme majeur, quand chacun est approprié
         (et quand il est dangereusement inapproprié), et comment utiliser le{" "}
-        <a href="/tools/hash-generator">Générateur de hachage de Pghpegh</a> pour calculer des empreintes instantanément dans votre
+        <a href="/tools/hash-generator">Générateur de hachage de Gortsikner</a> pour calculer des empreintes instantanément dans votre
         navigateur en toute confidentialité.
       </p>
 
@@ -205,7 +205,7 @@ export default function Content() {
         <li>Comparez votre hachage calculé au hachage publié caractère par caractère. Toute différence signifie que le fichier n'est pas ce que l'éditeur a distribué.</li>
       </ul>
       <p>
-        Le <a href="/tools/hash-generator">Générateur de hachage de Pghpegh</a> prend en charge le hachage de fichiers — glissez-y
+        Le <a href="/tools/hash-generator">Générateur de hachage de Gortsikner</a> prend en charge le hachage de fichiers — glissez-y
         un fichier et il calculera le hachage localement dans votre navigateur sans rien téléverser. Comparez le
         résultat directement à la somme de contrôle publiée.
       </p>
@@ -273,7 +273,7 @@ export default function Content() {
         <li><strong>L'intégrité des cookies :</strong> de nombreux frameworks web utilisent HMAC pour signer les cookies de session, empêchant les utilisateurs d'altérer leurs propres données de session.</li>
       </ul>
 
-      <h2>Comment utiliser le Générateur de hachage de Pghpegh</h2>
+      <h2>Comment utiliser le Générateur de hachage de Gortsikner</h2>
       <p>
         Le <a href="/tools/hash-generator">Générateur de hachage</a> prend en charge le hachage à la fois de texte saisi et de fichiers
         téléversés, entièrement dans votre navigateur. Voici comment cela fonctionne :
@@ -301,11 +301,11 @@ export default function Content() {
 
       <h2>Confidentialité : l'API Web Crypto</h2>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Tout reste sur votre appareil.</strong> Le Générateur de hachage de Pghpegh utilise l'API
+        <strong>Tout reste sur votre appareil.</strong> Le Générateur de hachage de Gortsikner utilise l'API
         intégrée <code>window.crypto.subtle</code> du navigateur (l'API Web Crypto) pour calculer les empreintes de la famille SHA.
         C'est de la cryptographie native implémentée par le moteur C++ de votre navigateur — pas du calcul JavaScript. Pour MD5,
         une implémentation purement JavaScript s'exécute localement. Dans les deux cas, aucune donnée — pas un seul octet de votre
-        texte ou du contenu de votre fichier — n'est jamais transmise aux serveurs de Pghpegh ni à aucun service tiers.
+        texte ou du contenu de votre fichier — n'est jamais transmise aux serveurs de Gortsikner ni à aucun service tiers.
         Le calcul du hachage se fait entièrement au sein du processus de votre navigateur.
       </div>
 

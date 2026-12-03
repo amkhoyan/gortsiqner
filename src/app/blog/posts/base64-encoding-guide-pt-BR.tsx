@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="base64" variant="inline" />
       <p>
         Você pode codificar e decodificar qualquer string Base64 instantaneamente usando o{" "}
-        <a href="/tools/base64">Codificador/Decodificador Base64 do Pghpegh</a> — gratuito, sem cadastro e sem que nada
+        <a href="/tools/base64">Codificador/Decodificador Base64 do Gortsikner</a> — gratuito, sem cadastro e sem que nada
         jamais saia do seu navegador.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
       </div>
       <p>
         A codificação Base64 de <code>"Man"</code> é <code>TWFu</code>. Você pode verificar isso usando a{" "}
-        <a href="/tools/base64">ferramenta Base64 do Pghpegh</a>. Quando o comprimento da entrada não é um múltiplo de 3,
+        <a href="/tools/base64">ferramenta Base64 do Gortsikner</a>. Quando o comprimento da entrada não é um múltiplo de 3,
         caracteres de preenchimento (<code>=</code> ou <code>==</code>) são acrescentados para levar a saída a um múltiplo
         de 4 caracteres. Por exemplo, <code>"Ma"</code> codifica para <code>TWE=</code> e <code>"M"</code>{" "}
         codifica para <code>TQ==</code>.
@@ -190,7 +190,7 @@ data:
       </pre>
       <p>
         Para descobrir o que esses valores realmente são, cole <code>YWRtaW4=</code> no{" "}
-        <a href="/tools/base64">Decodificador Base64 do Pghpegh</a>. O resultado é <code>admin</code>. Cole{" "}
+        <a href="/tools/base64">Decodificador Base64 do Gortsikner</a>. O resultado é <code>admin</code>. Cole{" "}
         <code>cGFzc3dvcmQxMjM=</code> e você obtém <code>password123</code>. O Kubernetes codifica em Base64 os valores
         de secret para uma formatação YAML segura, não por segurança — a segurança de fato vem do RBAC do Kubernetes
         e da criptografia em repouso, não da codificação em si.
@@ -213,7 +213,7 @@ data:
       <p>
         O Base64URL é usado em JWTs, tokens OAuth e em qualquer contexto em que a string codificada deva sobreviver à
         transmissão por URL sem percent-encoding. A{" "}
-        <a href="/tools/base64">ferramenta Base64 do Pghpegh</a> suporta tanto a variante padrão quanto a segura para URLs.
+        <a href="/tools/base64">ferramenta Base64 do Gortsikner</a> suporta tanto a variante padrão quanto a segura para URLs.
       </p>
 
       <h2>Quando NÃO usar o Base64</h2>
@@ -310,12 +310,12 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       </pre>
       <p>
         Para uma codificação ou decodificação rápida e pontual sem escrever nenhum código, a{" "}
-        <a href="/tools/base64">ferramenta Base64 do Pghpegh</a> é a opção mais rápida — cole sua string,
+        <a href="/tools/base64">ferramenta Base64 do Gortsikner</a> é a opção mais rápida — cole sua string,
         escolha codificar ou decodificar e o resultado aparece instantaneamente. Nada é enviado a um servidor.
       </p>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Garantia de privacidade:</strong> O codificador e decodificador Base64 do Pghpegh processa tudo
+        <strong>Garantia de privacidade:</strong> O codificador e decodificador Base64 do Gortsikner processa tudo
         localmente no seu navegador usando JavaScript. Se você estiver codificando dados sensíveis — chaves de API, secrets,
         configurações privadas — eles nunca tocam um servidor. Seus dados permanecem no seu dispositivo.
       </div>
@@ -324,7 +324,7 @@ echo "SGVsbG8sIFdvcmxkIQ==" | base64 --decode`}
       <p>
         Seja decodificando um secret do Kubernetes, inspecionando um payload de JWT, criando uma data URI para uma
         imagem embutida ou apenas curioso sobre o que uma string Base64 contém — o{" "}
-        <a href="/tools/base64">Codificador/Decodificador Base64 do Pghpegh</a> resolve isso em um único clique.
+        <a href="/tools/base64">Codificador/Decodificador Base64 do Gortsikner</a> resolve isso em um único clique.
         Cole sua entrada, obtenha sua saída. Sem anúncios, sem cadastro, sem que dados saiam do seu dispositivo.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

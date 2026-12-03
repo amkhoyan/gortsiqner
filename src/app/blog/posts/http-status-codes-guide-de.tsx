@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="http-status" variant="inline" />
       <p>
         Jeden HTTP-Statuscode können Sie mit der{" "}
-        <a href="/tools/http-status">Pghpegh HTTP-Statuscode-Referenz</a> nachschlagen —
+        <a href="/tools/http-status">Gortsikner HTTP-Statuscode-Referenz</a> nachschlagen —
         kostenlos, ohne Anmeldung, alles läuft in Ihrem Browser.
       </p>
 
@@ -184,7 +184,7 @@ Authorization: Bearer <valid-regular-user-token>
       </p>
       <p>
         Wenn Sie einem unbekannten Statuscode begegnen, gibt Ihnen die{" "}
-        <a href="/tools/http-status">Pghpegh HTTP-Statuscode-Referenz</a> die offizielle
+        <a href="/tools/http-status">Gortsikner HTTP-Statuscode-Referenz</a> die offizielle
         Beschreibung, den zugehörigen RFC und Hinweise zur gängigen Verwendung — ohne Ihren
         Browser-Tab verlassen zu müssen.
       </p>

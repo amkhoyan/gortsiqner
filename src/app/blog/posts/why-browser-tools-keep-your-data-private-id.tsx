@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        Tool berbasis browser seperti yang ada di <strong>Pghpegh</strong> beroperasi dengan prinsip yang secara fundamental berbeda: <em>data Anda tidak pernah meninggalkan perangkat Anda</em>. Memahami mengapa perbedaan itu penting bisa melindungi karier, bisnis, dan kehidupan pribadi Anda.
+        Tool berbasis browser seperti yang ada di <strong>Gortsikner</strong> beroperasi dengan prinsip yang secara fundamental berbeda: <em>data Anda tidak pernah meninggalkan perangkat Anda</em>. Memahami mengapa perbedaan itu penting bisa melindungi karier, bisnis, dan kehidupan pribadi Anda.
       </p>
 
       <h2>Biaya Tersembunyi dari Tool Cloud "Gratis"</h2>
@@ -53,15 +53,15 @@ export default function Content() {
         Tool "gratis" harus menghasilkan uang dengan suatu cara. Ketika produknya gratis, sering kali Anda-lah produknya. Data pengguna — termasuk metadata tentang file yang Anda unggah, frekuensi kunjungan Anda, dan bahkan isi dokumen Anda — bisa dijual ke pialang data, digunakan untuk iklan bertarget, atau dilisensikan ke perusahaan riset.
       </p>
 
-      <h2>Bagaimana Pghpegh Berbeda: Semuanya Berjalan di Browser Anda</h2>
+      <h2>Bagaimana Gortsikner Berbeda: Semuanya Berjalan di Browser Anda</h2>
 
       <p>
-        Pghpegh dibangun di sekitar satu prinsip arsitektur: <strong>nol pemrosesan di server</strong>. Setiap komputasi terjadi di dalam browser Anda menggunakan JavaScript, Web API, dan WebAssembly. Ketika Anda menggunakan tool Pghpegh, satu-satunya server yang terlibat adalah server yang awalnya mengirimkan kode halaman web — setelah itu, browser Anda yang melakukan semua pekerjaan.
+        Gortsikner dibangun di sekitar satu prinsip arsitektur: <strong>nol pemrosesan di server</strong>. Setiap komputasi terjadi di dalam browser Anda menggunakan JavaScript, Web API, dan WebAssembly. Ketika Anda menggunakan tool Gortsikner, satu-satunya server yang terlibat adalah server yang awalnya mengirimkan kode halaman web — setelah itu, browser Anda yang melakukan semua pekerjaan.
       </p>
 
       {/* Visual comparison */}
       <div style={{margin: "32px 0"}}>
-        <h3>Tool Cloud vs. Pghpegh: Apa yang Sebenarnya Terjadi</h3>
+        <h3>Tool Cloud vs. Gortsikner: Apa yang Sebenarnya Terjadi</h3>
 
         <div style={{display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginTop: "16px"}}>
           {/* Cloud Tool column */}
@@ -81,11 +81,11 @@ export default function Content() {
             </ol>
           </div>
 
-          {/* Pghpegh column */}
+          {/* Gortsikner column */}
           <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "12px", padding: "20px"}}>
             <div style={{fontWeight: "700", color: "#16a34a", marginBottom: "12px", display: "flex", alignItems: "center", gap: "8px"}}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              Pghpegh
+              Gortsikner
             </div>
             <ol style={{margin: 0, paddingLeft: "18px", fontSize: "14px", lineHeight: "1.8"}}>
               <li>Anda membuka tool di browser Anda</li>
@@ -103,13 +103,13 @@ export default function Content() {
       <h2>Teknologi di Balik Pemrosesan Lokal</h2>
 
       <p>
-        Tool browser yang mengutamakan privasi hanya mungkin ada berkat kemajuan signifikan dalam kemampuan browser web selama satu dekade terakhir. Berikut cara Pghpegh memanfaatkan teknologi ini:
+        Tool browser yang mengutamakan privasi hanya mungkin ada berkat kemajuan signifikan dalam kemampuan browser web selama satu dekade terakhir. Berikut cara Gortsikner memanfaatkan teknologi ini:
       </p>
 
       <h3>Penghapusan Latar Belakang: Model Machine Learning ONNX Berjalan Secara Lokal</h3>
 
       <p>
-        Menghapus latar belakang dari sebuah foto secara tradisional mengharuskan pengiriman gambar Anda ke layanan AI cloud seperti Remove.bg. <Link href="/tools/bg-removal">Tool penghapus latar belakang</Link> Pghpegh menjalankan model ONNX (Open Neural Network Exchange) terkompresi langsung di dalam browser Anda menggunakan ONNX Runtime for Web. Foto Anda diproses oleh jaringan saraf yang berjalan di mesin Anda sendiri — tidak ada satu piksel pun yang pernah dikirim ke mana pun.
+        Menghapus latar belakang dari sebuah foto secara tradisional mengharuskan pengiriman gambar Anda ke layanan AI cloud seperti Remove.bg. <Link href="/tools/bg-removal">Tool penghapus latar belakang</Link> Gortsikner menjalankan model ONNX (Open Neural Network Exchange) terkompresi langsung di dalam browser Anda menggunakan ONNX Runtime for Web. Foto Anda diproses oleh jaringan saraf yang berjalan di mesin Anda sendiri — tidak ada satu piksel pun yang pernah dikirim ke mana pun.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -119,7 +119,7 @@ export default function Content() {
       <h3>Pembuatan Password: Web Crypto API</h3>
 
       <p>
-        Ketika Anda menggunakan <Link href="/tools/password-generator">password generator</Link>, Pghpegh memanggil <code>crypto.getRandomValues()</code> — API bawaan browser yang didukung oleh pseudorandom number generator yang aman secara kriptografis (CSPRNG) milik sistem operasi. Ini adalah sumber entropi yang sama yang digunakan sistem operasi untuk kunci kriptografi. Password yang dihasilkan dihitung sepenuhnya di memori dan ditampilkan kepada Anda. Ia tidak pernah dikirim ke mana pun.
+        Ketika Anda menggunakan <Link href="/tools/password-generator">password generator</Link>, Gortsikner memanggil <code>crypto.getRandomValues()</code> — API bawaan browser yang didukung oleh pseudorandom number generator yang aman secara kriptografis (CSPRNG) milik sistem operasi. Ini adalah sumber entropi yang sama yang digunakan sistem operasi untuk kunci kriptografi. Password yang dihasilkan dihitung sepenuhnya di memori dan ditampilkan kepada Anda. Ia tidak pernah dikirim ke mana pun.
       </p>
 
       <h3>Hashing: SubtleCrypto dari Web Crypto API</h3>
@@ -143,7 +143,7 @@ export default function Content() {
             <tr style={{background: "rgba(99,102,241,0.1)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700"}}>Fitur</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#ef4444"}}>Tool Cloud</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Pghpegh</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Gortsikner</th>
             </tr>
           </thead>
           <tbody>
@@ -201,25 +201,25 @@ export default function Content() {
       <h3>"Apakah pendekatan ini benar-benar terbukti untuk tugas AI seperti penghapusan latar belakang?"</h3>
 
       <p>
-        Ya. ONNX Runtime for Web dan TensorFlow.js telah memungkinkan untuk menjalankan jaringan saraf canggih secara lokal. Akselerasi WebGPU (tersedia di versi Chrome dan Firefox terbaru) bisa mempercepat inferensi model secara dramatis. Kualitas penghapusan latar belakang lokal Pghpegh menandingi banyak layanan cloud justru karena model yang mendasarinya sama — hanya lingkungan eksekusinya yang berbeda.
+        Ya. ONNX Runtime for Web dan TensorFlow.js telah memungkinkan untuk menjalankan jaringan saraf canggih secara lokal. Akselerasi WebGPU (tersedia di versi Chrome dan Firefox terbaru) bisa mempercepat inferensi model secara dramatis. Kualitas penghapusan latar belakang lokal Gortsikner menandingi banyak layanan cloud justru karena model yang mendasarinya sama — hanya lingkungan eksekusinya yang berbeda.
       </p>
 
       <h3>"Bagaimana saya tahu data tidak dikirim secara diam-diam?"</h3>
 
       <p>
-        Anda bisa memverifikasinya sendiri. Buka Developer Tools browser Anda (F12), buka tab Network, dan amati permintaan saat menggunakan tool Pghpegh mana pun. Anda tidak akan melihat permintaan keluar yang berisi data Anda. Transparansi ini adalah sesuatu yang tidak bisa ditawarkan oleh layanan cloud sumber tertutup mana pun.
+        Anda bisa memverifikasinya sendiri. Buka Developer Tools browser Anda (F12), buka tab Network, dan amati permintaan saat menggunakan tool Gortsikner mana pun. Anda tidak akan melihat permintaan keluar yang berisi data Anda. Transparansi ini adalah sesuatu yang tidak bisa ditawarkan oleh layanan cloud sumber tertutup mana pun.
       </p>
 
-      <h2>Catatan tentang Praktik Data Pghpegh Sendiri</h2>
+      <h2>Catatan tentang Praktik Data Gortsikner Sendiri</h2>
 
       <p>
-        Pghpegh tidak menggunakan akun pengguna, tidak menggunakan cookie untuk pelacakan, dan tidak menggunakan analitik pihak ketiga yang menerima data file Anda. Situs menggunakan log akses server web standar (seperti situs web mana pun) dan mungkin menggunakan analitik yang menghormati privasi untuk memahami lalu lintas agregat — tetapi isi pekerjaan, file, password, dan dokumen Anda tidak pernah menyentuh server Pghpegh. Tidak pernah.
+        Gortsikner tidak menggunakan akun pengguna, tidak menggunakan cookie untuk pelacakan, dan tidak menggunakan analitik pihak ketiga yang menerima data file Anda. Situs menggunakan log akses server web standar (seperti situs web mana pun) dan mungkin menggunakan analitik yang menghormati privasi untuk memahami lalu lintas agregat — tetapi isi pekerjaan, file, password, dan dokumen Anda tidak pernah menyentuh server Gortsikner. Tidak pernah.
       </p>
 
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1))", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>🔒</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Coba Pghpegh — Data Anda Tetap Bersama Anda</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Coba Gortsikner — Data Anda Tetap Bersama Anda</h2>
         <p style={{margin: "0 0 20px", color: "inherit", opacity: 0.8, maxWidth: "480px", marginLeft: "auto", marginRight: "auto"}}>
           Lebih dari 70 tool gratis — editor gambar, utilitas developer, tool teks, konverter, dan banyak lagi — semuanya berjalan 100% di browser Anda. Tanpa pendaftaran. Tanpa unggahan. Tanpa iklan.
         </p>

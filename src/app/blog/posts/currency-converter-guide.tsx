@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         You can use the{" "}
-        <a href="/tools/currency-converter">Pghpegh Currency Converter</a> — free, no sign-up,
+        <a href="/tools/currency-converter">Gortsikner Currency Converter</a> — free, no sign-up,
         everything stays in your browser — to check current mid-market rates before any exchange.
       </p>
 
@@ -68,7 +68,7 @@ export default function Content() {
         <li>
           <strong>Mid-market rate</strong> — The true interbank rate. Available for reference on
           financial data sites and the{" "}
-          <a href="/tools/currency-converter">Pghpegh Currency Converter</a>. Not available
+          <a href="/tools/currency-converter">Gortsikner Currency Converter</a>. Not available
           for retail transactions, but useful as a benchmark to measure how much you are losing
           on any exchange.
         </li>

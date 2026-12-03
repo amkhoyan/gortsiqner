@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "prompt-library | Pghpegh";
+export const alt = "prompt-library | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

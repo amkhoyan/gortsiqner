@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         You can use the{" "}
-        <a href="/tools/expense-tracker">Pghpegh Expense Tracker</a> — free, no sign-up,
+        <a href="/tools/expense-tracker">Gortsikner Expense Tracker</a> — free, no sign-up,
         everything stays in your browser.
       </p>
 

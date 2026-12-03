@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="context-window" variant="inline" />
       <p>
         Vous pouvez utiliser l'{" "}
-        <a href="/tools/context-window">outil Fenêtre de contexte Pghpegh</a> — gratuit, sans
+        <a href="/tools/context-window">outil Fenêtre de contexte Gortsikner</a> — gratuit, sans
         inscription, tout reste dans votre navigateur — pour visualiser quelle part de la fenêtre de
         contexte d'un modèle votre contenu occupe avant de l'envoyer à une API.
       </p>
@@ -180,7 +180,7 @@ export default function Content() {
       </p>
       <p>
         Pour des vérifications préalables avant d'envoyer une requête, utilisez l'{" "}
-        <a href="/tools/context-window">outil Fenêtre de contexte Pghpegh</a> pour coller votre
+        <a href="/tools/context-window">outil Fenêtre de contexte Gortsikner</a> pour coller votre
         prompt et voir exactement combien de tokens il occupe et quel pourcentage de la fenêtre de contexte
         de chaque modèle cela représente. C'est particulièrement utile lors de la construction de prompts
         système ou de la conception de stratégies de récupération RAG — vous pouvez voir l'impact de vos

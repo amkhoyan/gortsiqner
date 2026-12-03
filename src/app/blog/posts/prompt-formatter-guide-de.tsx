@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="prompt-formatter" variant="inline" />
       <p>
         Mit dem{" "}
-        <a href="/tools/prompt-formatter">Pghpegh Prompt-Formatierer</a> – kostenlos, keine
+        <a href="/tools/prompt-formatter">Gortsikner Prompt-Formatierer</a> – kostenlos, keine
         Anmeldung, alles bleibt im Browser – können Prompts bereinigt, umstrukturiert und verfeinert
         werden, bevor sie an ein KI-Modell gesendet werden.
       </p>
@@ -201,7 +201,7 @@ Betreffzeile + E-Mail-Text, unter 150 Wörtern`}
       <h2>Den Prompt-Formatierer nutzen</h2>
       <p>
         Der{" "}
-        <a href="/tools/prompt-formatter">Pghpegh Prompt-Formatierer</a> hilft dabei, diese
+        <a href="/tools/prompt-formatter">Gortsikner Prompt-Formatierer</a> hilft dabei, diese
         Techniken anzuwenden, ohne sich jede Regel merken zu müssen. Den rohen Prompt einfügen,
         die passende Struktur für den Anwendungsfall auswählen und eine saubere, gut organisierte
         Version erhalten, die an ChatGPT, Claude, Gemini oder ein anderes Modell gesendet werden

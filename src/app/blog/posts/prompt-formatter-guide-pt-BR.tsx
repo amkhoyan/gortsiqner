@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="prompt-formatter" variant="inline" />
       <p>
         Você pode usar o{" "}
-        <a href="/tools/prompt-formatter">Formatador de Prompts do Pghpegh</a> — gratuito,
+        <a href="/tools/prompt-formatter">Formatador de Prompts do Gortsikner</a> — gratuito,
         sem cadastro, tudo fica no seu navegador — para limpar, reestruturar e refinar seus prompts
         antes de enviá-los a qualquer modelo de IA.
       </p>
@@ -205,7 +205,7 @@ Linha de assunto + corpo do e-mail, menos de 150 palavras`}
       <h2>Usando o Formatador de Prompts</h2>
       <p>
         O{" "}
-        <a href="/tools/prompt-formatter">Formatador de Prompts do Pghpegh</a> ajuda você
+        <a href="/tools/prompt-formatter">Formatador de Prompts do Gortsikner</a> ajuda você
         a aplicar essas técnicas sem memorizar cada regra. Cole seu prompt bruto, escolha a
         estrutura que se encaixa no seu caso de uso e obtenha uma versão limpa e bem organizada
         pronta para enviar ao ChatGPT, Claude, Gemini ou qualquer outro modelo. Sem conta

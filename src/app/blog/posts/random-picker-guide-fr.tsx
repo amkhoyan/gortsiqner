@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="random-picker" variant="inline" />
       <p>
-        Le <strong>Sélecteur Aléatoire</strong> Pghpegh regroupe quatre outils d'aléatoire
+        Le <strong>Sélecteur Aléatoire</strong> Gortsikner regroupe quatre outils d'aléatoire
         classiques en une seule page : un <strong>générateur de nombres aléatoires</strong>, un{" "}
         <strong>lanceur de dés</strong>, un <strong>tirage à pile ou face</strong>, et un{" "}
         <strong>sélecteur de noms aléatoire</strong> (style roue) pour les tirages et les concours.
@@ -94,7 +94,7 @@ export default function Content() {
       <p>
         Des applications dédiées de tirage aléatoire et des sites web à roue existent, mais la
         plupart sont noyés sous des publicités, demandent une inscription, ou effectuent le tirage
-        sur un serveur que vous ne pouvez pas inspecter. Le sélecteur aléatoire Pghpegh
+        sur un serveur que vous ne pouvez pas inspecter. Le sélecteur aléatoire Gortsikner
         est le contraire : une simple page statique qui fait tout son travail sur votre appareil.
         Rien de ce que vous tapez — ni vos participants au concours, ni les noms de vos élèves —
         ne quitte jamais votre navigateur. Vous pouvez copier n'importe quel résultat dans le

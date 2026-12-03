@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "og-image-generator | Pghpegh";
+export const alt = "og-image-generator | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

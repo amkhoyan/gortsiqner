@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "password-generator | Pghpegh";
+export const alt = "password-generator | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

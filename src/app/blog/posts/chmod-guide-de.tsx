@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Berechtigungswerte können Sie sofort berechnen und zwischen oktaler und symbolischer Notation
         umrechnen mit dem{" "}
-        <a href="/tools/chmod">Pghpegh chmod-Rechner</a> — kostenlos, ohne Anmeldung, alles läuft
+        <a href="/tools/chmod">Gortsikner chmod-Rechner</a> — kostenlos, ohne Anmeldung, alles läuft
         in Ihrem Browser.
       </p>
 
@@ -89,7 +89,7 @@ chmod 600 → owner: 6 (rw-), group: 0 (---), other: 0 (---)`}
       </pre>
       <p>
         Sie müssen keine Kombinationen auswendig lernen — nutzen Sie den{" "}
-        <a href="/tools/chmod">Pghpegh chmod-Rechner</a>, um nachzusehen, was ein Oktalwert
+        <a href="/tools/chmod">Gortsikner chmod-Rechner</a>, um nachzusehen, was ein Oktalwert
         bedeutet, oder um den richtigen Wert für Ihre Situation zu ermitteln.
       </p>
 
@@ -166,7 +166,7 @@ chmod +x deploy.sh`}
       </pre>
       <p>
         Wenn Sie unsicher sind, welchen Oktalwert Sie verwenden sollen, ermöglicht der{" "}
-        <a href="/tools/chmod">Pghpegh chmod-Rechner</a> das Anklicken von Checkboxen für
+        <a href="/tools/chmod">Gortsikner chmod-Rechner</a> das Anklicken von Checkboxen für
         Eigentümer-, Gruppen- und andere Berechtigungen und zeigt sofort den resultierenden Oktalwert
         und die symbolische Notation an.
       </p>

@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="url-encoder" variant="inline" />
       <p>
         Você pode codificar e decodificar URLs instantaneamente com o{" "}
-        <a href="/tools/url-encoder">Codificador/Decodificador de URL do Pghpegh</a> — gratuito,
+        <a href="/tools/url-encoder">Codificador/Decodificador de URL do Gortsikner</a> — gratuito,
         sem cadastro, tudo fica no seu navegador.
       </p>
 
@@ -183,7 +183,7 @@ new URLSearchParams({ q: "rock & roll" }).toString()
         Seja depurando um redirecionamento OAuth, construindo uma query string manualmente, inspecionando
         uma requisição de API malformada ou apenas tentando entender o que uma URL codificada por
         porcentagem realmente contém —{" "}
-        <a href="/tools/url-encoder">o Codificador/Decodificador de URL do Pghpegh</a> resolve na
+        <a href="/tools/url-encoder">o Codificador/Decodificador de URL do Gortsikner</a> resolve na
         hora. Cole sua string, escolha codificar ou decodificar e veja o resultado imediatamente. Sem
         chamadas ao servidor, sem cadastro.
       </p>

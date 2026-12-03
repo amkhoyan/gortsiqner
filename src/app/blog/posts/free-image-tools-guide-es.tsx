@@ -4,13 +4,13 @@ export default function Content() {
       <p>
         Cada semana, millones de personas pagan suscripciones de software de edición de imágenes o suben fotos sensibles
         a herramientas en la nube — no porque necesiten funciones avanzadas, sino porque no encontraron una alternativa
-        rápida y gratuita. Pghpegh existe para cambiar eso. Cada herramienta de imagen del conjunto se ejecuta por
+        rápida y gratuita. Gortsikner existe para cambiar eso. Cada herramienta de imagen del conjunto se ejecuta por
         completo dentro de tu navegador usando la potencia de procesamiento de tu propio dispositivo. Tus fotos nunca
         salen de tu equipo. Sin subidas, sin marcas de agua, sin suscripciones y sin límites de tamaño impuestos por un
         servidor que necesita proteger su factura de ancho de banda.
       </p>
       <p>
-        Esta guía cubre todas las herramientas de imagen disponibles en Pghpegh, explica cómo funciona cada una y
+        Esta guía cubre todas las herramientas de imagen disponibles en Gortsikner, explica cómo funciona cada una y
         repasa los casos de uso reales en los que destacan.
       </p>
 
@@ -55,7 +55,7 @@ export default function Content() {
       <p>
         Los archivos de imagen grandes ralentizan los sitios web, saturan los adjuntos de correo y consumen
         almacenamiento. La herramienta de{" "}
-        <a href="/tools/image-compression">Compresión de imágenes de Pghpegh</a> reduce el tamaño de archivo de
+        <a href="/tools/image-compression">Compresión de imágenes de Gortsikner</a> reduce el tamaño de archivo de
         las imágenes JPEG, PNG y WebP aplicando algoritmos de compresión inteligentes directamente en el navegador.
       </p>
       <p>
@@ -77,7 +77,7 @@ export default function Content() {
         Distintas plataformas y aplicaciones requieren distintos formatos de imagen. Los desarrolladores que trabajan
         con recursos web a menudo necesitan WebP por rendimiento. Los flujos de trabajo de impresión pueden requerir un
         manejo específico del espacio de color. Algunos sistemas heredados solo aceptan BMP. El{" "}
-        <a href="/tools/image-converter">Conversor de imágenes de Pghpegh</a> te permite convertir entre PNG,
+        <a href="/tools/image-converter">Conversor de imágenes de Gortsikner</a> te permite convertir entre PNG,
         JPEG, WebP y BMP en segundos.
       </p>
       <p>
@@ -98,7 +98,7 @@ export default function Content() {
       <p>
         Tanto si estás preparando imágenes para un formato concreto de redes sociales, redimensionando una foto de
         producto para que encaje en una plantilla o reduciendo una imagen grande a dimensiones de visualización web, el{" "}
-        <a href="/tools/image-resizer">Redimensionador de imágenes de Pghpegh</a> te da control preciso sobre las
+        <a href="/tools/image-resizer">Redimensionador de imágenes de Gortsikner</a> te da control preciso sobre las
         dimensiones de salida.
       </p>
       <p>
@@ -119,7 +119,7 @@ export default function Content() {
       <p>
         Una foto tomada en condiciones de iluminación imperfectas a menudo necesita una corrección de color básica antes
         de estar lista para usarse. La herramienta de <a href="/tools/color-correction">Corrección de color de
-        Pghpegh</a> proporciona deslizadores para el brillo, el contraste, la saturación y el tono — los cuatro
+        Gortsikner</a> proporciona deslizadores para el brillo, el contraste, la saturación y el tono — los cuatro
         ajustes fundamentales que cubren la mayoría de las necesidades cotidianas de corrección de fotos.
       </p>
       <p>
@@ -140,7 +140,7 @@ export default function Content() {
       <p>
         La eliminación de fondos solía requerir o bien habilidades profesionales de Photoshop o bien subir tu imagen a
         un servicio que la procesaría en sus servidores (y conservaría una copia). La herramienta de{" "}
-        <a href="/tools/bg-removal">Eliminación de fondos de Pghpegh</a> usa un modelo de aprendizaje automático
+        <a href="/tools/bg-removal">Eliminación de fondos de Gortsikner</a> usa un modelo de aprendizaje automático
         que se ejecuta directamente en el navegador para identificar el sujeto de una foto y eliminar el fondo.
       </p>
       <p>
@@ -157,7 +157,7 @@ export default function Content() {
 
       <h2>Un ejemplo de flujo de trabajo completo: preparar imágenes de producto para comercio electrónico</h2>
       <p>
-        Así es como un fotógrafo de producto o un vendedor de comercio electrónico podría usar Pghpegh para llevar
+        Así es como un fotógrafo de producto o un vendedor de comercio electrónico podría usar Gortsikner para llevar
         una foto de producto en bruto de la cámara a estar lista para la tienda en minutos:
       </p>
       <ol>
@@ -179,13 +179,13 @@ export default function Content() {
       </ol>
       <p>
         Todo ese flujo de trabajo — que antes requeriría Photoshop, un plan de pago de Canva o varias subidas web
-        distintas — ahora puede completarse en Pghpegh gratis, con cada paso ocurriendo localmente en tu
+        distintas — ahora puede completarse en Gortsikner gratis, con cada paso ocurriendo localmente en tu
         dispositivo.
       </p>
 
       <h2>Sin instalaciones, sin cuentas, sin esperas</h2>
       <p>
-        Todas las herramientas de imagen de Pghpegh están disponibles de inmediato en tu navegador. No hay nada
+        Todas las herramientas de imagen de Gortsikner están disponibles de inmediato en tu navegador. No hay nada
         que descargar, ninguna cuenta que crear, ningún periodo de prueba y ninguna marca de agua en la salida. Guarda
         en marcadores las herramientas que más uses y estarán listas siempre que las necesites.
       </p>
@@ -197,7 +197,7 @@ export default function Content() {
       </p>
       <p>
         Empieza con la herramienta que aborde tu necesidad más inmediata y explora el resto del conjunto de imagen en
-        Pghpegh a medida que tu flujo de trabajo lo demande.
+        Gortsikner a medida que tu flujo de trabajo lo demande.
       </p>
     </div>
   );

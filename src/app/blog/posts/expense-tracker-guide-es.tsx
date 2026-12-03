@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Puedes usar el{" "}
-        <a href="/tools/expense-tracker">Rastreador de Gastos de Pghpegh</a> — gratuito, sin
+        <a href="/tools/expense-tracker">Rastreador de Gastos de Gortsikner</a> — gratuito, sin
         registro, todo permanece en tu navegador.
       </p>
 

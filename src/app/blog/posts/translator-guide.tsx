@@ -7,7 +7,7 @@ export default function Content() {
         For years, translating a sentence meant pasting it into a website that quietly shipped your words off to a
         company's servers. It worked, but it came with a cost: your text — sometimes a private message, a contract
         clause, or a medical note — left your device. The{" "}
-        <a href="/tools/translator">Pghpegh Translator</a> takes a different approach. It is a free offline
+        <a href="/tools/translator">Gortsikner Translator</a> takes a different approach. It is a free offline
         translator that runs an AI translation model directly inside your browser, so you can translate text in the
         browser without anything ever being uploaded.
       </p>

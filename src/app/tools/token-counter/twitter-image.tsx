@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "token-counter | Pghpegh";
+export const alt = "token-counter | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

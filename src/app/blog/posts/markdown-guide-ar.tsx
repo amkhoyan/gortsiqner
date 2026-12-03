@@ -6,7 +6,7 @@ export default function Content() {
       <p>
         إذا كنت تكتب توثيقًا برمجيًا، أو تدير مدونة، أو تُسجّل ملاحظاتك في أدوات مثل Obsidian أو
         Notion، فأنت على الأرجح تتعامل مع Markdown يوميًا — سواء أدركت ذلك أم لا. يمكنك استخدام{" "}
-        <a href="/tools/markdown-editor">محرر Markdown في Pghpegh</a> — مجانية تمامًا، بدون تسجيل، وتعمل في متصفحك — للكتابة والمعاينة الفورية لأي نص Markdown.
+        <a href="/tools/markdown-editor">محرر Markdown في Gortsikner</a> — مجانية تمامًا، بدون تسجيل، وتعمل في متصفحك — للكتابة والمعاينة الفورية لأي نص Markdown.
       </p>
       <ToolCTA slug="markdown-editor" variant="inline" />
       <p>
@@ -72,7 +72,7 @@ export default function Content() {
           عنصر HTML مضمّن داخل Markdown للتحكم الدقيق في اتجاه مقطع معين.
         </li>
         <li>
-          <strong>المحررات المتخصصة أفضل</strong> — محرر Pghpegh يعرض الـ Markdown العربي
+          <strong>المحررات المتخصصة أفضل</strong> — محرر Gortsikner يعرض الـ Markdown العربي
           بشكل صحيح مع معاينة فورية.
         </li>
       </ul>
@@ -98,7 +98,7 @@ export default function Content() {
         مكتبات مثل marked.js وremark وpandoc.
       </p>
       <p>
-        محرر Pghpegh يُجري هذا التحويل في الوقت الفعلي في متصفحك: تكتب على اليسار وترى
+        محرر Gortsikner يُجري هذا التحويل في الوقت الفعلي في متصفحك: تكتب على اليسار وترى
         النتيجة HTML المُنسَّقة على اليمين فورًا. يمكنك نسخ HTML الناتج مباشرةً للاستخدام في
         أي موقع أو تطبيق.
       </p>
@@ -107,7 +107,7 @@ export default function Content() {
       <p>
         تعلّم Markdown استثمار بعيد المدى. لا يتغير بين المنصات، ولا يتقادم مع الزمن، ولا يحتاج
         إنترنتًا. ملفاتك تبقى نصًا عاديًا قابلًا للقراءة حتى بعد عشرين سنة بأي محرر نصوص.
-        افتح محرر Markdown في Pghpegh وجرّب كتابة ملاحظتك التالية به — ستندهش كم هو بسيط
+        افتح محرر Markdown في Gortsikner وجرّب كتابة ملاحظتك التالية به — ستندهش كم هو بسيط
         ومحرر في آنٍ واحد.
       </p>
       <ToolCTA slug="markdown-editor" variant="card" />

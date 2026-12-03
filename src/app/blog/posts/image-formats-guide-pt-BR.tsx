@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="image-converter" variant="inline" />
       <p>
         Você pode converter entre qualquer um desses formatos usando o{" "}
-        <a href="/tools/image-converter">Conversor de Imagens do Pghpegh</a> — gratuito, sem
+        <a href="/tools/image-converter">Conversor de Imagens do Gortsikner</a> — gratuito, sem
         cadastro, e tudo roda localmente no seu navegador.
       </p>
 
@@ -194,7 +194,7 @@ export default function Content() {
       <p>
         Para converter suas imagens existentes para WebP ou AVIF para esse tipo de configuração
         multi-formato, o{" "}
-        <a href="/tools/image-converter">Conversor de Imagens do Pghpegh</a> lida com conversões
+        <a href="/tools/image-converter">Conversor de Imagens do Gortsikner</a> lida com conversões
         em lote sem fazer upload de nada para um servidor — seus arquivos de origem permanecem no seu
         dispositivo.
       </p>

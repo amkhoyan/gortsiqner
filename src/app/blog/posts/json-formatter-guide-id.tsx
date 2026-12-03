@@ -16,7 +16,7 @@ export default function Content() {
         Panduan ini mencakup segalanya mulai dari dasar sintaks JSON hingga men-debug error parse umum,
         strategi pemformatan, dan bekerja dengan struktur yang sangat bersarang. Tempel JSON apa pun
         ke{" "}
-        <a href="/tools/json-formatter">Pghpegh JSON Formatter</a> untuk memvalidasi dan
+        <a href="/tools/json-formatter">Gortsikner JSON Formatter</a> untuk memvalidasi dan
         mencetak cantik secara instan — gratis, tanpa pendaftaran, semuanya tetap di browser Anda.
       </p>
 
@@ -115,7 +115,7 @@ export default function Content() {
       <p>
         Dalam JavaScript: <code>JSON.stringify(data, null, 2)</code> mencetak cantik dengan indentasi
         2-spasi. <code>JSON.stringify(data)</code> meminimalkan.{" "}
-        <a href="/tools/json-formatter">Pghpegh JSON Formatter</a> melakukan keduanya — tempel
+        <a href="/tools/json-formatter">Gortsikner JSON Formatter</a> melakukan keduanya — tempel
         JSON Anda dan beralih antara tampilan cantik dan yang diminimalkan secara instan.
       </p>
 
@@ -203,7 +203,7 @@ curl https://api.example.com/users | jq '.[] | select(.active == true) | .name'`
         tidak ada komentar, tidak ada trailing comma — batasannya kecil dan formatnya tidak ambigu.
         Ketika ada yang salah, hampir selalu merupakan salah satu dari sejumlah kecil error sintaks
         yang dapat diprediksi. Tempel JSON rusak Anda ke{" "}
-        <a href="/tools/json-formatter">Pghpegh JSON Formatter</a> dan error akan langsung
+        <a href="/tools/json-formatter">Gortsikner JSON Formatter</a> dan error akan langsung
         terlihat dengan posisi tepat yang disorot.
       </p>
       <ToolCTA slug="json-formatter" variant="card" />

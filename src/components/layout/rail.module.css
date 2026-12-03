@@ -317,6 +317,6 @@
   .railSheet { display: flex; }
 }
 
-/* Pghpegh: the desktop side rail is retired in favour of the top header
+/* Gortsikner: the desktop side rail is retired in favour of the top header
    (top-bar.tsx). The sheet variant still powers the mobile drawer. */
 .rail { display: none; }

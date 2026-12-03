@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         Vous pouvez utiliser le{" "}
-        <a href="/tools/currency-converter">Pghpegh Currency Converter</a> — gratuit, sans
+        <a href="/tools/currency-converter">Gortsikner Currency Converter</a> — gratuit, sans
         inscription, tout reste dans votre navigateur — pour vérifier les taux interbancaires
         actuels avant tout échange.
       </p>
@@ -71,7 +71,7 @@ export default function Content() {
         <li>
           <strong>Taux interbancaire</strong> — Le vrai taux interbancaire. Disponible pour
           référence sur les sites de données financières et sur le{" "}
-          <a href="/tools/currency-converter">Pghpegh Currency Converter</a>. Non disponible
+          <a href="/tools/currency-converter">Gortsikner Currency Converter</a>. Non disponible
           pour les transactions de détail, mais utile comme référence pour mesurer ce que vous
           perdez sur tout échange.
         </li>

@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="system-prompt-builder" variant="inline" />
       <p>
         Vous pouvez utiliser le{" "}
-        <a href="/tools/system-prompt-builder">Générateur de prompts système Pghpegh</a> — gratuit,
+        <a href="/tools/system-prompt-builder">Générateur de prompts système Gortsikner</a> — gratuit,
         sans inscription, tout reste dans votre navigateur — pour rédiger, structurer et itérer sur des
         prompts système pour n'importe quel cas d'usage.
       </p>
@@ -179,7 +179,7 @@ Inclure toujours un point à retenir spécifique et actionnable à la fin de cha
       <h2>Construisez le vôtre avec le Générateur de prompts système</h2>
       <p>
         Le{" "}
-        <a href="/tools/system-prompt-builder">Générateur de prompts système Pghpegh</a> vous guide
+        <a href="/tools/system-prompt-builder">Générateur de prompts système Gortsikner</a> vous guide
         à travers chaque couche de la structure du prompt système — rôle, contexte, contraintes, format
         de sortie, exemples — et les assemble en un prompt propre et prêt à copier. C'est la façon la
         plus rapide de passer d'une page blanche à un prompt système bien structuré qui fonctionne

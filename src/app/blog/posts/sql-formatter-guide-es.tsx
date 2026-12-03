@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         El{" "}
-        <a href="/tools/sql-formatter">Formateador SQL de Pghpegh</a> te permite pegar cualquier
+        <a href="/tools/sql-formatter">Formateador SQL de Gortsikner</a> te permite pegar cualquier
         consulta SQL y darle formato al instante con sangría apropiada, palabras clave en mayúsculas
         y separación de cláusulas —todo procesado localmente en tu navegador, sin que ninguna consulta
         se envíe jamás a un servidor.
@@ -153,7 +153,7 @@ LIMIT 20;`}
       </ul>
       <p>
         Ambos son válidos. Elige uno y úsalo de forma consistente dentro de un proyecto. El Formateador
-        SQL de Pghpegh usa comas finales por defecto, lo que se alinea con la mayoría de las guías
+        SQL de Gortsikner usa comas finales por defecto, lo que se alinea con la mayoría de las guías
         de estilo y es la convención que la mayoría de los lectores espera.
       </p>
 
@@ -377,7 +377,7 @@ LIMIT 20;`}
         <code>GROUP BY</code>, funciones de ventana y funciones de cadena.
       </div>
 
-      <h2>Cómo Usar el Formateador SQL de Pghpegh</h2>
+      <h2>Cómo Usar el Formateador SQL de Gortsikner</h2>
       <p>
         Usar el formateador toma tres pasos:
       </p>
@@ -407,7 +407,7 @@ LIMIT 20;`}
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Tus consultas se mantienen privadas:</strong> Las consultas SQL frecuentemente contienen
         detalles del esquema, lógica de negocio y datos que no deben salir de tu entorno. El Formateador
-        SQL de Pghpegh se ejecuta 100% en tu navegador —tus consultas nunca se envían a ningún
+        SQL de Gortsikner se ejecuta 100% en tu navegador —tus consultas nunca se envían a ningún
         servidor, nunca se registran y nunca se almacenan. Pega consultas de producción con confianza.
       </div>
 

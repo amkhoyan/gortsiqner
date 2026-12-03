@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         Puedes usar el{" "}
-        <a href="/tools/currency-converter">Convertidor de Divisas de Pghpegh</a> — gratuito,
+        <a href="/tools/currency-converter">Convertidor de Divisas de Gortsikner</a> — gratuito,
         sin registro, todo permanece en tu navegador — para consultar los tipos interbancarios actuales
         antes de cualquier cambio.
       </p>
@@ -69,7 +69,7 @@ export default function Content() {
         <li>
           <strong>Tipo interbancario</strong> — El verdadero tipo interbancario. Disponible como
           referencia en sitios de datos financieros y en el{" "}
-          <a href="/tools/currency-converter">Convertidor de Divisas de Pghpegh</a>. No está
+          <a href="/tools/currency-converter">Convertidor de Divisas de Gortsikner</a>. No está
           disponible para transacciones minoristas, pero es útil como referencia para medir cuánto
           estás perdiendo en cualquier cambio.
         </li>

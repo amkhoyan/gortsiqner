@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="roman-numeral" variant="inline" />
       <p>
         Se você só precisa da resposta, o{" "}
-        <a href="/tools/roman-numeral">Pghpegh Conversor de Algarismos Romanos</a> converte
+        <a href="/tools/roman-numeral">Gortsikner Conversor de Algarismos Romanos</a> converte
         números em algarismos romanos e vice-versa no seu navegador — gratuito, sem cadastro, nada
         enviado. Continue lendo para entender como o sistema realmente funciona e verificar qualquer
         resultado você mesmo.
@@ -137,7 +137,7 @@ IV   =    4   (5 - 1)
         Abra o <a href="/tools/roman-numeral">Conversor de Algarismos Romanos</a> para traduzir
         qualquer número em ambas as direções — prático para decodificar um ano de copyright ou
         escrever uma tatuagem, um título ou uma pedra fundamental. Enquanto estiver aqui, o
-        Pghpegh também tem uma{" "}
+        Gortsikner também tem uma{" "}
         <a href="/tools/calculator">calculadora científica</a> e uma{" "}
         <a href="/tools/percentage-calculator">calculadora de porcentagem</a> para a matemática
         que os romanos nunca chegaram a desenvolver.

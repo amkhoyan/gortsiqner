@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Ainda assim, para a maioria das pessoas, gerar um QR code ainda envolve encontrar um site, lidar com anúncios ou
         paywalls, ficar na dúvida se o serviço armazena o código ou a URL que ele codifica e, muitas vezes, descobrir
-        que a personalização exige um plano pago. O Pghpegh resolve tudo isso. O{" "}
+        que a personalização exige um plano pago. O Gortsikner resolve tudo isso. O{" "}
         <a href="/tools/qr-generator">Gerador de QR Code</a> é gratuito, roda no seu navegador, não exige
         conta e gera códigos que nunca são enviados nem armazenados em nenhum servidor.
       </p>
@@ -43,7 +43,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Nota de privacidade:</strong> Alguns geradores de QR online funcionam como encurtadores de URL — o QR code aponta
         para o servidor deles, que então redireciona para a sua URL real. Isso significa que o gerador pode rastrear cada
-        leitura. O Pghpegh gera QR codes estáticos que codificam seu conteúdo diretamente, sem redirecionamento
+        leitura. O Gortsikner gera QR codes estáticos que codificam seu conteúdo diretamente, sem redirecionamento
         e sem rastreamento. O que você codifica é o que os leitores veem.
       </div>
 
@@ -96,7 +96,7 @@ export default function Content() {
         código de um panfleto ou anúncio de revista específico verificando sua análise de dados na web.
       </p>
 
-      <h2>Como usar o Gerador de QR Code do Pghpegh</h2>
+      <h2>Como usar o Gerador de QR Code do Gortsikner</h2>
       <p>
         Abra o <a href="/tools/qr-generator">Gerador de QR Code</a> e você verá um campo de entrada limpo.
         Insira qualquer conteúdo que queira codificar:
@@ -137,7 +137,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Tudo permanece local:</strong> O QR code é gerado inteiramente por JavaScript rodando
         no seu navegador. O conteúdo que você codifica — seja uma URL, uma senha de Wi-Fi ou um vCard — nunca
-        é transmitido aos servidores do Pghpegh nem a nenhum serviço de terceiros. Nenhum código é registrado ou
+        é transmitido aos servidores do Gortsikner nem a nenhum serviço de terceiros. Nenhum código é registrado ou
         armazenado em qualquer lugar fora do seu dispositivo.
       </div>
 
@@ -183,11 +183,11 @@ export default function Content() {
         sem confusão.
       </p>
 
-      <h2>Lendo QR Codes: o Leitor de QR Code do Pghpegh</h2>
+      <h2>Lendo QR Codes: o Leitor de QR Code do Gortsikner</h2>
       <p>
         Quando você recebe um QR code e quer decodificar seu conteúdo sem apontar um telefone para ele —
         talvez você tenha recebido uma imagem de QR code por e-mail ou encontrado uma em uma página web — o{" "}
-        <a href="/tools/qr-scanner">Leitor de QR Code do Pghpegh</a> permite que você envie uma imagem do código
+        <a href="/tools/qr-scanner">Leitor de QR Code do Gortsikner</a> permite que você envie uma imagem do código
         e a decodifique instantaneamente no navegador.
       </p>
       <p>
@@ -200,7 +200,7 @@ export default function Content() {
       <p>
         Os QR codes são uma das peças de infraestrutura mais práticas conectando os espaços físico e digital
         em 2026, e gerar um deveria levar menos de um minuto. O{" "}
-        <a href="/tools/qr-generator">Gerador de QR Code do Pghpegh</a> torna isso rápido, gratuito, privado
+        <a href="/tools/qr-generator">Gerador de QR Code do Gortsikner</a> torna isso rápido, gratuito, privado
         e totalmente personalizável.
       </p>
       <p>

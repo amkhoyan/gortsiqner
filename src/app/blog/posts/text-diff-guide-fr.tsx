@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="text-diff" variant="inline" />
       <p>
         Vous pouvez comparer deux blocs de texte instantanément grâce à l'outil{" "}
-        <a href="/tools/text-diff">Diff de texte Pghpegh</a> — gratuit, sans inscription, tout
+        <a href="/tools/text-diff">Diff de texte Gortsikner</a> — gratuit, sans inscription, tout
         reste dans votre navigateur.
       </p>
 
@@ -107,7 +107,7 @@ export default function Content() {
         </li>
       </ul>
       <p>
-        L'outil <a href="/tools/text-diff">Diff de texte Pghpegh</a> met en évidence les
+        L'outil <a href="/tools/text-diff">Diff de texte Gortsikner</a> met en évidence les
         différences en ligne, facilitant la détection des changements en un coup d'œil sans lire
         manuellement le format de diff unifié.
       </p>
@@ -167,7 +167,7 @@ git diff --stat               # summary: files changed, insertions, deletions`}
         <li><strong>vimdiff</strong> — diff côte à côte dans le terminal à l'intérieur de Vim. Puissant pour des comparaisons rapides sans quitter le terminal ; courbe d'apprentissage prononcée.</li>
         <li><strong>Beyond Compare</strong> — outil de bureau commercial avec synchronisation de dossiers, diff binaire et fusion à trois voies. Le standard de référence pour la comparaison de documents non développeurs.</li>
         <li><strong>Meld</strong> — outil de diff GUI gratuit et multiplateforme avec support de fusion à trois voies. La meilleure alternative gratuite à Beyond Compare.</li>
-        <li><strong>Diff de texte Pghpegh</strong> — instantané, basé sur le navigateur, sans installation. Idéal pour les comparaisons ponctuelles rapides, surtout pour du texte que vous ne souhaiteriez pas coller dans un service en ligne.</li>
+        <li><strong>Diff de texte Gortsikner</strong> — instantané, basé sur le navigateur, sans installation. Idéal pour les comparaisons ponctuelles rapides, surtout pour du texte que vous ne souhaiteriez pas coller dans un service en ligne.</li>
       </ul>
       <ToolCTA slug="text-diff" variant="card" />
     </div>

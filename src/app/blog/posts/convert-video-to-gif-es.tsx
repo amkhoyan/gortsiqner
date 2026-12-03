@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="video" variant="inline" />
       <p>
-        La <a href="/tools/video">herramienta de vídeo de Pghpegh</a> te permite convertir
+        La <a href="/tools/video">herramienta de vídeo de Gortsikner</a> te permite convertir
         un clip en GIF directamente en tu navegador — sin subidas, sin cuenta, sin marca de agua.
         Esta guía explica cómo hacerlo, cómo mantener el archivo pequeño (los GIFs crecen rápido)
         y cuándo un GIF es la elección incorrecta.
@@ -77,7 +77,7 @@ export default function Content() {
         sensible, eso es una exposición real — y muchos de esos sitios añaden una marca de agua
         o limitan la duración. La conversión en el navegador procesa el clip en tu propio hardware.
         Nada se sube, nada se almacena y no hay marca de agua. Es el mismo principio local que hay
-        detrás de cada herramienta de Pghpegh, explicado en{" "}
+        detrás de cada herramienta de Gortsikner, explicado en{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           por qué las herramientas basadas en navegador mantienen tus datos privados
         </a>

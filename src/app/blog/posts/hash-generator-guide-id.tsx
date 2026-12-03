@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Panduan ini menjelaskan apa itu fungsi hash, cara kerja setiap algoritma utama, kapan masing-masing
         sesuai (dan kapan berbahaya untuk digunakan), dan cara menggunakan{" "}
-        <a href="/tools/hash-generator">Generator Hash Pghpegh</a> untuk menghitung hash secara instan
+        <a href="/tools/hash-generator">Generator Hash Gortsikner</a> untuk menghitung hash secara instan
         di browser Anda dengan privasi penuh.
       </p>
 
@@ -213,7 +213,7 @@ export default function Content() {
         <li>Bandingkan hash yang Anda hitung dengan hash yang diterbitkan karakter per karakter. Perbedaan apa pun berarti file bukan yang didistribusikan penerbit.</li>
       </ul>
       <p>
-        <a href="/tools/hash-generator">Generator Hash Pghpegh</a> mendukung hashing file — seret
+        <a href="/tools/hash-generator">Generator Hash Gortsikner</a> mendukung hashing file — seret
         file ke dalamnya dan akan menghitung hash secara lokal di browser Anda tanpa mengunggah apa pun.
         Bandingkan hasilnya langsung dengan checksum yang diterbitkan.
       </p>
@@ -285,7 +285,7 @@ export default function Content() {
         <li><strong>Integritas cookie:</strong> Banyak framework web menggunakan HMAC untuk menandatangani cookie sesi, mencegah pengguna merusak data sesi mereka sendiri.</li>
       </ul>
 
-      <h2>Cara Menggunakan Generator Hash Pghpegh</h2>
+      <h2>Cara Menggunakan Generator Hash Gortsikner</h2>
       <p>
         <a href="/tools/hash-generator">Generator Hash</a> mendukung hashing input teks dan upload file
         sepenuhnya di browser Anda. Berikut cara kerjanya:
@@ -315,12 +315,12 @@ export default function Content() {
 
       <h2>Privasi: Web Crypto API</h2>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Semuanya tetap di perangkat Anda.</strong> Generator Hash Pghpegh menggunakan API
+        <strong>Semuanya tetap di perangkat Anda.</strong> Generator Hash Gortsikner menggunakan API
         bawaan browser <code>window.crypto.subtle</code> (Web Crypto API) untuk menghitung hash keluarga
         SHA. Ini adalah kriptografi native yang diimplementasikan oleh mesin C++ browser Anda — bukan
         matematika JavaScript. Untuk MD5, implementasi JavaScript murni berjalan secara lokal. Dalam
         kedua kasus, tidak ada data — tidak satu byte pun dari teks atau konten file Anda — yang pernah
-        dikirimkan ke server Pghpegh atau layanan pihak ketiga mana pun. Komputasi hash terjadi
+        dikirimkan ke server Gortsikner atau layanan pihak ketiga mana pun. Komputasi hash terjadi
         sepenuhnya dalam proses browser Anda.
       </div>
 

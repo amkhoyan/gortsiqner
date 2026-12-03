@@ -5,7 +5,7 @@ export default function Content() {
         La productividad no consiste en hacer más, sino en hacer las cosas correctas con concentración e intención. Ya
         seas teletrabajador, estudiante, autónomo o un responsable haciendo malabares con una docena de prioridades, las
         herramientas a las que recurres cada día determinan cuánto consigues hacer en realidad. La buena noticia: no
-        necesitas suscripciones caras ni aplicaciones de escritorio sobrecargadas. Pghpegh ofrece un conjunto
+        necesitas suscripciones caras ni aplicaciones de escritorio sobrecargadas. Gortsikner ofrece un conjunto
         completo de herramientas de productividad que se ejecutan directamente en tu navegador, guardan tus datos
         localmente y nunca te piden crear una cuenta ni ver un anuncio.
       </p>
@@ -23,7 +23,7 @@ export default function Content() {
         entrena tu cerebro para asociar ventanas de tiempo concretas con la concentración profunda.
       </p>
       <p>
-        El <a href="/tools/pomodoro">Temporizador Pomodoro de Pghpegh</a> implementa esta técnica con una interfaz
+        El <a href="/tools/pomodoro">Temporizador Pomodoro de Gortsikner</a> implementa esta técnica con una interfaz
         limpia y sin distracciones. Lleva la cuenta de cuántos Pomodoros completas en cada sesión, te permite
         personalizar la duración de los intervalos para adaptarse a tu flujo de trabajo y reproduce una suave señal de
         audio cuando termina cada sesión. Como se ejecuta por completo en la pestaña del navegador, no hay nada que
@@ -38,7 +38,7 @@ export default function Content() {
       <h2>2. Lista de tareas — captura, organiza y termina realmente tus tareas</h2>
       <p>
         Una lista de tareas solo es útil si confías en ella y realmente la usas. La <a href="/tools/todo">Lista de
-        tareas de Pghpegh</a> está construida sobre ese principio. Las tareas se organizan en tres pestañas —
+        tareas de Gortsikner</a> está construida sobre ese principio. Las tareas se organizan en tres pestañas —
         Todas, Activas y Completadas — para que siempre sepas exactamente qué queda pendiente y qué ya has resuelto.
         Marcar elementos como hechos resulta satisfactorio, y la pestaña de completadas te da un registro visible de tu
         progreso a lo largo del día.
@@ -55,7 +55,7 @@ export default function Content() {
         Si colaboras con compañeros, clientes o colaboradores en distintas zonas horarias, sabes lo fácil que es
         programar una llamada a las 9 de la mañana de tu hora solo para darte cuenta de que son las 2 de la madrugada
         para la otra persona. El{" "}
-        <a href="/tools/world-clock">Reloj mundial de Pghpegh</a> te permite añadir varias ciudades y ver sus
+        <a href="/tools/world-clock">Reloj mundial de Gortsikner</a> te permite añadir varias ciudades y ver sus
         horas locales actuales una al lado de la otra, haciendo trivial encontrar ventanas de coincidencia para reuniones
         o saber si es razonable enviar un mensaje urgente ahora mismo.
       </p>
@@ -69,7 +69,7 @@ export default function Content() {
       <p>
         La claridad financiera es un superpoder de la productividad. Cuando conoces tus patrones de gasto, tomas mejores
         decisiones y gastas menos energía mental dudando de tus compras. El{" "}
-        <a href="/tools/expense-tracker">Control de gastos de Pghpegh</a> te permite registrar gastos por
+        <a href="/tools/expense-tracker">Control de gastos de Gortsikner</a> te permite registrar gastos por
         categoría, ver tu gasto de un vistazo e identificar dónde te excedes del presupuesto — sin entregar tus datos
         financieros a ninguna app externa o servicio en la nube.
       </p>
@@ -83,7 +83,7 @@ export default function Content() {
       <h2>5. Temporizador — cuenta atrás para cualquier cosa con fecha límite</h2>
       <p>
         Un temporizador de cuenta atrás es una de las herramientas de productividad más versátiles que puedes tener. El{" "}
-        <a href="/tools/timer">Temporizador de Pghpegh</a> es ideal para presentaciones (mantén tu charla dentro
+        <a href="/tools/timer">Temporizador de Gortsikner</a> es ideal para presentaciones (mantén tu charla dentro
         del tiempo asignado), cocina (no vuelvas a pasarte de cocción con la pasta), intervalos de ejercicio (ciclos de
         trabajo/descanso para HIIT), agendas de reuniones (asigna tiempo por punto de la agenda) y cualquier bloque de
         trabajo concentrado que no tenga la duración estándar de un Pomodoro.
@@ -97,7 +97,7 @@ export default function Content() {
       <p>
         Las ideas son frágiles. Un pensamiento rápido durante una reunión, un fragmento de código que quieres guardar,
         una frase que oíste en un pódcast — estas cosas se evaporan si no las capturas de inmediato. El{" "}
-        <a href="/tools/notepad">Bloc de notas de Pghpegh</a> guarda automáticamente todo lo que escribes usando
+        <a href="/tools/notepad">Bloc de notas de Gortsikner</a> guarda automáticamente todo lo que escribes usando
         localStorage, así que aunque cierres la pestaña por accidente, tus notas te estarán esperando cuando vuelvas.
       </p>
       <p>
@@ -106,7 +106,7 @@ export default function Content() {
       </p>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>¿Por qué sin anuncios, sin cuentas, sin distracciones?</strong> Cada herramienta de Pghpegh está
+        <strong>¿Por qué sin anuncios, sin cuentas, sin distracciones?</strong> Cada herramienta de Gortsikner está
         diseñada para no estorbarte. No hay ventanas emergentes, ni avisos para mejorar de plan, ni muros de inicio de
         sesión, ni scripts de seguimiento recopilando tu comportamiento. Abre una herramienta, úsala, ciérrala. Esa es
         toda la experiencia.
@@ -116,7 +116,7 @@ export default function Content() {
       <p>
         ¿Cuántas onzas hay en un kilogramo? ¿A cuánto equivalen 72 °F en Celsius? ¿Cuántas millas son 10 kilómetros?
         Estos son el tipo de conversiones rápidas que interrumpen tu ritmo cuando tienes que buscarlas en Google. El{" "}
-        <a href="/tools/unit-converter">Conversor de unidades de Pghpegh</a> maneja longitud, peso, temperatura,
+        <a href="/tools/unit-converter">Conversor de unidades de Gortsikner</a> maneja longitud, peso, temperatura,
         volumen, superficie, velocidad y más — todo en una sola herramienta.
       </p>
       <p>
@@ -127,7 +127,7 @@ export default function Content() {
       <h2>8. Calculadora de edad — útil para RR. HH., planificación y cumpleaños</h2>
       <p>
         Calcular edades exactas suena sencillo hasta que necesitas el número preciso de años, meses y días entre dos
-        fechas. La <a href="/tools/age-calculator">Calculadora de edad de Pghpegh</a> es útil para profesionales
+        fechas. La <a href="/tools/age-calculator">Calculadora de edad de Gortsikner</a> es útil para profesionales
         de RR. HH. que verifican fechas de elegibilidad de empleados, jefes de proyecto que calculan plazos, profesores
         que trabajan con ventanas de matrícula de alumnos o cualquiera que planifique una fiesta de cumpleaños sorpresa
         con precisión.
@@ -141,7 +141,7 @@ export default function Content() {
       <p>
         Antes de firmar cualquier contrato de préstamo, deberías saber exactamente cuál será tu cuota mensual y cuántos
         intereses totales pagarás a lo largo de la vida del préstamo. La{" "}
-        <a href="/tools/loan-calculator">Calculadora de préstamos de Pghpegh</a> te permite introducir el
+        <a href="/tools/loan-calculator">Calculadora de préstamos de Gortsikner</a> te permite introducir el
         capital, el tipo de interés y el plazo y ver de inmediato tu desglose de amortización.
       </p>
       <p>
@@ -154,7 +154,7 @@ export default function Content() {
       <p>
         Los porcentajes aparecen constantemente: descuentos, propinas, impuestos, tasas de crecimiento, márgenes de
         beneficio, conversiones de notas. La <a href="/tools/percentage-calculator">Calculadora de porcentajes de
-        Pghpegh</a>{" "}
+        Gortsikner</a>{" "}
         maneja las preguntas de porcentaje más comunes — ¿Cuánto es el X% de Y? ¿X es qué porcentaje de Y? ¿Cuál es el
         cambio porcentual de X a Y? — para que obtengas una respuesta en segundos y sigas adelante.
       </p>
@@ -171,7 +171,7 @@ export default function Content() {
         en un problema cuando cierran o cambian sus precios.
       </p>
       <p>
-        Las herramientas basadas en el navegador, como las de Pghpegh, pertenecen a una categoría completamente
+        Las herramientas basadas en el navegador, como las de Gortsikner, pertenecen a una categoría completamente
         distinta. Están disponibles de inmediato en cualquier dispositivo con un navegador. Tus datos se almacenan en
         localStorage — es decir, viven en tu equipo, no en ningún servidor. No hay creación de cuenta, ni contraseña que
         recordar, ni suscripción que cancelar. Funcionan sin conexión una vez cargadas. Y como son gratuitas, no hay
@@ -196,7 +196,7 @@ export default function Content() {
         cada vez — y tener la herramienta adecuada lista hace mucho más fácil empezar esos hábitos.
       </p>
       <p>
-        Todas las herramientas están disponibles gratis en Pghpegh, sin necesidad de registro. Explora el conjunto
+        Todas las herramientas están disponibles gratis en Gortsikner, sin necesidad de registro. Explora el conjunto
         completo y construye el flujo de trabajo sin distracciones que has estado buscando.
       </p>
     </div>

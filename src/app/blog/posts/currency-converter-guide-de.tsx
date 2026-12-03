@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         Sie können den{" "}
-        <a href="/tools/currency-converter">Pghpegh Währungsrechner</a> verwenden — kostenlos,
+        <a href="/tools/currency-converter">Gortsikner Währungsrechner</a> verwenden — kostenlos,
         ohne Anmeldung, alles bleibt in Ihrem Browser — um aktuelle Mittelkurse vor jeder Umrechnung
         zu prüfen.
       </p>
@@ -71,7 +71,7 @@ export default function Content() {
         <li>
           <strong>Mittelkurs</strong> — Der echte Interbankkurs. Verfügbar als Referenz auf
           Finanzdatenseiten und im{" "}
-          <a href="/tools/currency-converter">Pghpegh Währungsrechner</a>. Für
+          <a href="/tools/currency-converter">Gortsikner Währungsrechner</a>. Für
           Privatkundentransaktionen nicht verfügbar, aber nützlich als Benchmark, um zu messen,
           wie viel Sie bei einem Umtausch verlieren.
         </li>

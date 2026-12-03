@@ -4,14 +4,14 @@ export default function Content() {
       <p>
         Setiap minggu, jutaan orang membayar langganan perangkat lunak pengeditan gambar atau mengunggah
         foto sensitif ke alat berbasis cloud — bukan karena mereka membutuhkan fitur canggih, tetapi karena
-        mereka tidak dapat menemukan alternatif yang cepat dan gratis. Pghpegh hadir untuk mengubah
+        mereka tidak dapat menemukan alternatif yang cepat dan gratis. Gortsikner hadir untuk mengubah
         itu. Setiap alat gambar dalam rangkaian ini berjalan sepenuhnya di dalam browser Anda menggunakan
         daya pemrosesan perangkat Anda sendiri. Foto Anda tidak pernah meninggalkan mesin Anda. Tanpa
         upload, tanpa watermark, tanpa langganan, dan tanpa batasan ukuran yang diberlakukan oleh server
         yang perlu melindungi tagihan bandwidth-nya.
       </p>
       <p>
-        Panduan ini mencakup setiap alat gambar yang tersedia di Pghpegh, menjelaskan cara kerja
+        Panduan ini mencakup setiap alat gambar yang tersedia di Gortsikner, menjelaskan cara kerja
         masing-masing, dan membahas kasus penggunaan di dunia nyata di mana mereka bersinar.
       </p>
 
@@ -57,7 +57,7 @@ export default function Content() {
       <p>
         File gambar yang besar memperlambat situs web, memenuhi lampiran email, dan menghabiskan penyimpanan.
         Alat{" "}
-        <a href="/tools/image-compression">Kompresi Gambar Pghpegh</a> mengurangi ukuran file gambar
+        <a href="/tools/image-compression">Kompresi Gambar Gortsikner</a> mengurangi ukuran file gambar
         JPEG, PNG, dan WebP dengan menerapkan algoritma kompresi cerdas langsung di browser.
       </p>
       <p>
@@ -80,7 +80,7 @@ export default function Content() {
         Platform dan aplikasi yang berbeda memerlukan format gambar yang berbeda. Pengembang yang bekerja
         dengan aset web sering membutuhkan WebP untuk performa. Alur kerja cetak mungkin memerlukan
         penanganan ruang warna tertentu. Beberapa sistem lama hanya menerima BMP.{" "}
-        <a href="/tools/image-converter">Konverter Gambar Pghpegh</a> memungkinkan Anda mengonversi
+        <a href="/tools/image-converter">Konverter Gambar Gortsikner</a> memungkinkan Anda mengonversi
         antara PNG, JPEG, WebP, dan BMP dalam hitungan detik.
       </p>
       <p>
@@ -102,7 +102,7 @@ export default function Content() {
       <p>
         Baik Anda mempersiapkan gambar untuk format media sosial tertentu, mengubah ukuran foto produk agar
         sesuai template, atau mengurangi gambar besar ke dimensi tampilan web,{" "}
-        <a href="/tools/image-resizer">Pengubah Ukuran Gambar Pghpegh</a> memberi Anda kontrol tepat
+        <a href="/tools/image-resizer">Pengubah Ukuran Gambar Gortsikner</a> memberi Anda kontrol tepat
         atas dimensi output.
       </p>
       <p>
@@ -123,7 +123,7 @@ export default function Content() {
       <p>
         Foto yang diambil dalam kondisi pencahayaan tidak sempurna sering membutuhkan koreksi warna dasar
         sebelum siap digunakan.{" "}
-        <a href="/tools/color-correction">Alat Koreksi Warna Pghpegh</a> menyediakan slider untuk
+        <a href="/tools/color-correction">Alat Koreksi Warna Gortsikner</a> menyediakan slider untuk
         kecerahan, kontras, saturasi, dan rona — empat penyesuaian inti yang mencakup sebagian besar
         kebutuhan koreksi foto sehari-hari.
       </p>
@@ -145,7 +145,7 @@ export default function Content() {
       <p>
         Penghapusan latar belakang dulu memerlukan keahlian Photoshop profesional atau mengunggah gambar
         Anda ke layanan yang akan memprosesnya di server mereka (dan menyimpan salinannya).{" "}
-        <a href="/tools/bg-removal">Alat Penghapusan Latar Belakang Pghpegh</a> menggunakan model
+        <a href="/tools/bg-removal">Alat Penghapusan Latar Belakang Gortsikner</a> menggunakan model
         machine learning yang berjalan langsung di browser untuk mengidentifikasi subjek foto dan menghapus
         latar belakangnya.
       </p>
@@ -164,7 +164,7 @@ export default function Content() {
 
       <h2>Contoh Alur Kerja Lengkap: Mempersiapkan Gambar Produk E-Commerce</h2>
       <p>
-        Berikut cara fotografer produk atau penjual e-commerce dapat menggunakan Pghpegh untuk membawa
+        Berikut cara fotografer produk atau penjual e-commerce dapat menggunakan Gortsikner untuk membawa
         foto produk mentah dari kamera ke siap toko dalam hitungan menit:
       </p>
       <ol>
@@ -186,13 +186,13 @@ export default function Content() {
       </ol>
       <p>
         Seluruh alur kerja itu — yang sebelumnya memerlukan Photoshop, paket Canva berbayar, atau beberapa
-        upload web yang berbeda — kini dapat diselesaikan di Pghpegh secara gratis, dengan setiap
+        upload web yang berbeda — kini dapat diselesaikan di Gortsikner secara gratis, dengan setiap
         langkah terjadi secara lokal di perangkat Anda.
       </p>
 
       <h2>Tanpa Instalasi, Tanpa Akun, Tanpa Menunggu</h2>
       <p>
-        Setiap alat gambar di Pghpegh tersedia langsung di browser Anda. Tidak ada yang perlu
+        Setiap alat gambar di Gortsikner tersedia langsung di browser Anda. Tidak ada yang perlu
         diunduh, tidak ada akun yang perlu dibuat, tidak ada masa percobaan, dan tidak ada watermark
         pada output. Bookmark alat yang paling sering Anda gunakan dan mereka akan siap kapan pun Anda
         membutuhkannya.
@@ -205,7 +205,7 @@ export default function Content() {
       </p>
       <p>
         Mulai dengan alat yang mengatasi kebutuhan paling mendesak Anda, dan jelajahi sisa rangkaian
-        gambar di Pghpegh sesuai kebutuhan alur kerja Anda.
+        gambar di Gortsikner sesuai kebutuhan alur kerja Anda.
       </p>
     </div>
   );

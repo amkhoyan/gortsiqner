@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="jwt-decoder" variant="inline" />
       <p>
-        El <a href="/tools/jwt-decoder">Decodificador JWT de Pghpegh</a> te permite pegar cualquier token JWT y
+        El <a href="/tools/jwt-decoder">Decodificador JWT de Gortsikner</a> te permite pegar cualquier token JWT y
         ver al instante su cabecera, su carga útil y su estado de expiración decodificados — todo en tu navegador, sin
         que el token salga jamás de tu dispositivo.
       </p>
@@ -184,7 +184,7 @@ export default function Content() {
         (días o semanas) son más cómodos pero más peligrosos si quedan comprometidos.
       </p>
       <p>
-        El <a href="/tools/jwt-decoder">Decodificador JWT de Pghpegh</a> lee automáticamente las reclamaciones{" "}
+        El <a href="/tools/jwt-decoder">Decodificador JWT de Gortsikner</a> lee automáticamente las reclamaciones{" "}
         <code>exp</code> e <code>iat</code> y las muestra como fechas legibles para humanos junto a las marcas de tiempo
         Unix en bruto, así que nunca tienes que hacer los cálculos mentales a mano.
       </p>
@@ -265,7 +265,7 @@ export default function Content() {
         reclamaciones (como mostrar el nombre del usuario en una interfaz), nunca para tomar decisiones de autorización.
       </div>
 
-      <h2>Cómo usar el Decodificador JWT de Pghpegh</h2>
+      <h2>Cómo usar el Decodificador JWT de Gortsikner</h2>
       <p>
         Abre el <a href="/tools/jwt-decoder">Decodificador JWT</a> y pega tu token en el campo de entrada. La
         herramienta divide inmediatamente el token por los dos puntos y muestra:
@@ -299,7 +299,7 @@ export default function Content() {
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Tus tokens se mantienen privados:</strong> los tokens JWT a menudo contienen IDs de usuario,
-        direcciones de correo, roles y otros datos personales. El Decodificador JWT de Pghpegh procesa tu token
+        direcciones de correo, roles y otros datos personales. El Decodificador JWT de Gortsikner procesa tu token
         por completo en tu navegador — nunca se envía a ningún servidor, nunca se registra y nunca se almacena. Puedes
         pegar con seguridad tokens de producción para inspeccionarlos sin preocuparte por su exposición. Una vez que
         cierras la pestaña, desaparece.
@@ -309,7 +309,7 @@ export default function Content() {
       <p>
         Tanto si estás depurando un token expirado, inspeccionando reclamaciones de un proveedor OAuth, comprobando qué
         roles se le han concedido a un usuario o simplemente intentando entender qué está emitiendo realmente tu sistema
-        de autenticación — el <a href="/tools/jwt-decoder">Decodificador JWT de Pghpegh</a> te da las respuestas
+        de autenticación — el <a href="/tools/jwt-decoder">Decodificador JWT de Gortsikner</a> te da las respuestas
         al instante. Sin registro, sin extensiones que instalar, sin que ningún dato se envíe a ningún sitio.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

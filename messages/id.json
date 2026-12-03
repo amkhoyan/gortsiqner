@@ -44,7 +44,7 @@
     "new": "Baru",
     "addToFavorites": "Tambahkan ke favorit",
     "removeFromFavorites": "Hapus dari favorit",
-    "siteName": "Pghpegh",
+    "siteName": "Gortsikner",
     "siteTagline": "Alat Produktivitas Berbasis Browser yang Penting",
     "siteDescription": "Alat berbasis browser yang penting untuk produktivitas. Tanpa server. Privasi penuh.",
     "modelDownloadSize": "Mengunduh model AI berukuran {size} saat pertama kali menggunakan alat ini — lalu tersimpan di cache browser."
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "Cari alat...",
-    "logoAlt": "Pghpegh",
+    "logoAlt": "Gortsikner",
     "comingSoon": "Segera Hadir",
     "noToolsFound": "Tidak ada alat yang ditemukan"
   },
@@ -74,8 +74,8 @@
     "starProject": "Beri Bintang Proyek di GitHub",
     "faq": {
       "title": "FAQ",
-      "q1": "Apa itu Pghpegh?",
-      "a1": "Pghpegh adalah kumpulan utilitas gratis, open-source, dan berbasis browser untuk gambar, berkas, teks, audio/video, dan lainnya—tanpa pendaftaran, tanpa server.",
+      "q1": "Apa itu Gortsikner?",
+      "a1": "Gortsikner adalah kumpulan utilitas gratis, open-source, dan berbasis browser untuk gambar, berkas, teks, audio/video, dan lainnya—tanpa pendaftaran, tanpa server.",
       "q2": "Apakah berkas saya keluar dari perangkat saya?",
       "a2": "Tidak. Semua pemrosesan terjadi secara lokal di browser Anda menggunakan Web API seperti WebAssembly dan Web Workers. Berkas Anda tidak diunggah ke server.",
       "q3": "Apakah benar-benar gratis?",
@@ -85,8 +85,8 @@
       "a4_link": "halaman GitHub",
       "q5": "Apakah bisa bekerja offline?",
       "a5": "Banyak alat tetap bekerja setelah pemuatan awal, tetapi dukungan offline penuh bergantung pada cache browser Anda. Kami terus meningkatkannya seiring waktu.",
-      "q6": "Apakah Pghpegh open source?",
-      "a6_pre": "Ya. Pghpegh sepenuhnya open source. Anda bisa melihat kode, melaporkan masalah, dan berkontribusi di",
+      "q6": "Apakah Gortsikner open source?",
+      "a6_pre": "Ya. Gortsikner sepenuhnya open source. Anda bisa melihat kode, melaporkan masalah, dan berkontribusi di",
       "a6_link": "repo GitHub"
     }
   },
@@ -3589,7 +3589,7 @@
       "copiedToClipboard": "Tersalin ke papan klip"
     },
     "Footer": {
-      "copyright": "© {year} Pghpegh. Seluruh hak cipta dilindungi.",
+      "copyright": "© {year} Gortsikner. Seluruh hak cipta dilindungi.",
       "source": "Kode sumber"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "Blog Pghpegh",
+    "blogTitle": "Blog Gortsikner",
     "backToTools": "Kembali ke Alat",
-    "footerNote": "Semua alat di Pghpegh berjalan sepenuhnya di browser Anda — tanpa unggahan, tanpa akun, tanpa iklan.",
+    "footerNote": "Semua alat di Gortsikner berjalan sepenuhnya di browser Anda — tanpa unggahan, tanpa akun, tanpa iklan.",
     "privacyTitle": "Semua Data Anda Tetap di Perangkat Anda",
-    "privacyDesc": "Setiap alat di Pghpegh berjalan sepenuhnya di browser Anda. Tidak ada berkas yang diunggah ke server mana pun. Tanpa akun. Tanpa iklan. Gratis selamanya.",
+    "privacyDesc": "Setiap alat di Gortsikner berjalan sepenuhnya di browser Anda. Tidak ada berkas yang diunggah ke server mana pun. Tanpa akun. Tanpa iklan. Gratis selamanya.",
     "exploreTools": "Jelajahi Semua Alat →",
     "featured": "Unggulan",
     "allPosts": "Semua Postingan",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "Letakkan file apa pun di sini",
     "dropSuggest": "Kami arahkan ke alat yang tepat — gambar dikompresi langsung di perangkat Anda.",
     "starLead": "{count}+ alat. Tanpa iklan, tanpa akun, tanpa unggahan.",
-    "starBody": "Pghpegh gratis dan akan tetap gratis. Kalau ini menghemat waktu Anda, cara tercepat membantu adalah memberi bintang di GitHub.",
+    "starBody": "Gortsikner gratis dan akan tetap gratis. Kalau ini menghemat waktu Anda, cara tercepat membantu adalah memberi bintang di GitHub.",
     "starCta": "Beri bintang di GitHub"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "Kebijakan Privasi",
-      "intro": "Pghpegh dibuat agar berkas Anda tidak pernah perlu meninggalkan perangkat Anda. Halaman ini menjelaskan, dengan bahasa sederhana, apa artinya itu dan sedikit data yang benar-benar kami kumpulkan.",
+      "intro": "Gortsikner dibuat agar berkas Anda tidak pernah perlu meninggalkan perangkat Anda. Halaman ini menjelaskan, dengan bahasa sederhana, apa artinya itu dan sedikit data yang benar-benar kami kumpulkan.",
       "noAccountsHeading": "Tanpa akun, tanpa masuk",
       "noAccountsBody": "Tidak ada yang perlu didaftarkan. Kami tidak meminta nama, email, atau data pembayaran Anda, dan kami tidak membuat profil Anda di mana pun.",
       "onDeviceHeading": "Berkas Anda tidak pernah meninggalkan perangkat",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "Ketentuan Penggunaan",
-      "intro": "Pghpegh adalah perangkat lunak bebas. Dengan menggunakannya, inilah yang Anda setujui — dan lebih singkat dari dugaan Anda.",
+      "intro": "Gortsikner adalah perangkat lunak bebas. Dengan menggunakannya, inilah yang Anda setujui — dan lebih singkat dari dugaan Anda.",
       "licenseHeading": "Lisensi sumber terbuka",
       "licenseBody": "Kode ini dilisensikan di bawah GNU Affero General Public License v3.0 (AGPL-3.0). Anda bebas membacanya, melakukan fork, dan menjalankan salinan Anda sendiri, sesuai ketentuan lisensi tersebut.",
       "freeHeading": "Gratis untuk semua orang",
       "freeBody": "Setiap alat gratis digunakan, baik untuk proyek pribadi maupun komersial. Tanpa paywall, tanpa batas penggunaan, tanpa tingkatan premium yang menyembunyikan fitur terbaik.",
       "warrantyHeading": "Tanpa jaminan",
-      "warrantyBody": "Pghpegh disediakan apa adanya, tanpa jaminan dalam bentuk apa pun. Kami berupaya menjaga setiap alat tetap akurat dan andal, tetapi Anda bertanggung jawab memverifikasi hasilnya sebelum mengandalkannya untuk hal yang penting.",
+      "warrantyBody": "Gortsikner disediakan apa adanya, tanpa jaminan dalam bentuk apa pun. Kami berupaya menjaga setiap alat tetap akurat dan andal, tetapi Anda bertanggung jawab memverifikasi hasilnya sebelum mengandalkannya untuk hal yang penting.",
       "acceptableUseHeading": "Penggunaan yang wajar",
       "acceptableUseBody": "Gunakan alat-alat ini untuk tujuan yang sah. Anda bertanggung jawab atas konten yang Anda proses dan atas kepatuhan terhadap hukum yang berlaku untuknya.",
       "changesHeading": "Perubahan pada ketentuan ini",
-      "changesBody": "Kami dapat memperbarui ketentuan ini seiring perkembangan proyek. Terus menggunakan Pghpegh setelah ada perubahan berarti Anda menerima ketentuan yang baru.",
+      "changesBody": "Kami dapat memperbarui ketentuan ini seiring perkembangan proyek. Terus menggunakan Gortsikner setelah ada perubahan berarti Anda menerima ketentuan yang baru.",
       "contactHeading": "Pertanyaan",
       "contactBody": "Pertanyaan seputar ketentuan ini sangat kami sambut — hubungi kami di GitHub."
     }
   },
   "Comparisons": {
     "sectionLabel": "Perbandingan",
-    "tableCaption": "{competitor} dibandingkan dengan Pghpegh",
+    "tableCaption": "{competitor} dibandingkan dengan Gortsikner",
     "colAspect": "Yang penting",
-    "colUs": "Pghpegh",
+    "colUs": "Gortsikner",
     "colThem": "{competitor}",
-    "edgeUs": "Unggul: Pghpegh",
+    "edgeUs": "Unggul: Gortsikner",
     "edgeThem": "Unggul: {competitor}",
     "edgeMixed": "Tergantung kebutuhan",
     "theirEdgeTitle": "Hal yang benar-benar lebih baik di {competitor}",

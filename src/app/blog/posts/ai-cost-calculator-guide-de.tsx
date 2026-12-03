@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="ai-cost-calculator" variant="inline" />
       <p>
         Mit dem{" "}
-        <a href="/tools/ai-cost-calculator">Pghpegh KI-Kostenkalkulator</a> – kostenlos,
+        <a href="/tools/ai-cost-calculator">Gortsikner KI-Kostenkalkulator</a> – kostenlos,
         keine Anmeldung, alles bleibt im Browser – können Kosten für GPT-4, Claude, Gemini und
         andere wichtige Modelle modelliert werden, bevor man eine einzige Zeile Code schreibt.
       </p>
@@ -170,7 +170,7 @@ daily_cost = (800 × $0.003 + 300 × $0.015) pro 1K Token × 5000
       <p>
         Bevor man sich auf ein Modell, eine Architektur oder eine Preisstufe festlegt, sollte man
         die Kosten mit echten Zahlen modellieren. Der{" "}
-        <a href="/tools/ai-cost-calculator">Pghpegh KI-Kostenkalkulator</a> ermöglicht es,
+        <a href="/tools/ai-cost-calculator">Gortsikner KI-Kostenkalkulator</a> ermöglicht es,
         Token-Anzahlen, Anfragevolumen und Modellauswahl einzugeben und die prognostizierten
         monatlichen Ausgaben nebeneinander bei verschiedenen Anbietern zu sehen. Das dauert zwei
         Minuten und kann Monate schmerzhafter Abrechnungsüberraschungen ersparen.

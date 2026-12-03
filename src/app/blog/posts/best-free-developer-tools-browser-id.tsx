@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        <strong>Pghpegh</strong> menyatukan utilitas developer paling esensial ke dalam satu suite yang cepat dan mengutamakan privasi. Semuanya berjalan secara lokal di browser Anda. Tanpa unggahan. Tanpa API key. Tanpa batas laju. Panduan ini membahas setiap tool dan menunjukkan kepada Anda persis kapan dan mengapa Anda akan menggunakannya.
+        <strong>Gortsikner</strong> menyatukan utilitas developer paling esensial ke dalam satu suite yang cepat dan mengutamakan privasi. Semuanya berjalan secara lokal di browser Anda. Tanpa unggahan. Tanpa API key. Tanpa batas laju. Panduan ini membahas setiap tool dan menunjukkan kepada Anda persis kapan dan mengapa Anda akan menggunakannya.
       </p>
 
       <div style={{background: "rgba(245,158,11,0.08)", border: "1px solid rgba(245,158,11,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -39,7 +39,7 @@ curl -s https://api.example.com/user/42
 # Minified response that's hard to read:
 {"id":42,"name":"Alice","roles":["admin","editor"],"meta":{"created":"2024-01-01","active":true}}
 
-# Paste into Pghpegh JSON Formatter → instantly readable:
+# Paste into Gortsikner JSON Formatter → instantly readable:
 {
   "id": 42,
   "name": "Alice",
@@ -70,7 +70,7 @@ curl -s https://api.example.com/user/42
 echo "dXNlcjpwYXNzd29yZA==" | base64 -d
 # Output: user:password
 
-# Same thing — paste into Pghpegh Base64 Decoder, no terminal needed`}</code></pre>
+# Same thing — paste into Gortsikner Base64 Decoder, no terminal needed`}</code></pre>
 
       <Link href="/tools/base64" style={{display: "inline-block", margin: "8px 0 24px", padding: "8px 18px", background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "8px", textDecoration: "none", fontWeight: "600", fontSize: "14px"}}>Buka Base64 Encoder/Decoder →</Link>
 
@@ -85,13 +85,13 @@ echo "dXNlcjpwYXNzd29yZA==" | base64 -d
       </p>
 
       <div style={{background: "rgba(239,68,68,0.07)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Catatan keamanan:</strong> Jangan pernah menempelkan token JWT produksi ke decoder pihak ketiga yang tidak dikenal — token itu mewakili sesi pengguna yang aktif. Pghpegh men-decode JWT sepenuhnya di browser Anda menggunakan operasi string Base64. Token tidak pernah meninggalkan perangkat Anda, menjadikannya satu-satunya pilihan aman untuk memeriksa token dari lingkungan langsung.
+        <strong>Catatan keamanan:</strong> Jangan pernah menempelkan token JWT produksi ke decoder pihak ketiga yang tidak dikenal — token itu mewakili sesi pengguna yang aktif. Gortsikner men-decode JWT sepenuhnya di browser Anda menggunakan operasi string Base64. Token tidak pernah meninggalkan perangkat Anda, menjadikannya satu-satunya pilihan aman untuk memeriksa token dari lingkungan langsung.
       </div>
 
       <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`// A typical JWT has three Base64-encoded parts separated by dots:
 // eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyXzQyIiwiZXhwIjoxNzA5MDAwMDAwfQ.sig
 
-// Pghpegh JWT Decoder shows:
+// Gortsikner JWT Decoder shows:
 // Header:  { "alg": "HS256" }
 // Payload: { "sub": "user_42", "exp": 1709000000 }
 // Status:  ⚠ Expired (expired 3 days ago)`}</code></pre>
@@ -134,7 +134,7 @@ f47ac10b-58cc-4372-a567-0e02b2c3d479
         <li>Memeriksa apakah dua blob teks besar identik tanpa membandingkannya karakter demi karakter</li>
       </ul>
 
-      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`Input: "Hello, Pghpegh!"
+      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`Input: "Hello, Gortsikner!"
 
 MD5:    a4e1c5f0e8d2b3c7a1f6e9d4b2c8a0f3
 SHA-1:  3f4a7b2e1c9d5f0a8b3e6c4d2a1f7e9b5c0d8a2
@@ -289,10 +289,10 @@ Octal 644 → Binary: 110 100 100
         </table>
       </div>
 
-      <h2>Mengapa Pghpegh Alih-alih Paket npm atau API Cloud?</h2>
+      <h2>Mengapa Gortsikner Alih-alih Paket npm atau API Cloud?</h2>
 
       <p>
-        Perbandingan yang jujur: kapan Anda sebaiknya menggunakan Pghpegh vs. memasang paket atau memanggil API?
+        Perbandingan yang jujur: kapan Anda sebaiknya menggunakan Gortsikner vs. memasang paket atau memanggil API?
       </p>
 
       <div style={{display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "14px", margin: "24px 0"}}>
@@ -315,7 +315,7 @@ Octal 644 → Binary: 110 100 100
           </ul>
         </div>
         <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "10px", padding: "16px"}}>
-          <div style={{fontWeight: "700", marginBottom: "8px", fontSize: "14px", color: "#16a34a"}}>Pghpegh</div>
+          <div style={{fontWeight: "700", marginBottom: "8px", fontSize: "14px", color: "#16a34a"}}>Gortsikner</div>
           <ul style={{margin: 0, paddingLeft: "16px", fontSize: "13px", lineHeight: "1.7", opacity: 0.85}}>
             <li>Nol penyiapan, bekerja instan</li>
             <li>Tanpa dependensi</li>
@@ -326,17 +326,17 @@ Octal 644 → Binary: 110 100 100
       </div>
 
       <p>
-        Jawabannya adalah: gunakan Pghpegh untuk <em>tugas manual, eksploratif, sekali pakai</em> yang akan berlebihan jika harus di-skrip. Men-decode JWT untuk men-debug masalah auth, memformat respons API untuk memahami bentuknya, menghasilkan UUID untuk uji sekali pakai — inilah persis momen di mana tool browser yang cepat dan tanpa hambatan menghemat 10 menit penyiapan untuk pekerjaan 10 detik.
+        Jawabannya adalah: gunakan Gortsikner untuk <em>tugas manual, eksploratif, sekali pakai</em> yang akan berlebihan jika harus di-skrip. Men-decode JWT untuk men-debug masalah auth, memformat respons API untuk memahami bentuknya, menghasilkan UUID untuk uji sekali pakai — inilah persis momen di mana tool browser yang cepat dan tanpa hambatan menghemat 10 menit penyiapan untuk pekerjaan 10 detik.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Tips untuk developer:</strong> Bookmark <code>browserytools.com</code> di samping dev tools browser Anda. Ketika Anda sedang di tengah debugging dan perlu cepat men-decode, hash, format, atau mengonversi sesuatu, memiliki tool-tool ini sejauh satu tab berarti Anda bisa tetap dalam alur alih-alih beralih konteks untuk menulis skrip sekali pakai.
       </div>
 
-      <h2>Lebih dari Tool Developer: Utilitas Pghpegh Lainnya</h2>
+      <h2>Lebih dari Tool Developer: Utilitas Gortsikner Lainnya</h2>
 
       <p>
-        Pghpegh mencakup jauh lebih dari sekadar utilitas developer. Pendekatan yang sama — mengutamakan privasi, tanpa unggahan — berlaku untuk:
+        Gortsikner mencakup jauh lebih dari sekadar utilitas developer. Pendekatan yang sama — mengutamakan privasi, tanpa unggahan — berlaku untuk:
       </p>
 
       <ul>
@@ -366,7 +366,7 @@ Octal 644 → Binary: 110 100 100
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(245,158,11,0.1), rgba(234,88,12,0.1))", border: "1px solid rgba(245,158,11,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>⚡</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Mulai Gunakan Pghpegh — Tanpa Penyiapan</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Mulai Gunakan Gortsikner — Tanpa Penyiapan</h2>
         <p style={{margin: "0 0 20px", opacity: 0.8, maxWidth: "520px", marginLeft: "auto", marginRight: "auto"}}>
           Semua 10 tool developer di atas — ditambah lusinan lainnya — gratis, instan, dan tidak memerlukan akun, instalasi, maupun konfigurasi. Buka sebuah tool dan mulai bekerja dalam waktu kurang dari 3 detik.
         </p>

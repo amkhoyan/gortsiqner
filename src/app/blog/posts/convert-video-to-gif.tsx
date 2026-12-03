@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="video" variant="inline" />
       <p>
-        The <a href="/tools/video">Pghpegh video tool</a> lets you turn a clip into a GIF right
+        The <a href="/tools/video">Gortsikner video tool</a> lets you turn a clip into a GIF right
         in your browser — no upload, no account, no watermark. This guide covers how to do it, how to
         keep the file small (GIFs balloon fast), and when a GIF is the wrong choice.
       </p>
@@ -70,7 +70,7 @@ export default function Content() {
         shows a face, a private screen, an unreleased product, or any sensitive context, that is a
         real exposure — and many of those sites add a watermark or cap the length. Browser-based
         conversion processes the clip on your own hardware. Nothing is uploaded, nothing is stored,
-        and there is no watermark. It is the same local-first principle behind every Pghpegh
+        and there is no watermark. It is the same local-first principle behind every Gortsikner
         utility, explained in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           why browser-based tools keep your data private

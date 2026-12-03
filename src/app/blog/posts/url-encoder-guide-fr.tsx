@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="url-encoder" variant="inline" />
       <p>
         Vous pouvez encoder et décoder des URL instantanément avec l'outil{" "}
-        <a href="/tools/url-encoder">Encodeur/Décodeur d'URL Pghpegh</a> — gratuit, sans inscription,
+        <a href="/tools/url-encoder">Encodeur/Décodeur d'URL Gortsikner</a> — gratuit, sans inscription,
         tout reste dans votre navigateur.
       </p>
 
@@ -185,7 +185,7 @@ new URLSearchParams({ q: "rock & roll" }).toString()
         Que vous déboguiez une redirection OAuth, construisiez une chaîne de requête à la main, inspectiez
         une requête API malformée ou essayiez simplement de comprendre ce que contient réellement une URL
         encodée en pourcent — l'outil{" "}
-        <a href="/tools/url-encoder">Encodeur/Décodeur d'URL Pghpegh</a> le fait instantanément.
+        <a href="/tools/url-encoder">Encodeur/Décodeur d'URL Gortsikner</a> le fait instantanément.
         Collez votre chaîne, choisissez encoder ou décoder, et voyez le résultat immédiatement. Aucun
         appel serveur, sans inscription.
       </p>

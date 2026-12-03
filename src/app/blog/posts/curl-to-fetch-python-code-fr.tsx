@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="curl-converter" variant="inline" />
       <p>
-        Le <a href="/tools/curl-converter">convertisseur cURL de Pghpegh</a> le fait
+        Le <a href="/tools/curl-converter">convertisseur cURL de Gortsikner</a> le fait
         instantanément — collez une commande cURL et obtenez du code propre en JavaScript{" "}
         <code>fetch</code>, Python <code>requests</code>, Node.js, et plus encore, tout dans
         votre navigateur sans rien uploader. Ce guide présente la correspondance options-code

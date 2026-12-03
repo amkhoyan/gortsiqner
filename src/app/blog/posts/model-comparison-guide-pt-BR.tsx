@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="model-comparison" variant="inline" />
       <p>
         Você pode usar a{" "}
-        <a href="/tools/model-comparison">ferramenta de Comparação de Modelos do Pghpegh</a>{" "}
+        <a href="/tools/model-comparison">ferramenta de Comparação de Modelos do Gortsikner</a>{" "}
         — gratuita, sem cadastro, tudo fica no seu navegador — para comparar modelos lado a lado
         nas dimensões principais antes de tomar uma decisão.
       </p>
@@ -179,7 +179,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Teste com a{" "}
-          <a href="/tools/model-comparison">ferramenta de Comparação de Modelos do Pghpegh</a></strong>{" "}
+          <a href="/tools/model-comparison">ferramenta de Comparação de Modelos do Gortsikner</a></strong>{" "}
           — Veja especificações de modelos, preços e tamanhos de janela de contexto lado a lado
           para estreitar rapidamente seus candidatos antes de executar seu conjunto de testes.
         </li>
@@ -221,7 +221,7 @@ export default function Content() {
         atende ao seu padrão de qualidade ao menor custo, com a janela de contexto que sua
         aplicação precisa e a confiabilidade que seus usuários esperam. Comece comparando as
         especificações e preços com a{" "}
-        <a href="/tools/model-comparison">ferramenta de Comparação de Modelos do Pghpegh</a>,
+        <a href="/tools/model-comparison">ferramenta de Comparação de Modelos do Gortsikner</a>,
         depois execute sua própria avaliação com exemplos reais antes de se comprometer com um
         modelo em produção.
       </p>

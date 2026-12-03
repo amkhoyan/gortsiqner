@@ -13,7 +13,7 @@ export type Dir = "ltr" | "rtl";
 
 export const LOCALES = [
   {
-    // Pghpegh is Armenian-first: hy is the default, served at unprefixed URLs.
+    // Gortsikner is Armenian-first: hy is the default, served at unprefixed URLs.
     code: "hy",
     label: "Հայերեն",
     short: "ՀԱՅ",

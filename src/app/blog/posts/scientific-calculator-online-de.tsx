@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="calculator" variant="inline" />
       <p>
-        Der <a href="/tools/calculator">wissenschaftliche Pghpegh-Taschenrechner</a> bietet
+        Der <a href="/tools/calculator">wissenschaftliche Gortsikner-Taschenrechner</a> bietet
         genau das: einen kostenlosen, browserbasierten Taschenrechner mit den erweiterten Funktionen,
         die Sie benötigen, ohne Installation und ohne Anmeldung. Dieser Leitfaden erklärt, was ein
         wissenschaftlicher Taschenrechner bietet, die Tasten, die Menschen falsch verstehen, und wie
@@ -92,7 +92,7 @@ export default function Content() {
         zu installieren, keine Batterien, kein Suchen des physischen Geräts in einer Schublade. Er
         funktioniert identisch auf Ihrem Laptop, Telefon und einem geliehenen Computer. Und weil
         alles in Ihrem Browser läuft, wird nichts, was Sie eintippen, an einen Server gesendet.
-        Derselbe Local-First-Ansatz liegt jedem Pghpegh-Tool zugrunde; für mehr über das
+        Derselbe Local-First-Ansatz liegt jedem Gortsikner-Tool zugrunde; für mehr über das
         vollständige Angebot lesen Sie unseren{" "}
         <a href="/blog/best-free-developer-tools-browser">Leitfaden zu kostenlosen Browser-Tools</a>.
       </p>
@@ -122,7 +122,7 @@ export default function Content() {
       <p>
         Öffnen Sie den <a href="/tools/calculator">wissenschaftlichen Taschenrechner</a> für
         Trigonometrie, Logarithmen, Potenzen und Konstanten in jedem Browser. Für Alltagsmathematik
-        bietet Pghpegh außerdem einen{" "}
+        bietet Gortsikner außerdem einen{" "}
         <a href="/tools/percentage-calculator">Prozentrechner</a> und einen{" "}
         <a href="/tools/loan-calculator">Kreditrechner</a> — und wenn Sie jemals eine römische Zahl
         entschlüsseln müssen, hat der{" "}

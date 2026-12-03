@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="exif-viewer" variant="inline" />
       <p>
         Vous pouvez inspecter les métadonnées EXIF de n'importe quelle photo grâce au{" "}
-        <a href="/tools/exif-viewer">Visionneuse EXIF Pghpegh</a> — gratuit, sans inscription,
+        <a href="/tools/exif-viewer">Visionneuse EXIF Gortsikner</a> — gratuit, sans inscription,
         et l'image ne quitte jamais votre navigateur.
       </p>
 
@@ -170,7 +170,7 @@ export default function Content() {
       <ul>
         <li>
           <strong>Dans votre navigateur</strong> — La{" "}
-          <a href="/tools/exif-viewer">Visionneuse EXIF Pghpegh</a> affiche toutes les balises
+          <a href="/tools/exif-viewer">Visionneuse EXIF Gortsikner</a> affiche toutes les balises
           EXIF dans un format lisible. Déposez votre photo et voyez immédiatement chaque champ,
           y compris les coordonnées GPS. Rien n'est uploadé.
         </li>
@@ -191,7 +191,7 @@ export default function Content() {
       </p>
       <ul>
         <li>
-          <strong>Visionneuse EXIF Pghpegh</strong> — La{" "}
+          <strong>Visionneuse EXIF Gortsikner</strong> — La{" "}
           <a href="/tools/exif-viewer">Visionneuse EXIF</a> vous permet de consulter et de supprimer
           les données EXIF des photos entièrement dans votre navigateur. Pas d'upload, pas de compte
           requis.

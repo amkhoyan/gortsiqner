@@ -7,7 +7,7 @@ export default function Content() {
         Supprimer l'arrière-plan d'une image était autrefois une corvée réservée aux designers professionnels. Aujourd'hui, cela prend
         environ 5 secondes — et vous pouvez le faire entièrement dans votre navigateur, sans téléversement, sans compte, sans filigrane,
         et sans frais. Ce guide explique comment fonctionne la technologie, pourquoi les alternatives populaires présentent de réels
-        inconvénients, et comment obtenir des résultats parfaits à chaque fois avec Pghpegh.
+        inconvénients, et comment obtenir des résultats parfaits à chaque fois avec Gortsikner.
       </p>
 
       <ToolCTA slug="bg-removal" variant="inline" />
@@ -64,9 +64,9 @@ export default function Content() {
         un risque significatif et souvent inutile.
       </div>
 
-      <h2>L'approche Pghpegh : une IA qui s'exécute sur votre appareil</h2>
+      <h2>L'approche Gortsikner : une IA qui s'exécute sur votre appareil</h2>
       <p>
-        La suppression d'arrière-plan de Pghpegh fonctionne fondamentalement différemment de tous les services décrits ci-dessus. Le
+        La suppression d'arrière-plan de Gortsikner fonctionne fondamentalement différemment de tous les services décrits ci-dessus. Le
         modèle d'IA s'exécute entièrement à l'intérieur de votre navigateur en utilisant la puissance de traitement de votre propre ordinateur. Vos images ne
         quittent jamais votre appareil.
       </p>
@@ -123,9 +123,9 @@ export default function Content() {
         </div>
       </div>
 
-      <h2>Comment supprimer un arrière-plan avec Pghpegh</h2>
+      <h2>Comment supprimer un arrière-plan avec Gortsikner</h2>
       <p>
-        L'<a href="/tools/bg-removal">outil de suppression d'arrière-plan de Pghpegh</a> est conçu pour être aussi
+        L'<a href="/tools/bg-removal">outil de suppression d'arrière-plan de Gortsikner</a> est conçu pour être aussi
         simple que possible. Voici le processus complet, étape par étape :
       </p>
       <ol>
@@ -149,7 +149,7 @@ export default function Content() {
         </li>
       </ol>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Aucun téléversement, aucun compte :</strong> Pghpegh traite vos images entièrement sur votre propre
+        <strong>Aucun téléversement, aucun compte :</strong> Gortsikner traite vos images entièrement sur votre propre
         appareil. Aucune donnée d'image n'est envoyée à un serveur à aucun moment. Vous n'avez pas besoin de créer un compte, de vérifier
         une adresse e-mail ni de fournir la moindre information personnelle. Ouvrez simplement l'outil et utilisez-le.
       </div>
@@ -190,7 +190,7 @@ export default function Content() {
       <p>
         Amazon, Shopify et la plupart des places de marché exigent ou recommandent fortement des images de produits sur fond blanc. Au lieu
         d'engager un photographe avec un studio ou de payer un service de retouche, vous pouvez photographier vos produits sur n'importe quelle
-        surface neutre et supprimer l'arrière-plan en quelques secondes avec Pghpegh. Traitez tout un catalogue de produits
+        surface neutre et supprimer l'arrière-plan en quelques secondes avec Gortsikner. Traitez tout un catalogue de produits
         sans téléverser une seule image vers un service tiers.
       </p>
 
@@ -218,18 +218,18 @@ export default function Content() {
       <h3>Travail client et confidentialité</h3>
       <p>
         Si vous travaillez avec des images de clients — photos de produits, portraits, supports propriétaires — la dernière chose que vous
-        voulez est de téléverser ces fichiers sur un serveur tiers. Avec Pghpegh, les images des clients restent sur votre
+        voulez est de téléverser ces fichiers sur un serveur tiers. Avec Gortsikner, les images des clients restent sur votre
         machine. Point final.
       </p>
 
-      <h2>Comparaison directe : Pghpegh face aux alternatives</h2>
+      <h2>Comparaison directe : Gortsikner face aux alternatives</h2>
 
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "0.9rem"}}>
           <thead>
             <tr style={{background: "rgba(99,102,241,0.15)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Fonctionnalité</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Pghpegh</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Gortsikner</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Remove.bg</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Canva Pro</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)"}}>Photoshop</th>
@@ -284,7 +284,7 @@ export default function Content() {
 
       <h2>Suppression d'arrière-plan en lot</h2>
       <p>
-        Si vous avez un lot d'images de produits à traiter, Pghpegh prend également en charge la suppression d'arrière-plan en lot. Vous
+        Si vous avez un lot d'images de produits à traiter, Gortsikner prend également en charge la suppression d'arrière-plan en lot. Vous
         pouvez téléverser plusieurs images à la fois et les traiter successivement sans quitter l'outil ni configurer le moindre
         script de traitement par lot. Pour les vendeurs e-commerce ou les créateurs de contenu disposant de grandes bibliothèques, cela rend l'outil
         réellement pratique pour de vrais flux de travail — pas seulement pour des tâches ponctuelles.
@@ -292,7 +292,7 @@ export default function Content() {
 
       <h2>Qu'advient-il de vos images ?</h2>
       <p>
-        Rien ne quitte votre appareil. Lorsque vous téléversez une image vers l'outil de suppression d'arrière-plan de Pghpegh, le
+        Rien ne quitte votre appareil. Lorsque vous téléversez une image vers l'outil de suppression d'arrière-plan de Gortsikner, le
         JavaScript de la page lit le fichier à l'aide de l'API File du navigateur et le transmet directement au runtime ONNX
         s'exécutant dans un Web Worker. Le modèle de segmentation s'exécute localement, le PNG de sortie est généré en
         mémoire, et vous le téléchargez. À aucun moment des données d'image ne transitent par une connexion réseau.
@@ -302,7 +302,7 @@ export default function Content() {
         Après le téléchargement initial du modèle, vous verrez zéro requête réseau lors du traitement d'une image.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>La transparence par conception :</strong> Pghpegh est bâti sur le principe que vos données vous appartiennent.
+        <strong>La transparence par conception :</strong> Gortsikner est bâti sur le principe que vos données vous appartiennent.
         Le traitement par IA dans le navigateur n'est pas un contournement — c'est le bon choix architectural pour des outils qui
         manipulent du contenu personnel ou sensible.
       </div>

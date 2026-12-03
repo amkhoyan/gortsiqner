@@ -211,12 +211,12 @@ export default function Content() {
       <h2>Periksa Kekuatan Kata Sandi Anda Saat Ini Secara Instan</h2>
       <p>
         Sebelum Anda mengubah apa pun, ada baiknya memahami secara tepat seberapa kuat kata sandi Anda saat ini.
-        Pghpegh menawarkan pemeriksa kekuatan kata sandi gratis dan privat yang menganalisis kata sandi Anda secara
+        Gortsikner menawarkan pemeriksa kekuatan kata sandi gratis dan privat yang menganalisis kata sandi Anda secara
         lokal — karakter yang Anda ketik tidak pernah meninggalkan browser Anda.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Coba sekarang:</strong> Buka{" "}
-        <a href="/tools/password-strength">Pemeriksa Kekuatan Kata Sandi Pghpegh</a> untuk melihat secara tepat
+        <a href="/tools/password-strength">Pemeriksa Kekuatan Kata Sandi Gortsikner</a> untuk melihat secara tepat
         skor kata sandi Anda. Alat ini memeriksa panjang, keragaman karakter, pola umum, dan kecocokan kamus — dan
         memberi tahu Anda berapa lama realistisnya untuk membobolnya.
       </div>
@@ -232,7 +232,7 @@ export default function Content() {
         struktur yang dapat diduga. Solusinya adalah membiarkan mesin menghasilkan keacakan untuk Anda.
       </p>
       <p>
-        <a href="/tools/password-generator">Generator Kata Sandi Pghpegh</a> membuat kata sandi acak secara
+        <a href="/tools/password-generator">Generator Kata Sandi Gortsikner</a> membuat kata sandi acak secara
         kriptografis menggunakan generator nomor acak aman bawaan browser Anda. Anda dapat menyesuaikan:
       </p>
       <ul>
@@ -242,7 +242,7 @@ export default function Content() {
         <li>Jumlah kata sandi yang dibuat sekaligus</li>
       </ul>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Jaminan privasi:</strong> Generator kata sandi Pghpegh berjalan sepenuhnya di browser Anda
+        <strong>Jaminan privasi:</strong> Generator kata sandi Gortsikner berjalan sepenuhnya di browser Anda
         menggunakan Web Crypto API. Tidak ada kata sandi yang pernah dikirim ke server mana pun. Pembuatan terjadi di
         perangkat Anda, hanya untuk mata Anda.
       </div>
@@ -312,7 +312,7 @@ export default function Content() {
       <p>
         Anda tidak perlu merombak semuanya sekaligus. Mulailah dengan akun paling penting Anda: email, perbankan, dan
         media sosial utama Anda. Ganti kata sandi tersebut terlebih dahulu menggunakan Generator Kata Sandi
-        Pghpegh, lalu periksa kekuatan apa yang sudah Anda miliki menggunakan Pemeriksa Kekuatan Kata Sandi.
+        Gortsikner, lalu periksa kekuatan apa yang sudah Anda miliki menggunakan Pemeriksa Kekuatan Kata Sandi.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>
         <p style={{marginTop: 0, marginBottom: "16px", fontWeight: 600, fontSize: "1.05rem"}}>
@@ -335,7 +335,7 @@ export default function Content() {
       </div>
       <p>
         Kedua alat berjalan sepenuhnya di browser Anda. Kata sandi Anda tidak pernah dikirim, dicatat, atau disimpan di
-        mana pun di luar perangkat Anda sendiri. Itulah janji Pghpegh — alat canggih yang benar-benar menghormati
+        mana pun di luar perangkat Anda sendiri. Itulah janji Gortsikner — alat canggih yang benar-benar menghormati
         privasi Anda.
       </p>
       <ToolCTA slug="password-strength" variant="card" />

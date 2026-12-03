@@ -21,7 +21,7 @@ export default function Content() {
       </p>
       <p>
         Vous pouvez utiliser le{" "}
-        <a href="/tools/invoice">Pghpegh Invoice Generator</a> — gratuit, sans inscription,
+        <a href="/tools/invoice">Gortsikner Invoice Generator</a> — gratuit, sans inscription,
         tout reste dans votre navigateur.
       </p>
 
@@ -206,7 +206,7 @@ export default function Content() {
       </p>
       <p>
         Le{" "}
-        <a href="/tools/invoice">Pghpegh Invoice Generator</a> fait exactement cela — sans compte,
+        <a href="/tools/invoice">Gortsikner Invoice Generator</a> fait exactement cela — sans compte,
         sans abonnement, et rien n'est stocké sur aucun serveur. Renseignez vos coordonnées,
         ajoutez les lignes, définissez vos conditions de paiement, et téléchargez un PDF propre.
         Vos données de facturation restent dans votre navigateur.

@@ -288,9 +288,9 @@ export default function Content() {
         bekerja di pesawat, di pondok, atau dalam keadaan apa pun di mana Anda mungkin offline.
       </p>
 
-      <h2>Cara Kerja Pghpegh Habit Tracker</h2>
+      <h2>Cara Kerja Gortsikner Habit Tracker</h2>
       <p>
-        <a href="/tools/habit-tracker">Pghpegh Habit Tracker</a> dirancang berdasarkan prinsip
+        <a href="/tools/habit-tracker">Gortsikner Habit Tracker</a> dirancang berdasarkan prinsip
         di atas — cukup sederhana sehingga Anda benar-benar akan menggunakannya, cukup lengkap fiturnya
         sehingga melakukan semua yang perlu dilakukan pelacak kebiasaan.
       </p>
@@ -326,7 +326,7 @@ export default function Content() {
       </ul>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Data kebiasaan Anda tidak pernah meninggalkan perangkat Anda.</strong> Pghpegh
+        <strong>Data kebiasaan Anda tidak pernah meninggalkan perangkat Anda.</strong> Gortsikner
         Habit Tracker menyimpan semuanya di localStorage browser Anda. Tidak ada yang dikirim ke
         server mana pun, tidak diperlukan akun, dan tidak ada seorang pun — termasuk kami — yang
         dapat melihat kebiasaan apa yang Anda lacak. Rutinitas privat Anda tetap privat.

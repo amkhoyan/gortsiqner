@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "emoji-picker | Pghpegh";
+export const alt = "emoji-picker | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

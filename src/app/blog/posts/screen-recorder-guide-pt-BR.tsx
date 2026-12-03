@@ -17,7 +17,7 @@ export default function Content() {
         Eis o que a maioria das pessoas não percebe: o seu navegador já sabe gravar a sua tela.
         A <strong>Screen Capture API</strong> (<code>getDisplayMedia</code>) é um padrão do W3C que
         está presente em todos os principais navegadores há anos. O{" "}
-        <Link href="/tools/screen-recorder">Gravador de Tela do Pghpegh</Link> coloca uma interface limpa e prática
+        <Link href="/tools/screen-recorder">Gravador de Tela do Gortsikner</Link> coloca uma interface limpa e prática
         em cima disso — para que você possa gravar sua tela, uma janela específica ou uma única aba
         do navegador sem instalar nada, criar uma conta ou pagar um centavo.
       </p>
@@ -92,7 +92,7 @@ export default function Content() {
         Mais nada na sua máquina fica visível na gravação.
       </div>
 
-      <h2>Passo a passo: como usar o Gravador de Tela do Pghpegh</h2>
+      <h2>Passo a passo: como usar o Gravador de Tela do Gortsikner</h2>
       <p>
         O processo inteiro leva menos de um minuto para obter sua primeira gravação. Veja exatamente como ele
         funciona:
@@ -183,7 +183,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Nem todo tutorial precisa de produção profissional. Se você está documentando um processo para a sua equipe
         — como configurar uma ferramenta, como navegar por um fluxo de trabalho complexo, como configurar um ambiente —
-        uma gravação de tela com narração captura isso em minutos. O gravador do Pghpegh permite que você
+        uma gravação de tela com narração captura isso em minutos. O gravador do Gortsikner permite que você
         inclua áudio do microfone (conceda a permissão ao navegador quando solicitado), para que você possa narrar enquanto
         trabalha. O resultado é um tutorial completo e autocontido que vive em um único arquivo para download.
       </p>
@@ -234,7 +234,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <p>
         Esse não é um detalhe menor. A gravação é armazenada na memória como um objeto <code>Blob</code>
         dentro da aba do seu navegador. Quando você clica em "Baixar", o navegador grava esse blob no seu sistema
-        de arquivos local. Nada é enviado a nenhum servidor — nem aos servidores do Pghpegh, nem a nenhum serviço
+        de arquivos local. Nada é enviado a nenhum servidor — nem aos servidores do Gortsikner, nem a nenhum serviço
         de nuvem. A gravação não trafega pela rede em momento algum.
       </p>
       <p>
@@ -294,13 +294,13 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         que vão muito além do que qualquer ferramenta baseada no navegador pode igualar.
       </p>
 
-      <h2>Comparação: Pghpegh vs. opções comuns de gravação de tela</h2>
+      <h2>Comparação: Gortsikner vs. opções comuns de gravação de tela</h2>
       <div style={{overflowX: "auto", margin: "24px 0"}}>
         <table style={{width: "100%", borderCollapse: "collapse", fontSize: "14px"}}>
           <thead>
             <tr style={{background: "rgba(239,68,68,0.08)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Recurso</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Pghpegh</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Gortsikner</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Loom (Gratuito)</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>OBS Studio</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(239,68,68,0.25)", fontWeight: "700"}}>Camtasia</th>
@@ -336,7 +336,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Nota de privacidade:</strong> Quando você usa o Loom, cada gravação é enviada para os servidores do Loom
         e armazenada lá por padrão. O conteúdo da sua tela — que pode incluir ferramentas internas, dados sensíveis
-        de clientes ou recursos não lançados — fica em um servidor de terceiros. As gravações do Pghpegh
+        de clientes ou recursos não lançados — fica em um servidor de terceiros. As gravações do Gortsikner
         nunca são enviadas. O arquivo vai do seu navegador diretamente para o seu disco rígido.
       </div>
 
@@ -347,7 +347,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         assinatura, sem comprometer a privacidade.
       </p>
       <p>
-        Abra o <Link href="/tools/screen-recorder">Gravador de Tela do Pghpegh</Link>, clique em Iniciar,
+        Abra o <Link href="/tools/screen-recorder">Gravador de Tela do Gortsikner</Link>, clique em Iniciar,
         capture o que você precisa e baixe. Todo o processo, desde abrir a ferramenta até ter um
         arquivo WebM na sua área de trabalho, leva menos de dois minutos.
       </p>
@@ -372,7 +372,7 @@ ffmpeg -i recording.webm -c:v libx264 -c:a aac output.mp4`}</code></pre>
         <Link href="/tools/image-compression">Compressão de Imagem</Link> ·{" "}
         <Link href="/tools/bg-removal">Remoção de Fundo</Link> ·{" "}
         <Link href="/tools/image-converter">Conversor de Imagem</Link> ·{" "}
-        <Link href="/">Todas as Pghpegh</Link>
+        <Link href="/">Todas as Gortsikner</Link>
       </p>
       <ToolCTA slug="screen-recorder" variant="card" />
     </div>

@@ -79,7 +79,7 @@ export default function Content() {
         and the output carries a watermark unless you upgrade. Subtitle Studio has none of those,
         because none of the work happens on a server. Transcription, editing, styling, and the MP4
         burn all run on your own hardware — the same local-first approach behind every tool on{" "}
-        <a href="/">Pghpegh</a>, explained in{" "}
+        <a href="/">Gortsikner</a>, explained in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           why browser-based tools keep your data private
         </a>

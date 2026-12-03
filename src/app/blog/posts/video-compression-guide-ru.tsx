@@ -12,7 +12,7 @@ export default function Content() {
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
         Вы можете сжать любой видеофайл прямо сейчас с помощью{" "}
-        <a href="/tools/compress-video">видеокомпрессора Pghpegh</a> — бесплатно, без
+        <a href="/tools/compress-video">видеокомпрессора Gortsikner</a> — бесплатно, без
         регистрации, весь процесс выполняется локально в браузере. Ваши записи никуда не загружаются.
       </p>
 
@@ -203,7 +203,7 @@ export default function Content() {
       </ul>
       <p>
         Для быстрого сжатия без настройки полноценной среды редактирования{" "}
-        <a href="/tools/compress-video">видеокомпрессор Pghpegh</a> управляет настройками
+        <a href="/tools/compress-video">видеокомпрессор Gortsikner</a> управляет настройками
         за вас и обрабатывает всё в браузере — без загрузок, без ожидания, без стороннего
         доступа к вашим записям.
       </p>

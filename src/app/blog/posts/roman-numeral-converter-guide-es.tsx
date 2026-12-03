@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="roman-numeral" variant="inline" />
       <p>
         Si solo necesitas la respuesta, el{" "}
-        <a href="/tools/roman-numeral">Conversor de Números Romanos de Pghpegh</a> convierte
+        <a href="/tools/roman-numeral">Conversor de Números Romanos de Gortsikner</a> convierte
         números a numerales romanos y viceversa en tu navegador — gratuito, sin registro, nada
         subido. Sigue leyendo para entender cómo funciona realmente el sistema y poder verificar
         cualquier resultado tú mismo.
@@ -139,7 +139,7 @@ IV   =    4   (5 - 1)
       <p>
         Abre el <a href="/tools/roman-numeral">Conversor de Números Romanos</a> para traducir
         cualquier número en cualquier dirección — práctico para descifrar un año de copyright o
-        escribir un tatuaje, un título o una piedra angular. Mientras estás aquí, Pghpegh
+        escribir un tatuaje, un título o una piedra angular. Mientras estás aquí, Gortsikner
         también tiene una{" "}
         <a href="/tools/calculator">calculadora científica</a> y una{" "}
         <a href="/tools/percentage-calculator">calculadora de porcentajes</a> para las matemáticas

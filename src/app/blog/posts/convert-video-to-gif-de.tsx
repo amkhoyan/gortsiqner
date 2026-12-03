@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="video" variant="inline" />
       <p>
-        Das <a href="/tools/video">Pghpegh-Video-Tool</a> ermöglicht es Ihnen, einen Clip
+        Das <a href="/tools/video">Gortsikner-Video-Tool</a> ermöglicht es Ihnen, einen Clip
         direkt in Ihrem Browser in ein GIF umzuwandeln — kein Upload, kein Konto, kein Wasserzeichen.
         Dieser Leitfaden erklärt, wie es funktioniert, wie die Datei klein gehalten wird (GIFs
         wachsen schnell) und wann ein GIF die falsche Wahl ist.
@@ -77,7 +77,7 @@ export default function Content() {
         oder sensiblen Kontext zeigt, ist das ein echtes Risiko — und viele dieser Seiten fügen
         ein Wasserzeichen hinzu oder begrenzen die Länge. Browser-basierte Konvertierung verarbeitet
         den Clip auf Ihrer eigenen Hardware. Nichts wird hochgeladen, nichts gespeichert, und es
-        gibt kein Wasserzeichen. Es ist dasselbe Local-First-Prinzip, das jedem Pghpegh-Tool
+        gibt kein Wasserzeichen. Es ist dasselbe Local-First-Prinzip, das jedem Gortsikner-Tool
         zugrunde liegt, erklärt in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           warum browser-basierte Tools Ihre Daten privat halten

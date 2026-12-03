@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         Sie können den{" "}
-        <a href="/tools/timezone-converter">Pghpegh Zeitzonenrechner</a> verwenden — kostenlos,
+        <a href="/tools/timezone-converter">Gortsikner Zeitzonenrechner</a> verwenden — kostenlos,
         ohne Anmeldung, alles bleibt in Ihrem Browser.
       </p>
 
@@ -124,7 +124,7 @@ export default function Content() {
           <strong>Tools verwenden, die mehrere Zeitzonen gleichzeitig anzeigen.</strong> Eine
           Weltzeituhr, die UTC, die aktuelle Ortszeit jedes Teammitglieds und den Offset anzeigt,
           ermöglicht eine schnelle Überprüfung ohne Kopfrechnen. Der{" "}
-          <a href="/tools/timezone-converter">Pghpegh Zeitzonenrechner</a> ermöglicht den
+          <a href="/tools/timezone-converter">Gortsikner Zeitzonenrechner</a> ermöglicht den
           sofortigen Vergleich mehrerer Städte.
         </li>
         <li>

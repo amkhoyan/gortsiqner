@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="svg" variant="inline" />
       <p>
         Jede SVG-Datei können Sie mit dem{" "}
-        <a href="/tools/svg">Pghpegh SVG-Tool</a> anzeigen, prüfen und optimieren — kostenlos,
+        <a href="/tools/svg">Gortsikner SVG-Tool</a> anzeigen, prüfen und optimieren — kostenlos,
         ohne Anmeldung, alles läuft in Ihrem Browser.
       </p>
 
@@ -188,7 +188,7 @@ export default function Content() {
       </p>
       <p>
         Das{" "}
-        <a href="/tools/svg">Pghpegh SVG-Tool</a> wendet SVG-Optimierung in Ihrem Browser an
+        <a href="/tools/svg">Gortsikner SVG-Tool</a> wendet SVG-Optimierung in Ihrem Browser an
         und liefert Ihnen das optimierte Ergebnis, ohne Befehlszeilen-Tools installieren zu müssen.
       </p>
 
@@ -271,7 +271,7 @@ export default function Content() {
       </p>
       <p>
         Das{" "}
-        <a href="/tools/svg">Pghpegh SVG-Tool</a> kann SVG in der von Ihnen gewählten
+        <a href="/tools/svg">Gortsikner SVG-Tool</a> kann SVG in der von Ihnen gewählten
         Auflösung in PNG rendern und die Konvertierung im Browser durchführen, ohne Dateien auf einen
         Server hochzuladen. Nützlich, wenn Sie ein SVG aus einem Design-Tool haben und ein PNG für
         einen Kontext benötigen, der kein SVG akzeptiert.

@@ -20,7 +20,7 @@ export default function Content() {
       </p>
       <p>
         Kamu bisa menggunakan{" "}
-        <a href="/tools/loan-calculator">Pghpegh Loan Calculator</a> — gratis, tanpa daftar,
+        <a href="/tools/loan-calculator">Gortsikner Loan Calculator</a> — gratis, tanpa daftar,
         semua data tersimpan di browsermu.
       </p>
 
@@ -49,7 +49,7 @@ export default function Content() {
       </p>
       <p>
         Kamu tidak perlu menghitung ini secara manual.{" "}
-        <a href="/tools/loan-calculator">Pghpegh Loan Calculator</a> menangani rumus
+        <a href="/tools/loan-calculator">Gortsikner Loan Calculator</a> menangani rumus
         tersebut secara instan — tetapi memahami apa yang dilakukan rumus membantu kamu
         menginterpretasikan hasilnya dengan cerdas.
       </p>
@@ -200,7 +200,7 @@ export default function Content() {
       </p>
       <p>
         Hitung angka-angkanya sebelum refinansiasi.{" "}
-        <a href="/tools/loan-calculator">Pghpegh Loan Calculator</a> memungkinkan kamu
+        <a href="/tools/loan-calculator">Gortsikner Loan Calculator</a> memungkinkan kamu
         membandingkan skenario secara berdampingan — sesuaikan jangka waktu dan lihat dampak
         tepat pada total bunga yang dibayar sebelum membuat keputusan apa pun.
       </p>

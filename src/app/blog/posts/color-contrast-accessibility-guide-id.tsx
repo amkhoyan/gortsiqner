@@ -13,7 +13,7 @@ export default function Content() {
         web yang paling berdampak dan paling sering dilanggar, namun juga salah satu yang paling mudah
         diperbaiki begitu Anda memahami aturannya. Panduan ini menjelaskan standar, matematika, kesalahan
         umum, dan cara menggunakan{" "}
-        <a href="/tools/contrast-checker">Pghpegh Color Contrast Checker</a> untuk memverifikasi
+        <a href="/tools/contrast-checker">Gortsikner Color Contrast Checker</a> untuk memverifikasi
         pasangan warna apa pun secara instan di browser Anda.
       </p>
 
@@ -384,9 +384,9 @@ L = 0.2126 × R_linear + 0.7152 × G_linear + 0.0722 × B_linear`}
         <li>Siapa pun dalam kondisi kognitif yang terbebani — saat lelah atau terganggu, kontras tinggi mengurangi kesalahan membaca</li>
       </ul>
 
-      <h2>Cara Menggunakan Pghpegh Color Contrast Checker</h2>
+      <h2>Cara Menggunakan Gortsikner Color Contrast Checker</h2>
       <p>
-        <a href="/tools/contrast-checker">Pghpegh Color Contrast Checker</a> memudahkan
+        <a href="/tools/contrast-checker">Gortsikner Color Contrast Checker</a> memudahkan
         verifikasi kombinasi warna apa pun terhadap standar WCAG:
       </p>
       <ul>

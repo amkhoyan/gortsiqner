@@ -1,6 +1,6 @@
-# 🌶️ Պղպեղ (Pghpegh)
+# 🌶️ Գործիքներ (Gortsikner)
 
-**Pghpegh** is an Armenian-first fork of [BrowseryTools](https://github.com/aghyad97/browserytools)
+**Gortsikner** is an Armenian-first fork of [BrowseryTools](https://github.com/aghyad97/browserytools)
 by Aghyad, redesigned with a bright "spicy" look. Armenian (`hy`) is the default
 language; all other upstream languages remain available.
 

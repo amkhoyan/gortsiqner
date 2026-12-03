@@ -44,7 +44,7 @@
     "new": "Yeni",
     "addToFavorites": "Favorilere ekle",
     "removeFromFavorites": "Favorilerden çıkar",
-    "siteName": "Pghpegh",
+    "siteName": "Gortsikner",
     "siteTagline": "Tarayıcıda Çalışan Temel Üretkenlik Araçları",
     "siteDescription": "Üretkenlik için tarayıcıda çalışan temel araçlar. Sunucu yok. Tam gizlilik.",
     "modelDownloadSize": "Bu aracı ilk kullanışınızda {size} boyutunda bir yapay zeka modeli indirilir — sonrasında tarayıcınızda önbelleğe alınır."
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "Araçlarda ara...",
-    "logoAlt": "Pghpegh",
+    "logoAlt": "Gortsikner",
     "comingSoon": "Yakında",
     "noToolsFound": "Araç bulunamadı"
   },
@@ -74,8 +74,8 @@
     "starProject": "Projeye GitHub'da yıldız ver",
     "faq": {
       "title": "SSS",
-      "q1": "Pghpegh nedir?",
-      "a1": "Pghpegh; görseller, dosyalar, metin, ses ve video için ücretsiz, açık kaynaklı ve tarayıcıda çalışan araçlardan oluşan bir koleksiyondur — kayıt yok, sunucu yok.",
+      "q1": "Gortsikner nedir?",
+      "a1": "Gortsikner; görseller, dosyalar, metin, ses ve video için ücretsiz, açık kaynaklı ve tarayıcıda çalışan araçlardan oluşan bir koleksiyondur — kayıt yok, sunucu yok.",
       "q2": "Dosyalarım cihazımdan çıkıyor mu?",
       "a2": "Hayır. Tüm işlemler WebAssembly ve Web Worker gibi web API'leri kullanılarak tarayıcınızda yerel olarak yapılır. Dosyalarınız hiçbir sunucuya yüklenmez.",
       "q3": "Gerçekten ücretsiz mi?",
@@ -85,8 +85,8 @@
       "a4_link": "GitHub sayfamız",
       "q5": "Çevrimdışı çalışır mı?",
       "a5": "Birçok araç ilk yüklemeden sonra çalışmaya devam eder, ancak tam çevrimdışı destek tarayıcınızın önbelleğine bağlıdır. Bunu zaman içinde iyileştiriyoruz.",
-      "q6": "Pghpegh açık kaynak mı?",
-      "a6_pre": "Evet. Pghpegh tamamen açık kaynaktır. Kodu inceleyebilir, sorun bildirebilir ve katkıda bulunabilirsiniz:",
+      "q6": "Gortsikner açık kaynak mı?",
+      "a6_pre": "Evet. Gortsikner tamamen açık kaynaktır. Kodu inceleyebilir, sorun bildirebilir ve katkıda bulunabilirsiniz:",
       "a6_link": "GitHub deposu"
     }
   },
@@ -3633,7 +3633,7 @@
       "copiedToClipboard": "Panoya kopyalandı"
     },
     "Footer": {
-      "copyright": "© {year} Pghpegh. Tüm hakları saklıdır.",
+      "copyright": "© {year} Gortsikner. Tüm hakları saklıdır.",
       "source": "Kaynak kodu"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "Pghpegh Blog",
+    "blogTitle": "Gortsikner Blog",
     "backToTools": "Araçlara dön",
-    "footerNote": "Pghpegh'taki tüm araçlar tamamen tarayıcınızda çalışır — yükleme yok, hesap yok, reklam yok.",
+    "footerNote": "Gortsikner'taki tüm araçlar tamamen tarayıcınızda çalışır — yükleme yok, hesap yok, reklam yok.",
     "privacyTitle": "Tüm Verileriniz Cihazınızda Kalır",
-    "privacyDesc": "Pghpegh'taki her araç tamamen tarayıcınızda çalışır. Hiçbir dosya sunucuya yüklenmez. Hesap yok. Reklam yok. Sonsuza dek ücretsiz.",
+    "privacyDesc": "Gortsikner'taki her araç tamamen tarayıcınızda çalışır. Hiçbir dosya sunucuya yüklenmez. Hesap yok. Reklam yok. Sonsuza dek ücretsiz.",
     "exploreTools": "Tüm araçları keşfet →",
     "featured": "Öne çıkan",
     "allPosts": "Tüm yazılar",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "Herhangi bir dosyayı buraya bırakın",
     "dropSuggest": "Doğru araçla eşleştirelim — görseller cihazınızda sıkıştırılır.",
     "starLead": "{count}+ araç. Reklam yok, hesap yok, yükleme yok.",
-    "starBody": "Pghpegh ücretsiz ve öyle kalacak. Zamanınızı kazandırdıysa, en hızlı yardım GitHub'da yıldız vermek.",
+    "starBody": "Gortsikner ücretsiz ve öyle kalacak. Zamanınızı kazandırdıysa, en hızlı yardım GitHub'da yıldız vermek.",
     "starCta": "GitHub'da yıldız ver"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "Gizlilik Politikası",
-      "intro": "Pghpegh, dosyalarınızın cihazınızdan çıkması için hiçbir neden kalmayacak şekilde tasarlandı. Bu sayfa, bunun ne anlama geldiğini ve topladığımız az miktardaki veriyi sade bir dille açıklıyor.",
+      "intro": "Gortsikner, dosyalarınızın cihazınızdan çıkması için hiçbir neden kalmayacak şekilde tasarlandı. Bu sayfa, bunun ne anlama geldiğini ve topladığımız az miktardaki veriyi sade bir dille açıklıyor.",
       "noAccountsHeading": "Hesap yok, oturum açma yok",
       "noAccountsBody": "Kaydolmanız gereken bir şey yok. Adınızı, e-postanızı veya ödeme bilgilerinizi istemiyoruz ve hiçbir yerde sizin için bir profil oluşturmuyoruz.",
       "onDeviceHeading": "Dosyalarınız cihazınızdan çıkmaz",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "Kullanım Koşulları",
-      "intro": "Pghpegh ücretsiz bir yazılımdır. Kullanarak neyi kabul ettiğinizi burada bulabilirsiniz — ve çoğundan daha kısadır.",
+      "intro": "Gortsikner ücretsiz bir yazılımdır. Kullanarak neyi kabul ettiğinizi burada bulabilirsiniz — ve çoğundan daha kısadır.",
       "licenseHeading": "Açık kaynak lisansı",
       "licenseBody": "Kod, GNU Affero Genel Kamu Lisansı v3.0 (AGPL-3.0) ile lisanslanmıştır. Bu lisansın koşulları çerçevesinde kodu okumakta, çatallamakta ve kendi kopyanızı çalıştırmakta özgürsünüz.",
       "freeHeading": "Herkes için ücretsiz",
       "freeBody": "Her araç kişisel ve ticari projelerde ücretsiz olarak kullanılabilir. Ödeme duvarı yok, kullanım sınırı yok, iyi kısımları saklayan premium katman yok.",
       "warrantyHeading": "Garanti yok",
-      "warrantyBody": "Pghpegh olduğu gibi, hiçbir garanti verilmeden sunulur. Her aracı doğru ve güvenilir tutmak için çalışıyoruz, ancak önemli bir konuda sonuçlara güvenmeden önce onları doğrulamak sizin sorumluluğunuzdadır.",
+      "warrantyBody": "Gortsikner olduğu gibi, hiçbir garanti verilmeden sunulur. Her aracı doğru ve güvenilir tutmak için çalışıyoruz, ancak önemli bir konuda sonuçlara güvenmeden önce onları doğrulamak sizin sorumluluğunuzdadır.",
       "acceptableUseHeading": "Kabul edilebilir kullanım",
       "acceptableUseBody": "Araçları yasal amaçlarla kullanın. İşlediğiniz içerikten ve bu içeriğe uygulanan yasalara uymaktan siz sorumlusunuz.",
       "changesHeading": "Bu koşullardaki değişiklikler",
-      "changesBody": "Proje geliştikçe bu koşulları güncelleyebiliriz. Bir değişiklikten sonra Pghpegh'u kullanmaya devam etmeniz yeni koşulları kabul ettiğiniz anlamına gelir.",
+      "changesBody": "Proje geliştikçe bu koşulları güncelleyebiliriz. Bir değişiklikten sonra Gortsikner'u kullanmaya devam etmeniz yeni koşulları kabul ettiğiniz anlamına gelir.",
       "contactHeading": "Sorular",
       "contactBody": "Bu koşullarla ilgili sorularınızı bekleriz — bize GitHub'dan ulaşabilirsiniz."
     }
   },
   "Comparisons": {
     "sectionLabel": "Karşılaştırma",
-    "tableCaption": "{competitor} ile Pghpegh karşılaştırması",
+    "tableCaption": "{competitor} ile Gortsikner karşılaştırması",
     "colAspect": "Önemli olan",
-    "colUs": "Pghpegh",
+    "colUs": "Gortsikner",
     "colThem": "{competitor}",
-    "edgeUs": "Avantaj: Pghpegh",
+    "edgeUs": "Avantaj: Gortsikner",
     "edgeThem": "Avantaj: {competitor}",
     "edgeMixed": "İşe göre değişir",
     "theirEdgeTitle": "{competitor} hangi konularda gerçekten daha iyi",

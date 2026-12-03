@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="currency-converter" variant="inline" />
       <p>
         Você pode usar o{" "}
-        <a href="/tools/currency-converter">Pghpegh Conversor de Moedas</a> — gratuito, sem
+        <a href="/tools/currency-converter">Gortsikner Conversor de Moedas</a> — gratuito, sem
         cadastro, tudo fica no seu navegador — para verificar as taxas de mercado atuais antes de
         qualquer conversão.
       </p>
@@ -71,7 +71,7 @@ export default function Content() {
         <li>
           <strong>Taxa interbancária</strong> — A taxa real entre bancos. Disponível como
           referência em sites de dados financeiros e no{" "}
-          <a href="/tools/currency-converter">Pghpegh Conversor de Moedas</a>. Não
+          <a href="/tools/currency-converter">Gortsikner Conversor de Moedas</a>. Não
           disponível para transações de varejo, mas útil como parâmetro para medir quanto você
           está perdendo em qualquer conversão.
         </li>

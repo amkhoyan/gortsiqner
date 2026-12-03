@@ -59,7 +59,7 @@ export function generateToolMetadata(href: string): Metadata {
       url: toolUrl,
       title: seoTitle,
       description: seoDescription,
-      siteName: "Պղպեղ",
+      siteName: "Գործիքներ",
       // No `images` here on purpose: the file-based `opengraph-image.tsx`
       // at the tools route segment generates a per-tool branded image.
       // Hardcoding a static image would override that generated route.
@@ -121,7 +121,7 @@ export function generatePageMetadata(
       url: pageUrl,
       title: seoPageTitle,
       description: seoPageDescription,
-      siteName: "Պղպեղ",
+      siteName: "Գործիքներ",
       images: [
         {
           url: "/og-image.png",

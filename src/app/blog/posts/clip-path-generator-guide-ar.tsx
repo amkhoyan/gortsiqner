@@ -16,7 +16,7 @@ export default function Content() {
       <p>
         في هذا الدليل نشرح ما الذي تفعله <code>clip-path</code>، ونمرّ على كل دالّة شكل، ونعرض حالات
         استخدام واقعية بأكواد جاهزة للنسخ، ونوضّح كيف تبني أي شكل بصرياً باستخدام{" "}
-        <a href="/tools/clip-path-generator">مُنشئ clip-path في Pghpegh</a> عبر سحب النقاط بدلاً
+        <a href="/tools/clip-path-generator">مُنشئ clip-path في Gortsikner</a> عبر سحب النقاط بدلاً
         من كتابة الإحداثيات.
       </p>
 
@@ -114,7 +114,7 @@ clip-path: inset(10% 10% 10% 10% round 12%);`}</code></pre>
         <li><strong>تثبيت الإحداثيات بالبكسل.</strong> استخدم النِّسب المئوية ليتمدّد الشكل مع العنصر بدل أن ينكسر عند الأحجام المختلفة.</li>
       </ul>
 
-      <h2>استخدام مُنشئ clip-path في Pghpegh</h2>
+      <h2>استخدام مُنشئ clip-path في Gortsikner</h2>
       <p>
         يحوّل <a href="/tools/clip-path-generator">مُنشئ clip-path</a> حسابات الإحداثيات إلى تحكّم
         مباشر. إليك كيفية استخدامه:

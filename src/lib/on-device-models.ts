@@ -1,6 +1,6 @@
 /**
  * Real download sizes for the in-browser Transformers.js / ONNX models used
- * by Pghpegh' on-device AI tools (Task 6.3 — model size disclosure).
+ * by Gortsikner' on-device AI tools (Task 6.3 — model size disclosure).
  *
  * These tools silently pull tens to hundreds of MB on first use; on mobile
  * data that's a bounce and a real cost. This registry lets the UI show the

@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        Ferramentas baseadas no navegador, como as do <strong>Pghpegh</strong>, operam sob um princípio fundamentalmente diferente: <em>seus dados nunca saem do seu dispositivo</em>. Entender por que essa distinção importa pode proteger sua carreira, seu negócio e sua vida pessoal.
+        Ferramentas baseadas no navegador, como as do <strong>Gortsikner</strong>, operam sob um princípio fundamentalmente diferente: <em>seus dados nunca saem do seu dispositivo</em>. Entender por que essa distinção importa pode proteger sua carreira, seu negócio e sua vida pessoal.
       </p>
 
       <h2>O custo oculto das ferramentas de nuvem "gratuitas"</h2>
@@ -53,15 +53,15 @@ export default function Content() {
         Ferramentas "gratuitas" precisam ganhar dinheiro de alguma forma. Quando o produto é gratuito, muitas vezes você é o produto. Os dados do usuário — incluindo metadados sobre os arquivos que você envia, a frequência das suas visitas e até o conteúdo dos seus documentos — podem ser vendidos a corretores de dados, usados para publicidade direcionada ou licenciados a empresas de pesquisa.
       </p>
 
-      <h2>Como o Pghpegh é diferente: tudo roda no seu navegador</h2>
+      <h2>Como o Gortsikner é diferente: tudo roda no seu navegador</h2>
 
       <p>
-        O Pghpegh é construído em torno de um único princípio arquitetural: <strong>zero processamento no servidor</strong>. Cada cálculo acontece dentro do seu navegador usando JavaScript, Web APIs e WebAssembly. Quando você usa uma ferramenta do Pghpegh, o único servidor envolvido é aquele que inicialmente entrega o código da página web — depois disso, o seu navegador faz todo o trabalho.
+        O Gortsikner é construído em torno de um único princípio arquitetural: <strong>zero processamento no servidor</strong>. Cada cálculo acontece dentro do seu navegador usando JavaScript, Web APIs e WebAssembly. Quando você usa uma ferramenta do Gortsikner, o único servidor envolvido é aquele que inicialmente entrega o código da página web — depois disso, o seu navegador faz todo o trabalho.
       </p>
 
       {/* Visual comparison */}
       <div style={{margin: "32px 0"}}>
-        <h3>Ferramenta de nuvem vs. Pghpegh: o que realmente acontece</h3>
+        <h3>Ferramenta de nuvem vs. Gortsikner: o que realmente acontece</h3>
 
         <div style={{display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginTop: "16px"}}>
           {/* Cloud Tool column */}
@@ -81,11 +81,11 @@ export default function Content() {
             </ol>
           </div>
 
-          {/* Pghpegh column */}
+          {/* Gortsikner column */}
           <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "12px", padding: "20px"}}>
             <div style={{fontWeight: "700", color: "#16a34a", marginBottom: "12px", display: "flex", alignItems: "center", gap: "8px"}}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              Pghpegh
+              Gortsikner
             </div>
             <ol style={{margin: 0, paddingLeft: "18px", fontSize: "14px", lineHeight: "1.8"}}>
               <li>Você abre uma ferramenta no seu navegador</li>
@@ -103,13 +103,13 @@ export default function Content() {
       <h2>A tecnologia por trás do processamento local</h2>
 
       <p>
-        Ferramentas de navegador com privacidade em primeiro lugar só são possíveis graças aos avanços significativos nos recursos dos navegadores web ao longo da última década. Veja como o Pghpegh aproveita essas tecnologias:
+        Ferramentas de navegador com privacidade em primeiro lugar só são possíveis graças aos avanços significativos nos recursos dos navegadores web ao longo da última década. Veja como o Gortsikner aproveita essas tecnologias:
       </p>
 
       <h3>Remoção de fundo: modelo de machine learning ONNX rodando localmente</h3>
 
       <p>
-        Remover o fundo de uma foto tradicionalmente exigia enviar sua imagem para um serviço de IA na nuvem, como o Remove.bg. A <Link href="/tools/bg-removal">ferramenta de remoção de fundo</Link> do Pghpegh roda um modelo ONNX (Open Neural Network Exchange) comprimido diretamente dentro do seu navegador usando o ONNX Runtime for Web. Sua foto é processada por uma rede neural rodando na sua própria máquina — nenhum pixel é transmitido a lugar nenhum.
+        Remover o fundo de uma foto tradicionalmente exigia enviar sua imagem para um serviço de IA na nuvem, como o Remove.bg. A <Link href="/tools/bg-removal">ferramenta de remoção de fundo</Link> do Gortsikner roda um modelo ONNX (Open Neural Network Exchange) comprimido diretamente dentro do seu navegador usando o ONNX Runtime for Web. Sua foto é processada por uma rede neural rodando na sua própria máquina — nenhum pixel é transmitido a lugar nenhum.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -119,7 +119,7 @@ export default function Content() {
       <h3>Geração de senhas: Web Crypto API</h3>
 
       <p>
-        Quando você usa o <Link href="/tools/password-generator">gerador de senhas</Link>, o Pghpegh chama <code>crypto.getRandomValues()</code> — uma API nativa do navegador respaldada pelo gerador de números pseudoaleatórios criptograficamente seguro (CSPRNG) do sistema operacional. Essa é a mesma fonte de entropia usada pelos sistemas operacionais para chaves criptográficas. A senha gerada é computada inteiramente na memória e exibida para você. Ela nunca é enviada a lugar nenhum.
+        Quando você usa o <Link href="/tools/password-generator">gerador de senhas</Link>, o Gortsikner chama <code>crypto.getRandomValues()</code> — uma API nativa do navegador respaldada pelo gerador de números pseudoaleatórios criptograficamente seguro (CSPRNG) do sistema operacional. Essa é a mesma fonte de entropia usada pelos sistemas operacionais para chaves criptográficas. A senha gerada é computada inteiramente na memória e exibida para você. Ela nunca é enviada a lugar nenhum.
       </p>
 
       <h3>Hashing: SubtleCrypto da Web Crypto API</h3>
@@ -143,7 +143,7 @@ export default function Content() {
             <tr style={{background: "rgba(99,102,241,0.1)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700"}}>Recurso</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#ef4444"}}>Ferramenta de nuvem</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Pghpegh</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Gortsikner</th>
             </tr>
           </thead>
           <tbody>
@@ -201,25 +201,25 @@ export default function Content() {
       <h3>"Essa abordagem realmente funciona para tarefas de IA como remoção de fundo?"</h3>
 
       <p>
-        Sim. O ONNX Runtime for Web e o TensorFlow.js tornaram possível rodar redes neurais sofisticadas localmente. A aceleração por WebGPU (disponível em versões recentes do Chrome e do Firefox) pode acelerar drasticamente a inferência dos modelos. A qualidade da remoção de fundo local do Pghpegh iguala a de muitos serviços de nuvem justamente porque o modelo subjacente é o mesmo — apenas o ambiente de execução difere.
+        Sim. O ONNX Runtime for Web e o TensorFlow.js tornaram possível rodar redes neurais sofisticadas localmente. A aceleração por WebGPU (disponível em versões recentes do Chrome e do Firefox) pode acelerar drasticamente a inferência dos modelos. A qualidade da remoção de fundo local do Gortsikner iguala a de muitos serviços de nuvem justamente porque o modelo subjacente é o mesmo — apenas o ambiente de execução difere.
       </p>
 
       <h3>"Como sei que os dados não estão sendo enviados secretamente?"</h3>
 
       <p>
-        Você mesmo pode verificar isso. Abra as Ferramentas de Desenvolvedor do seu navegador (F12), vá até a aba Network e observe as requisições enquanto usa qualquer ferramenta do Pghpegh. Você não verá nenhuma requisição de saída contendo os seus dados. Essa transparência é algo que nenhum serviço de nuvem de código fechado pode oferecer.
+        Você mesmo pode verificar isso. Abra as Ferramentas de Desenvolvedor do seu navegador (F12), vá até a aba Network e observe as requisições enquanto usa qualquer ferramenta do Gortsikner. Você não verá nenhuma requisição de saída contendo os seus dados. Essa transparência é algo que nenhum serviço de nuvem de código fechado pode oferecer.
       </p>
 
-      <h2>Uma observação sobre as próprias práticas de dados do Pghpegh</h2>
+      <h2>Uma observação sobre as próprias práticas de dados do Gortsikner</h2>
 
       <p>
-        O Pghpegh não usa contas de usuário, não usa cookies para rastreamento e não usa análises de terceiros que recebam os dados dos seus arquivos. O site usa logs de acesso padrão do servidor web (como qualquer site) e pode usar análises que respeitam a privacidade para entender o tráfego agregado — mas o conteúdo do seu trabalho, arquivos, senhas e documentos nunca toca um servidor do Pghpegh. Nunca.
+        O Gortsikner não usa contas de usuário, não usa cookies para rastreamento e não usa análises de terceiros que recebam os dados dos seus arquivos. O site usa logs de acesso padrão do servidor web (como qualquer site) e pode usar análises que respeitam a privacidade para entender o tráfego agregado — mas o conteúdo do seu trabalho, arquivos, senhas e documentos nunca toca um servidor do Gortsikner. Nunca.
       </p>
 
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1))", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>🔒</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Experimente o Pghpegh — Seus dados ficam com você</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Experimente o Gortsikner — Seus dados ficam com você</h2>
         <p style={{margin: "0 0 20px", color: "inherit", opacity: 0.8, maxWidth: "480px", marginLeft: "auto", marginRight: "auto"}}>
           Mais de 70 ferramentas gratuitas — editores de imagem, utilitários para desenvolvedores, ferramentas de texto, conversores e muito mais — todas rodando 100% no seu navegador. Sem cadastro. Sem envios. Sem anúncios.
         </p>

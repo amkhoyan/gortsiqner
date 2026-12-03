@@ -36,7 +36,7 @@ function buildLlmsTxt(): string {
     touchesNetwork(dataProfileFor(t.href.replace(/^\/tools\//, ""))),
   ).length;
 
-  lines.push("# Pghpegh");
+  lines.push("# Gortsikner");
   lines.push("");
   lines.push(
     `> Free, fast, privacy-first browser tools. ${catalog.length} tools for image, video, audio, text, developer, AI, calculator, and everyday-utility tasks — no sign-up, nothing to install.`,

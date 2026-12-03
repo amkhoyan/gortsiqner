@@ -298,9 +298,9 @@ export default function Content() {
         jeder Situation, in der man offline sein könnte.
       </p>
 
-      <h2>So funktioniert der Pghpegh Gewohnheits-Tracker</h2>
+      <h2>So funktioniert der Gortsikner Gewohnheits-Tracker</h2>
       <p>
-        Der <a href="/tools/habit-tracker">Pghpegh Gewohnheits-Tracker</a> ist nach den
+        Der <a href="/tools/habit-tracker">Gortsikner Gewohnheits-Tracker</a> ist nach den
         obigen Prinzipien gestaltet – einfach genug, dass man ihn tatsächlich benutzt,
         funktionsreich genug, dass er alles bietet, was ein Gewohnheits-Tracker braucht.
       </p>
@@ -336,7 +336,7 @@ export default function Content() {
       </ul>
 
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Ihre Gewohnheitsdaten verlassen Ihr Gerät nie.</strong> Der Pghpegh
+        <strong>Ihre Gewohnheitsdaten verlassen Ihr Gerät nie.</strong> Der Gortsikner
         Gewohnheits-Tracker speichert alles im localStorage des Browsers. Nichts wird an einen
         Server gesendet, kein Konto ist erforderlich, und niemand – auch wir nicht – kann sehen,
         welche Gewohnheiten Sie verfolgen. Ihre privaten Routinen bleiben privat.

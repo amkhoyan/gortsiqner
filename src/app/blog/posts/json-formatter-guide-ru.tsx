@@ -15,7 +15,7 @@ export default function Content() {
         Это руководство охватывает всё: от основ синтаксиса JSON до отладки распространённых
         ошибок парсинга, стратегий форматирования и работы с глубоко вложенными структурами.
         Вставьте любой JSON в{" "}
-        <a href="/tools/json-formatter">JSON Formatter Pghpegh</a> — он мгновенно
+        <a href="/tools/json-formatter">JSON Formatter Gortsikner</a> — он мгновенно
         валидирует и красиво форматирует его. Бесплатно, без регистрации, всё остаётся в браузере.
       </p>
 
@@ -117,7 +117,7 @@ export default function Content() {
       <p>
         В JavaScript: <code>JSON.stringify(data, null, 2)</code> форматирует с 2-пробельным
         отступом. <code>JSON.stringify(data)</code> минифицирует.{" "}
-        <a href="/tools/json-formatter">JSON Formatter Pghpegh</a> умеет и то и другое —
+        <a href="/tools/json-formatter">JSON Formatter Gortsikner</a> умеет и то и другое —
         вставьте JSON и мгновенно переключайтесь между красивым и минифицированным видами.
       </p>
 
@@ -205,7 +205,7 @@ curl https://api.example.com/users | jq '.[] | select(.active == true) | .name'`
         комментариев, никаких завершающих запятых — ограничения невелики, а формат однозначен.
         Когда что-то идёт не так, это почти всегда одна из нескольких предсказуемых синтаксических
         ошибок. Вставьте сломанный JSON в{" "}
-        <a href="/tools/json-formatter">JSON Formatter Pghpegh</a> — ошибка сразу станет
+        <a href="/tools/json-formatter">JSON Formatter Gortsikner</a> — ошибка сразу станет
         видна с указанием точной позиции.
       </p>
       <ToolCTA slug="json-formatter" variant="card" />

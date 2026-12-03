@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="http-status" variant="inline" />
       <p>
         Вы можете найти любой HTTP-код состояния с помощью{" "}
-        <a href="/tools/http-status">справочника HTTP-кодов состояния Pghpegh</a> — бесплатно,
+        <a href="/tools/http-status">справочника HTTP-кодов состояния Gortsikner</a> — бесплатно,
         без регистрации, всё работает в браузере.
       </p>
 
@@ -179,7 +179,7 @@ Authorization: Bearer <действительный-токен-обычного-
       </p>
       <p>
         Если вы встретили незнакомый код состояния,{" "}
-        <a href="/tools/http-status">справочник HTTP-кодов состояния Pghpegh</a> даёт вам
+        <a href="/tools/http-status">справочник HTTP-кодов состояния Gortsikner</a> даёт вам
         официальное описание, RFC-источник и заметки о типичном использовании — без необходимости
         покидать вкладку браузера.
       </p>

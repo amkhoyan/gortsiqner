@@ -12,7 +12,7 @@ export default function Content() {
       </p>
 
       <p>
-        Browserbasierte Tools wie die auf <strong>Pghpegh</strong> arbeiten nach einem grundlegend
+        Browserbasierte Tools wie die auf <strong>Gortsikner</strong> arbeiten nach einem grundlegend
         anderen Prinzip: <em>Ihre Daten verlassen niemals Ihr Gerät</em>. Zu verstehen, warum dieser
         Unterschied wichtig ist, könnte Ihre Karriere, Ihr Unternehmen und Ihr Privatleben schützen.
       </p>
@@ -79,19 +79,19 @@ export default function Content() {
         Werbung verwendet oder an Forschungsunternehmen lizenziert werden.
       </p>
 
-      <h2>Wie Pghpegh anders ist: Alles läuft in Ihrem Browser</h2>
+      <h2>Wie Gortsikner anders ist: Alles läuft in Ihrem Browser</h2>
 
       <p>
-        Pghpegh ist um ein einziges Architekturprinzip herum aufgebaut: <strong>keine
+        Gortsikner ist um ein einziges Architekturprinzip herum aufgebaut: <strong>keine
         Serververarbeitung</strong>. Jede Berechnung geschieht innerhalb Ihres Browsers mithilfe von
-        JavaScript, Web-APIs und WebAssembly. Wenn Sie ein Pghpegh-Tool verwenden, ist der einzige
+        JavaScript, Web-APIs und WebAssembly. Wenn Sie ein Gortsikner-Tool verwenden, ist der einzige
         beteiligte Server derjenige, der zunächst den Webseiten-Code ausliefert – danach erledigt Ihr Browser
         die gesamte Arbeit.
       </p>
 
       {/* Visual comparison */}
       <div style={{margin: "32px 0"}}>
-        <h3>Cloud-Tool vs. Pghpegh: Was tatsächlich passiert</h3>
+        <h3>Cloud-Tool vs. Gortsikner: Was tatsächlich passiert</h3>
 
         <div style={{display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginTop: "16px"}}>
           {/* Cloud Tool column */}
@@ -111,11 +111,11 @@ export default function Content() {
             </ol>
           </div>
 
-          {/* Pghpegh column */}
+          {/* Gortsikner column */}
           <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "12px", padding: "20px"}}>
             <div style={{fontWeight: "700", color: "#16a34a", marginBottom: "12px", display: "flex", alignItems: "center", gap: "8px"}}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              Pghpegh
+              Gortsikner
             </div>
             <ol style={{margin: 0, paddingLeft: "18px", fontSize: "14px", lineHeight: "1.8"}}>
               <li>Sie öffnen ein Tool in Ihrem Browser</li>
@@ -134,7 +134,7 @@ export default function Content() {
 
       <p>
         Datenschutzorientierte Browser-Tools sind nur dank erheblicher Fortschritte bei den Fähigkeiten von
-        Webbrowsern im letzten Jahrzehnt möglich. So nutzt Pghpegh diese Technologien:
+        Webbrowsern im letzten Jahrzehnt möglich. So nutzt Gortsikner diese Technologien:
       </p>
 
       <h3>Hintergrundentfernung: ONNX-Machine-Learning-Modell, lokal ausgeführt</h3>
@@ -142,7 +142,7 @@ export default function Content() {
       <p>
         Den Hintergrund aus einem Foto zu entfernen, erforderte traditionell das Senden Ihres Bildes an einen
         Cloud-KI-Dienst wie Remove.bg. Das <Link href="/tools/bg-removal">Hintergrundentfernungs-Tool</Link>
-        {" "}von Pghpegh führt ein komprimiertes ONNX-Modell (Open Neural Network Exchange) direkt in
+        {" "}von Gortsikner führt ein komprimiertes ONNX-Modell (Open Neural Network Exchange) direkt in
         Ihrem Browser mithilfe der ONNX Runtime for Web aus. Ihr Foto wird von einem neuronalen Netz
         verarbeitet, das auf Ihrer eigenen Maschine läuft – es werden niemals Pixel irgendwohin übertragen.
       </p>
@@ -158,7 +158,7 @@ export default function Content() {
 
       <p>
         Wenn Sie den <Link href="/tools/password-generator">Passwortgenerator</Link> verwenden, ruft
-        Pghpegh <code>crypto.getRandomValues()</code> auf – eine browsereigene API, die durch den
+        Gortsikner <code>crypto.getRandomValues()</code> auf – eine browsereigene API, die durch den
         kryptografisch sicheren Pseudozufallszahlengenerator (CSPRNG) des Betriebssystems gestützt wird. Das
         ist dieselbe Entropiequelle, die Betriebssysteme für kryptografische Schlüssel verwenden. Das
         generierte Passwort wird vollständig im Speicher berechnet und Ihnen angezeigt. Es wird niemals
@@ -192,7 +192,7 @@ export default function Content() {
             <tr style={{background: "rgba(99,102,241,0.1)"}}>
               <th style={{padding: "12px 16px", textAlign: "left", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700"}}>Funktion</th>
               <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#ef4444"}}>Cloud-Tool</th>
-              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Pghpegh</th>
+              <th style={{padding: "12px 16px", textAlign: "center", borderBottom: "2px solid rgba(99,102,241,0.3)", fontWeight: "700", color: "#16a34a"}}>Gortsikner</th>
             </tr>
           </thead>
           <tbody>
@@ -267,7 +267,7 @@ export default function Content() {
         Ja. ONNX Runtime for Web und TensorFlow.js haben es möglich gemacht, anspruchsvolle neuronale Netze
         lokal auszuführen. Die WebGPU-Beschleunigung (verfügbar in aktuellen Chrome- und Firefox-Versionen)
         kann die Modellinferenz dramatisch beschleunigen. Die Qualität der lokalen Hintergrundentfernung von
-        Pghpegh kommt vielen Cloud-Diensten gerade deshalb gleich, weil das zugrunde liegende Modell
+        Gortsikner kommt vielen Cloud-Diensten gerade deshalb gleich, weil das zugrunde liegende Modell
         dasselbe ist – nur die Ausführungsumgebung unterscheidet sich.
       </p>
 
@@ -275,25 +275,25 @@ export default function Content() {
 
       <p>
         Das können Sie selbst überprüfen. Öffnen Sie die Entwicklertools Ihres Browsers (F12), navigieren Sie
-        zum Netzwerk-Tab und beobachten Sie die Anfragen, während Sie ein beliebiges Pghpegh-Tool
+        zum Netzwerk-Tab und beobachten Sie die Anfragen, während Sie ein beliebiges Gortsikner-Tool
         verwenden. Sie werden keine ausgehenden Anfragen sehen, die Ihre Daten enthalten. Diese Transparenz
         kann kein Closed-Source-Cloud-Dienst bieten.
       </p>
 
-      <h2>Eine Anmerkung zu Pghpegh' eigenem Datenumgang</h2>
+      <h2>Eine Anmerkung zu Gortsikner' eigenem Datenumgang</h2>
 
       <p>
-        Pghpegh verwendet keine Benutzerkonten, keine Cookies zum Tracking und keine Analysetools von
+        Gortsikner verwendet keine Benutzerkonten, keine Cookies zum Tracking und keine Analysetools von
         Drittanbietern, die Ihre Dateidaten erhalten. Die Website verwendet standardmäßige
         Webserver-Zugriffsprotokolle (wie jede Website) und nutzt möglicherweise datenschutzfreundliche
         Analysen, um aggregierten Traffic zu verstehen – aber der Inhalt Ihrer Arbeit, Dateien, Passwörter und
-        Dokumente berührt niemals einen Pghpegh-Server. Niemals.
+        Dokumente berührt niemals einen Gortsikner-Server. Niemals.
       </p>
 
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1))", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>🔒</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Probieren Sie Pghpegh – Ihre Daten bleiben bei Ihnen</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Probieren Sie Gortsikner – Ihre Daten bleiben bei Ihnen</h2>
         <p style={{margin: "0 0 20px", color: "inherit", opacity: 0.8, maxWidth: "480px", marginLeft: "auto", marginRight: "auto"}}>
           Über 70 kostenlose Tools – Bildeditoren, Entwickler-Werkzeuge, Text-Tools, Konverter und mehr – alle
           laufen zu 100 % in Ihrem Browser. Keine Anmeldung. Keine Uploads. Keine Werbung.

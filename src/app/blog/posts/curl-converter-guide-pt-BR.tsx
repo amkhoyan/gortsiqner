@@ -15,7 +15,7 @@ export default function Content() {
         Essa tradução é tediosa e propensa a erros. Cabeçalhos, esquemas de autenticação, corpos
         de requisição e codificação de URL precisam ser mapeados para as chamadas de método
         corretas na linguagem certa. O{" "}
-        <a href="/tools/curl-converter">Conversor de cURL do Pghpegh</a> faz isso
+        <a href="/tools/curl-converter">Conversor de cURL do Gortsikner</a> faz isso
         automaticamente — cole um comando cURL e obtenha o código equivalente em JavaScript fetch,
         Python requests, Node.js axios e mais. Gratuito, sem cadastro, tudo fica no seu navegador.
       </p>
@@ -176,7 +176,7 @@ const data = response.data;`}
         Isso é inestimável para depuração: se a requisição do navegador funciona, mas a requisição
         do seu código falha, cole ambas em um diff e encontre a diferença no cabeçalho ou no corpo.
         Você também pode colar o cURL copiado diretamente no{" "}
-        <a href="/tools/curl-converter">Conversor de cURL do Pghpegh</a> para obter o código
+        <a href="/tools/curl-converter">Conversor de cURL do Gortsikner</a> para obter o código
         equivalente na sua linguagem preferida — o conversor lida com todo o escape, citação e
         tradução de flags automaticamente.
       </p>
@@ -188,7 +188,7 @@ const data = response.data;`}
         Aprender a ler cURL fluentemente — e a traduzi-lo com precisão para qualquer linguagem
         em que você está trabalhando — é uma habilidade prática que rende dividendos toda vez
         que você integra uma nova API. Pule a tradução manual tediosa e use o{" "}
-        <a href="/tools/curl-converter">Conversor de cURL do Pghpegh</a> para obter código
+        <a href="/tools/curl-converter">Conversor de cURL do Gortsikner</a> para obter código
         limpo e executável em segundos.
       </p>
       <ToolCTA slug="curl-converter" variant="card" />

@@ -44,7 +44,7 @@
     "new": "Neu",
     "addToFavorites": "Zu Favoriten hinzufügen",
     "removeFromFavorites": "Aus Favoriten entfernen",
-    "siteName": "Pghpegh",
+    "siteName": "Gortsikner",
     "siteTagline": "Unverzichtbare browserbasierte Produktivitätstools",
     "siteDescription": "Unverzichtbare browserbasierte Tools für mehr Produktivität. Keine Server. Volle Privatsphäre.",
     "modelDownloadSize": "Lädt beim ersten Einsatz dieses Tools ein {size} großes KI-Modell herunter — danach im Browser zwischengespeichert."
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "Tools suchen …",
-    "logoAlt": "Pghpegh",
+    "logoAlt": "Gortsikner",
     "comingSoon": "Demnächst verfügbar",
     "noToolsFound": "Keine Tools gefunden"
   },
@@ -74,8 +74,8 @@
     "starProject": "Projekt auf GitHub mit Stern markieren",
     "faq": {
       "title": "FAQ",
-      "q1": "Was ist Pghpegh?",
-      "a1": "Pghpegh ist eine Sammlung kostenloser, quelloffener, browserbasierter Werkzeuge für Bilder, Dateien, Text, Audio/Video und mehr – ohne Anmeldung, ohne Server.",
+      "q1": "Was ist Gortsikner?",
+      "a1": "Gortsikner ist eine Sammlung kostenloser, quelloffener, browserbasierter Werkzeuge für Bilder, Dateien, Text, Audio/Video und mehr – ohne Anmeldung, ohne Server.",
       "q2": "Verlassen meine Dateien mein Gerät?",
       "a2": "Nein. Die gesamte Verarbeitung erfolgt lokal in deinem Browser über Web-APIs wie WebAssembly und Web Workers. Deine Dateien werden nicht auf einen Server hochgeladen.",
       "q3": "Ist es wirklich kostenlos?",
@@ -85,8 +85,8 @@
       "a4_link": "GitHub-Seite",
       "q5": "Funktioniert es offline?",
       "a5": "Viele Tools funktionieren nach dem ersten Laden weiter, doch die volle Offline-Unterstützung hängt vom Caching deines Browsers ab. Wir verbessern dies kontinuierlich.",
-      "q6": "Ist Pghpegh quelloffen?",
-      "a6_pre": "Ja. Pghpegh ist vollständig quelloffen. Du kannst den Code einsehen, Probleme melden und mitwirken in unserem",
+      "q6": "Ist Gortsikner quelloffen?",
+      "a6_pre": "Ja. Gortsikner ist vollständig quelloffen. Du kannst den Code einsehen, Probleme melden und mitwirken in unserem",
       "a6_link": "GitHub-Repo"
     }
   },
@@ -3589,7 +3589,7 @@
       "copiedToClipboard": "In die Zwischenablage kopiert"
     },
     "Footer": {
-      "copyright": "© {year} Pghpegh. Alle Rechte vorbehalten.",
+      "copyright": "© {year} Gortsikner. Alle Rechte vorbehalten.",
       "source": "Quellcode"
     },
     "SvgPngConverter": {
@@ -5290,11 +5290,11 @@
     }
   },
   "Blog": {
-    "blogTitle": "Pghpegh-Blog",
+    "blogTitle": "Gortsikner-Blog",
     "backToTools": "Zurück zu den Tools",
-    "footerNote": "Alle Tools bei Pghpegh laufen vollständig in deinem Browser – keine Uploads, keine Konten, keine Werbung.",
+    "footerNote": "Alle Tools bei Gortsikner laufen vollständig in deinem Browser – keine Uploads, keine Konten, keine Werbung.",
     "privacyTitle": "Alle deine Daten bleiben auf deinem Gerät",
-    "privacyDesc": "Jedes Tool bei Pghpegh läuft vollständig in deinem Browser. Es werden keine Dateien auf einen Server hochgeladen. Keine Konten. Keine Werbung. Für immer kostenlos.",
+    "privacyDesc": "Jedes Tool bei Gortsikner läuft vollständig in deinem Browser. Es werden keine Dateien auf einen Server hochgeladen. Keine Konten. Keine Werbung. Für immer kostenlos.",
     "exploreTools": "Alle Tools entdecken →",
     "featured": "Empfohlen",
     "allPosts": "Alle Beiträge",
@@ -5360,7 +5360,7 @@
     "dropAnyFile": "Beliebige Datei hier ablegen",
     "dropSuggest": "Wir schlagen dir das passende Tool vor — Bilder werden direkt auf deinem Gerät komprimiert.",
     "starLead": "{count}+ Tools. Keine Werbung, kein Konto, nichts hochgeladen.",
-    "starBody": "Pghpegh ist kostenlos und bleibt es. Wenn es dir Zeit gespart hat, hilft ein Stern auf GitHub am schnellsten.",
+    "starBody": "Gortsikner ist kostenlos und bleibt es. Wenn es dir Zeit gespart hat, hilft ein Stern auf GitHub am schnellsten.",
     "starCta": "Stern auf GitHub geben"
   },
   "Template": {
@@ -5393,7 +5393,7 @@
     },
     "privacy": {
       "title": "Datenschutzerklärung",
-      "intro": "Pghpegh ist so gebaut, dass deine Dateien nie einen Grund haben, dein Gerät zu verlassen. Diese Seite erklärt in einfachen Worten, was das bedeutet und wie wenig wir tatsächlich erheben.",
+      "intro": "Gortsikner ist so gebaut, dass deine Dateien nie einen Grund haben, dein Gerät zu verlassen. Diese Seite erklärt in einfachen Worten, was das bedeutet und wie wenig wir tatsächlich erheben.",
       "noAccountsHeading": "Keine Konten, kein Login",
       "noAccountsBody": "Es gibt nichts zu registrieren. Wir fragen weder nach deinem Namen noch nach E-Mail oder Zahlungsdaten, und wir legen nirgendwo ein Profil von dir an.",
       "onDeviceHeading": "Deine Dateien verlassen nie dein Gerät",
@@ -5411,28 +5411,28 @@
     },
     "terms": {
       "title": "Nutzungsbedingungen",
-      "intro": "Pghpegh ist freie Software. Mit der Nutzung stimmst du Folgendem zu — und es ist kürzer, als du denkst.",
+      "intro": "Gortsikner ist freie Software. Mit der Nutzung stimmst du Folgendem zu — und es ist kürzer, als du denkst.",
       "licenseHeading": "Open-Source-Lizenz",
       "licenseBody": "Der Code steht unter der GNU Affero General Public License v3.0 (AGPL-3.0). Du darfst ihn lesen, forken und eine eigene Kopie betreiben, im Rahmen der Bedingungen dieser Lizenz.",
       "freeHeading": "Kostenlos für alle",
       "freeBody": "Jedes Tool ist kostenlos nutzbar, für private wie kommerzielle Projekte gleichermaßen. Keine Paywall, keine Nutzungsgrenzen, keine Premium-Stufe, die die guten Funktionen versteckt.",
       "warrantyHeading": "Keine Gewährleistung",
-      "warrantyBody": "Pghpegh wird ohne jegliche Gewährleistung bereitgestellt. Wir achten darauf, dass jedes Tool korrekt und zuverlässig arbeitet, aber du bist selbst dafür verantwortlich, Ergebnisse zu prüfen, bevor du dich bei etwas Wichtigem darauf verlässt.",
+      "warrantyBody": "Gortsikner wird ohne jegliche Gewährleistung bereitgestellt. Wir achten darauf, dass jedes Tool korrekt und zuverlässig arbeitet, aber du bist selbst dafür verantwortlich, Ergebnisse zu prüfen, bevor du dich bei etwas Wichtigem darauf verlässt.",
       "acceptableUseHeading": "Zulässige Nutzung",
       "acceptableUseBody": "Nutze die Tools für legale Zwecke. Du bist verantwortlich für den Inhalt, den du bearbeitest, und für die Einhaltung aller dafür geltenden Gesetze.",
       "changesHeading": "Änderungen dieser Bedingungen",
-      "changesBody": "Wir aktualisieren diese Bedingungen möglicherweise, während sich das Projekt weiterentwickelt. Nutzt du Pghpegh nach einer Änderung weiter, akzeptierst du die neuen Bedingungen.",
+      "changesBody": "Wir aktualisieren diese Bedingungen möglicherweise, während sich das Projekt weiterentwickelt. Nutzt du Gortsikner nach einer Änderung weiter, akzeptierst du die neuen Bedingungen.",
       "contactHeading": "Fragen",
       "contactBody": "Fragen zu diesen Bedingungen sind willkommen — erreiche uns über GitHub."
     }
   },
   "Comparisons": {
     "sectionLabel": "Vergleich",
-    "tableCaption": "{competitor} im Vergleich zu Pghpegh",
+    "tableCaption": "{competitor} im Vergleich zu Gortsikner",
     "colAspect": "Worauf es ankommt",
-    "colUs": "Pghpegh",
+    "colUs": "Gortsikner",
     "colThem": "{competitor}",
-    "edgeUs": "Vorteil: Pghpegh",
+    "edgeUs": "Vorteil: Gortsikner",
     "edgeThem": "Vorteil: {competitor}",
     "edgeMixed": "Hängt von der Aufgabe ab",
     "theirEdgeTitle": "Worin {competitor} wirklich besser ist",

@@ -9,7 +9,7 @@ export default function Content() {
       </p>
 
       <p>
-        O <strong>Pghpegh</strong> consolida os utilitários para desenvolvedores mais essenciais em uma única suíte rápida e com privacidade em primeiro lugar. Tudo roda localmente no seu navegador. Sem envios. Sem chaves de API. Sem limites de requisições. Este guia percorre cada ferramenta e mostra exatamente quando e por que você recorreria a ela.
+        O <strong>Gortsikner</strong> consolida os utilitários para desenvolvedores mais essenciais em uma única suíte rápida e com privacidade em primeiro lugar. Tudo roda localmente no seu navegador. Sem envios. Sem chaves de API. Sem limites de requisições. Este guia percorre cada ferramenta e mostra exatamente quando e por que você recorreria a ela.
       </p>
 
       <div style={{background: "rgba(245,158,11,0.08)", border: "1px solid rgba(245,158,11,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
@@ -39,7 +39,7 @@ curl -s https://api.example.com/user/42
 # Minified response that's hard to read:
 {"id":42,"name":"Alice","roles":["admin","editor"],"meta":{"created":"2024-01-01","active":true}}
 
-# Paste into Pghpegh JSON Formatter → instantly readable:
+# Paste into Gortsikner JSON Formatter → instantly readable:
 {
   "id": 42,
   "name": "Alice",
@@ -70,7 +70,7 @@ curl -s https://api.example.com/user/42
 echo "dXNlcjpwYXNzd29yZA==" | base64 -d
 # Output: user:password
 
-# Same thing — paste into Pghpegh Base64 Decoder, no terminal needed`}</code></pre>
+# Same thing — paste into Gortsikner Base64 Decoder, no terminal needed`}</code></pre>
 
       <Link href="/tools/base64" style={{display: "inline-block", margin: "8px 0 24px", padding: "8px 18px", background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "8px", textDecoration: "none", fontWeight: "600", fontSize: "14px"}}>Abrir Codificador/Decodificador Base64 →</Link>
 
@@ -85,13 +85,13 @@ echo "dXNlcjpwYXNzd29yZA==" | base64 -d
       </p>
 
       <div style={{background: "rgba(239,68,68,0.07)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Nota de segurança:</strong> Nunca cole tokens JWT de produção em um decodificador de terceiros desconhecido — esses tokens representam sessões ativas de usuários. O Pghpegh decodifica JWTs inteiramente no seu navegador usando operações de strings Base64. O token nunca sai do seu dispositivo, tornando-o a única escolha segura para inspecionar tokens de ambientes ao vivo.
+        <strong>Nota de segurança:</strong> Nunca cole tokens JWT de produção em um decodificador de terceiros desconhecido — esses tokens representam sessões ativas de usuários. O Gortsikner decodifica JWTs inteiramente no seu navegador usando operações de strings Base64. O token nunca sai do seu dispositivo, tornando-o a única escolha segura para inspecionar tokens de ambientes ao vivo.
       </div>
 
       <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`// A typical JWT has three Base64-encoded parts separated by dots:
 // eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyXzQyIiwiZXhwIjoxNzA5MDAwMDAwfQ.sig
 
-// Pghpegh JWT Decoder shows:
+// Gortsikner JWT Decoder shows:
 // Header:  { "alg": "HS256" }
 // Payload: { "sub": "user_42", "exp": 1709000000 }
 // Status:  ⚠ Expired (expired 3 days ago)`}</code></pre>
@@ -134,7 +134,7 @@ f47ac10b-58cc-4372-a567-0e02b2c3d479
         <li>Verificar se dois grandes blocos de texto são idênticos sem compará-los caractere por caractere</li>
       </ul>
 
-      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`Input: "Hello, Pghpegh!"
+      <pre style={{background: "rgba(128,128,128,0.08)", border: "1px solid rgba(128,128,128,0.2)", borderRadius: "10px", padding: "16px", overflowX: "auto", fontSize: "13px", lineHeight: "1.6"}}><code>{`Input: "Hello, Gortsikner!"
 
 MD5:    a4e1c5f0e8d2b3c7a1f6e9d4b2c8a0f3
 SHA-1:  3f4a7b2e1c9d5f0a8b3e6c4d2a1f7e9b5c0d8a2
@@ -289,10 +289,10 @@ Octal 644 → Binary: 110 100 100
         </table>
       </div>
 
-      <h2>Por que o Pghpegh em vez de pacotes npm ou APIs de nuvem?</h2>
+      <h2>Por que o Gortsikner em vez de pacotes npm ou APIs de nuvem?</h2>
 
       <p>
-        A comparação honesta: quando você deve usar o Pghpegh em vez de instalar um pacote ou chamar uma API?
+        A comparação honesta: quando você deve usar o Gortsikner em vez de instalar um pacote ou chamar uma API?
       </p>
 
       <div style={{display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "14px", margin: "24px 0"}}>
@@ -315,7 +315,7 @@ Octal 644 → Binary: 110 100 100
           </ul>
         </div>
         <div style={{background: "rgba(34,197,94,0.06)", border: "1px solid rgba(34,197,94,0.2)", borderRadius: "10px", padding: "16px"}}>
-          <div style={{fontWeight: "700", marginBottom: "8px", fontSize: "14px", color: "#16a34a"}}>Pghpegh</div>
+          <div style={{fontWeight: "700", marginBottom: "8px", fontSize: "14px", color: "#16a34a"}}>Gortsikner</div>
           <ul style={{margin: 0, paddingLeft: "16px", fontSize: "13px", lineHeight: "1.7", opacity: 0.85}}>
             <li>Zero configuração, funciona instantaneamente</li>
             <li>Sem dependências</li>
@@ -326,17 +326,17 @@ Octal 644 → Binary: 110 100 100
       </div>
 
       <p>
-        A resposta é: use o Pghpegh para as <em>tarefas manuais, exploratórias e pontuais</em> que seriam exageradas para scriptar. Decodificar um JWT para depurar um problema de autenticação, formatar uma resposta de API para entender seu formato, gerar um UUID para um teste único — esses são exatamente os momentos em que uma ferramenta de navegador rápida e sem atrito economiza 10 minutos de configuração para um trabalho de 10 segundos.
+        A resposta é: use o Gortsikner para as <em>tarefas manuais, exploratórias e pontuais</em> que seriam exageradas para scriptar. Decodificar um JWT para depurar um problema de autenticação, formatar uma resposta de API para entender seu formato, gerar um UUID para um teste único — esses são exatamente os momentos em que uma ferramenta de navegador rápida e sem atrito economiza 10 minutos de configuração para um trabalho de 10 segundos.
       </p>
 
       <div style={{background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.25)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Dica para desenvolvedores:</strong> Adicione <code>browserytools.com</code> aos favoritos junto com as ferramentas de desenvolvedor do seu navegador. Quando você está no meio de uma depuração e precisa decodificar, gerar hash, formatar ou converter algo rapidamente, ter essas ferramentas a uma aba de distância significa que você pode permanecer no fluxo em vez de mudar de contexto para escrever um script descartável.
       </div>
 
-      <h2>Além das ferramentas para desenvolvedores: mais utilitários do Pghpegh</h2>
+      <h2>Além das ferramentas para desenvolvedores: mais utilitários do Gortsikner</h2>
 
       <p>
-        O Pghpegh cobre muito mais do que utilitários para desenvolvedores. A mesma abordagem com privacidade em primeiro lugar e sem envios se aplica a:
+        O Gortsikner cobre muito mais do que utilitários para desenvolvedores. A mesma abordagem com privacidade em primeiro lugar e sem envios se aplica a:
       </p>
 
       <ul>
@@ -366,7 +366,7 @@ Octal 644 → Binary: 110 100 100
       {/* CTA */}
       <div style={{background: "linear-gradient(135deg, rgba(245,158,11,0.1), rgba(234,88,12,0.1))", border: "1px solid rgba(245,158,11,0.3)", borderRadius: "16px", padding: "32px", margin: "40px 0", textAlign: "center"}}>
         <div style={{fontSize: "48px", marginBottom: "16px"}}>⚡</div>
-        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Comece a usar o Pghpegh — Sem configuração necessária</h2>
+        <h2 style={{margin: "0 0 12px", fontSize: "22px"}}>Comece a usar o Gortsikner — Sem configuração necessária</h2>
         <p style={{margin: "0 0 20px", opacity: 0.8, maxWidth: "520px", marginLeft: "auto", marginRight: "auto"}}>
           Todas as 10 ferramentas para desenvolvedores acima — além de dezenas de outras — são gratuitas, instantâneas e não exigem conta, instalação nem configuração. Abra uma ferramenta e comece a trabalhar em menos de 3 segundos.
         </p>

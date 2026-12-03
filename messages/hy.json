@@ -44,7 +44,7 @@
     "new": "Նոր",
     "addToFavorites": "Ավելացնել ընտրյալներին",
     "removeFromFavorites": "Հեռացնել ընտրյալներից",
-    "siteName": "Պղպեղ",
+    "siteName": "Գործիքներ",
     "siteTagline": "Կծու գործիքներ անմիջապես բրաուզերում",
     "siteDescription": "Անվճար գործիքներ անմիջապես բրաուզերում։ Առանց սերվերների։ Լիարժեք գաղտնիություն։",
     "modelDownloadSize": "Առաջին անգամ օգտագործելիս ներբեռնվում է {size} ԱԲ մոդել, որից հետո այն պահվում է ձեր բրաուզերում։"
@@ -61,7 +61,7 @@
   },
   "Sidebar": {
     "searchPlaceholder": "Որոնել գործիքներ...",
-    "logoAlt": "Պղպեղ",
+    "logoAlt": "Գործիքներ",
     "comingSoon": "Շուտով",
     "noToolsFound": "Գործիքներ չեն գտնվել"
   },
@@ -74,8 +74,8 @@
     "starProject": "Աստղ տվեք նախագծին GitHub-ում",
     "faq": {
       "title": "Հաճախ տրվող հարցեր",
-      "q1": "Ի՞նչ է Պղպեղը",
-      "a1": "Պղպեղը անվճար, բաց կոդով գործիքների հավաքածու է նկարների, ֆայլերի, տեքստի, աուդիոյի, վիդեոյի և ավելիի համար՝ առանց գրանցման և առանց սերվերների։",
+      "q1": "Ի՞նչ է «Գործիքներ»-ը",
+      "a1": "«Գործիքներ»-ը անվճար, բաց կոդով գործիքների հավաքածու է նկարների, ֆայլերի, տեքստի, աուդիոյի, վիդեոյի և ավելիի համար՝ առանց գրանցման և առանց սերվերների։",
       "q2": "Իմ ֆայլերը դուրս գալի՞ս են սարքից",
       "a2": "Ոչ։ Ամբողջ մշակումը կատարվում է տեղում՝ ձեր բրաուզերում, WebAssembly-ի և Web Workers-ի նման վեբ տեխնոլոգիաներով։ Ձեր ֆայլերը սերվեր չեն վերբեռնվում։",
       "q3": "Իսկապե՞ս անվճար է",
@@ -85,8 +85,8 @@
       "a4_link": "GitHub էջում",
       "q5": "Աշխատո՞ւմ է առանց ինտերնետի",
       "a5": "Շատ գործիքներ շարունակում են աշխատել առաջին բեռնումից հետո, բայց լիարժեք օֆլայն աշխատանքը կախված է բրաուզերի քեշից։ Մենք աստիճանաբար բարելավում ենք դա։",
-      "q6": "Պղպեղը բաց կո՞դով է",
-      "a6_pre": "Այո։ Պղպեղը ամբողջությամբ բաց կոդով է (AGPL-3.0)՝ հիմնված BrowseryTools նախագծի վրա։ Կոդը կարող եք դիտել և ներդրում ունենալ մեր",
+      "q6": "«Գործիքներ»-ը բաց կո՞դով է",
+      "a6_pre": "Այո։ «Գործիքներ»-ը ամբողջությամբ բաց կոդով է (AGPL-3.0)՝ հիմնված BrowseryTools նախագծի վրա։ Կոդը կարող եք դիտել և ներդրում ունենալ մեր",
       "a6_link": "GitHub պահոցում"
     }
   },
@@ -3641,7 +3641,7 @@
       "copiedToClipboard": "Copied to clipboard"
     },
     "Footer": {
-      "copyright": "© {year} Պղպեղ։ Բաց կոդ՝ AGPL-3.0 լիցենզիայով։",
+      "copyright": "© {year} Գործիքներ։ Բաց կոդ՝ AGPL-3.0 լիցենզիայով։",
       "source": "Ելակետային կոդ"
     },
     "SvgPngConverter": {
@@ -5298,18 +5298,18 @@
     }
   },
   "Blog": {
-    "blogTitle": "Պղպեղի բլոգ",
+    "blogTitle": "«Գործիքներ» բլոգ",
     "backToTools": "Վերադառնալ գործիքներին",
-    "footerNote": "Պղպեղի բոլոր գործիքներն աշխատում են ամբողջությամբ ձեր բրաուզերում՝ առանց վերբեռնման, հաշիվների և գովազդի։",
+    "footerNote": "«Գործիքներ» կայքի բոլոր գործիքներն աշխատում են ամբողջությամբ ձեր բրաուզերում՝ առանց վերբեռնման, հաշիվների և գովազդի։",
     "privacyTitle": "Ձեր բոլոր տվյալները մնում են ձեր սարքում",
-    "privacyDesc": "Պղպեղի յուրաքանչյուր գործիք աշխատում է ամբողջությամբ ձեր բրաուզերում։ Ֆայլերը որևէ սերվեր չեն վերբեռնվում։ Առանց հաշիվների։ Առանց գովազդի։ Ընդմիշտ անվճար։",
+    "privacyDesc": "«Գործիքներ» կայքի յուրաքանչյուր գործիք աշխատում է ամբողջությամբ ձեր բրաուզերում։ Ֆայլերը որևէ սերվեր չեն վերբեռնվում։ Առանց հաշիվների։ Առանց գովազդի։ Ընդմիշտ անվճար։",
     "exploreTools": "Բոլոր գործիքները →",
     "featured": "Առանձնացված",
     "allPosts": "Բոլոր գրառումները",
     "openTool": "Բացել գործիքը →"
   },
   "CoffeeBanner": {
-    "message": "Դուր են գալիս գործիքները։ Կիսվեք Պղպեղով ընկերների հետ։",
+    "message": "Դուր են գալիս գործիքները։ Կիսվեք «Գործիքներ»-ով ընկերների հետ։",
     "cta": "Աջակցել ☕",
     "dismiss": "Հետո"
   },
@@ -5368,7 +5368,7 @@
     "dropAnyFile": "Գցեք ցանկացած ֆայլ այստեղ",
     "dropSuggest": "Մենք կգտնենք ճիշտ գործիքը, իսկ նկարները կսեղմվեն ձեր սարքում։",
     "starLead": "{count}+ գործիք։ Առանց գովազդի։ Առանց հաշվի։ Ոչինչ չի վերբեռնվում։",
-    "starBody": "Պղպեղը անվճար է և կմնա անվճար։ Եթե այն ձեզ ժամանակ խնայեց, կիսվեք ընկերների հետ։",
+    "starBody": "«Գործիքներ»-ը անվճար է և կմնա անվճար։ Եթե այն ձեզ ժամանակ խնայեց, կիսվեք ընկերների հետ։",
     "starCta": "Աստղ տալ GitHub-ում"
   },
   "Template": {
@@ -5401,7 +5401,7 @@
     },
     "privacy": {
       "title": "Privacy Policy",
-      "intro": "Պղպեղ is built so your files never have a reason to leave your device. This page explains, in plain terms, what that means and what little data we do collect.",
+      "intro": "Գործիքներ is built so your files never have a reason to leave your device. This page explains, in plain terms, what that means and what little data we do collect.",
       "noAccountsHeading": "No accounts, no sign-in",
       "noAccountsBody": "There's nothing to register for. We don't ask for your name, email, or payment details, and we don't create a profile for you anywhere.",
       "onDeviceHeading": "Your files never leave your device",
@@ -5419,28 +5419,28 @@
     },
     "terms": {
       "title": "Terms of Use",
-      "intro": "Պղպեղ is free software. By using it, here's what you're agreeing to — and it's shorter than most.",
+      "intro": "Գործիքներ is free software. By using it, here's what you're agreeing to — and it's shorter than most.",
       "licenseHeading": "Open source license",
       "licenseBody": "The code is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). You're free to read it, fork it, and run your own copy, under the terms of that license.",
       "freeHeading": "Free for everyone",
       "freeBody": "Every tool is free to use, for personal and commercial projects alike. No paywalls, no usage limits, no premium tier hiding the good parts.",
       "warrantyHeading": "No warranty",
-      "warrantyBody": "Պղպեղ is provided as-is, with no warranty of any kind. We work to keep every tool accurate and reliable, but you're responsible for verifying results before relying on them for anything important.",
+      "warrantyBody": "Գործիքներ is provided as-is, with no warranty of any kind. We work to keep every tool accurate and reliable, but you're responsible for verifying results before relying on them for anything important.",
       "acceptableUseHeading": "Acceptable use",
       "acceptableUseBody": "Use the tools for lawful purposes. You're responsible for the content you process and for complying with any laws that apply to it.",
       "changesHeading": "Changes to these terms",
-      "changesBody": "We may update these terms as the project evolves. Continuing to use Պղպեղ after a change means you accept the new terms.",
+      "changesBody": "We may update these terms as the project evolves. Continuing to use Գործիքներ after a change means you accept the new terms.",
       "contactHeading": "Questions",
       "contactBody": "Questions about these terms are welcome — reach us on GitHub."
     }
   },
   "Comparisons": {
     "sectionLabel": "Comparison",
-    "tableCaption": "{competitor} compared with Պղպեղ",
+    "tableCaption": "{competitor} compared with Գործիքներ",
     "colAspect": "What matters",
-    "colUs": "Պղպեղ",
+    "colUs": "Գործիքներ",
     "colThem": "{competitor}",
-    "edgeUs": "Edge: Պղպեղ",
+    "edgeUs": "Edge: Գործիքներ",
     "edgeThem": "Edge: {competitor}",
     "edgeMixed": "Depends on the job",
     "theirEdgeTitle": "Where {competitor} is genuinely better",

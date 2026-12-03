@@ -12,7 +12,7 @@ export default function Content() {
         signatures, and code comments. The good news: you no longer need a desktop
         app or a command-line script to make it. You can turn any photo into ASCII
         art directly in your browser with the{" "}
-        <a href="/tools/ascii-art">Pghpegh ASCII Art Generator</a>.
+        <a href="/tools/ascii-art">Gortsikner ASCII Art Generator</a>.
       </p>
       <ToolCTA slug="ascii-art" variant="inline" />
 
@@ -120,7 +120,7 @@ export default function Content() {
 
       <h2>Private by Design</h2>
       <p>
-        Like every Pghpegh utility, the ASCII art generator never uploads your
+        Like every Gortsikner utility, the ASCII art generator never uploads your
         image anywhere. The canvas, the luminance sampling, and the export all happen
         on your own device. Your photos stay yours — no accounts, no servers, no
         watermarks, and no limits. Try it now with the{" "}

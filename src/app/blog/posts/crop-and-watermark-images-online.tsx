@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="image-resizer" variant="inline" />
       <p>
-        The <a href="/tools/image-resizer">Pghpegh image resizer</a> handles cropping, resizing,
+        The <a href="/tools/image-resizer">Gortsikner image resizer</a> handles cropping, resizing,
         and watermarking entirely in your browser. No upload, no account, no watermark forced onto
         your image by the tool itself. This guide covers how to crop to a precise aspect ratio,
         resize without distortion, and add a watermark that actually deters reuse.
@@ -96,7 +96,7 @@ export default function Content() {
         upload the original to their servers first. Browser-based editing keeps the file on your
         device the whole time: it is read into the page, edited by your own browser, and exported
         locally. Nothing is uploaded, the tool adds no watermark of its own, and there is no size cap
-        behind a paywall. It is the same local-first model behind every Pghpegh utility, as
+        behind a paywall. It is the same local-first model behind every Gortsikner utility, as
         explained in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           why browser-based tools keep your data private

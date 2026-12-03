@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="svg-png" variant="inline" />
       <p>
-        Der <a href="/tools/svg-png">Pghpegh SVG-zu-PNG-Konverter</a> erledigt das in Ihrem
+        Der <a href="/tools/svg-png">Gortsikner SVG-zu-PNG-Konverter</a> erledigt das in Ihrem
         Browser — SVG einfügen oder hochladen, Auflösung wählen und ein scharfes PNG herunterladen.
         Kein Upload, kein Konto, kein Wasserzeichen. Dieser Leitfaden erklärt, wann konvertiert
         werden sollte, wie die richtige Auflösung gewählt wird und wie ein transparenter Hintergrund
@@ -90,7 +90,7 @@ export default function Content() {
         dass die Datei von Ihrem eigenen Gerät gerendert wird und nirgendwo hochgeladen wird. Ihr
         Logo, Ihre Marken-Assets und alle eingebetteten Daten bleiben auf Ihrem Gerät. Es ist auch
         schneller: kein Upload-Warten, keine Download-Warteschlange, kein Server-Roundtrip. Dieser
-        Local-First-Ansatz liegt jedem Pghpegh-Tool zugrunde — mehr dazu in{" "}
+        Local-First-Ansatz liegt jedem Gortsikner-Tool zugrunde — mehr dazu in{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           warum browser-basierte Tools Ihre Daten privat halten
         </a>

@@ -15,7 +15,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="svg-png" variant="inline" />
       <p>
-        Le <a href="/tools/svg-png">convertisseur SVG vers PNG de Pghpegh</a> le fait dans
+        Le <a href="/tools/svg-png">convertisseur SVG vers PNG de Gortsikner</a> le fait dans
         votre navigateur — collez ou uploadez un SVG, choisissez une résolution, et téléchargez
         un PNG net. Sans envoi, sans compte, sans filigrane. Ce guide explique quand convertir,
         comment choisir la bonne résolution, et comment conserver un fond transparent.
@@ -89,7 +89,7 @@ export default function Content() {
         uploadé nulle part. Votre logo, vos ressources de marque et toutes les données intégrées
         restent sur votre appareil. C'est aussi plus rapide : pas d'attente d'upload, pas de file
         d'attente, pas d'aller-retour serveur. Cette approche locale est la même qui sous-tend
-        chaque outil Pghpegh — plus d'informations dans{" "}
+        chaque outil Gortsikner — plus d'informations dans{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           pourquoi les outils basés sur le navigateur protègent vos données
         </a>

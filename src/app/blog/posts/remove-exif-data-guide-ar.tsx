@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="exif-remover" variant="inline" />
       <p>
         يمكنك <strong>إزالة البيانات الوصفية من صورة</strong> الآن باستخدام{" "}
-        <a href="/tools/exif-remover">أداة مزيل بيانات EXIF من Pghpegh</a> — مجانية، بدون تسجيل،
+        <a href="/tools/exif-remover">أداة مزيل بيانات EXIF من Gortsikner</a> — مجانية، بدون تسجيل،
         والصورة لا تغادر متصفحك إطلاقاً.
       </p>
 

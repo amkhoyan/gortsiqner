@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="photo-censor" variant="inline" />
       <p>
-        Das <a href="/tools/photo-censor">Pghpegh Photo Censor</a>-Tool erledigt genau das,
+        Das <a href="/tools/photo-censor">Gortsikner Photo Censor</a>-Tool erledigt genau das,
         vollständig in Ihrem Browser. Sie malen über die Bereiche, die Sie verbergen möchten, wählen
         Weichzeichnen, Verpixeln oder solide Blockierung und exportieren eine saubere Kopie. Nichts
         wird hochgeladen. Dieser Leitfaden erklärt, wie man ein Bild korrekt schwärzt — und den einen

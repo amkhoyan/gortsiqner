@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="uuid-generator" variant="inline" />
       <p>
         Vous pouvez générer des UUID et d'autres identifiants uniques instantanément avec le{" "}
-        <a href="/tools/uuid-generator">Générateur d'UUID Pghpegh</a> — gratuit, sans inscription,
+        <a href="/tools/uuid-generator">Générateur d'UUID Gortsikner</a> — gratuit, sans inscription,
         tout est généré localement dans votre navigateur.
       </p>
 
@@ -181,7 +181,7 @@ nanoid(10);    // → "IRFa-VaY2b"  (custom length)`}
         PostgreSQL avec un index UUID non clustérisé, la pénalité est moins sévère mais reste réelle à
         grande échelle. La solution pratique : utilisez UUID v7 ou CUID2 (qui sont monotoniquement
         croissants) et le problème de fragmentation disparaît largement. Utilisez le{" "}
-        <a href="/tools/uuid-generator">Générateur d'UUID Pghpegh</a> pour générer des UUID v7 afin
+        <a href="/tools/uuid-generator">Générateur d'UUID Gortsikner</a> pour générer des UUID v7 afin
         de tester votre schéma avant de vous engager dans un format.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>

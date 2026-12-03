@@ -1,4 +1,4 @@
 {
-  "Tools": {"Footer": {"copyright": "© {year} Պղպեղ։ Բաց կոդ՝ AGPL-3.0 լիցենզիայով։", "source": "Ելակետային կոդ"}},
+  "Tools": {"Footer": {"copyright": "© {year} Գործիքներ։ Բաց կոդ՝ AGPL-3.0 լիցենզիայով։", "source": "Ելակետային կոդ"}},
   "Legal": {"nav": {"license": "Լիցենզիա", "privacy": "Գաղտնիություն", "terms": "Պայմաններ"}, "common": {"contactLinkText": "Գրեք մեզ GitHub-ում", "licenseLinkText": "Կարդալ AGPL-3.0 լիցենզիան"}}
 }

@@ -16,7 +16,7 @@ export default function Content() {
       <p>
         Il existe une voie plus simple. Vous pouvez{" "}
         <a href="/tools/meme-generator">créer un mème en ligne gratuitement</a> directement dans votre
-        navigateur avec le générateur de mèmes de Pghpegh — sans compte, sans téléversement, sans
+        navigateur avec le générateur de mèmes de Gortsikner — sans compte, sans téléversement, sans
         filigrane. Vous déposez une image, tapez votre texte, le faites glisser où vous voulez, et téléchargez
         un PNG propre. Le tout s&apos;exécute localement sur votre appareil, ce qui signifie que votre image
         ne quitte jamais votre ordinateur.
@@ -78,7 +78,7 @@ export default function Content() {
         navigateur est la confidentialité. De nombreux générateurs de mèmes en ligne téléversent
         discrètement votre image sur leurs serveurs pour afficher le texte, ce qui signifie qu&apos;une
         capture d&apos;écran privée ou une photo de votre équipe se retrouve sur l&apos;infrastructure de
-        quelqu&apos;un d&apos;autre. Le générateur de mèmes de Pghpegh réalise tous ses dessins sur un
+        quelqu&apos;un d&apos;autre. Le générateur de mèmes de Gortsikner réalise tous ses dessins sur un
         élément <code>&lt;canvas&gt;</code> local. Votre image est lue en mémoire, composée sur votre machine
         et exportée sur votre machine. Aucune requête réseau ne transporte votre image où que ce soit.
       </p>
@@ -137,7 +137,7 @@ export default function Content() {
         sans filigrane — juste votre image, votre texte, et un PNG propre à la fin.
       </p>
       <p>
-        Tant que vous êtes là, explorez le reste de Pghpegh. Si vous avez besoin de réduire votre mème
+        Tant que vous êtes là, explorez le reste de Gortsikner. Si vous avez besoin de réduire votre mème
         avant de le publier, essayez l&apos;outil de{" "}
         <a href="/tools/image-compression">compression d&apos;images</a>. Pour changer son format, utilisez le{" "}
         <a href="/tools/image-converter">convertisseur de format</a>. Pour le redimensionner pour une

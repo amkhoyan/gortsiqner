@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="ai-cost-calculator" variant="inline" />
       <p>
         Você pode usar a{" "}
-        <a href="/tools/ai-cost-calculator">Calculadora de Custos de IA do Pghpegh</a> —
+        <a href="/tools/ai-cost-calculator">Calculadora de Custos de IA do Gortsikner</a> —
         gratuita, sem cadastro, tudo fica no seu navegador — para modelar seus custos com GPT-4,
         Claude, Gemini e outros modelos principais antes de escrever uma única linha de código.
       </p>
@@ -171,7 +171,7 @@ daily_cost = (800 × $0.003 + 300 × $0.015) por 1K tokens × 5000
       <p>
         Antes de se comprometer com um modelo, uma arquitetura ou uma camada de preços, modele
         seus custos com números reais. A{" "}
-        <a href="/tools/ai-cost-calculator">Calculadora de Custos de IA do Pghpegh</a>{" "}
+        <a href="/tools/ai-cost-calculator">Calculadora de Custos de IA do Gortsikner</a>{" "}
         permite inserir contagens de tokens, volumes de requisições e escolhas de modelos para
         ver os gastos mensais projetados lado a lado entre os provedores. Leva dois minutos e
         pode economizar meses de surpresas dolorosas com faturas.

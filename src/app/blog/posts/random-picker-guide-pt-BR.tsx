@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="random-picker" variant="inline" />
       <p>
-        O Pghpegh <strong>Random Picker</strong> reúne quatro ferramentas aleatórias
+        O Gortsikner <strong>Random Picker</strong> reúne quatro ferramentas aleatórias
         clássicas em uma única página: um <strong>gerador de números aleatórios</strong>, um{" "}
         <strong>lançador de dados</strong>, um <strong>cara ou coroa</strong> e um{" "}
         <strong>sorteador de nomes aleatórios</strong> (estilo roleta) para sorteios e
@@ -90,7 +90,7 @@ export default function Content() {
       <p>
         Existem apps dedicados de sorteio e sites de roleta, mas a maioria está enterrada sob
         anúncios, pede cadastro ou executa a aleatorização em um servidor que você não consegue
-        inspecionar. O sorteador aleatório Pghpegh é o oposto: uma única página estática
+        inspecionar. O sorteador aleatório Gortsikner é o oposto: uma única página estática
         que faz seu trabalho inteiramente no seu dispositivo. Nada do que você digita — nem os
         participantes do seu giveaway, nem os nomes dos seus alunos — sai do seu navegador. Você
         pode copiar qualquer resultado para a área de transferência, favoritar a página ou

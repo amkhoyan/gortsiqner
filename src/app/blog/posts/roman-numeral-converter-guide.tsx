@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="roman-numeral" variant="inline" />
       <p>
         If you just need the answer, the{" "}
-        <a href="/tools/roman-numeral">Pghpegh Roman Numeral Converter</a> turns numbers into
+        <a href="/tools/roman-numeral">Gortsikner Roman Numeral Converter</a> turns numbers into
         Roman numerals and back again in your browser — free, no sign-up, nothing uploaded. Read on
         for how the system actually works so you can verify any result yourself.
       </p>
@@ -133,7 +133,7 @@ IV   =    4   (5 - 1)
       <p>
         Open the <a href="/tools/roman-numeral">Roman Numeral Converter</a> to translate any number
         in either direction — handy for decoding a copyright year or writing a tattoo, title, or
-        cornerstone. While you are here, Pghpegh also has a{" "}
+        cornerstone. While you are here, Gortsikner also has a{" "}
         <a href="/tools/calculator">scientific calculator</a> and a{" "}
         <a href="/tools/percentage-calculator">percentage calculator</a> for the math the Romans
         never got around to.

@@ -210,12 +210,12 @@ export default function Content() {
       <h2>Prüfen Sie die Stärke Ihres aktuellen Passworts sofort</h2>
       <p>
         Bevor Sie etwas ändern, lohnt es sich zu verstehen, wie stark Ihre aktuellen Passwörter genau sind.
-        Pghpegh bietet einen kostenlosen, privaten Passwortstärke-Prüfer, der Ihr Passwort lokal analysiert — die
+        Gortsikner bietet einen kostenlosen, privaten Passwortstärke-Prüfer, der Ihr Passwort lokal analysiert — die
         Zeichen, die Sie eingeben, verlassen niemals Ihren Browser.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
         <strong>Jetzt ausprobieren:</strong> Besuchen Sie den{" "}
-        <a href="/tools/password-strength">Pghpegh Passwortstärke-Prüfer</a>, um genau zu sehen, wie Ihre
+        <a href="/tools/password-strength">Gortsikner Passwortstärke-Prüfer</a>, um genau zu sehen, wie Ihre
         Passwörter abschneiden. Das Tool prüft Länge, Zeichenvielfalt, gängige Muster und Wörterbuch-Treffer — und sagt
         Ihnen, wie lange es realistisch dauern würde, es zu knacken.
       </div>
@@ -232,7 +232,7 @@ export default function Content() {
         Zufälligkeit für Sie erzeugen zu lassen.
       </p>
       <p>
-        Der <a href="/tools/password-generator">Pghpegh Passwortgenerator</a> erstellt kryptografisch zufällige
+        Der <a href="/tools/password-generator">Gortsikner Passwortgenerator</a> erstellt kryptografisch zufällige
         Passwörter mithilfe des in Ihrem Browser integrierten sicheren Zufallszahlengenerators. Sie können Folgendes
         anpassen:
       </p>
@@ -243,7 +243,7 @@ export default function Content() {
         <li>Anzahl der gleichzeitig zu erzeugenden Passwörter</li>
       </ul>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Datenschutzgarantie:</strong> Der Pghpegh Passwortgenerator läuft vollständig in Ihrem Browser
+        <strong>Datenschutzgarantie:</strong> Der Gortsikner Passwortgenerator läuft vollständig in Ihrem Browser
         mithilfe der Web Crypto API. Kein Passwort wird jemals an einen Server übertragen. Die Erzeugung erfolgt auf
         Ihrem Gerät, nur für Ihre Augen.
       </div>
@@ -312,7 +312,7 @@ export default function Content() {
       <h2>Fangen Sie jetzt an — es dauert nur 2 Minuten</h2>
       <p>
         Sie müssen nicht alles auf einmal umkrempeln. Beginnen Sie mit Ihren wichtigsten Konten: E-Mail, Banking und
-        Ihren wichtigsten sozialen Medien. Ersetzen Sie diese Passwörter zuerst mit dem Pghpegh Passwortgenerator
+        Ihren wichtigsten sozialen Medien. Ersetzen Sie diese Passwörter zuerst mit dem Gortsikner Passwortgenerator
         und prüfen Sie anschließend die Stärke Ihrer bestehenden Passwörter mit dem Passwortstärke-Prüfer.
       </p>
       <div style={{background: "rgba(99,102,241,0.1)", border: "1px solid rgba(99,102,241,0.3)", borderRadius: "12px", padding: "20px 24px", margin: "32px 0", textAlign: "center" as const}}>
@@ -336,7 +336,7 @@ export default function Content() {
       </div>
       <p>
         Beide Tools laufen vollständig in Ihrem Browser. Ihre Passwörter werden niemals übertragen, protokolliert oder
-        irgendwo außerhalb Ihres eigenen Geräts gespeichert. Das ist das Versprechen von Pghpegh — leistungsstarke
+        irgendwo außerhalb Ihres eigenen Geräts gespeichert. Das ist das Versprechen von Gortsikner — leistungsstarke
         Tools, die Ihre Privatsphäre wirklich respektieren.
       </p>
       <ToolCTA slug="password-strength" variant="card" />

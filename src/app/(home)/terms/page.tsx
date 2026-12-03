@@ -3,7 +3,7 @@ import { LegalDocument } from "@/components/legal/legal-document";
 
 export const metadata = generatePageMetadata(
   "Terms of Use",
-  "Pghpegh is free, AGPL-3.0 licensed software provided as-is, with no warranty.",
+  "Gortsikner is free, AGPL-3.0 licensed software provided as-is, with no warranty.",
   "/terms"
 );
 

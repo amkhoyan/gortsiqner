@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "bg-removal | Pghpegh";
+export const alt = "bg-removal | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

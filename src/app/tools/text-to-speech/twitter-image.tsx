@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "text-to-speech | Pghpegh";
+export const alt = "text-to-speech | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

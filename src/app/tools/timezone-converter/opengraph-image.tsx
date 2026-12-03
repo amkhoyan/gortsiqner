@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "timezone-converter | Pghpegh";
+export const alt = "timezone-converter | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

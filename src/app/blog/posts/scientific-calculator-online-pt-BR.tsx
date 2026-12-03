@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="calculator" variant="inline" />
       <p>
-        A <a href="/tools/calculator">calculadora científica Pghpegh</a> oferece exatamente
+        A <a href="/tools/calculator">calculadora científica Gortsikner</a> oferece exatamente
         isso: uma calculadora gratuita no navegador com as funções avançadas que você precisa,
         sem instalação e sem cadastro. Este guia cobre o que uma calculadora científica faz, os
         botões de função que as pessoas erram e como evitar os erros clássicos que produzem
@@ -91,7 +91,7 @@ export default function Content() {
         sem baterias, sem procurar o dispositivo físico em uma gaveta. Funciona de forma idêntica
         no laptop, celular e em um computador emprestado. E como tudo roda no seu navegador, nada
         do que você digita é enviado a um servidor. A mesma abordagem local primeiro sustenta
-        todos os utilitários do Pghpegh; para mais sobre o conjunto completo, veja nosso{" "}
+        todos os utilitários do Gortsikner; para mais sobre o conjunto completo, veja nosso{" "}
         <a href="/blog/best-free-developer-tools-browser">guia de ferramentas gratuitas baseadas no navegador</a>.
       </p>
 
@@ -121,7 +121,7 @@ export default function Content() {
       <p>
         Abra a <a href="/tools/calculator">calculadora científica</a> para trigonometria,
         logaritmos, potências e constantes em qualquer navegador. Para matemática do cotidiano,
-        o Pghpegh também tem uma{" "}
+        o Gortsikner também tem uma{" "}
         <a href="/tools/percentage-calculator">calculadora de porcentagem</a> e uma{" "}
         <a href="/tools/loan-calculator">calculadora de empréstimos</a> — e se precisar decodificar
         um algarismo romano, o{" "}

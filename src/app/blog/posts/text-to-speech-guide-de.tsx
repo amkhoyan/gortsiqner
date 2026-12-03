@@ -8,7 +8,7 @@ export default function Content() {
         installieren, kein Abonnement, kein Konto, kein Upload. Wenn Sie jemals einen Artikel anhören wollten,
         statt ihn zu lesen, einen Aufsatz mit dem Ohr Korrektur lesen oder eine schnelle Sprachausgabe für
         einen Entwurf erzeugen wollten, hat Ihr Browser die Engine dafür bereits an Bord – und das Tool{" "}
-        <a href="/tools/text-to-speech">Pghpegh Text-zu-Sprache</a> verwandelt diese Engine in eine
+        <a href="/tools/text-to-speech">Gortsikner Text-zu-Sprache</a> verwandelt diese Engine in eine
         einfache, kostenlose Oberfläche, die Sie in Sekunden nutzen können.
       </p>
 
@@ -125,7 +125,7 @@ export default function Content() {
       <p>
         Öffnen Sie das <a href="/tools/text-to-speech">Text-zu-Sprache-Tool</a>, fügen Sie etwas Text ein,
         wählen Sie eine Stimme und drücken Sie auf Wiedergabe. Es ist kostenlos, privat und sofort
-        einsatzbereit. Während Sie hier sind, erkunden Sie den Rest von Pghpegh – von einem{" "}
+        einsatzbereit. Während Sie hier sind, erkunden Sie den Rest von Gortsikner – von einem{" "}
         <a href="/tools/text-counter">Textzähler</a> und{" "}
         <a href="/tools/text-case">Groß-/Kleinschreibungs-Konverter</a> bis zu einem{" "}
         <a href="/tools/markdown-editor">Markdown-Editor</a> – alle vollständig in Ihrem Browser laufend,

@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="unix-timestamp" variant="inline" />
       <p>
         Você pode converter qualquer Unix timestamp para uma data legível (e vice-versa) usando o{" "}
-        <a href="/tools/unix-timestamp">Conversor de Unix Timestamp do Pghpegh</a> — gratuito,
+        <a href="/tools/unix-timestamp">Conversor de Unix Timestamp do Gortsikner</a> — gratuito,
         sem cadastro, tudo fica no seu navegador.
       </p>
 
@@ -198,7 +198,7 @@ new Intl.DateTimeFormat("pt-BR", {
       <h2>Referência Rápida: Conversões de Timestamp</h2>
       <p>
         Para conversões rápidas e precisas entre Unix timestamps e datas legíveis, use o{" "}
-        <a href="/tools/unix-timestamp">Conversor de Unix Timestamp do Pghpegh</a>. Cole um
+        <a href="/tools/unix-timestamp">Conversor de Unix Timestamp do Gortsikner</a>. Cole um
         timestamp para ver a data UTC e local correspondente, ou insira uma data para obter seu timestamp.
         Tudo roda no navegador — sem servidor, sem rastreamento.
       </p>

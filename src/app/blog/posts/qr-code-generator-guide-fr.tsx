@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Pourtant, pour la plupart des gens, générer un QR code implique encore de trouver un site web, de composer avec des publicités ou des
         péages, de se demander si le service stocke le code ou l'URL qu'il encode, et souvent de découvrir
-        que la personnalisation nécessite un abonnement payant. Pghpegh résout tout cela. Le{" "}
+        que la personnalisation nécessite un abonnement payant. Gortsikner résout tout cela. Le{" "}
         <a href="/tools/qr-generator">Générateur de QR codes</a> est gratuit, s'exécute dans votre navigateur, ne nécessite aucun
         compte et génère des codes qui ne sont jamais envoyés ni stockés sur aucun serveur.
       </p>
@@ -43,7 +43,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Note sur la confidentialité :</strong> certains générateurs de QR codes en ligne agissent comme des raccourcisseurs d'URL — le QR code pointe
         vers leur serveur, qui redirige ensuite vers votre URL réelle. Cela signifie que le générateur peut suivre chaque
-        scan. Pghpegh génère des QR codes statiques qui encodent directement votre contenu, sans redirection
+        scan. Gortsikner génère des QR codes statiques qui encodent directement votre contenu, sans redirection
         ni suivi. Ce que vous encodez est ce que les scanners voient.
       </div>
 
@@ -96,7 +96,7 @@ export default function Content() {
         code à partir d'un prospectus ou d'une publicité magazine spécifique en consultant vos analyses web.
       </p>
 
-      <h2>Comment utiliser le Générateur de QR codes de Pghpegh</h2>
+      <h2>Comment utiliser le Générateur de QR codes de Gortsikner</h2>
       <p>
         Ouvrez le <a href="/tools/qr-generator">Générateur de QR codes</a> et vous verrez un champ de saisie épuré.
         Saisissez tout contenu que vous souhaitez encoder :
@@ -137,7 +137,7 @@ export default function Content() {
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
         <strong>Tout reste local :</strong> le QR code est généré entièrement par du JavaScript s'exécutant
         dans votre navigateur. Le contenu que vous encodez — qu'il s'agisse d'une URL, d'un mot de passe Wi-Fi ou d'une vCard — n'est
-        jamais transmis aux serveurs de Pghpegh ni à aucun service tiers. Aucun code n'est journalisé ni
+        jamais transmis aux serveurs de Gortsikner ni à aucun service tiers. Aucun code n'est journalisé ni
         stocké où que ce soit en dehors de votre appareil.
       </div>
 
@@ -183,11 +183,11 @@ export default function Content() {
         faire sans confusion.
       </p>
 
-      <h2>Scanner des QR codes : le Scanner de QR codes de Pghpegh</h2>
+      <h2>Scanner des QR codes : le Scanner de QR codes de Gortsikner</h2>
       <p>
         Lorsque vous recevez un QR code et que vous souhaitez en décoder le contenu sans pointer un téléphone dessus —
         peut-être avez-vous reçu une image de QR code par e-mail ou en avez-vous trouvé un sur une page web — le{" "}
-        <a href="/tools/qr-scanner">Scanner de QR codes de Pghpegh</a> vous permet de téléverser une image du code
+        <a href="/tools/qr-scanner">Scanner de QR codes de Gortsikner</a> vous permet de téléverser une image du code
         et de le décoder instantanément dans le navigateur.
       </p>
       <p>
@@ -200,7 +200,7 @@ export default function Content() {
       <p>
         Les QR codes sont l'une des infrastructures les plus pratiques reliant les espaces physiques et numériques
         en 2026, et en générer un devrait prendre moins d'une minute. Le{" "}
-        <a href="/tools/qr-generator">Générateur de QR codes de Pghpegh</a> rend cela rapide, gratuit, privé
+        <a href="/tools/qr-generator">Générateur de QR codes de Gortsikner</a> rend cela rapide, gratuit, privé
         et entièrement personnalisable.
       </p>
       <p>

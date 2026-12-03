@@ -23,7 +23,7 @@ export default function Content() {
       <p>
         Es gibt eine viel einfachere Option, die fast niemand kennt: Ihr Browser kann das bereits, auf jedem
         Betriebssystem, ganz ohne Installation. Genau das ist die Idee hinter dem Tool{" "}
-        <a href="/tools/keep-awake">Pghpegh Keep Awake</a> – ein einziger Tab, den Sie öffnen, und ein
+        <a href="/tools/keep-awake">Gortsikner Keep Awake</a> – ein einziger Tab, den Sie öffnen, und ein
         einziger Knopf, den Sie drücken, um zu verhindern, dass Ihr Bildschirm in den Ruhezustand wechselt –
         ohne App, ohne Konto und ohne Einrichtung.
       </p>
@@ -69,7 +69,7 @@ export default function Content() {
       </p>
       <p>
         <strong>Datenschutzfreundlich.</strong> Das Tool{" "}
-        <a href="/tools/keep-awake">Pghpegh Keep Awake</a> läuft zu 100 % in Ihrem Browser. Es gibt
+        <a href="/tools/keep-awake">Gortsikner Keep Awake</a> läuft zu 100 % in Ihrem Browser. Es gibt
         kein Analyse-Tracking, das aufzeichnet, was Sie tun, kein Konto zum Registrieren, keinen Server, der
         weiß, wann Sie es aktiviert haben. Es ist eine statische Seite, die direkt mit der Wake-Lock-API
         Ihres Browsers spricht.
@@ -160,7 +160,7 @@ export default function Content() {
       <p>
         Die andere Feinheit ist, dass die Wake-Lock automatisch freigegeben wird, sobald der Tab in den
         Hintergrund gerät. Das ist eine Datenschutz- und Akkuschutzmaßnahme, die in die API eingebaut ist.
-        Das Tool Pghpegh Keep Awake lauscht darauf, dass der Tab wieder sichtbar wird, und fordert die
+        Das Tool Gortsikner Keep Awake lauscht darauf, dass der Tab wieder sichtbar wird, und fordert die
         Sperre automatisch neu an – wenn Sie also den Tab oder die App wechseln und zurückkommen, wird das
         Wachhalten nahtlos fortgesetzt. Die einzige Möglichkeit, es zu unterbrechen, besteht darin, den
         gesamten Browser vollständig zu schließen oder zu minimieren.
@@ -168,7 +168,7 @@ export default function Content() {
 
       <h2>Warum keine Downloads, keine Werbung, kein Tracking</h2>
       <p>
-        Jedes Tool auf Pghpegh folgt derselben Philosophie: vollständig im Browser laufen, niemals
+        Jedes Tool auf Gortsikner folgt derselben Philosophie: vollständig im Browser laufen, niemals
         Daten hochladen, niemals ein Konto verlangen, niemals Werbung anzeigen. Keep Awake ist ein besonders
         sauberes Beispiel. Es gibt buchstäblich nichts, was irgendwohin gesendet werden müsste. Das Tool
         bittet Ihren Browser um eine Berechtigung, der Browser bittet Ihr Betriebssystem, und das ist die
@@ -191,7 +191,7 @@ export default function Content() {
         den Link mit einem Freund, der dieselbe Frustration kennt.
       </p>
       <p>
-        Und während Sie schon da sind, schauen Sie sich um. Pghpegh bietet Dutzende weiterer
+        Und während Sie schon da sind, schauen Sie sich um. Gortsikner bietet Dutzende weiterer
         kostenloser, datenschutzfreundlicher Werkzeuge, die vollständig in Ihrem Browser laufen – von einem{" "}
         <a href="/tools/pomodoro">Pomodoro-Timer</a> über einen{" "}
         <a href="/tools/json-formatter">JSON-Formatierer</a>, einen{" "}

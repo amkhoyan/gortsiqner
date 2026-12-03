@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="photo-censor" variant="inline" />
       <p>
-        The <a href="/tools/photo-censor">Pghpegh Photo Censor</a> tool does exactly that,
+        The <a href="/tools/photo-censor">Gortsikner Photo Censor</a> tool does exactly that,
         entirely in your browser. You paint over the regions you want to hide, choose blur, pixelate,
         or solid block, and export a clean copy. Nothing uploads. This guide explains how to redact
         an image properly — and the one mistake that quietly leaks the data you thought you hid.

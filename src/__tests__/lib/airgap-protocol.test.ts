@@ -9,7 +9,7 @@ import {
 
 describe("airgap-protocol", () => {
   it("compresses and decompresses byte buffers correctly", async () => {
-    const text = "Pghpegh AirQA fast airgap transfer protocol test string repeated many times ".repeat(20);
+    const text = "Gortsikner AirQA fast airgap transfer protocol test string repeated many times ".repeat(20);
     const original = new TextEncoder().encode(text);
     const compressed = await compressBytes(original);
     expect(compressed.length).toBeLessThan(original.length);

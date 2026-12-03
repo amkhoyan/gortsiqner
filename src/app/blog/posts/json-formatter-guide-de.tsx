@@ -15,7 +15,7 @@ export default function Content() {
         Dieser Leitfaden deckt alles von JSON-Syntax-Grundlagen bis zum Debuggen häufiger
         Parse-Fehler, Formatierungsstrategien und dem Arbeiten mit tief verschachtelten Strukturen
         ab. Beliebiges JSON in den{" "}
-        <a href="/tools/json-formatter">Pghpegh JSON-Formatierer</a> einfügen, um es sofort
+        <a href="/tools/json-formatter">Gortsikner JSON-Formatierer</a> einfügen, um es sofort
         zu validieren und hübsch zu drucken – kostenlos, keine Anmeldung, alles bleibt im Browser.
       </p>
 
@@ -118,7 +118,7 @@ export default function Content() {
       <p>
         In JavaScript: <code>JSON.stringify(data, null, 2)</code> druckt hübsch mit 2-Leerzeichen-
         Einrückung. <code>JSON.stringify(data)</code> minifiziert. Der{" "}
-        <a href="/tools/json-formatter">Pghpegh JSON-Formatierer</a> macht beides – JSON
+        <a href="/tools/json-formatter">Gortsikner JSON-Formatierer</a> macht beides – JSON
         einfügen und sofort zwischen hübscher und minifizierter Ansicht wechseln.
       </p>
 
@@ -206,7 +206,7 @@ curl https://api.example.com/users | jq '.[] | select(.active == true) | .name'`
         keine Kommentare, keine nachgestellten Kommas – die Einschränkungen sind klein und das
         Format ist eindeutig. Wenn etwas schiefläuft, ist es fast immer einer von wenigen
         vorhersehbaren Syntaxfehlern. Das fehlerhafte JSON in den{" "}
-        <a href="/tools/json-formatter">Pghpegh JSON-Formatierer</a> einfügen und der
+        <a href="/tools/json-formatter">Gortsikner JSON-Formatierer</a> einfügen und der
         Fehler wird sofort mit der genauen hervorgehobenen Position sichtbar.
       </p>
       <ToolCTA slug="json-formatter" variant="card" />

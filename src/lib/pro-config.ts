@@ -14,7 +14,7 @@
 export const INVOICE_PRO_PAYMENT_LINK = "";
 
 export const API_WAITLIST_MAILTO =
-  "mailto:aaa1997aaa@gmail.com?subject=Pghpegh%20invoice%20API%20waitlist";
+  "mailto:aaa1997aaa@gmail.com?subject=Gortsikner%20invoice%20API%20waitlist";
 
 const PRO_STORAGE_KEY = "bt-invoice-pro";
 

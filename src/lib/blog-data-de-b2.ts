@@ -7,7 +7,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Die meisten Menschen verwenden schwache Passwörter, ohne es zu merken. Erfahren Sie, was ein starkes Passwort ausmacht, wie Sie Ihres sofort prüfen und unknackbare Passwörter erzeugen — alles privat in Ihrem Browser.",
     date: "2026-05-21",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Sicherheit",
     tags: ["Passwort", "Sicherheit", "Hacking", "Passwortgenerator", "Passwortstärke"],
     readTime: 8,
@@ -22,7 +22,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Entfernen Sie Hintergründe von Fotos sofort per KI, direkt in Ihrem Browser. Keine Uploads, keine Abonnements, keine Wasserzeichen. Ihre Bilder verlassen niemals Ihr Gerät.",
     date: "2026-02-12",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Bildwerkzeuge",
     tags: ["Hintergrund entfernen", "Bildbearbeitung", "KI", "kostenlos", "kein Upload", "Datenschutz"],
     readTime: 6,
@@ -37,7 +37,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Vom Pomodoro-Timer über Aufgabenlisten bis hin zur Weltuhr und zum Ausgaben-Tracker — entdecken Sie die Produktivitäts-Tools, die vollständig in Ihrem Browser laufen, ganz ohne Datensammlung.",
     date: "2026-02-10",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Produktivität",
     tags: ["Produktivität", "Pomodoro", "Aufgabenliste", "Fokus", "Zeitmanagement"],
     readTime: 7,
@@ -52,7 +52,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Bildkomprimierung, Formatkonvertierung, Skalierung, Farbkorrektur und Hintergrundentfernung — alles lokal in Ihrem Browser verarbeitet, ohne Uploads und ohne Kosten.",
     date: "2026-02-08",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Bildwerkzeuge",
     tags: ["Bildkomprimierung", "Bildkonverter", "Skalieren", "kostenlos", "kein Upload"],
     readTime: 8,
@@ -67,7 +67,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Erstellen Sie unbegrenzt QR-Codes für jeden Inhalt — URLs, einfachen Text, WLAN-Zugangsdaten, vCards — mit voller Anpassbarkeit. 100 % kostenlos, ohne Anmeldung, funktioniert offline.",
     date: "2026-02-05",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Hilfswerkzeuge",
     tags: ["QR-Code", "QR-Generator", "kostenloser QR-Code", "offline", "Visitenkarte"],
     readTime: 5,
@@ -82,7 +82,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Textumwandler für Groß- und Kleinschreibung, Lorem-ipsum-Generator, Zeichenzähler, Text-Vergleichstool, Markdown-Editor und mehr. Alles, was Autoren oder Entwickler brauchen — kostenlos und privat.",
     date: "2026-02-03",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Textwerkzeuge",
     tags: ["Text-Tools", "Schreiben", "Markdown", "Textumwandler", "Lorem ipsum"],
     readTime: 6,
@@ -97,7 +97,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Erfahren Sie, was Base64-Kodierung ist, warum es sie gibt, wo sie eingesetzt wird und wie Sie Base64-Zeichenketten sofort in Ihrem Browser kodieren und dekodieren — ohne Software zu installieren.",
     date: "2026-05-21",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Entwicklerwerkzeuge",
     tags: ["Base64", "Kodierung", "Entwickler", "Binärdaten", "Datenformate"],
     readTime: 7,
@@ -112,7 +112,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "JWT-Tokens sind in der modernen Authentifizierung allgegenwärtig. Erfahren Sie, was sie enthalten, wie Sie sie dekodieren, Ablaufprobleme erkennen und Auth-Probleme beheben — alles privat in Ihrem Browser.",
     date: "2026-05-21",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Entwicklerwerkzeuge",
     tags: ["JWT", "Authentifizierung", "Token", "OAuth", "Sicherheit", "Entwickler"],
     readTime: 8,
@@ -127,7 +127,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Erstellen Sie lineare, radiale und konische CSS-Farbverläufe visuell mit Live-Vorschau. Kopieren Sie produktionsreifes CSS mit einem Klick — ganz ohne Designsoftware.",
     date: "2026-02-20",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Designwerkzeuge",
     tags: ["CSS", "Farbverlauf", "Design", "Frontend", "UI", "Farben"],
     readTime: 5,
@@ -142,7 +142,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Verstehen Sie den Unterschied zwischen MD5, SHA-1, SHA-256 und SHA-512. Erzeugen Sie Datei- und Text-Hashes sofort in Ihrem Browser. Erfahren Sie, wann welcher Algorithmus geeignet ist.",
     date: "2026-05-21",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Sicherheit",
     tags: ["Hash", "MD5", "SHA-256", "SHA-512", "Prüfsumme", "Kryptografie"],
     readTime: 7,
@@ -157,7 +157,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Ihr Browser kann mithilfe der Screen Capture API Ihren Bildschirm, ein Fenster oder einen Tab aufnehmen. Erfahren Sie, wie Sie Videos für Anleitungen, Fehlerberichte und Demos aufzeichnen — ganz ohne Erweiterungen.",
     date: "2026-05-21",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Hilfswerkzeuge",
     tags: ["Bildschirmaufnahme", "Screen Capture", "Anleitung", "Video", "Browser-API"],
     readTime: 5,
@@ -172,7 +172,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Füllen Sie Datenbanken, erstellen Sie UI-Prototypen und schreiben Sie Tests mit realistischen Fake-Namen, -E-Mails, -Adressen, -Telefonnummern und mehr — exportiert als JSON oder CSV, alles in Ihrem Browser.",
     date: "2026-02-16",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Entwicklerwerkzeuge",
     tags: ["Fake-Daten", "Testdaten", "Mock-Daten", "JSON", "CSV", "Entwicklerwerkzeuge"],
     readTime: 6,
@@ -187,7 +187,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Die Cron-Syntax ist kryptisch, bis Sie die fünf Felder verstehen. Lernen Sie, Cron-Ausdrücke zu lesen und zu schreiben, häufige Fehler zu vermeiden und jeden Zeitplan sofort in Ihrem Browser zu analysieren.",
     date: "2026-02-14",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Entwicklerwerkzeuge",
     tags: ["Cron", "Cron-Ausdruck", "Scheduler", "DevOps", "Automatisierung", "Linux"],
     readTime: 7,
@@ -202,7 +202,7 @@ export const dePostsB2: BlogPost[] = [
     description:
       "Berechnen Sie Ihren BMI sofort in metrischen oder imperialen Einheiten. Verstehen Sie, was die Zahl bedeutet, welche Grenzen sie hat und wie ein gesundes Gewicht für Ihre Körpergröße aussieht.",
     date: "2026-05-21",
-    author: "Pghpegh Team",
+    author: "Gortsikner Team",
     category: "Gesundheit & Fitness",
     tags: ["BMI", "Body-Mass-Index", "Gesundheit", "Gewicht", "Rechner"],
     readTime: 6,

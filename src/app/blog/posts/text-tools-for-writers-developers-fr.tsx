@@ -5,7 +5,7 @@ export default function Content() {
         Le texte est la matière première de presque tout ce qui est créé sur un ordinateur — code, contenu, documentation,
         e-mails, spécifications de design, textes marketing, rédaction technique et tout ce qui se trouve entre les deux. Pourtant, la plupart des gens
         assemblent leur flux de travail textuel à partir d'un mélange d'éditeurs de bureau lourds, d'applications web lentes et de
-        processus manuels qui pourraient facilement être automatisés. Pghpegh propose un ensemble complet d'outils de texte
+        processus manuels qui pourraient facilement être automatisés. Gortsikner propose un ensemble complet d'outils de texte
         gratuits et basés sur le navigateur couvrant chaque tâche textuelle courante que rencontrent quotidiennement les rédacteurs, les développeurs et les
         créateurs de contenu.
       </p>
@@ -19,7 +19,7 @@ export default function Content() {
       <p>
         La mise en forme de la casse est l'une de ces petites tâches qui apparaît constamment dans les contextes de développement et de rédaction
         mais qui n'a aucun raccourci clavier satisfaisant dans la plupart des éditeurs. Le{" "}
-        <a href="/tools/text-case">Convertisseur de casse de Pghpegh</a> gère chaque
+        <a href="/tools/text-case">Convertisseur de casse de Gortsikner</a> gère chaque
         transformation de casse courante en un seul endroit :
       </p>
       <ul>
@@ -49,7 +49,7 @@ export default function Content() {
       <p>
         Le Markdown est devenu la lingua franca de la documentation technique, des fichiers README, des articles de blog, des notes,
         et partout où le texte a besoin d'une mise en forme légère sans la lourdeur d'un traitement de texte complet.
-        L'<a href="/tools/markdown-editor">Éditeur Markdown de Pghpegh</a> offre une interface
+        L'<a href="/tools/markdown-editor">Éditeur Markdown de Gortsikner</a> offre une interface
         en deux volets : écrivez du Markdown brut à gauche, voyez l'aperçu HTML mis en forme à droite, en temps réel.
       </p>
       <p>
@@ -74,7 +74,7 @@ export default function Content() {
         par le contenu au lieu d'évaluer la mise en page.
       </p>
       <p>
-        Le <a href="/tools/lorem-ipsum">Générateur de Lorem ipsum de Pghpegh</a> vous permet de spécifier exactement
+        Le <a href="/tools/lorem-ipsum">Générateur de Lorem ipsum de Gortsikner</a> vous permet de spécifier exactement
         la quantité de texte de remplacement dont vous avez besoin — en paragraphes, en phrases ou en mots — et le génère
         instantanément. Copiez-le directement dans votre outil de design, votre maquette ou votre modèle de développement.
       </p>
@@ -92,7 +92,7 @@ export default function Content() {
         caractères. Les chapitres de livres sont évalués par des estimations de mots et de pages.
       </p>
       <p>
-        Le <a href="/tools/text-counter">Compteur de texte de Pghpegh</a> vous donne des comptes en direct sur
+        Le <a href="/tools/text-counter">Compteur de texte de Gortsikner</a> vous donne des comptes en direct sur
         chaque dimension simultanément : caractères (avec et sans espaces), mots, phrases et
         paragraphes. Collez votre texte et tous les comptes se mettent à jour instantanément — aucune soumission, aucun rechargement, aucune attente.
       </p>
@@ -106,7 +106,7 @@ export default function Content() {
       <p>
         Comparer deux versions d'un document, d'un fichier de configuration, d'une clause juridique ou de tout bloc de texte
         est une tâche qui revient constamment dans l'édition, la revue de code et la gestion de contenu. Le{" "}
-        <a href="/tools/text-diff">Visualiseur de différences de texte de Pghpegh</a> prend deux saisies de texte, les compare
+        <a href="/tools/text-diff">Visualiseur de différences de texte de Gortsikner</a> prend deux saisies de texte, les compare
         ligne par ligne et met en évidence les ajouts, les suppressions et les modifications avec un code couleur clair.
       </p>
       <p>
@@ -123,7 +123,7 @@ export default function Content() {
       </ul>
 
       <div style={{background: "var(--muted)", borderLeft: "4px solid var(--primary)", padding: "1rem 1.25rem", borderRadius: "0.5rem", margin: "1.5rem 0"}}>
-        <strong>Rappel sur la confidentialité :</strong> l'outil de différences de texte, comme tous les outils Pghpegh, traite
+        <strong>Rappel sur la confidentialité :</strong> l'outil de différences de texte, comme tous les outils Gortsikner, traite
         tout localement dans votre navigateur. Un texte juridique confidentiel, des fichiers de configuration propriétaires et
         des documents commerciaux sensibles peuvent être comparés sans qu'aucune donnée ne quitte votre machine. C'est un
         avantage significatif par rapport aux outils de comparaison basés sur le cloud qui traitent votre texte sur leurs serveurs.
@@ -136,7 +136,7 @@ export default function Content() {
         le HTML écrit à la main ou exporté depuis un outil peut être indenté de façon incohérente et difficile à analyser.
       </p>
       <p>
-        Le <a href="/tools/html-formatter">Formateur HTML de Pghpegh</a> fonctionne dans les deux sens :
+        Le <a href="/tools/html-formatter">Formateur HTML de Gortsikner</a> fonctionne dans les deux sens :
       </p>
       <ul>
         <li><strong>Formater / Embellir :</strong> prend du HTML minifié ou désordonné et le produit avec une indentation cohérente et des sauts de ligne, rendant la structure immédiatement lisible</li>
@@ -151,7 +151,7 @@ export default function Content() {
       <h2>Bloc-notes — le brouillon toujours prêt</h2>
       <p>
         Parfois, vous n'avez pas besoin d'un document mis en forme ou d'un outil structuré — vous avez juste besoin d'un endroit où
-        mettre du texte tout de suite. Le <a href="/tools/notepad">Bloc-notes de Pghpegh</a> est une zone de texte brut
+        mettre du texte tout de suite. Le <a href="/tools/notepad">Bloc-notes de Gortsikner</a> est une zone de texte brut
         qui enregistre automatiquement tout ce que vous tapez dans le localStorage. Fermez le navigateur, rouvrez-le, et votre texte
         est toujours là.
       </p>
@@ -169,7 +169,7 @@ export default function Content() {
         rédacteurs, analystes, agents de support et à toute autre personne qui passe un temps considérable au clavier.
       </p>
       <p>
-        Le <a href="/tools/typing-test">Test de frappe de Pghpegh</a> mesure vos mots par minute
+        Le <a href="/tools/typing-test">Test de frappe de Gortsikner</a> mesure vos mots par minute
         et votre précision par rapport à un passage standard. Il vous donne un repère honnête de votre niveau et,
         si vous testez régulièrement, une vue claire de l'amélioration ou non de votre vitesse et de votre précision grâce à l'entraînement.
       </p>
@@ -182,7 +182,7 @@ export default function Content() {
       <h2>Éditeur de texte enrichi — édition WYSIWYG dans le navigateur</h2>
       <p>
         Tout le monde n'est pas à l'aise avec le Markdown ou le HTML, et tous les contextes ne nécessitent pas une mise en forme
-        technique. L'<a href="/tools/rich-editor">Éditeur de texte enrichi de Pghpegh</a> offre une
+        technique. L'<a href="/tools/rich-editor">Éditeur de texte enrichi de Gortsikner</a> offre une
         interface familière de type traitement de texte — gras, italique, souligné, titres, listes, liens — où
         vous voyez le résultat mis en forme à mesure que vous tapez, sans avoir à connaître la moindre syntaxe de balisage.
       </p>
@@ -195,7 +195,7 @@ export default function Content() {
 
       <h2>Pourquoi une seule suite plutôt que neuf sites web différents</h2>
       <p>
-        L'alternative courante à Pghpegh consiste à rechercher chaque outil individuellement lorsque vous en avez besoin —
+        L'alternative courante à Gortsikner consiste à rechercher chaque outil individuellement lorsque vous en avez besoin —
         « outil de différence de texte en ligne », « générateur de lorem ipsum », « formateur HTML » — et à atterrir sur un site web
         différent à chaque fois. Ces sites web affichent généralement des publicités, peuvent imposer des limites de nombre de mots, exigent souvent
         la création d'un compte pour certaines fonctionnalités, et varient largement en qualité et en fiabilité.
@@ -206,7 +206,7 @@ export default function Content() {
         tout est traité localement, il n'y a aucun risque pour la confidentialité quel que soit le texte que vous y collez.
       </p>
       <p>
-        Mettez Pghpegh en favori, ou épinglez quelques onglets, et ces outils seront prêts dès que vous en aurez
+        Mettez Gortsikner en favori, ou épinglez quelques onglets, et ces outils seront prêts dès que vous en aurez
         besoin — ce qui, si vous écrivez du code ou du contenu pour gagner votre vie, est probablement plusieurs fois aujourd'hui.
       </p>
     </div>

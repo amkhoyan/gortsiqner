@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="video-to-audio" variant="inline" />
       <p>
-        The <a href="/tools/video-to-audio">Pghpegh Video to Audio Converter</a> extracts the
+        The <a href="/tools/video-to-audio">Gortsikner Video to Audio Converter</a> extracts the
         audio track from MP4, MOV, MKV, AVI, and WebM videos and saves it as MP3, M4A, OGG, or WAV. It
         handles a whole batch of files at once, lets you trim each one to just the clip you need, and
         does all of the encoding on your own machine — no upload, no size limit games, no waiting on a

@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="compress-video" variant="inline" />
       <p>
-        Itulah yang dilakukan oleh alat <a href="/tools/compress-video">Pghpegh Compress Video</a>.
+        Itulah yang dilakukan oleh alat <a href="/tools/compress-video">Gortsikner Compress Video</a>.
         Alat ini mengompresi ukuran file video langsung di dalam tab browser — tanpa unggahan, tanpa
         akun, tanpa watermark, tanpa batas ukuran yang tersembunyi di balik paywall. Panduan ini
         menjelaskan cara mengompresi video, pengaturan yang benar-benar membuat perbedaan, dan cara
@@ -108,7 +108,7 @@ export default function Content() {
         menggunakan perangkat kerasmu sendiri. Tidak ada yang diunggah, tidak ada yang disimpan,
         dan tidak ada batasan ukuran file selain apa yang dapat ditangani mesinmu. Ini bersifat
         privat berdasarkan konstruksi, bukan berdasarkan janji. Filosofi yang sama menjalankan
-        setiap alat di Pghpegh — baca lebih lanjut di{" "}
+        setiap alat di Gortsikner — baca lebih lanjut di{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           mengapa alat berbasis browser adalah cara paling aman untuk menangani datamu
         </a>

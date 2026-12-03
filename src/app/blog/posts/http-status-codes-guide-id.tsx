@@ -13,7 +13,7 @@ export default function Content() {
       <ToolCTA slug="http-status" variant="inline" />
       <p>
         Kamu bisa mencari kode status HTTP apa pun dengan{" "}
-        <a href="/tools/http-status">Pghpegh HTTP Status Code Reference</a> — gratis, tanpa
+        <a href="/tools/http-status">Gortsikner HTTP Status Code Reference</a> — gratis, tanpa
         daftar, semuanya berjalan di browsermu.
       </p>
 
@@ -181,7 +181,7 @@ Authorization: Bearer <valid-regular-user-token>
       </p>
       <p>
         Ketika kamu menemukan kode status yang tidak dikenal,{" "}
-        <a href="/tools/http-status">Pghpegh HTTP Status Code Reference</a> memberikan
+        <a href="/tools/http-status">Gortsikner HTTP Status Code Reference</a> memberikan
         deskripsi resmi, RFC asalnya, dan catatan tentang penggunaan umum — tanpa harus meninggalkan
         tab browsermu.
       </p>

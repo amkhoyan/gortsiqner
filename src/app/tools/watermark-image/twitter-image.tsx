@@ -1,6 +1,6 @@
 import { generateToolOgImage, ogSize, ogContentType } from "@/lib/og-image";
 
-export const alt = "watermark-image | Pghpegh";
+export const alt = "watermark-image | Gortsikner";
 export const size = ogSize;
 export const contentType = ogContentType;
 

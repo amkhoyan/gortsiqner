@@ -14,7 +14,7 @@ export default function Content() {
       <p>
         Dieser Leitfaden erklärt, was Hash-Funktionen sind, wie jeder wichtige Algorithmus funktioniert, wann welcher
         angemessen ist (und wann er gefährlich unangemessen ist) und wie Sie den{" "}
-        <a href="/tools/hash-generator">Pghpegh Hash-Generator</a> nutzen, um Hashes sofort und mit voller
+        <a href="/tools/hash-generator">Gortsikner Hash-Generator</a> nutzen, um Hashes sofort und mit voller
         Privatsphäre in Ihrem Browser zu berechnen.
       </p>
 
@@ -209,7 +209,7 @@ export default function Content() {
         <li>Vergleichen Sie Ihren berechneten Hash Zeichen für Zeichen mit dem veröffentlichten Hash. Jeder Unterschied bedeutet, dass die Datei nicht das ist, was der Herausgeber verteilt hat.</li>
       </ul>
       <p>
-        Der <a href="/tools/hash-generator">Pghpegh Hash-Generator</a> unterstützt das Hashen von Dateien — ziehen
+        Der <a href="/tools/hash-generator">Gortsikner Hash-Generator</a> unterstützt das Hashen von Dateien — ziehen
         Sie eine Datei hinein, und er berechnet den Hash lokal in Ihrem Browser, ohne etwas hochzuladen. Vergleichen Sie
         das Ergebnis direkt mit der veröffentlichten Prüfsumme.
       </p>
@@ -278,7 +278,7 @@ export default function Content() {
         <li><strong>Cookie-Integrität:</strong> Viele Web-Frameworks verwenden HMAC, um Session-Cookies zu signieren, was Benutzer daran hindert, ihre eigenen Sitzungsdaten zu manipulieren.</li>
       </ul>
 
-      <h2>So nutzen Sie den Pghpegh Hash-Generator</h2>
+      <h2>So nutzen Sie den Gortsikner Hash-Generator</h2>
       <p>
         Der <a href="/tools/hash-generator">Hash-Generator</a> unterstützt das Hashen sowohl von Texteingaben als auch
         von Datei-Uploads vollständig in Ihrem Browser. So funktioniert es:
@@ -308,11 +308,11 @@ export default function Content() {
 
       <h2>Datenschutz: Die Web Crypto API</h2>
       <div style={{background: "rgba(34,197,94,0.08)", border: "1px solid rgba(34,197,94,0.3)", borderRadius: "12px", padding: "16px 20px", margin: "24px 0"}}>
-        <strong>Alles bleibt auf Ihrem Gerät.</strong> Der Pghpegh Hash-Generator verwendet die im Browser
+        <strong>Alles bleibt auf Ihrem Gerät.</strong> Der Gortsikner Hash-Generator verwendet die im Browser
         integrierte <code>window.crypto.subtle</code>-API (die Web Crypto API), um Hashes der SHA-Familie zu berechnen.
         Das ist native Kryptografie, die von der C++-Engine Ihres Browsers implementiert wird — keine JavaScript-Mathematik.
         Für MD5 läuft eine reine JavaScript-Implementierung lokal. In beiden Fällen werden keine Daten — kein einziges
-        Byte Ihres Text- oder Dateiinhalts — jemals an Pghpegh-Server oder einen Drittanbieterdienst übertragen.
+        Byte Ihres Text- oder Dateiinhalts — jemals an Gortsikner-Server oder einen Drittanbieterdienst übertragen.
         Die Hash-Berechnung erfolgt vollständig innerhalb Ihres Browserprozesses.
       </div>
 

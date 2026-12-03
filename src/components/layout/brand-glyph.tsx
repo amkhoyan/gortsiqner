@@ -1,6 +1,6 @@
 /**
- * BrandGlyph — the Pghpegh chili pepper mark. Full colour on purpose (the
- * pepper is the brand); `className`/`size` keep the old call signature.
+ * BrandGlyph — the Gortsikner chili mark (the spicy look). Full colour on purpose (the
+ * chili is the mascot); `className`/`size` keep the old call signature.
  */
 export function BrandGlyph({
   size = 16,

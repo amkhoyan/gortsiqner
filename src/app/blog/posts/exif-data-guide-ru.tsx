@@ -15,7 +15,7 @@ export default function Content() {
       <ToolCTA slug="exif-viewer" variant="inline" />
       <p>
         Вы можете изучить EXIF-метаданные любого фото с помощью{" "}
-        <a href="/tools/exif-viewer">просмотрщика EXIF Pghpegh</a> — бесплатно, без регистрации,
+        <a href="/tools/exif-viewer">просмотрщика EXIF Gortsikner</a> — бесплатно, без регистрации,
         изображение никуда не загружается.
       </p>
 
@@ -174,7 +174,7 @@ export default function Content() {
       <ul>
         <li>
           <strong>В браузере</strong> —{" "}
-          <a href="/tools/exif-viewer">просмотрщик EXIF Pghpegh</a> отображает все EXIF-теги
+          <a href="/tools/exif-viewer">просмотрщик EXIF Gortsikner</a> отображает все EXIF-теги
           в читаемом формате. Загрузите фото, и вы мгновенно увидите все поля, включая GPS-координаты.
           Ничего не загружается.
         </li>
@@ -199,7 +199,7 @@ export default function Content() {
       </p>
       <ul>
         <li>
-          <strong>Просмотрщик EXIF Pghpegh</strong> —{" "}
+          <strong>Просмотрщик EXIF Gortsikner</strong> —{" "}
           <a href="/tools/exif-viewer">просмотрщик EXIF</a> позволяет просматривать и удалять
           EXIF-данные из фото целиком в браузере. Без загрузки, без создания аккаунта.
         </li>

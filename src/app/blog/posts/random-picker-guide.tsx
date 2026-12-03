@@ -12,7 +12,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="random-picker" variant="inline" />
       <p>
-        The Pghpegh <strong>Random Picker</strong> bundles four classic randomizers into a single
+        The Gortsikner <strong>Random Picker</strong> bundles four classic randomizers into a single
         page: a <strong>random number generator</strong>, a <strong>dice roller</strong>, a{" "}
         <strong>coin flip</strong>, and a <strong>random name picker</strong> (wheel-style) for draws and
         giveaways. Everything runs locally in your browser — there is no server deciding the outcome, no
@@ -81,7 +81,7 @@ export default function Content() {
       <h2>Why a Browser Tool Beats an App</h2>
       <p>
         Dedicated randomizer apps and wheel websites exist, but most are buried under ads, ask you to sign
-        up, or run the randomization on a server you cannot inspect. The Pghpegh random picker is the
+        up, or run the randomization on a server you cannot inspect. The Gortsikner random picker is the
         opposite: a single static page that does its work entirely on your device. Nothing you type — not
         your giveaway entrants, not your students&apos; names — ever leaves your browser. You can copy any
         result to the clipboard, bookmark the page, or share the URL with a colleague who needs the same fair

@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="photo-censor" variant="inline" />
       <p>
-        L'outil <a href="/tools/photo-censor">Pghpegh Photo Censor</a> fait exactement cela,
+        L'outil <a href="/tools/photo-censor">Gortsikner Photo Censor</a> fait exactement cela,
         entièrement dans votre navigateur. Vous peignez sur les zones à masquer, choisissez flou,
         pixélisation ou bloc opaque, et exportez une copie propre. Rien n'est uploadé. Ce guide
         explique comment masquer correctement une image — et l'erreur qui fait discrètement fuiter

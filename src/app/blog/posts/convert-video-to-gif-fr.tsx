@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="video" variant="inline" />
       <p>
-        L'<a href="/tools/video">outil vidéo Pghpegh</a> vous permet de transformer un clip
+        L'<a href="/tools/video">outil vidéo Gortsikner</a> vous permet de transformer un clip
         en GIF directement dans votre navigateur — sans envoi, sans compte, sans filigrane. Ce guide
         explique comment procéder, comment garder le fichier léger (les GIFs grossissent vite), et
         quand un GIF n'est pas le bon choix.
@@ -78,7 +78,7 @@ export default function Content() {
         sensible, c'est une vraie exposition — et beaucoup de ces sites ajoutent un filigrane ou
         limitent la durée. La conversion dans le navigateur traite le clip sur votre propre
         matériel. Rien n'est uploadé, rien n'est stocké, et il n'y a pas de filigrane. C'est le
-        même principe local d'abord derrière chaque outil Pghpegh, expliqué dans{" "}
+        même principe local d'abord derrière chaque outil Gortsikner, expliqué dans{" "}
         <a href="/blog/why-browser-tools-keep-your-data-private">
           pourquoi les outils basés sur le navigateur protègent vos données
         </a>

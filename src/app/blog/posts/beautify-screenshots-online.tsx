@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="screenshot-beautifier" variant="inline" />
       <p>
         That is the entire job of the{" "}
-        <a href="/tools/screenshot-beautifier">Pghpegh Screenshot Beautifier</a>. You upload a
+        <a href="/tools/screenshot-beautifier">Gortsikner Screenshot Beautifier</a>. You upload a
         screenshot, choose a background, tweak a few sliders, and export a polished PNG — all in your browser,
         with nothing uploaded to a server. This guide explains how to make beautiful screenshots, why each
         setting matters, and where these images are worth the effort.
@@ -96,7 +96,7 @@ export default function Content() {
         output. This matters more than it sounds: screenshots frequently contain unreleased features, customer
         names, internal dashboards, or private data, and a tool that processes them locally is the only kind
         you should trust with them. It is the same privacy-first approach behind every tool on{" "}
-        <a href="/tools/screenshot-beautifier">Pghpegh</a>.
+        <a href="/tools/screenshot-beautifier">Gortsikner</a>.
       </p>
 
       <h2>Where Beautified Screenshots Earn Their Keep</h2>
@@ -118,7 +118,7 @@ export default function Content() {
         white slide.
       </p>
 
-      <h2>Pair It With Other Pghpegh</h2>
+      <h2>Pair It With Other Gortsikner</h2>
       <p>
         Beautifying is often the last step in a small pipeline. Crop or resize your capture first with the{" "}
         <a href="/tools/image-resizer">Image Resizer</a>, drop the file size for the web with the right format

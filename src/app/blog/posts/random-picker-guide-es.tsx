@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <ToolCTA slug="random-picker" variant="inline" />
       <p>
-        El <strong>Selector Aleatorio</strong> de Pghpegh agrupa cuatro sorteadores clásicos
+        El <strong>Selector Aleatorio</strong> de Gortsikner agrupa cuatro sorteadores clásicos
         en una sola página: un <strong>generador de números aleatorios</strong>, un{" "}
         <strong>lanzador de dados</strong>, un{" "}
         <strong>lanzamiento de moneda</strong> y un <strong>selector de nombres aleatorio</strong>{" "}
@@ -90,7 +90,7 @@ export default function Content() {
       <p>
         Existen apps y sitios de ruleta dedicados a la aleatoriedad, pero la mayoría están enterrados
         bajo anuncios, te piden que te registres o ejecutan la aleatorización en un servidor que no
-        puedes inspeccionar. El selector aleatorio de Pghpegh es lo contrario: una sola página
+        puedes inspeccionar. El selector aleatorio de Gortsikner es lo contrario: una sola página
         estática que hace su trabajo completamente en tu dispositivo. Nada de lo que escribes —
         ni tus participantes del sorteo, ni los nombres de tus alumnos — sale jamás de tu navegador.
         Puedes copiar cualquier resultado al portapapeles, marcar la página como favorita o compartir

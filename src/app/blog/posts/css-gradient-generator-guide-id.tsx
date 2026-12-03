@@ -16,7 +16,7 @@ export default function Content() {
       <p>
         Panduan ini mencakup semua yang perlu Anda ketahui tentang gradient CSS — tiga jenisnya, sistem
         sudut, kasus penggunaan dunia nyata dengan kode siap salin, kesalahan umum, dan cara menggunakan{" "}
-        <a href="/tools/css-gradient">Generator Gradient CSS Pghpegh</a> untuk membangun apa yang
+        <a href="/tools/css-gradient">Generator Gradient CSS Gortsikner</a> untuk membangun apa yang
         Anda butuhkan tanpa menulis satu baris pun dari awal.
       </p>
 
@@ -312,7 +312,7 @@ background: repeating-linear-gradient(
         rentang gradient yang mempertahankan kontras yang cukup di seluruh rentangnya.
       </div>
 
-      <h2>Menggunakan Generator Gradient CSS Pghpegh</h2>
+      <h2>Menggunakan Generator Gradient CSS Gortsikner</h2>
       <p>
         <a href="/tools/css-gradient">Generator Gradient CSS</a> memberi Anda pratinjau visual langsung
         saat Anda mengonfigurasi setiap parameter. Berikut cara menggunakannya secara efektif:

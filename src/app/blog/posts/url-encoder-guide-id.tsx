@@ -14,7 +14,7 @@ export default function Content() {
       <ToolCTA slug="url-encoder" variant="inline" />
       <p>
         Kamu bisa mengkode dan mendekode URL secara instan dengan{" "}
-        <a href="/tools/url-encoder">Pghpegh URL Encoder/Decoder</a> — gratis, tanpa daftar,
+        <a href="/tools/url-encoder">Gortsikner URL Encoder/Decoder</a> — gratis, tanpa daftar,
         semuanya tetap di browser.
       </p>
 
@@ -187,7 +187,7 @@ new URLSearchParams({ q: "rock & roll" }).toString()
         Apakah kamu sedang men-debug redirect OAuth, membangun query string secara manual,
         memeriksa request API yang salah format, atau hanya ingin memahami apa yang sebenarnya
         ada di dalam URL yang di-percent-encode —{" "}
-        <a href="/tools/url-encoder">Pghpegh URL Encoder/Decoder</a> menanganinya secara
+        <a href="/tools/url-encoder">Gortsikner URL Encoder/Decoder</a> menanganinya secara
         instan. Tempel stringmu, pilih enkode atau dekode, dan lihat hasilnya langsung. Tanpa
         panggilan server, tanpa daftar.
       </p>
