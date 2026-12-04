@@ -46,3 +46,25 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Tell IndexNow search engines (Bing, Yandex, Seznam, Naver…) about every
+      # page in the sitemap. The key file public/58d38d6a3704085123c45b676580eda5.txt proves ownership.
+      # Google doesn't use IndexNow; it reads the sitemap via Search Console.
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: |
+          sleep 60
+          python3 - <<'PY'
+          import json, re, urllib.request
+          key = "58d38d6a3704085123c45b676580eda5"
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("site/sitemap.xml").read())
+          body = json.dumps({"host": "gortsiqner.xyz", "key": key,
+                             "keyLocation": f"https://gortsiqner.xyz/{key}.txt",
+                             "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow:", r.status, len(urls), "urls")
+          except urllib.error.HTTPError as e:
+              print("IndexNow HTTP", e.code, e.read()[:300])
+          PY
