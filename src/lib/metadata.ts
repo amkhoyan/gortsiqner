@@ -77,15 +77,17 @@ export function generateToolMetadata(href: string): Metadata {
       title: seoTitle,
       description: seoDescription,
       siteName: BRAND_NAME,
-      // No `images` here on purpose: the file-based `opengraph-image.tsx`
-      // at the tools route segment generates a per-tool branded image.
-      // Hardcoding a static image would override that generated route.
+      // Fallback card. Where the file-based `opengraph-image.tsx` exists
+      // (server build) it takes priority over this config value; the static
+      // build has no per-tool images, so this is what gets shared there.
+      images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630, alt: BRAND_NAME }],
     },
     twitter: {
       card: "summary_large_image",
       title: seoTitle,
       description: seoDescription,
-      // Twitter image is also provided by the file-based `twitter-image.tsx`.
+      // Overridden by the file-based `twitter-image.tsx` where it exists.
+      images: [`${baseUrl}/og-image.png`],
     },
     alternates: {
       canonical: toolUrl,
