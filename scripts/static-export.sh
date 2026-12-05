@@ -14,6 +14,7 @@
 #   BASE_PATH  empty (default) for a site at the domain root
 #   CNAME      writes a CNAME file for GitHub Pages custom domains
 #   INDEXABLE  set to 1 to let search engines index the site
+#   STAGE_LABEL  optional text for a fixed corner ribbon (e.g. STAGING)
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BASE_PATH="${BASE_PATH:-}"
@@ -49,6 +50,14 @@ layout = [("await headers()", "new Headers()"), ("(await cookies())", stub_cooki
 if os.environ.get("INDEXABLE") != "1":
     layout.append(("  robots: {\n    index: true,\n    follow: true,", "  robots: {\n    index: false,\n    follow: false,"))
 sub("src/app/layout.tsx", layout)
+if os.environ.get("INDEXABLE") != "1":
+    # Page-level metadata sets robots explicitly, which overrides the layout.
+    for f in ["src/lib/metadata.ts", "src/lib/locale-metadata.ts"]:
+        sub(f, [("index: true", "index: false"), ("follow: true", "follow: false")])
+if os.environ.get("STAGE_LABEL"):
+    # Visible ribbon so a staging build is never mistaken for production.
+    label = os.environ["STAGE_LABEL"]
+    sub("src/app/layout.tsx", [("      <body>\n", '      <body>\n        <div style={{position:"fixed",bottom:12,left:12,zIndex:9999,background:"#1a0b0b",color:"#ffc21a",font:"700 12px/1 ui-monospace,monospace",padding:"8px 12px",borderRadius:999,letterSpacing:1,pointerEvents:"none"}}>' + label + '</div>\n')])
 sub("src/components/tool-seo/tool-seo-content.tsx", [("(await headers())", "new Headers()"), ("(await cookies())", stub_cookies)])
 sub("src/lib/cluster-chrome.ts", [("await cookies()", stub_cookies)])
 # Absolute public-asset URLs need the sub-path prefix.

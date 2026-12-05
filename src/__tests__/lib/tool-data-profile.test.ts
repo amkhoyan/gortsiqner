@@ -310,6 +310,7 @@ const DATA_PROFILES = [
 const CDN_TERM: Record<Locale, RegExp> = {
   en: /third-party CDN/,
   hy: /երրորդ կողմի CDN/,
+  "hy-x-armglish": /երրորդ կողմի CDN/,
   ar: /شبكة توصيل محتوى تابعة لطرف ثالث/,
   es: /CDN de terceros/,
   "pt-BR": /CDN de terceiros/,

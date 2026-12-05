@@ -21,6 +21,16 @@ export const LOCALES = [
     ogLocale: "hy_AM",
   },
   {
+    // "Armglish": Armenian script, with the English tech terms people actually
+    // say (screenshot, upload, preview...) left in English. Private-use tag so
+    // Intl still formats numbers/dates the Armenian way.
+    code: "hy-x-armglish",
+    label: "Armglish",
+    short: "ARM",
+    dir: "ltr",
+    ogLocale: "hy_AM",
+  },
+  {
     code: "en",
     label: "English",
     short: "EN",

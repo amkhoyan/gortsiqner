@@ -30,6 +30,7 @@ import "server-only";
 // ──────────────────────────────────────────────────────────────────────────────
 
 import type { Locale } from "./locales";
+import { toArmglish } from "./armglish";
 
 export interface FaqItem {
   q: string;
@@ -8348,7 +8349,7 @@ const zhLead = (name: string): string =>
  * add it to LOCALES only, src/__tests__/lib/tool-data-profile.test.ts fails
  * rather than the page silently rendering an empty SEO section.
  */
-const FALLBACK_COPY = {
+const FALLBACK_COPY_BASE = {
   hy: {
     intro: {
       "on-device": (name, category) =>
@@ -8997,6 +8998,25 @@ const FALLBACK_COPY = {
       ],
     },
   },
+} satisfies Partial<Record<Locale, FallbackCopy>>;
+
+/** Armglish prose is the Armenian prose run through toArmglish(). */
+function armglishCopy(copy: FallbackCopy): FallbackCopy {
+  const intro = Object.fromEntries(
+    Object.entries(copy.intro).map(([k, f]) => [k, (n: string, c: string) => toArmglish(f(n, c))])
+  ) as FallbackCopy["intro"];
+  const faq = Object.fromEntries(
+    Object.entries(copy.faq).map(([k, f]) => [
+      k,
+      (n: string) => f!(n).map((item) => ({ ...item, q: toArmglish(item.q), a: toArmglish(item.a) })),
+    ])
+  ) as FallbackCopy["faq"];
+  return { intro, faq };
+}
+
+const FALLBACK_COPY = {
+  ...FALLBACK_COPY_BASE,
+  "hy-x-armglish": armglishCopy(FALLBACK_COPY_BASE.hy),
 } satisfies Partial<Record<Locale, FallbackCopy>>;
 
 /** Locales the templated fallback can actually speak. Derived, not declared. */

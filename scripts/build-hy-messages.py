@@ -36,3 +36,7 @@ for f in sorted(glob.glob(os.path.join(root, "hy", "tools-*.tsv"))):
 text = json.dumps(out, ensure_ascii=False, indent=2).replace("Gortsikner", "Գործիքներ")
 open(os.path.join(root, "hy.json"), "w", encoding="utf-8").write(text + "\n")
 print("wrote messages/hy.json")
+
+# Armglish is derived from the Armenian bundle just written.
+import subprocess
+subprocess.run(["bun", "scripts/build-armglish.ts"], cwd=os.path.join(os.path.dirname(__file__), ".."), check=True)

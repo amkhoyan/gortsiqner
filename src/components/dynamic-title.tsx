@@ -15,7 +15,7 @@ export function DynamicTitle() {
     const applyLocale = () => {
       const current = document.title;
       const next =
-        locale === "hy"
+        locale === "hy" || locale === "hy-x-armglish"
           ? current.replace(/Gortsikner/g, "Գործիքներ")
           : current.replace(/Գործիքներ/g, "Gortsikner");
       // Only write when the substitution changes something. Assigning

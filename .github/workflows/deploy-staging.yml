@@ -1,0 +1,75 @@
+# Staging: every push to the `staging` branch builds the site and publishes it
+# to https://staging.gortsiqner.xyz, which is served by GitHub Pages from the
+# separate public repo amkhoyan/gortsiqner-staging (one Pages site per repo).
+# Staging is never indexed: INDEXABLE=0 adds noindex tags and a
+# "Disallow: /" robots.txt, and IndexNow is not pinged.
+#
+# One-time setup (see STAGING.md): create the gortsiqner-staging repo, add a
+# STAGING_DEPLOY_TOKEN secret here, point a GoDaddy CNAME at GitHub Pages.
+name: Deploy staging
+
+on:
+  push:
+    branches: [staging]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: staging
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: staging
+      url: https://staging.gortsiqner.xyz
+    steps:
+      - name: Check deploy token
+        id: token
+        env:
+          TOKEN: ${{ secrets.STAGING_DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::warning::STAGING_DEPLOY_TOKEN is not set — see STAGING.md. Skipping staging deploy."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/checkout@v4
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - if: steps.token.outputs.ok == 'true'
+        uses: oven-sh/setup-bun@v2
+      - if: steps.token.outputs.ok == 'true'
+        run: bun install || true
+      - if: steps.token.outputs.ok == 'true'
+        run: bun run copy-assets
+      - name: Static export (staging)
+        if: steps.token.outputs.ok == 'true'
+        env:
+          OUT: ${{ github.workspace }}/site
+          CNAME: staging.gortsiqner.xyz
+          INDEXABLE: "0"
+          STAGE_LABEL: STAGING
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: scripts/static-export.sh
+      - name: Publish to amkhoyan/gortsiqner-staging
+        if: steps.token.outputs.ok == 'true'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.STAGING_DEPLOY_TOKEN }}
+          external_repository: amkhoyan/gortsiqner-staging
+          publish_branch: gh-pages
+          publish_dir: ./site
+          cname: staging.gortsiqner.xyz
+          force_orphan: true
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_message: "Staging build of ${{ github.sha }}"

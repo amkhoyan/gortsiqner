@@ -114,7 +114,7 @@ export function buildJsonLd(
       {
         "@type": "ListItem",
         position: 1,
-        name: locale === "hy" ? "Գլխավոր" : "Home",
+        name: locale === "hy" || locale === "hy-x-armglish" ? "Գլխավոր" : "Home",
         item: `${BASE_URL}${localePath("/", locale)}`,
       },
       {
