@@ -714,7 +714,7 @@ export const tools: ToolCategory[] = [
         order: 2,
         creationDate: "2025-08-20",
         description:
-          "Play audio files with adjustable volume and speed, view the waveform, and download your file.",
+          "Cut and trim audio on a waveform, remove parts, add fade in/out, change volume and speed, and export MP3, WAV, M4A or OGG — all in your browser.",
       },
       {
         name: "Mic & Camera Tester",

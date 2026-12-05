@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Audio Editor",
-        "description": "Play audio files with adjustable volume and speed, view the waveform, and download your file."
+        "description": "Cut and trim audio on a waveform, remove parts, add fade in/out, change volume and speed, and export MP3, WAV, M4A or OGG — all in your browser."
       },
       "mic-camera": {
         "name": "Mic & Camera Tester",
@@ -1255,7 +1255,7 @@
     },
     "AudioEditor": {
       "title": "Audio Editor",
-      "subtitle": "Edit and process audio files in your browser",
+      "subtitle": "Cut, trim, fade and export audio files in your browser",
       "dropHere": "Drop audio file here or click to upload",
       "currentTime": "Current Time: {current}s / {total}s",
       "resetSpeed": "Reset Speed",
@@ -1266,7 +1266,35 @@
       "errorProcessingFile": "Error processing audio file",
       "speedSet": "Playback speed set to {speed}x",
       "downloadOriginal": "Download original",
-      "change": "Change"
+      "change": "Change",
+      "selectHint": "Drag on the waveform to select a part. Drag the edges to adjust; click to move the playhead.",
+      "waveformLabel": "Audio waveform: drag to select a range",
+      "play": "Play",
+      "pause": "Pause",
+      "playSelection": "Play selection",
+      "selectAll": "Select all",
+      "clearSelection": "Clear selection",
+      "editTitle": "Edit",
+      "selectionStart": "Selection start",
+      "selectionEnd": "Selection end",
+      "modeLabel": "Selection",
+      "modeKeep": "Keep only the selection",
+      "modeRemove": "Cut the selection out",
+      "fadeIn": "Fade in",
+      "fadeOut": "Fade out",
+      "secShort": "s",
+      "volume": "Volume",
+      "speed": "Speed",
+      "exportTitle": "Export",
+      "format": "Format",
+      "bitrate": "Bitrate",
+      "resultLength": "Result length: {length}",
+      "wholeFileNote": "no selection, the whole file is exported",
+      "exportButton": "Export {format}",
+      "exporting": "Exporting…",
+      "exportDone": "Audio exported",
+      "exportFailed": "Could not export the audio. Please try again.",
+      "privacyNote": "Everything runs in your browser — your audio is never uploaded. MP3, M4A and OGG use the same in-browser engine as the video tools, downloaded once on first use."
     },
     "MicCameraTester": {
       "title": "Mic & Camera Tester",
