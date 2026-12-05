@@ -789,7 +789,7 @@
         "description": "ब्राउज़र में वीडियो से ऑडियो निकालें — MP4, MOV, MKV, AVI या WebM से MP3, M4A, OGG या WAV। बैच कन्वर्ट, बिटरेट चुनें, चाहें तो ट्रिम करें। कोई अपलोड नहीं।"
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "वीडियो कन्वर्टर",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Word से PDF",
         "description": "Word (.docx) डॉक्युमेंट को ब्राउज़र के प्रिंट डायलॉग से PDF में बदलें — टेक्स्ट चुनने और खोजने लायक़ रहता है, पूरी तरह आपके ब्राउज़र में। स्टाइलिंग सामान्यीकृत होती है, पिक्सेल-दर-पिक्सेल एक जैसी नहीं।"
+      },
+      "airgap-transfer": {
+        "name": "एयरगैप QR ट्रांसफ़र",
+        "description": "एनिमेटेड QR कोड से ऑफ़लाइन डिवाइसों के बीच फ़ाइलें सुरक्षित रूप से भेजें।"
+      },
+      "subtitle-cinema-player": {
+        "name": "सबटाइटल सिनेमा प्लेयर",
+        "description": "लोकल वीडियो को सटीक समय वाले SRT सबटाइटल, खोजने योग्य ट्रांसक्रिप्ट, सिनेमा मोड और सटीक प्लेबैक नियंत्रणों के साथ देखें। कुछ भी अपलोड नहीं होता।"
       }
     },
     "categoriesShort": {

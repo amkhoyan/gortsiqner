@@ -789,7 +789,7 @@
         "description": "Trích xuất âm thanh từ video trong trình duyệt — đầu vào MP4, MOV, MKV, AVI hoặc WebM, đầu ra MP3, M4A, OGG hoặc WAV. Chuyển đổi hàng loạt, chọn bitrate, cắt tuỳ chọn. Không tải lên."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "Trình chuyển đổi video",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Word sang PDF",
         "description": "Chuyển đổi tài liệu Word (.docx) thành PDF bằng hộp thoại in của trình duyệt — văn bản vẫn chọn và tìm kiếm được, hoàn toàn trong trình duyệt. Kiểu dáng được chuẩn hoá, không chính xác từng pixel."
+      },
+      "airgap-transfer": {
+        "name": "Truyền QR cách ly",
+        "description": "Truyền tệp an toàn giữa các thiết bị ngoại tuyến bằng mã QR động."
+      },
+      "subtitle-cinema-player": {
+        "name": "Trình phát rạp phim có phụ đề",
+        "description": "Xem video trên máy với phụ đề SRT khớp thời gian chính xác, bản chép lời tìm kiếm được, chế độ rạp phim và điều khiển phát chính xác. Không tải lên gì cả."
       }
     },
     "categoriesShort": {

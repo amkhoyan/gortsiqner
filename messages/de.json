@@ -785,7 +785,7 @@
         "description": "Extrahiere Audio aus Videos direkt im Browser — MP4, MOV, MKV, AVI oder WebM als Eingabe, MP3, M4A, OGG oder WAV als Ausgabe. Konvertiere im Batch, wähle die Bitrate und schneide bei Bedarf zu. Kein Datei-Upload."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "Video-Konverter",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "totp-generator": {
         "name": "TOTP-Generator",
         "description": "Erzeuge 2FA-Codes aus deinen TOTP-Geheimnissen, vollständig in deinem Browser. Füge Konten per Geheimnis, otpauth-Link oder QR-Screenshot hinzu — Codes verlassen dein Gerät nie."
+      },
+      "airgap-transfer": {
+        "name": "Airgap-QR-Übertragung",
+        "description": "Übertragen Sie Dateien sicher zwischen Offline-Geräten per animierter QR-Codes."
+      },
+      "subtitle-cinema-player": {
+        "name": "Untertitel-Kinoplayer",
+        "description": "Lokale Videos mit exakt getimten SRT-Untertiteln, durchsuchbarem Transkript, Kinomodus und präziser Wiedergabesteuerung ansehen. Nichts wird hochgeladen."
       }
     },
     "categoriesShort": {

@@ -789,7 +789,7 @@
         "description": "ブラウザで動画から音声を取り出します。MP4・MOV・MKV・AVI・WebMを読み込み、MP3・M4A・OGG・WAVで出力。一括変換、ビットレート指定、必要に応じた切り出しに対応し、アップロードはありません。"
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "動画コンバーター",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Word to PDF",
         "description": "Word（.docx）をブラウザの印刷機能でPDFに変換します。テキストは選択・検索できる状態のまま、すべてブラウザ内で処理されます。書式は正規化されるため、元と完全に同一の見た目にはなりません。"
+      },
+      "airgap-transfer": {
+        "name": "エアギャップQR転送",
+        "description": "アニメーションQRコードでオフライン端末間のファイルを安全に転送します。"
+      },
+      "subtitle-cinema-player": {
+        "name": "字幕シネマプレーヤー",
+        "description": "ローカル動画を正確なタイミングのSRT字幕、検索できる文字起こし、シネマモード、精密な再生コントロールで視聴できます。アップロードは一切ありません。"
       }
     },
     "categoriesShort": {

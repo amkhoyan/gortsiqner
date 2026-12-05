@@ -789,7 +789,7 @@
         "description": "Wyodrębniaj dźwięk z filmów w przeglądarce — na wejściu MP4, MOV, MKV, AVI lub WebM, na wyjściu MP3, M4A, OGG lub WAV. Konwersja wsadowa, wybór bitrate'u, opcjonalne przycinanie. Bez przesyłania."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "Konwerter wideo",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Word na PDF",
         "description": "Konwertuj dokument Word (.docx) na PDF za pomocą okna drukowania przeglądarki — tekst pozostaje zaznaczalny i przeszukiwalny, wszystko w przeglądarce. Style są normalizowane, nie odwzorowane co do piksela."
+      },
+      "airgap-transfer": {
+        "name": "Transfer QR air-gap",
+        "description": "Przesyłaj pliki bezpiecznie między urządzeniami offline za pomocą animowanych kodów QR."
+      },
+      "subtitle-cinema-player": {
+        "name": "Kinowy odtwarzacz z napisami",
+        "description": "Oglądaj lokalne filmy z idealnie zsynchronizowanymi napisami SRT, przeszukiwalną transkrypcją, trybem kinowym i precyzyjnym sterowaniem odtwarzaniem. Nic nie jest wysyłane."
       }
     },
     "categoriesShort": {

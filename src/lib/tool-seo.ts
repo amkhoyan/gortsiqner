@@ -173,6 +173,8 @@ export interface CatalogueTranslator {
 
 export interface RelatedTool {
   href: string;
+  /** The unprefixed /tools/x path (href may carry a locale prefix). */
+  toolHref: string;
   name: string;
   icon: (typeof tools)[number]["items"][number]["icon"];
 }
@@ -263,6 +265,7 @@ export function resolveSeoBlock({
     .map((tl) => ({
       // Keep the visitor in their language section (/en/tools/x, not /tools/x).
       href: localePath(tl.href, locale),
+      toolHref: tl.href,
       icon: tl.icon,
       name: lookup(`tools.${tl.href.split("/").pop()}.name`, tl.name),
     }));

@@ -789,7 +789,7 @@
         "description": "صدای ویدیوها را در مرورگر استخراج کنید — ورودی MP4، MOV، MKV، AVI یا WebM و خروجی MP3، M4A، OGG یا WAV. تبدیل گروهی، انتخاب بیت‌ریت و برش دلخواه. بدون آپلود."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "مبدل ویدیو",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "تبدیل Word به PDF",
         "description": "سند Word (.docx) را با پنجره چاپ مرورگر به PDF تبدیل کنید — متن قابل انتخاب و جست‌وجو می‌ماند و همه‌چیز در مرورگر انجام می‌شود. ظاهر یکدست‌سازی می‌شود و پیکسل‌به‌پیکسل یکسان نیست."
+      },
+      "airgap-transfer": {
+        "name": "انتقال QR ایزوله",
+        "description": "فایل‌ها را با کدهای QR متحرک به‌صورت امن بین دستگاه‌های آفلاین منتقل کنید."
+      },
+      "subtitle-cinema-player": {
+        "name": "پخش‌کننده سینمایی زیرنویس",
+        "description": "ویدیوهای محلی را با زیرنویس SRT دقیقاً هماهنگ، متن قابل جستجو، حالت سینما و کنترل دقیق پخش تماشا کنید. چیزی آپلود نمی‌شود."
       }
     },
     "categoriesShort": {

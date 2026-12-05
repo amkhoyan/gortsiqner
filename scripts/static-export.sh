@@ -68,6 +68,9 @@ for f in ["src/components/PDFTools.tsx", "src/components/pdf-preview.tsx", "src/
     s2 = re.sub(r'(["\'`])/(pdf\.worker|wordlist|jassub|gif\.worker|mockup_templates)', lambda m: m.group(1) + base + "/" + m.group(2), s)
     if base and s2 == s: sys.exit(f"static-export: no asset path rewritten in {f}")
     p.write_text(s2)
+# Per-locale SEO blocks are fetched from this site.
+if base:
+    sub("src/components/tool-seo/seo-locale-switch.tsx", [('const SEO_DATA_BASE = "/seo-data";', f'const SEO_DATA_BASE = "{base}/seo-data";')])
 # ffmpeg core is served from this site (public/ffmpeg, ~32 MB), not a CDN.
 if base:
     sub("src/lib/media/ffmpeg.ts", [('const baseURL = "/ffmpeg";', f'const baseURL = "{base}/ffmpeg";')])
@@ -105,6 +108,9 @@ s = s.replace("  images: {", "  images: {\n    unoptimized: true,", 1)
 p.write_text(s)
 PY
 
+# Pages are built in Armenian only; the tool "About" block for every other
+# language goes to public/seo-data for SeoLocaleSwitch to fetch.
+bun scripts/build-seo-data.ts public/seo-data
 NEXT_TELEMETRY_DISABLED=1 npx next build --webpack
 rm -rf "$OUT" && mkdir -p "$OUT" && cp -r out/. "$OUT/"
 touch "$OUT/.nojekyll"

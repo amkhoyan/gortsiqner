@@ -785,7 +785,7 @@
         "description": "直接在浏览器中从视频提取音频 — 输入 MP4、MOV、MKV、AVI 或 WebM，输出 MP3、M4A、OGG 或 WAV。支持批量转换、选择比特率，还可按需裁剪。无需上传文件。"
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "视频转换器",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "totp-generator": {
         "name": "TOTP 生成器",
         "description": "根据您的 TOTP 密钥生成 2FA 验证码，完全在浏览器中运行。通过密钥、otpauth 链接或二维码截图添加账户——验证码永远不会离开您的设备。"
+      },
+      "airgap-transfer": {
+        "name": "隔离网络二维码传输",
+        "description": "通过动画二维码在离线设备之间安全传输文件。"
+      },
+      "subtitle-cinema-player": {
+        "name": "字幕影院播放器",
+        "description": "观看本地视频，配合精确同步的 SRT 字幕、可搜索的文字稿、影院模式和精准的播放控制。不会上传任何内容。"
       }
     },
     "categoriesShort": {

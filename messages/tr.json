@@ -789,7 +789,7 @@
         "description": "Videolardaki sesi tarayıcınızda ayıklayın — girdi olarak MP4, MOV, MKV, AVI veya WebM; çıktı olarak MP3, M4A, OGG veya WAV. Toplu dönüştürün, bit hızını seçin, isterseniz kırpın. Yükleme yok."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "Video Dönüştürücü",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Word'den PDF'e",
         "description": "Bir Word (.docx) belgesini tarayıcınızın yazdırma penceresiyle PDF'e dönüştürün — metin seçilebilir ve aranabilir kalır, tamamı tarayıcınızda. Biçimlendirme normalleştirilir, piksel düzeyinde birebir değildir."
+      },
+      "airgap-transfer": {
+        "name": "Airgap QR Aktarımı",
+        "description": "Animasyonlu QR kodlarıyla çevrimdışı cihazlar arasında dosyaları güvenle aktarın."
+      },
+      "subtitle-cinema-player": {
+        "name": "Altyazılı Sinema Oynatıcı",
+        "description": "Yerel videoları tam zamanlanmış SRT altyazılar, aranabilir döküm, sinema modu ve hassas oynatma kontrolleriyle izleyin. Hiçbir şey yüklenmez."
       }
     },
     "categoriesShort": {

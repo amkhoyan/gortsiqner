@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { headers, cookies } from "next/headers";
+import { NextIntlClientProvider } from "next-intl";
 import ToolSeoContent from "@/components/tool-seo/tool-seo-content";
 import { toolContent } from "@/lib/tool-content";
 
@@ -47,10 +48,18 @@ function setRequest(
   reqCookie = opts.cookie;
 }
 
-// Async server component -> JSX, then render that like any other tree.
+// Async server component -> JSX, then render that like any other tree. The
+// client provider gets the same locale the server resolved (header, then
+// cookie, then hy), as the root layout does, so SeoLocaleSwitch passes the
+// server-rendered block through.
 async function renderBlock() {
   const jsx = (await ToolSeoContent({ slug: reqSlug })) as ReactElement | null;
-  return render(<>{jsx}</>);
+  const locale = reqLocaleHeader ?? reqCookie ?? "hy";
+  return render(
+    <NextIntlClientProvider locale={locale} messages={{}}>
+      {jsx}
+    </NextIntlClientProvider>
+  );
 }
 
 function getJsonLdScripts(): Record<string, unknown>[] {

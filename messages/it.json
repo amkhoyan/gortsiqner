@@ -789,7 +789,7 @@
         "description": "Estrai l'audio dai video direttamente nel browser — MP4, MOV, MKV, AVI o WebM in ingresso, MP3, M4A, OGG o WAV in uscita. Conversione in batch, scelta del bitrate, taglio opzionale. Nessun caricamento."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "Convertitore video",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Da Word a PDF",
         "description": "Converti un documento Word (.docx) in PDF usando la finestra di stampa del browser: il testo resta selezionabile e ricercabile, il tutto nel browser. Lo stile viene normalizzato, non riprodotto al pixel."
+      },
+      "airgap-transfer": {
+        "name": "Trasferimento QR air-gap",
+        "description": "Trasferisci file in sicurezza tra dispositivi offline tramite codici QR animati."
+      },
+      "subtitle-cinema-player": {
+        "name": "Lettore cinema con sottotitoli",
+        "description": "Guarda video locali con sottotitoli SRT perfettamente sincronizzati, trascrizione ricercabile, modalità cinema e controlli di riproduzione precisi. Nulla viene caricato."
       }
     },
     "categoriesShort": {

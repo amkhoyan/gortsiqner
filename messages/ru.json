@@ -785,7 +785,7 @@
         "description": "Извлекайте аудио из видео прямо в браузере — MP4, MOV, MKV, AVI или WebM на входе, MP3, M4A, OGG или WAV на выходе. Пакетная конвертация, выбор битрейта, обрезка по желанию. Без загрузки файлов."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "Конвертер видео",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "totp-generator": {
         "name": "Генератор TOTP",
         "description": "Генерируйте коды 2FA из ваших секретов TOTP, полностью в браузере. Добавляйте аккаунты по секрету, ссылке otpauth или скриншоту QR-кода — коды никогда не покидают ваше устройство."
+      },
+      "airgap-transfer": {
+        "name": "Передача по QR без сети",
+        "description": "Безопасно передавайте файлы между офлайн-устройствами с помощью анимированных QR-кодов."
+      },
+      "subtitle-cinema-player": {
+        "name": "Киноплеер с субтитрами",
+        "description": "Смотрите локальные видео с точно синхронизированными субтитрами SRT, поиском по расшифровке, режимом кинотеатра и точным управлением воспроизведением. Ничего не загружается."
       }
     },
     "categoriesShort": {

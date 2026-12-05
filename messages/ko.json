@@ -789,7 +789,7 @@
         "description": "브라우저에서 동영상의 오디오를 추출합니다. MP4, MOV, MKV, AVI, WebM을 넣으면 MP3, M4A, OGG, WAV로 나옵니다. 일괄 변환, 비트레이트 선택, 구간 자르기를 지원하며 업로드는 없습니다."
       },
       "video-converter": {
-        "name": "Video Converter",
+        "name": "동영상 변환기",
         "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
       },
       "wheel-of-names": {
@@ -815,6 +815,14 @@
       "word-to-pdf": {
         "name": "Word → PDF 변환",
         "description": "브라우저의 인쇄 대화상자를 이용해 Word(.docx) 문서를 PDF로 변환합니다. 텍스트는 선택과 검색이 가능한 상태로 유지되며 모든 처리가 브라우저에서 이뤄집니다. 서식은 정규화되며 픽셀 단위로 동일하지는 않습니다."
+      },
+      "airgap-transfer": {
+        "name": "에어갭 QR 전송",
+        "description": "애니메이션 QR 코드로 오프라인 기기 간에 파일을 안전하게 전송합니다."
+      },
+      "subtitle-cinema-player": {
+        "name": "자막 시네마 플레이어",
+        "description": "정확한 타이밍의 SRT 자막, 검색 가능한 대본, 시네마 모드, 정밀한 재생 컨트롤로 로컬 동영상을 시청하세요. 아무것도 업로드되지 않습니다."
       }
     },
     "categoriesShort": {
