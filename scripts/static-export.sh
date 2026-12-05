@@ -87,6 +87,8 @@ sub("src/lib/locales.ts", [
      "  return { \"x-default\": canonicalEn, [defaultLocale]: canonicalEn };"),
     ("  return LOCALES.filter((l) => l.code !== current).map((l) => l.ogLocale);", "  void current;\n  return [];"),
 ])
+# Language switches in place here, so links never get a /<locale> prefix.
+sub("src/lib/locales.ts", [("  if (locale === defaultLocale) return clean;\n", "  void locale;\n  return clean;\n")])
 # Vercel Analytics posts to /_vercel/insights, which a static host doesn't serve.
 sub("src/providers/providers.tsx", [("<Analytics />", "")])
 sub("src/components/ImageToText.tsx", [('        workerPath: "/tesseract/worker.min.js",\n        corePath: "/tesseract/",\n', '')])
@@ -106,6 +108,20 @@ PY
 NEXT_TELEMETRY_DISABLED=1 npx next build --webpack
 rm -rf "$OUT" && mkdir -p "$OUT" && cp -r out/. "$OUT/"
 touch "$OUT/.nojekyll"
+
+# Old or shared /<locale>/... links: the 404 page sends them to the real page.
+python3 - "$OUT" "$ROOT/src/lib/locales.ts" "$BASE_PATH" <<'PY'
+import re, sys, json
+out, locales_ts, base = sys.argv[1], sys.argv[2], sys.argv[3]
+codes = re.findall(r'code: "([^"]+)"', open(locales_ts).read())
+js = ("<script>(function(){var c=%s,b=%s,p=location.pathname;"
+      "if(b&&p.indexOf(b)===0)p=p.slice(b.length);var s=p.split('/');"
+      "if(s.length>1&&c.indexOf(s[1])>-1){s.splice(1,1);var n=b+(s.join('/')||'/');"
+      "location.replace(n+location.search+location.hash);}})();</script>") % (json.dumps(codes), json.dumps(base))
+f = out + "/404.html"; h = open(f, encoding="utf-8").read()
+open(f, "w", encoding="utf-8").write(h.replace("<head>", "<head>" + js, 1))
+print("404 redirect for", len(codes), "locale prefixes")
+PY
 
 # robots.txt + sitemap.xml from the pages actually exported.
 SITE="https://${CNAME:-gortsiqner.xyz}${BASE_PATH}"
