@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Editor Audio",
-        "description": "Putar file audio dengan volume dan kecepatan yang dapat diatur, lihat bentuk gelombang, dan unduh file Anda."
+        "description": "Potong dan pangkas audio di bentuk gelombang, hapus bagian, tambahkan fade in/out, ubah volume dan kecepatan, lalu ekspor ke MP3, WAV, M4A, atau OGG — semuanya di browser Anda."
       },
       "mic-camera": {
         "name": "Penguji Mikrofon & Kamera",
@@ -786,7 +786,7 @@
       },
       "video-converter": {
         "name": "Konverter Video",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "Konversi video antara MP4, WebM, MKV, AVI, MOV, dan GIF di browser. Pilih resolusi, kualitas, dan audio, potong rentang, dan pantau progres langsung dengan opsi batal. Tanpa unggah."
       },
       "wheel-of-names": {
         "name": "Roda Nama",

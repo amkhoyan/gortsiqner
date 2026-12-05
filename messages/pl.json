@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Edytor audio",
-        "description": "Odtwarza pliki audio z regulacją głośności i prędkości, pokazuje przebieg fali i pozwala pobrać plik."
+        "description": "Przycinaj i tnij dźwięk na przebiegu fali, usuwaj fragmenty, dodawaj wejście i wyciszenie, zmieniaj głośność i tempo oraz eksportuj do MP3, WAV, M4A lub OGG — wszystko w przeglądarce."
       },
       "mic-camera": {
         "name": "Test mikrofonu i kamery",
@@ -790,7 +790,7 @@
       },
       "video-converter": {
         "name": "Konwerter wideo",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "Konwertuj filmy między MP4, WebM, MKV, AVI, MOV i GIF w przeglądarce. Wybierz rozdzielczość, jakość i dźwięk, przytnij fragment i śledź postęp na żywo z możliwością anulowania. Bez wysyłania plików."
       },
       "wheel-of-names": {
         "name": "Koło fortuny z imionami",

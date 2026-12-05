@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Editor de Áudio",
-        "description": "Reproduza arquivos de áudio com volume e velocidade ajustáveis, veja a forma de onda e baixe o seu arquivo."
+        "description": "Corte e apare áudio na forma de onda, remova trechos, adicione fade in/out, mude o volume e a velocidade e exporte em MP3, WAV, M4A ou OGG, tudo no seu navegador."
       },
       "mic-camera": {
         "name": "Testador de Microfone e Câmera",
@@ -786,7 +786,7 @@
       },
       "video-converter": {
         "name": "Conversor de vídeo",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "Converta vídeos entre MP4, WebM, MKV, AVI, MOV e GIF no navegador. Escolha resolução, qualidade e áudio, corte um trecho e acompanhe o progresso ao vivo, com opção de cancelar. Sem uploads."
       },
       "wheel-of-names": {
         "name": "Roleta de Nomes",

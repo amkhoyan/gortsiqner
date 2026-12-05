@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "音声エディター",
-        "description": "音量と再生速度を調整しながら音声を再生し、波形を確認してダウンロードできます。"
+        "description": "波形の上で音声をカット・トリミングし、不要な部分の削除、フェードイン/アウト、音量と速度の変更を行い、MP3・WAV・M4A・OGGで書き出せます。すべてブラウザ内で完結します。"
       },
       "mic-camera": {
         "name": "マイク・カメラテスト",
@@ -790,7 +790,7 @@
       },
       "video-converter": {
         "name": "動画コンバーター",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "ブラウザで動画を MP4、WebM、MKV、AVI、MOV、GIF の間で変換。解像度・画質・音声を選び、範囲をトリミングし、キャンセル可能なライブ進捗で確認できます。アップロード不要。"
       },
       "wheel-of-names": {
         "name": "ルーレット抽選",

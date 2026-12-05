@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "ऑडियो एडिटर",
-        "description": "ऑडियो फ़ाइलें वॉल्यूम और स्पीड बदलकर चलाएँ, वेवफ़ॉर्म देखें और फ़ाइल डाउनलोड करें।"
+        "description": "वेवफ़ॉर्म पर ऑडियो काटें और ट्रिम करें, हिस्से हटाएँ, फ़ेड इन/आउट जोड़ें, वॉल्यूम और स्पीड बदलें, और MP3, WAV, M4A या OGG में एक्सपोर्ट करें — सब कुछ आपके ब्राउज़र में।"
       },
       "mic-camera": {
         "name": "माइक और कैमरा टेस्टर",
@@ -790,7 +790,7 @@
       },
       "video-converter": {
         "name": "वीडियो कन्वर्टर",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "ब्राउज़र में वीडियो को MP4, WebM, MKV, AVI, MOV और GIF के बीच बदलें। रिज़ॉल्यूशन, गुणवत्ता और ऑडियो चुनें, एक हिस्सा ट्रिम करें और रद्द करने के विकल्प के साथ लाइव प्रगति देखें। कोई अपलोड नहीं।"
       },
       "wheel-of-names": {
         "name": "नामों का पहिया",

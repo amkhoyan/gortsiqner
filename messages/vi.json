@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Chỉnh sửa âm thanh",
-        "description": "Phát tệp âm thanh với âm lượng và tốc độ điều chỉnh được, xem dạng sóng và tải tệp xuống."
+        "description": "Cắt và tỉa âm thanh trên dạng sóng, xóa đoạn, thêm hiệu ứng tăng/giảm dần, đổi âm lượng và tốc độ, rồi xuất ra MP3, WAV, M4A hoặc OGG — tất cả ngay trong trình duyệt."
       },
       "mic-camera": {
         "name": "Kiểm tra mic & camera",
@@ -790,7 +790,7 @@
       },
       "video-converter": {
         "name": "Trình chuyển đổi video",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "Chuyển đổi video giữa MP4, WebM, MKV, AVI, MOV và GIF ngay trong trình duyệt. Chọn độ phân giải, chất lượng và âm thanh, cắt một đoạn và theo dõi tiến trình trực tiếp, có thể hủy. Không tải lên."
       },
       "wheel-of-names": {
         "name": "Vòng quay tên",

@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "ویرایشگر صدا",
-        "description": "فایل‌های صوتی را با بلندی و سرعت قابل تنظیم پخش کنید، شکل موج را ببینید و فایل خود را دانلود کنید."
+        "description": "صدا را روی شکل موج ببُرید و کوتاه کنید، بخش‌هایی را حذف کنید، محو شدن ورودی و خروجی اضافه کنید، بلندی و سرعت را تغییر دهید و با فرمت MP3، WAV، M4A یا OGG خروجی بگیرید؛ همه در مرورگر شما."
       },
       "mic-camera": {
         "name": "تست میکروفون و دوربین",
@@ -790,7 +790,7 @@
       },
       "video-converter": {
         "name": "مبدل ویدیو",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "ویدیوها را در مرورگر بین MP4، WebM، MKV، AVI، MOV و GIF تبدیل کنید. وضوح، کیفیت و صدا را انتخاب کنید، بازه‌ای را برش دهید و پیشرفت را زنده با امکان لغو دنبال کنید. بدون آپلود."
       },
       "wheel-of-names": {
         "name": "گردونه اسامی",

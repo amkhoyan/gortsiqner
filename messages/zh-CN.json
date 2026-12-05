@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "音频编辑器",
-        "description": "播放音频文件，可调节音量和速度，查看波形，并下载你的文件。"
+        "description": "在波形上剪切和修剪音频、删除片段、添加淡入淡出、调整音量和速度，并导出为 MP3、WAV、M4A 或 OGG——全部在浏览器中完成。"
       },
       "mic-camera": {
         "name": "麦克风与摄像头测试",
@@ -786,7 +786,7 @@
       },
       "video-converter": {
         "name": "视频转换器",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "在浏览器中将视频在 MP4、WebM、MKV、AVI、MOV 和 GIF 之间转换。可选择分辨率、画质和音频，裁剪片段，并实时查看进度、随时取消。无需上传。"
       },
       "wheel-of-names": {
         "name": "抽奖转盘",

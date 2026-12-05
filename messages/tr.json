@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Ses Düzenleyici",
-        "description": "Ses dosyalarını ayarlanabilir ses düzeyi ve hızla çalın, dalga formunu görüntüleyin ve dosyanızı indirin."
+        "description": "Sesi dalga formu üzerinde kesip kırpın, bölümleri silin, giriş/çıkış efekti ekleyin, ses düzeyini ve hızı değiştirin ve MP3, WAV, M4A veya OGG olarak dışa aktarın; hepsi tarayıcınızda."
       },
       "mic-camera": {
         "name": "Mikrofon ve Kamera Testi",
@@ -790,7 +790,7 @@
       },
       "video-converter": {
         "name": "Video Dönüştürücü",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "Videoları tarayıcınızda MP4, WebM, MKV, AVI, MOV ve GIF arasında dönüştürün. Çözünürlüğü, kaliteyi ve sesi seçin, bir aralığı kırpın ve iptal seçeneğiyle canlı ilerlemeyi izleyin. Yükleme yok."
       },
       "wheel-of-names": {
         "name": "İsim Çarkı",

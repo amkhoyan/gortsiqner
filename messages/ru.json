@@ -242,7 +242,7 @@
       },
       "audio": {
         "name": "Аудиоредактор",
-        "description": "Воспроизводите аудиофайлы с регулируемой громкостью и скоростью, смотрите форму волны и скачивайте свой файл."
+        "description": "Обрезайте и вырезайте фрагменты аудио на форме волны, добавляйте плавное появление и затухание, меняйте громкость и скорость и экспортируйте в MP3, WAV, M4A или OGG — прямо в браузере."
       },
       "mic-camera": {
         "name": "Тест микрофона и камеры",
@@ -786,7 +786,7 @@
       },
       "video-converter": {
         "name": "Конвертер видео",
-        "description": "Convert videos between MP4, WebM, MKV, AVI, MOV and GIF in your browser. Pick the resolution, quality and audio, trim a range, and watch live progress with cancel. No uploads."
+        "description": "Конвертируйте видео между MP4, WebM, MKV, AVI, MOV и GIF прямо в браузере. Выберите разрешение, качество и звук, обрежьте фрагмент и следите за прогрессом в реальном времени с возможностью отмены. Без загрузки файлов."
       },
       "wheel-of-names": {
         "name": "Колесо имён",
