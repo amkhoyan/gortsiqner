@@ -1243,7 +1243,9 @@
       "gifSuccess": "Utworzono GIF",
       "gifFailed": "Nie udało się utworzyć GIF. Spróbuj ponownie.",
       "gifCancelled": "Anulowano konwersję do GIF.",
-      "gifInvalidRange": "Wybierz prawidłowy zakres przycięcia."
+      "gifInvalidRange": "Wybierz prawidłowy zakres przycięcia.",
+      "unsupportedFile": "Ten typ pliku nie jest obsługiwany. Użyj MP4, WebM, MOV, MKV lub AVI.",
+      "cannotPlay": "Twoja przeglądarka nie może odtworzyć tego wideo. Przekonwertuj je do MP4 (H.264) i spróbuj ponownie."
     },
     "AudioEditor": {
       "title": "Edytor audio",

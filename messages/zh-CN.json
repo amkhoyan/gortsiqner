@@ -1243,7 +1243,9 @@
       "gifSuccess": "GIF 创建成功！",
       "gifFailed": "创建 GIF 失败，请重试。",
       "gifCancelled": "GIF 转换已取消。",
-      "gifInvalidRange": "请选择有效的裁剪范围。"
+      "gifInvalidRange": "请选择有效的裁剪范围。",
+      "unsupportedFile": "不支持此文件类型。请使用 MP4、WebM、MOV、MKV 或 AVI。",
+      "cannotPlay": "你的浏览器无法播放此视频。请将其转换为 MP4（H.264）后重试。"
     },
     "AudioEditor": {
       "title": "音频编辑器",

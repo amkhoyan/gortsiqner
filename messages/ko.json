@@ -1243,7 +1243,9 @@
       "gifSuccess": "GIF를 만들었습니다",
       "gifFailed": "GIF를 만들지 못했습니다. 다시 시도해 주세요.",
       "gifCancelled": "GIF 변환을 취소했습니다.",
-      "gifInvalidRange": "올바른 구간을 선택해 주세요."
+      "gifInvalidRange": "올바른 구간을 선택해 주세요.",
+      "unsupportedFile": "지원되지 않는 파일 형식입니다. MP4, WebM, MOV, MKV 또는 AVI를 사용하세요.",
+      "cannotPlay": "브라우저에서 이 동영상을 재생할 수 없습니다. MP4(H.264)로 변환한 후 다시 시도하세요."
     },
     "AudioEditor": {
       "title": "오디오 편집기",

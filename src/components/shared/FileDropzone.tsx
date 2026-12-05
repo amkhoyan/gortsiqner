@@ -1,11 +1,13 @@
 "use client";
 
 import type { InputHTMLAttributes, ReactNode } from "react";
-import { useDropzone, type Accept } from "react-dropzone";
+import { useDropzone, type Accept, type FileRejection } from "react-dropzone";
 import { cn } from "@/lib/utils";
 
 interface FileDropzoneProps {
   onFiles: (files: File[]) => void;
+  /** Called with files the dropzone refused (wrong type, too large). Without it they are dropped silently. */
+  onReject?: (rejections: FileRejection[]) => void;
   accept?: Accept;
   multiple?: boolean;
   maxSizeMB?: number;
@@ -27,6 +29,7 @@ interface FileDropzoneProps {
 
 export function FileDropzone({
   onFiles,
+  onReject,
   accept,
   multiple = false,
   maxSizeMB,
@@ -37,7 +40,10 @@ export function FileDropzone({
   inputProps,
 }: FileDropzoneProps) {
   const { getRootProps, getInputProps, isDragActive } = useDropzone({
-    onDrop: (acceptedFiles) => onFiles(acceptedFiles),
+    onDrop: (acceptedFiles) => {
+      if (acceptedFiles.length > 0) onFiles(acceptedFiles);
+    },
+    onDropRejected: onReject,
     accept,
     multiple,
     maxSize: maxSizeMB ? maxSizeMB * 1024 * 1024 : undefined,

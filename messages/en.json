@@ -1251,7 +1251,9 @@
       "gifSuccess": "GIF created successfully!",
       "gifFailed": "Failed to create GIF. Please try again.",
       "gifCancelled": "GIF conversion cancelled.",
-      "gifInvalidRange": "Please select a valid trim range."
+      "gifInvalidRange": "Please select a valid trim range.",
+      "unsupportedFile": "This file type isn't supported. Use MP4, WebM, MOV, MKV or AVI.",
+      "cannotPlay": "Your browser can't play this video. Convert it to MP4 (H.264) and try again."
     },
     "AudioEditor": {
       "title": "Audio Editor",

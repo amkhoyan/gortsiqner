@@ -1243,7 +1243,9 @@
       "gifSuccess": "GIF berhasil dibuat!",
       "gifFailed": "Gagal membuat GIF. Silakan coba lagi.",
       "gifCancelled": "Konversi GIF dibatalkan.",
-      "gifInvalidRange": "Silakan pilih rentang potongan yang valid."
+      "gifInvalidRange": "Silakan pilih rentang potongan yang valid.",
+      "unsupportedFile": "Jenis file ini tidak didukung. Gunakan MP4, WebM, MOV, MKV, atau AVI.",
+      "cannotPlay": "Browser Anda tidak dapat memutar video ini. Konversikan ke MP4 (H.264) lalu coba lagi."
     },
     "AudioEditor": {
       "title": "Editor Audio",

@@ -1243,7 +1243,9 @@
       "gifSuccess": "GIF erfolgreich erstellt!",
       "gifFailed": "GIF konnte nicht erstellt werden. Bitte versuche es erneut.",
       "gifCancelled": "GIF-Konvertierung abgebrochen.",
-      "gifInvalidRange": "Bitte wähle einen gültigen Schnittbereich."
+      "gifInvalidRange": "Bitte wähle einen gültigen Schnittbereich.",
+      "unsupportedFile": "Dieser Dateityp wird nicht unterstützt. Verwenden Sie MP4, WebM, MOV, MKV oder AVI.",
+      "cannotPlay": "Ihr Browser kann dieses Video nicht abspielen. Konvertieren Sie es in MP4 (H.264) und versuchen Sie es erneut."
     },
     "AudioEditor": {
       "title": "Audio-Editor",

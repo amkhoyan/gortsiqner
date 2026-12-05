@@ -1243,7 +1243,9 @@
       "gifSuccess": "GIFを作成しました",
       "gifFailed": "GIFの作成に失敗しました。もう一度お試しください。",
       "gifCancelled": "GIFへの変換をキャンセルしました",
-      "gifInvalidRange": "有効な範囲を選択してください。"
+      "gifInvalidRange": "有効な範囲を選択してください。",
+      "unsupportedFile": "このファイル形式には対応していません。MP4、WebM、MOV、MKV、AVI を使用してください。",
+      "cannotPlay": "お使いのブラウザではこの動画を再生できません。MP4（H.264）に変換してもう一度お試しください。"
     },
     "AudioEditor": {
       "title": "音声エディター",

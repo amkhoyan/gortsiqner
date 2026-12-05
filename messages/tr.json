@@ -1243,7 +1243,9 @@
       "gifSuccess": "GIF başarıyla oluşturuldu",
       "gifFailed": "GIF oluşturulamadı. Lütfen yeniden deneyin.",
       "gifCancelled": "GIF dönüştürme işlemi iptal edildi.",
-      "gifInvalidRange": "Lütfen geçerli bir aralık seçin."
+      "gifInvalidRange": "Lütfen geçerli bir aralık seçin.",
+      "unsupportedFile": "Bu dosya türü desteklenmiyor. MP4, WebM, MOV, MKV veya AVI kullanın.",
+      "cannotPlay": "Tarayıcınız bu videoyu oynatamıyor. MP4'e (H.264) dönüştürüp tekrar deneyin."
     },
     "AudioEditor": {
       "title": "Ses Düzenleyici",

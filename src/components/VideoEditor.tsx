@@ -97,6 +97,7 @@ export default function VideoEditor() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const gifAbortRef = useRef<AbortController | null>(null);
   const gifUrlRef = useRef<string | null>(null);
+  const videoUrlRef = useRef<string | null>(null);
 
   const onDrop = useCallback((acceptedFiles: File[]) => {
     const file = acceptedFiles[0];
@@ -107,37 +108,43 @@ export default function VideoEditor() {
         return;
       }
 
-      const reader = new FileReader();
-      reader.onloadend = () => {
-        const videoElement = document.createElement("video");
-        videoElement.src = reader.result as string;
-
-        videoElement.onloadedmetadata = () => {
-          setVideo({
-            url: reader.result as string,
-            size: file.size,
-            type: file.type,
-            name: file.name,
-            duration: videoElement.duration,
-            width: videoElement.videoWidth,
-            height: videoElement.videoHeight,
-          });
-          setTrimRange({ start: 0, end: videoElement.duration });
-          setProcessedVideo(null);
-          // Default GIF width: cap at native width, max 480 for sane file size.
-          setGifWidth(Math.min(480, videoElement.videoWidth || 480));
-          if (gifUrlRef.current) {
-            URL.revokeObjectURL(gifUrlRef.current);
-            gifUrlRef.current = null;
-          }
-          setGifUrl(null);
-          setGifSize(0);
-          setGifProgress(0);
-        };
+      // An object URL (not a data URL) so files with no MIME type, e.g. .mkv on
+      // macOS, still play, and a 100 MB video isn't copied into a base64 string.
+      const url = URL.createObjectURL(file);
+      const videoElement = document.createElement("video");
+      // Without this, a file the browser can't decode (e.g. HEVC outside
+      // Safari) never fires loadedmetadata and the upload silently does nothing.
+      videoElement.onerror = () => {
+        URL.revokeObjectURL(url);
+        toast.error(t("cannotPlay"));
       };
-      reader.readAsDataURL(file);
+      videoElement.onloadedmetadata = () => {
+        if (videoUrlRef.current) URL.revokeObjectURL(videoUrlRef.current);
+        videoUrlRef.current = url;
+        setVideo({
+          url,
+          size: file.size,
+          type: file.type,
+          name: file.name,
+          duration: videoElement.duration,
+          width: videoElement.videoWidth,
+          height: videoElement.videoHeight,
+        });
+        setTrimRange({ start: 0, end: videoElement.duration });
+        setProcessedVideo(null);
+        // Default GIF width: cap at native width, max 480 for sane file size.
+        setGifWidth(Math.min(480, videoElement.videoWidth || 480));
+        if (gifUrlRef.current) {
+          URL.revokeObjectURL(gifUrlRef.current);
+          gifUrlRef.current = null;
+        }
+        setGifUrl(null);
+        setGifSize(0);
+        setGifProgress(0);
+      };
+      videoElement.src = url;
     }
-  }, []);
+  }, [t]);
 
   const handlePlayPause = () => {
     if (!videoRef.current) return;
@@ -451,6 +458,10 @@ export default function VideoEditor() {
 
   const handleReset = () => {
     setVideo(null);
+    if (videoUrlRef.current) {
+      URL.revokeObjectURL(videoUrlRef.current);
+      videoUrlRef.current = null;
+    }
     setTrimRange({ start: 0, end: 0 });
     setProcessedVideo(null);
     setCurrentTime(0);
@@ -477,6 +488,7 @@ export default function VideoEditor() {
   useEffect(() => {
     return () => {
       if (gifUrlRef.current) URL.revokeObjectURL(gifUrlRef.current);
+      if (videoUrlRef.current) URL.revokeObjectURL(videoUrlRef.current);
     };
   }, []);
 
@@ -502,8 +514,9 @@ export default function VideoEditor() {
             <Card className="p-6">
               <FileDropzone
                 onFiles={onDrop}
+                onReject={() => toast.error(t("unsupportedFile"))}
                 accept={{
-                  "video/*": [".mp4", ".webm", ".ogg", ".mov", ".avi"],
+                  "video/*": [".mp4", ".webm", ".ogg", ".mov", ".avi", ".mkv", ".m4v"],
                 }}
                 multiple={false}
                 className={({ isDragActive }) => `

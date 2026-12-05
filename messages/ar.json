@@ -1247,7 +1247,9 @@
       "gifSuccess": "تم إنشاء صورة GIF بنجاح!",
       "gifFailed": "فشل إنشاء صورة GIF. يرجى المحاولة مجدداً.",
       "gifCancelled": "تم إلغاء تحويل GIF.",
-      "gifInvalidRange": "يرجى تحديد نطاق قص صالح."
+      "gifInvalidRange": "يرجى تحديد نطاق قص صالح.",
+      "unsupportedFile": "نوع الملف هذا غير مدعوم. استخدم MP4 أو WebM أو MOV أو MKV أو AVI.",
+      "cannotPlay": "لا يستطيع متصفحك تشغيل هذا الفيديو. حوّله إلى MP4 (H.264) ثم حاول مرة أخرى."
     },
     "AudioEditor": {
       "title": "محرر الصوت",

@@ -1243,7 +1243,9 @@
       "gifSuccess": "Đã tạo GIF thành công",
       "gifFailed": "Tạo GIF thất bại. Vui lòng thử lại.",
       "gifCancelled": "Đã huỷ chuyển đổi GIF.",
-      "gifInvalidRange": "Vui lòng chọn phạm vi cắt hợp lệ."
+      "gifInvalidRange": "Vui lòng chọn phạm vi cắt hợp lệ.",
+      "unsupportedFile": "Loại tệp này không được hỗ trợ. Hãy dùng MP4, WebM, MOV, MKV hoặc AVI.",
+      "cannotPlay": "Trình duyệt của bạn không phát được video này. Hãy chuyển sang MP4 (H.264) rồi thử lại."
     },
     "AudioEditor": {
       "title": "Trình chỉnh sửa âm thanh",
