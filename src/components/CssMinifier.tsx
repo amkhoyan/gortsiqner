@@ -151,7 +151,7 @@ function minifyCss(css: string): string {
 
 // ── Beautifier ────────────────────────────────────────────────────────────────
 
-function beautifyCss(css: string): string {
+export function beautifyCss(css: string): string {
   // First strip comments and collapse whitespace
   const stripped = css
     .replace(/\/\*[\s\S]*?\*\//g, "")

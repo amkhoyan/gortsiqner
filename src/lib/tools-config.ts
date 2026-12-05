@@ -284,7 +284,7 @@ export const tools: ToolCategory[] = [
         order: 4,
         creationDate: "2025-08-20",
         description:
-          "Convert images between different formats like JPG, PNG, WebP, GIF, BMP, TIFF, and SVG. Batch conversion supported. Optimize for web or print.",
+          "Convert images to JPG, PNG, WebP or AVIF, with a quality slider for lossy formats. Also opens HEIC, GIF and BMP files. Runs in your browser.",
       },
       {
         name: "Color Correction",
@@ -304,7 +304,7 @@ export const tools: ToolCategory[] = [
         order: 6,
         creationDate: "2025-09-20",
         description:
-          "Edit and manipulate SVG vector graphics. Scale, modify colors, optimize paths, and convert to other formats. Ideal for logos, icons, and scalable graphics.",
+          "Draw SVG vector graphics with shapes, lines, text and freehand strokes. Change colors and stroke width, undo and redo, and download as SVG or PNG.",
       },
       {
         name: "SVG to PNG",
@@ -1513,7 +1513,7 @@ export const tools: ToolCategory[] = [
         order: 11,
         creationDate: "2025-08-20",
         description:
-          "Format and beautify your code with proper indentation and syntax highlighting. Supports JavaScript, Python, HTML, CSS, JSON, and many more languages.",
+          "Highlight code in 14 languages and fix its indentation with one click. Formatting works for JavaScript, TypeScript, Java, C++, Go, Rust, PHP, JSON, CSS, HTML and SQL.",
       },
       {
         name: "HTML Formatter",
@@ -1843,7 +1843,7 @@ export const tools: ToolCategory[] = [
         order: 3,
         creationDate: "2026-03-05",
         description:
-          "Estimate your AI API costs by entering token counts and selecting a model. Supports GPT-4o, Claude 3.5, Gemini, Llama, and more with up-to-date pricing.",
+          "Estimate your AI API costs by entering token counts and selecting a model. Includes OpenAI, Claude, Gemini, Llama, Mistral and DeepSeek prices, which you can edit when a provider changes them.",
       },
       {
         name: "Model Comparison",

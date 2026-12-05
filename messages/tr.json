@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "Biçim Dönüştürücü",
-        "description": "Görselleri JPG, PNG, WebP, GIF, BMP, TIFF ve SVG arasında dönüştürün. Toplu dönüştürme desteklenir."
+        "description": "Görselleri JPG, PNG, WebP veya AVIF biçimine dönüştürün. HEIC, GIF ve BMP dosyalarını da açar."
       },
       "heic-to-jpg": {
         "name": "HEIC'ten JPG'ye",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "SVG Araçları",
-        "description": "SVG vektör grafiklerini düzenleyin ve değiştirin. Ölçekleyin, renkleri değiştirin, yolları optimize edin."
+        "description": "SVG vektör grafikleri çizin: şekiller, çizgiler, metin ve serbest çizim. Renkleri değiştirin, SVG veya PNG olarak indirin."
       },
       "color-converter": {
         "name": "Renk Dönüştürücü",
@@ -2747,7 +2747,7 @@
       "clear": "Temizle",
       "tokenLength": "Token uzunluğu: {count} karakter",
       "validationStatus": "Doğrulama durumu",
-      "validJWT": "Geçerli JWT",
+      "validJWT": "Çözüldü — imza doğrulanmadı",
       "invalidJWT": "Geçersiz JWT",
       "tokenTimeline": "Token zaman çizelgesi",
       "issuedAt": "Verilme zamanı:",

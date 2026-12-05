@@ -821,11 +821,11 @@ export const toolContent: Record<string, ToolContent> = {
     related: ["image-compression", "image-resizer", "svg-png", "color-converter"],
     en: {
       intro:
-        "The Format Converter changes images between formats such as JPG, PNG, WebP, GIF, BMP, and TIFF. Upload one or several images, pick the target format, and download the converted files — useful for meeting platform requirements or switching to a more efficient format like WebP.\n\nConversion happens entirely in your browser using the Canvas API, so your images are never uploaded. There are no watermarks and no file count limits.",
+        "The Format Converter turns an image into JPG, PNG, WebP or AVIF. It opens JPG, PNG, WebP, AVIF, HEIC, GIF and BMP files. Upload an image, pick the target format, and download the converted file — useful for meeting platform requirements or switching to a more efficient format like WebP.\n\nConversion happens entirely in your browser using the Canvas API, so your images are never uploaded. There are no watermarks. Images are converted one at a time, up to 15 MB each.",
       faq: [
         {
           q: "Which formats can I convert between?",
-          a: "Common web and image formats including JPG, PNG, WebP, GIF, BMP, and TIFF are supported, in both directions.",
+          a: "You can save as JPG, PNG, WebP or AVIF. You can open JPG, PNG, WebP, AVIF, HEIC, GIF (first frame) and BMP. GIF, BMP, TIFF and SVG output are not supported.",
         },
         {
           q: "Should I use WebP?",
@@ -841,19 +841,19 @@ export const toolContent: Record<string, ToolContent> = {
         },
       ],
       steps: [
-        "Upload one or more images.",
+        "Upload an image.",
         "Select the output format.",
         "Convert and preview the result.",
-        "Download the converted images.",
+        "Download the converted image.",
       ],
     },
     ar: {
       intro:
-        "يحوّل محوّل الصيغ الصور بين صيغ مثل JPG وPNG وWebP وGIF وBMP وTIFF. ارفع صورة أو عدة صور، واختر الصيغة المستهدفة، ثم نزّل الملفات المحوّلة — وهو مفيد لتلبية متطلبات المنصات أو التحويل إلى صيغة أكفأ مثل WebP.\n\nتتم عملية التحويل بالكامل في متصفحك باستخدام Canvas API، فلا تُرفع صورك أبدًا. ولا توجد علامات مائية ولا حد لعدد الملفات.",
+        "يحوّل محوّل الصيغ الصورة إلى JPG أو PNG أو WebP أو AVIF، ويفتح ملفات JPG وPNG وWebP وAVIF وHEIC وGIF وBMP. ارفع صورة، واختر الصيغة المستهدفة، ثم نزّل الملف المحوّل — وهو مفيد لتلبية متطلبات المنصات أو التحويل إلى صيغة أكفأ مثل WebP.\n\nتتم عملية التحويل بالكامل في متصفحك باستخدام Canvas API، فلا تُرفع صورك أبدًا. ولا توجد علامات مائية. تُحوَّل الصور واحدة تلو الأخرى، بحد أقصى 15 ميغابايت لكل صورة.",
       faq: [
         {
           q: "بين أي صيغ يمكنني التحويل؟",
-          a: "تُدعم الصيغ الشائعة للويب والصور مثل JPG وPNG وWebP وGIF وBMP وTIFF في الاتجاهين.",
+          a: "يمكنك الحفظ بصيغة JPG أو PNG أو WebP أو AVIF، وفتح ملفات JPG وPNG وWebP وAVIF وHEIC وGIF (الإطار الأول) وBMP. لا يُدعم الحفظ بصيغ GIF وBMP وTIFF وSVG.",
         },
         {
           q: "هل أستخدم صيغة WebP؟",
@@ -869,10 +869,10 @@ export const toolContent: Record<string, ToolContent> = {
         },
       ],
       steps: [
-        "ارفع صورة أو أكثر.",
+        "ارفع صورة.",
         "اختر صيغة الخرج.",
         "حوّل وعاين النتيجة.",
-        "نزّل الصور المحوّلة.",
+        "نزّل الصورة المحوّلة.",
       ],
     },
   },
@@ -6694,7 +6694,7 @@ export const toolContent: Record<string, ToolContent> = {
     ],
     en: {
       intro:
-        "The AI Cost Calculator turns token counts into dollars. Choose a model from the list, enter how many input tokens and output tokens one request uses, and say how many requests you will make. It shows the input cost, the output cost and the total for a single request, and when you enter more than one request it adds a total for the whole batch.\n\nThe model's input and output prices per million tokens are shown right under the selector, so you can see exactly what the arithmetic uses. Each cost is the token count divided by one million and multiplied by that price, calculated separately for input and output. The list covers OpenAI, Anthropic, Google, Meta (Llama, via third-party hosts), Mistral and DeepSeek models, and the starting values are 1,000 input tokens, 500 output tokens and one request on GPT-4o. Use Reset to go back to them.",
+        "The AI Cost Calculator turns token counts into dollars. Choose a model from the list, enter how many input tokens and output tokens one request uses, and say how many requests you will make. It shows the input cost, the output cost and the total for a single request, and when you enter more than one request it adds a total for the whole batch.\n\nThe model's input and output prices per million tokens are filled in under the selector, so you can see exactly what the arithmetic uses, and you can type a different price if the provider has changed it. Each cost is the token count divided by one million and multiplied by that price, calculated separately for input and output. The list covers OpenAI, Anthropic, Google, Meta (Llama, via third-party hosts), Mistral and DeepSeek models, and the starting values are 1,000 input tokens, 500 output tokens and one request on GPT-4o. Use Reset to go back to them.",
       whyClientSide:
         "You are typing numbers, not text, so there is no privacy stake to claim. The benefit of running in the page is that the cost updates as you type, you need no API key, and you can try different models and volumes in seconds.",
       limitations: [

@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "Chuyển đổi định dạng",
-        "description": "Chuyển đổi hình ảnh giữa JPG, PNG, WebP, GIF, BMP, TIFF và SVG. Hỗ trợ chuyển đổi hàng loạt."
+        "description": "Chuyển đổi hình ảnh sang JPG, PNG, WebP hoặc AVIF. Cũng mở được tệp HEIC, GIF và BMP."
       },
       "heic-to-jpg": {
         "name": "HEIC sang JPG",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "Công cụ SVG",
-        "description": "Chỉnh sửa và xử lý đồ hoạ vector SVG. Thay đổi tỷ lệ, sửa màu, tối ưu đường path."
+        "description": "Vẽ đồ hoạ vector SVG: hình khối, đường kẻ, chữ và vẽ tự do. Đổi màu và tải xuống dạng SVG hoặc PNG."
       },
       "color-converter": {
         "name": "Chuyển đổi màu",
@@ -2747,7 +2747,7 @@
       "clear": "Xoá",
       "tokenLength": "Độ dài token: {count} ký tự",
       "validationStatus": "Trạng thái kiểm tra",
-      "validJWT": "JWT hợp lệ",
+      "validJWT": "Đã giải mã — chưa kiểm tra chữ ký",
       "invalidJWT": "JWT không hợp lệ",
       "tokenTimeline": "Dòng thời gian token",
       "issuedAt": "Phát hành lúc:",

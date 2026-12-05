@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "फ़ॉर्मैट कनवर्टर",
-        "description": "इमेज को JPG, PNG, WebP, GIF, BMP, TIFF और SVG में बदलें। बैच कन्वर्ज़न सपोर्ट।"
+        "description": "इमेज को JPG, PNG, WebP या AVIF में बदलें। HEIC, GIF और BMP फ़ाइलें भी खोलता है।"
       },
       "heic-to-jpg": {
         "name": "HEIC से JPG",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "SVG टूल",
-        "description": "SVG वेक्टर ग्राफ़िक्स एडिट करें। स्केल करें, रंग बदलें, पाथ ऑप्टिमाइज़ करें।"
+        "description": "SVG वेक्टर ग्राफ़िक्स बनाएं: आकृतियाँ, रेखाएँ, टेक्स्ट और फ़्रीहैंड। रंग बदलें और SVG या PNG के रूप में डाउनलोड करें।"
       },
       "color-converter": {
         "name": "कलर कनवर्टर",
@@ -2747,7 +2747,7 @@
       "clear": "साफ़ करें",
       "tokenLength": "टोकन की लंबाई: {count} वर्ण",
       "validationStatus": "वैलिडेशन की स्थिति",
-      "validJWT": "मान्य JWT",
+      "validJWT": "डिकोड हुआ — हस्ताक्षर की जाँच नहीं हुई",
       "invalidJWT": "अमान्य JWT",
       "tokenTimeline": "टोकन टाइमलाइन",
       "issuedAt": "जारी किया गया:",

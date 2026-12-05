@@ -16,6 +16,19 @@ import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { CopyButton } from "@/components/shared/CopyButton";
 import { StatStrip } from "@/components/shared/StatStrip";
+import { useMemo } from "react";
+import { readability } from "@/lib/readability";
+import { useLiteral } from "@/lib/use-literal";
+
+const LEVEL_TEXT = {
+  veryEasy: "Very easy",
+  easy: "Easy",
+  fairlyEasy: "Fairly easy",
+  standard: "Plain English",
+  fairlyHard: "Fairly hard",
+  hard: "Hard",
+  veryHard: "Very hard",
+} as const;
 
 export default function TextCounter() {
   const t = useTranslations("Tools.TextCounter");
@@ -23,6 +36,8 @@ export default function TextCounter() {
   const tc = useTranslations("ToolsConfig");
 
   const { text, stats, setText, clearText } = useTextCounterStore();
+  const L = useLiteral();
+  const read = useMemo(() => readability(text), [text]);
 
   const handleClear = () => {
     clearText();
@@ -145,6 +160,20 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
                   </>
                 ),
                 sub: t("speakingTimeDesc"),
+              },
+              {
+                label: L("Readability"),
+                value: read?.flesch != null ? <NumberFlow value={read.flesch} /> : "—",
+                sub: read?.level
+                  ? `${L(LEVEL_TEXT[read.level])} · ${L("Flesch score, 0–100, higher is easier")}`
+                  : read
+                    ? L("Score available for English text only")
+                    : L("Flesch score, 0–100, higher is easier"),
+              },
+              {
+                label: L("Words per sentence"),
+                value: read ? <NumberFlow value={read.wordsPerSentence} /> : "—",
+                sub: L("Under 20 is easy to read"),
               },
             ]}
           />

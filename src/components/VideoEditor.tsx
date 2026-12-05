@@ -45,6 +45,8 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { encodeGif, type GifFrame } from "@/lib/media/gif-encode";
+import { getFFmpeg } from "@/lib/media/ffmpeg";
+import { buildConvertArgs, fileExtension } from "@/lib/media/video-convert";
 
 interface VideoInfo {
   url: string;
@@ -64,7 +66,6 @@ interface TrimRange {
 const formatOptions = [
   { value: "video/mp4", label: "MP4", extension: "mp4" },
   { value: "video/webm", label: "WebM", extension: "webm" },
-  { value: "video/ogg", label: "OGV", extension: "ogv" },
 ];
 
 export default function VideoEditor() {
@@ -80,6 +81,8 @@ export default function VideoEditor() {
   const [isMuted, setIsMuted] = useState(false);
   const [processedVideo, setProcessedVideo] = useState<string | null>(null);
   const [isProcessing, setIsProcessing] = useState(false);
+  const [progress, setProgress] = useState(0);
+  const processedUrlRef = useRef<string | null>(null);
 
   // ── GIF conversion state ──────────────────────────────────────────────────
   const [gifFps, setGifFps] = useState(10);
@@ -94,7 +97,6 @@ export default function VideoEditor() {
   const [gifSize, setGifSize] = useState(0);
 
   const videoRef = useRef<HTMLVideoElement>(null);
-  const canvasRef = useRef<HTMLCanvasElement>(null);
   const gifAbortRef = useRef<AbortController | null>(null);
   const gifUrlRef = useRef<string | null>(null);
   const videoUrlRef = useRef<string | null>(null);
@@ -190,154 +192,58 @@ export default function VideoEditor() {
     return `${mins}:${secs.toString().padStart(2, "0")}`;
   };
 
-  const handleTrim = async () => {
-    if (!video || !canvasRef.current) return;
-
-    setIsProcessing(true);
-    try {
-      const videoElement = document.createElement("video");
-      videoElement.src = video.url;
-      videoElement.crossOrigin = "anonymous";
-
-      await new Promise((resolve) => {
-        videoElement.onloadedmetadata = resolve;
-      });
-
-      const canvas = canvasRef.current;
-      const ctx = canvas.getContext("2d");
-      if (!ctx) throw new Error("Could not get canvas context");
-
-      canvas.width = video.width;
-      canvas.height = video.height;
-
-      // Set video to start time
-      videoElement.currentTime = trimRange.start;
-      await new Promise((resolve) => {
-        videoElement.onseeked = resolve;
-      });
-
-      // Create MediaRecorder for trimming
-      const stream = canvas.captureStream(30); // 30 FPS
-      const mediaRecorder = new MediaRecorder(stream, {
-        mimeType: targetFormat,
-      });
-
-      const chunks: Blob[] = [];
-      mediaRecorder.ondataavailable = (event) => {
-        if (event.data.size > 0) {
-          chunks.push(event.data);
-        }
-      };
-
-      mediaRecorder.onstop = () => {
-        const blob = new Blob(chunks, { type: targetFormat });
-        const url = URL.createObjectURL(blob);
-        setProcessedVideo(url);
-        setIsProcessing(false);
-        toast.success(t("trimmedSuccess"));
-      };
-
-      // Start recording
-      mediaRecorder.start();
-
-      // Draw frames for the duration
-      const duration = trimRange.end - trimRange.start;
-      const frameRate = 30;
-      const totalFrames = Math.floor(duration * frameRate);
-      const frameDuration = 1 / frameRate;
-
-      for (let i = 0; i < totalFrames; i++) {
-        const currentTime = trimRange.start + i * frameDuration;
-        videoElement.currentTime = currentTime;
-
-        await new Promise((resolve) => {
-          videoElement.onseeked = () => {
-            ctx.drawImage(videoElement, 0, 0, canvas.width, canvas.height);
-            resolve(void 0);
-          };
-        });
-      }
-
-      // Stop recording
-      mediaRecorder.stop();
-    } catch (error) {
-      console.error("Error trimming video:", error);
-      toast.error(t("trimFailed"));
-      setIsProcessing(false);
-    }
-  };
-
-  const handleConvert = async () => {
+  // Trim and convert both run through ffmpeg.wasm so the result keeps its
+  // audio track and real timing (the old canvas re-recording dropped audio and
+  // played back at whatever speed seeking managed).
+  const runFfmpeg = async (trim: boolean) => {
     if (!video) return;
-
+    const format = formatOptions.find((f) => f.value === targetFormat)!;
     setIsProcessing(true);
+    setProgress(0);
+    const inName = `input.${fileExtension(video.name)}`;
+    const outName = `output.${format.extension}`;
+    let ffmpeg: Awaited<ReturnType<typeof getFFmpeg>> | null = null;
+    const onProgress = ({ progress: p }: { progress: number }) =>
+      setProgress(Math.max(0, Math.min(99, Math.round(p * 100))));
     try {
-      const videoElement = document.createElement("video");
-      videoElement.src = video.url;
-      videoElement.crossOrigin = "anonymous";
-
-      await new Promise((resolve) => {
-        videoElement.onloadedmetadata = resolve;
+      ffmpeg = await getFFmpeg();
+      ffmpeg.on("progress", onProgress);
+      const file = await fetch(video.url).then((r) => r.arrayBuffer());
+      await ffmpeg.writeFile(inName, new Uint8Array(file));
+      const args = buildConvertArgs(inName, outName, {
+        format: format.extension as "mp4" | "webm",
+        quality: "medium",
+        resolution: "original",
+        audio: "keep",
+        audioBitrate: "128k",
+        trimStart: trim ? trimRange.start : null,
+        trimEnd: trim ? trimRange.end : null,
       });
-
-      const canvas = canvasRef.current;
-      if (!canvas) throw new Error("Canvas not available");
-
-      const ctx = canvas.getContext("2d");
-      if (!ctx) throw new Error("Could not get canvas context");
-
-      canvas.width = video.width;
-      canvas.height = video.height;
-
-      // Create MediaRecorder for conversion
-      const stream = canvas.captureStream(30);
-      const mediaRecorder = new MediaRecorder(stream, {
-        mimeType: targetFormat,
-      });
-
-      const chunks: Blob[] = [];
-      mediaRecorder.ondataavailable = (event) => {
-        if (event.data.size > 0) {
-          chunks.push(event.data);
-        }
-      };
-
-      mediaRecorder.onstop = () => {
-        const blob = new Blob(chunks, { type: targetFormat });
-        const url = URL.createObjectURL(blob);
-        setProcessedVideo(url);
-        setIsProcessing(false);
-        toast.success(t("convertedSuccess"));
-      };
-
-      // Start recording
-      mediaRecorder.start();
-
-      // Draw all frames
-      const frameRate = 30;
-      const totalFrames = Math.floor(video.duration * frameRate);
-      const frameDuration = 1 / frameRate;
-
-      for (let i = 0; i < totalFrames; i++) {
-        const currentTime = i * frameDuration;
-        videoElement.currentTime = currentTime;
-
-        await new Promise((resolve) => {
-          videoElement.onseeked = () => {
-            ctx.drawImage(videoElement, 0, 0, canvas.width, canvas.height);
-            resolve(void 0);
-          };
-        });
-      }
-
-      // Stop recording
-      mediaRecorder.stop();
+      const code = await ffmpeg.exec(args);
+      if (code !== 0) throw new Error(`ffmpeg exited with ${code}`);
+      const data = (await ffmpeg.readFile(outName)) as Uint8Array;
+      const blob = new Blob([new Uint8Array(data)], { type: format.value });
+      if (processedUrlRef.current) URL.revokeObjectURL(processedUrlRef.current);
+      const url = URL.createObjectURL(blob);
+      processedUrlRef.current = url;
+      setProcessedVideo(url);
+      setProgress(100);
+      toast.success(trim ? t("trimmedSuccess") : t("convertedSuccess"));
     } catch (error) {
-      console.error("Error converting video:", error);
-      toast.error(t("convertFailed"));
+      console.error("Error processing video:", error);
+      toast.error(trim ? t("trimFailed") : t("convertFailed"));
+    } finally {
+      if (ffmpeg) {
+        ffmpeg.off("progress", onProgress);
+        await ffmpeg.deleteFile(inName).catch(() => {});
+        await ffmpeg.deleteFile(outName).catch(() => {});
+      }
       setIsProcessing(false);
     }
   };
+
+  const handleTrim = () => runFfmpeg(true);
+  const handleConvert = () => runFfmpeg(false);
 
   const handleConvertToGif = async () => {
     if (!video) return;
@@ -489,6 +395,7 @@ export default function VideoEditor() {
     return () => {
       if (gifUrlRef.current) URL.revokeObjectURL(gifUrlRef.current);
       if (videoUrlRef.current) URL.revokeObjectURL(videoUrlRef.current);
+      if (processedUrlRef.current) URL.revokeObjectURL(processedUrlRef.current);
     };
   }, []);
 
@@ -808,6 +715,14 @@ export default function VideoEditor() {
               <Card className="p-6">
                 <div className="space-y-4">
                   <h3 className="text-lg font-semibold">{t("processedPreview")}</h3>
+                  {isProcessing && (
+                    <div className="space-y-1" data-testid="video-progress">
+                      <div className="h-2 w-full rounded-full bg-muted overflow-hidden">
+                        <div className="h-full bg-primary transition-[width]" style={{ width: `${progress}%` }} />
+                      </div>
+                      <p className="text-sm text-center text-muted-foreground" dir="ltr">{progress}%</p>
+                    </div>
+                  )}
                   <div className="h-64 rounded-lg border-2 border-dashed border-muted-foreground flex items-center justify-center">
                     {processedVideo ? (
                       <video
@@ -1057,8 +972,6 @@ export default function VideoEditor() {
             </div>
           )}
 
-          {/* Hidden canvas for video processing */}
-          <canvas ref={canvasRef} className="hidden" />
         </div>
     </ToolShell>
   );

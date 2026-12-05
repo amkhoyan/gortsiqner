@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "تبدیل قالب تصویر",
-        "description": "تصاویر را بین JPG، PNG، WebP، GIF، BMP، TIFF و SVG تبدیل کنید. تبدیل گروهی پشتیبانی می‌شود."
+        "description": "تصاویر را به JPG، PNG، WebP یا AVIF تبدیل کنید. فایل‌های HEIC، GIF و BMP را هم باز می‌کند."
       },
       "heic-to-jpg": {
         "name": "تبدیل HEIC به JPG",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "ابزارهای SVG",
-        "description": "گرافیک برداری SVG را ویرایش کنید: تغییر مقیاس، تغییر رنگ‌ها و بهینه‌سازی مسیرها."
+        "description": "گرافیک برداری SVG بکشید: شکل‌ها، خطوط، متن و طراحی آزاد. رنگ‌ها را تغییر دهید و به‌صورت SVG یا PNG دانلود کنید."
       },
       "color-converter": {
         "name": "تبدیل رنگ",
@@ -2747,7 +2747,7 @@
       "clear": "پاک کردن",
       "tokenLength": "طول توکن: {count} کاراکتر",
       "validationStatus": "وضعیت اعتبارسنجی",
-      "validJWT": "JWT معتبر",
+      "validJWT": "رمزگشایی شد — امضا بررسی نشده است",
       "invalidJWT": "JWT نامعتبر",
       "tokenTimeline": "خط زمانی توکن",
       "issuedAt": "صادرشده در:",

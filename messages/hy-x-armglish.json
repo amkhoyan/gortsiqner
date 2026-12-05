@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "Format-ի converter",
-        "description": "Փոխարկեք նկարները JPG, PNG, WebP, GIF, BMP, TIFF և SVG format-երի միջև։ Խմբային փոխարկում։"
+        "description": "Փոխարկեք նկարները JPG, PNG, WebP կամ AVIF format-ի։ Բացում է նաև HEIC, GIF և BMP ֆայլեր։"
       },
       "heic-to-jpg": {
         "name": "HEIC-ից JPG",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "SVG գործիքներ",
-        "description": "Խմբագրեք SVG վեկտորային գրաֆիկան։ Մասշտաբավորեք, փոխեք գույները, օպտիմալացրեք ուղիները։"
+        "description": "Նկարեք SVG վեկտորային գրաֆիկա՝ պատկերներ, գծեր, տեքստ և ազատ ձեռքով։ Փոխեք գույները և ներբեռնեք SVG կամ PNG format-ով։"
       },
       "color-converter": {
         "name": "Գույների converter",
@@ -2747,7 +2747,7 @@
       "clear": "Մաքրել",
       "tokenLength": "Token-ի երկարություն՝ {count} նիշ",
       "validationStatus": "Ստուգման արդյունք",
-      "validJWT": "Վավեր JWT",
+      "validJWT": "Վերծանված է — ստորագրությունը չի ստուգվել",
       "invalidJWT": "Անվավեր JWT",
       "tokenTimeline": "Token-ի ժամանակագրություն",
       "issuedAt": "Թողարկվել է՝",

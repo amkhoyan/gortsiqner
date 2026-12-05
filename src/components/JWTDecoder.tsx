@@ -237,7 +237,7 @@ export default function JWTDecoder() {
                   {decodedJWT.isValid ? (
                     <>
                       <CheckCircle className="h-5 w-5 text-green-500" />
-                      <span className="font-semibold text-green-600">
+                      <span className="font-semibold text-green-600" data-testid="jwt-status">
                         {t("validJWT")}
                       </span>
                     </>

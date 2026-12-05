@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import {
@@ -11,7 +11,9 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { RotateCcw, ArrowLeftRight, ChevronDown, ChevronUp } from "lucide-react";
+import { RotateCcw, ArrowLeftRight, ChevronDown, ChevronUp, Play, Square } from "lucide-react";
+import { playMorse } from "@/lib/morse-audio";
+import { useLiteral } from "@/lib/use-literal";
 import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { TwoPane } from "@/components/shared/TwoPane";
@@ -111,6 +113,7 @@ export default function MorseCodeConverter() {
   const t = useTranslations("Tools.MorseCodeConverter");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
+  const L = useLiteral();
 
   const [activeTab, setActiveTab] = useState<"text-to-morse" | "morse-to-text">(
     "text-to-morse"
@@ -124,6 +127,27 @@ export default function MorseCodeConverter() {
 
   const isTextToMorse = activeTab === "text-to-morse";
   const copyValue = isTextToMorse ? morseOutput : textOutput;
+  const morseToPlay = isTextToMorse ? morseOutput : morseInput;
+  const canPlay = /[.-]/.test(morseToPlay);
+
+  const [playing, setPlaying] = useState(false);
+  const stopRef = useRef<(() => void) | null>(null);
+  const stopPlayback = useCallback(() => {
+    stopRef.current?.();
+    stopRef.current = null;
+  }, []);
+  const handlePlay = useCallback(() => {
+    if (stopRef.current) {
+      stopPlayback();
+      return;
+    }
+    setPlaying(true);
+    stopRef.current = playMorse(morseToPlay, () => {
+      stopRef.current = null;
+      setPlaying(false);
+    });
+  }, [morseToPlay, stopPlayback]);
+  useEffect(() => stopPlayback, [stopPlayback]);
 
   const handleSwap = useCallback(() => {
     if (activeTab === "text-to-morse") {
@@ -150,6 +174,17 @@ export default function MorseCodeConverter() {
       sub={tc("tools.morse-code.description")}
       controls={
         <>
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={handlePlay}
+            disabled={!canPlay && !playing}
+            className="flex items-center gap-2"
+            data-testid="morse-play"
+          >
+            {playing ? <Square className="w-4 h-4" /> : <Play className="w-4 h-4" />}
+            {playing ? L("Stop") : L("Play sound")}
+          </Button>
           <Button
             variant="outline"
             size="sm"

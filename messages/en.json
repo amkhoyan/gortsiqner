@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "Format Converter",
-        "description": "Convert images between JPG, PNG, WebP, GIF, BMP, TIFF, and SVG. Batch conversion supported."
+        "description": "Convert images to JPG, PNG, WebP or AVIF. Also opens HEIC, GIF and BMP files."
       },
       "heic-to-jpg": {
         "name": "HEIC to JPG",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "SVG Tools",
-        "description": "Edit and manipulate SVG vector graphics. Scale, modify colors, optimize paths."
+        "description": "Draw SVG vector graphics: shapes, lines, text and freehand. Change colors and download as SVG or PNG."
       },
       "color-converter": {
         "name": "Color Converter",
@@ -2747,7 +2747,7 @@
       "clear": "Clear",
       "tokenLength": "Token length: {count} characters",
       "validationStatus": "Validation Status",
-      "validJWT": "Valid JWT",
+      "validJWT": "Decoded — signature not checked",
       "invalidJWT": "Invalid JWT",
       "tokenTimeline": "Token Timeline",
       "issuedAt": "Issued At:",

@@ -126,6 +126,13 @@ export default function QRCodeGenerator() {
         // For SVG, create a blob with the SVG content
         const blob = new Blob([qrCodeData], { type: "image/svg+xml" });
         downloadBlob(blob, `${fileName}.${format}`);
+      } else if (format === "pdf") {
+        // A4 page with the QR code centred, 100 mm wide (rendered from the PNG).
+        const { jsPDF } = await import("jspdf");
+        const doc = new jsPDF({ unit: "mm", format: "a4" });
+        const side = 100;
+        doc.addImage(qrCodeData, "PNG", (210 - side) / 2, 40, side, side);
+        downloadBlob(doc.output("blob"), `${fileName}.pdf`);
       } else {
         // For PNG/JPEG, use the data URL directly
         downloadDataUrl(qrCodeData, `${fileName}.${format}`);
@@ -248,6 +255,7 @@ export default function QRCodeGenerator() {
                   <SelectItem value="png">PNG (Raster)</SelectItem>
                   <SelectItem value="jpeg">JPEG (Raster)</SelectItem>
                   <SelectItem value="svg">SVG (Vector)</SelectItem>
+                  <SelectItem value="pdf">PDF (A4)</SelectItem>
                 </SelectContent>
               </Select>
             </OptionRow>

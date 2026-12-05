@@ -162,7 +162,7 @@
       },
       "image-converter": {
         "name": "محوّل الصيغ",
-        "description": "حوّل الصور بين JPG وPNG وWebP وGIF وBMP وTIFF وSVG."
+        "description": "حوّل الصور إلى JPG أو PNG أو WebP أو AVIF. يفتح أيضًا ملفات HEIC وGIF وBMP."
       },
       "heic-to-jpg": {
         "name": "HEIC إلى JPG",
@@ -178,7 +178,7 @@
       },
       "svg": {
         "name": "أدوات SVG",
-        "description": "حرّر وعدّل ملفات SVG المتجهة. قم بالتحجيم وتعديل الألوان وتحسين المسارات."
+        "description": "ارسم رسومات SVG متجهة: أشكال وخطوط ونصوص ورسم حر. غيّر الألوان ونزّلها بصيغة SVG أو PNG."
       },
       "color-converter": {
         "name": "محوّل الألوان",
@@ -2747,7 +2747,7 @@
       "clear": "مسح",
       "tokenLength": "طول الرمز: {count} حرف",
       "validationStatus": "حالة التحقق",
-      "validJWT": "رمز JWT صحيح",
+      "validJWT": "تم فك الترميز — لم يتم التحقق من التوقيع",
       "invalidJWT": "رمز JWT غير صحيح",
       "tokenTimeline": "الجدول الزمني للرمز",
       "issuedAt": "صدر في:",

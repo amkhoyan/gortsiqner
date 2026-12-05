@@ -17,7 +17,7 @@ import { useLiteral } from "@/lib/use-literal";
 
 const SAMPLE_HTML = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Sample</title></head><body><h1>Hello World</h1><p>This is a <strong>sample</strong> HTML document.</p><ul><li>Item 1</li><li>Item 2</li></ul></body></html>`;
 
-function formatHtml(html: string, indent: number): string {
+export function formatHtml(html: string, indent: number): string {
   const voidElements = new Set([
     "area", "base", "br", "col", "embed", "hr", "img", "input",
     "link", "meta", "param", "source", "track", "wbr",

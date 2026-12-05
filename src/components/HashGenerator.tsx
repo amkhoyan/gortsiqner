@@ -13,6 +13,7 @@ import { CopyButton } from "@/components/shared/CopyButton";
 import { downloadBlob } from "@/lib/download";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { useLiteral } from "@/lib/use-literal";
+import { hashText } from "@/lib/md5";
 
 interface HashResult {
   algorithm: string;
@@ -36,37 +37,6 @@ export default function HashGenerator() {
     { name: "SHA-512", description: "512-bit hash" },
   ];
 
-  // Simple hash implementations (for demonstration)
-  // In production, you'd use a proper crypto library
-  const simpleHash = (input: string, algorithm: string): string => {
-    let hash = 0;
-    const str = input + algorithm; // Add algorithm to make different hashes
-
-    for (let i = 0; i < str.length; i++) {
-      const char = str.charCodeAt(i);
-      hash = (hash << 5) - hash + char;
-      hash = hash & hash; // Convert to 32-bit integer
-    }
-
-    // Convert to hex and pad based on algorithm
-    const hex = Math.abs(hash).toString(16);
-
-    switch (algorithm) {
-      case "MD5":
-        return hex.padEnd(32, "0").substring(0, 32);
-      case "SHA-1":
-        return hex.padEnd(40, "0").substring(0, 40);
-      case "SHA-256":
-        return hex.padEnd(64, "0").substring(0, 64);
-      case "SHA-384":
-        return hex.padEnd(96, "0").substring(0, 96);
-      case "SHA-512":
-        return hex.padEnd(128, "0").substring(0, 128);
-      default:
-        return hex;
-    }
-  };
-
   const generateHashes = async () => {
     if (!inputText.trim()) {
       toast.error(t("emptyInput"));
@@ -75,12 +45,9 @@ export default function HashGenerator() {
 
     setIsGenerating(true);
 
-    // Simulate async processing
-    await new Promise((resolve) => setTimeout(resolve, 500));
-
-    const results: HashResult[] = algorithms.map((alg) => ({
+    const results: HashResult[] = await Promise.all(algorithms.map(async (alg) => ({
       algorithm: alg.name,
-      hash: simpleHash(inputText, alg.name),
+      hash: await hashText(inputText, alg.name as Parameters<typeof hashText>[1]),
       length:
         alg.name === "MD5"
           ? 32
@@ -91,7 +58,7 @@ export default function HashGenerator() {
           : alg.name === "SHA-384"
           ? 96
           : 128,
-    }));
+    })));
 
     setHashResults(results);
     setIsGenerating(false);
