@@ -24,11 +24,11 @@ describe("JsonFormatter (ToolShell pilot)", () => {
     const { toast } = await import("sonner");
     await user.click(screen.getByTestId("tool-shell-primary"));
 
-    const output = screen.getByPlaceholderText(
-      "Formatted output will appear here...",
-    ) as HTMLTextAreaElement;
-    await waitFor(() => expect(output.value).toContain('"a": 1'));
-    expect(output.value).toContain('"b": 2');
+    // Formatted output is shown colour-highlighted, not in the empty textarea.
+    const output = await screen.findByTestId("json-highlighted");
+    expect(output.textContent).toContain('"a": 1');
+    expect(output.textContent).toContain('"b": 2');
+    expect(output.querySelector(".hljs-attr")).not.toBeNull();
     expect(toast.success).toHaveBeenCalled();
   });
 

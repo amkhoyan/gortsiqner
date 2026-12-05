@@ -11,7 +11,7 @@
 
 export type Dir = "ltr" | "rtl";
 
-export const LOCALES = [
+export const ALL_LOCALES = [
   {
     // Gortsikner is Armenian-first: hy is the default, served at unprefixed URLs.
     code: "hy",
@@ -153,8 +153,20 @@ export const LOCALES = [
   },
 ] as const;
 
-export type LocaleConfig = (typeof LOCALES)[number];
+export type LocaleConfig = (typeof ALL_LOCALES)[number];
 export type Locale = LocaleConfig["code"];
+
+/**
+ * Languages the site currently offers, in switcher order. The others keep
+ * their message files and code entries but are hidden: no switcher entry, no
+ * /{code}/ pages, no hreflang, and a visitor with an old cookie or browser
+ * language falls back to Armenian. Add a code back here to bring it back.
+ */
+export const ACTIVE_LOCALE_CODES = ["hy", "en", "ru", "hy-x-armglish"] as const satisfies readonly Locale[];
+
+export const LOCALES: readonly LocaleConfig[] = ACTIVE_LOCALE_CODES.map(
+  (c) => ALL_LOCALES.find((l) => l.code === c)!,
+);
 
 export const defaultLocale: Locale = "hy";
 export const localeCodes = LOCALES.map((l) => l.code) as Locale[];
@@ -167,6 +179,11 @@ export function getLocaleConfig(code: Locale): LocaleConfig {
 
 export function isLocale(value: unknown): value is Locale {
   return typeof value === "string" && byCode.has(value);
+}
+
+/** True for any language with code and messages, including hidden ones. */
+export function isKnownLocale(value: unknown): value is Locale {
+  return typeof value === "string" && ALL_LOCALES.some((l) => l.code === value);
 }
 
 export function getDir(code: Locale): Dir {

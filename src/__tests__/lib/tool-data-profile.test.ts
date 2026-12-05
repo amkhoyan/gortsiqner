@@ -9,7 +9,7 @@ import {
   hasFallbackProse,
   FALLBACK_PROSE_LOCALES,
 } from "@/lib/tool-content";
-import { localeCodes, type Locale } from "@/lib/locales";
+import { isKnownLocale, localeCodes, type Locale } from "@/lib/locales";
 
 // ──────────────────────────────────────────────────────────────────────────────
 // Guards the tool data profile map in src/lib/tool-content.ts against drift.
@@ -351,7 +351,7 @@ describe("templated fallback locale coverage", () => {
 
   it("carries no prose for codes outside the registry", () => {
     expect(
-      FALLBACK_PROSE_LOCALES.filter((code) => !localeCodes.includes(code))
+      FALLBACK_PROSE_LOCALES.filter((code) => !isKnownLocale(code))
     ).toEqual([]);
   });
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { isLocale } from "@/lib/locales";
+import { isKnownLocale } from "@/lib/locales";
 import { toolContent } from "@/lib/tool-content";
 
 const entries = Object.entries(toolContent).flatMap(([slug, content]) =>
@@ -17,7 +17,7 @@ describe("toolContent extra locales", () => {
   });
 
   it.each(entries)("$slug/$locale uses a registered locale", ({ locale }) => {
-    expect(isLocale(locale)).toBe(true);
+    expect(isKnownLocale(locale)).toBe(true);
     expect(["en", "ar"]).not.toContain(locale);
   });
 
