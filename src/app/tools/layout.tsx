@@ -1,5 +1,5 @@
 import { SiteHeader } from "@/components/redesign/site-header";
-import { ToolSidebar } from "@/components/redesign/tool-sidebar";
+import { AppSidebar } from "@/components/redesign/app-sidebar";
 import { ToolTitle } from "@/components/layout/tool-title";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
@@ -16,7 +16,7 @@ export default function ToolsLayout({
       <NavigationTracker />
       <SiteHeader variant="tool" />
       <div className={s.toolBody}>
-        <ToolSidebar />
+        <AppSidebar variant="tool" />
         <main className={s.toolMain}>
           {/* Safety-net <h1> for tools that don't render ToolShell. */}
           <ToolTitle />

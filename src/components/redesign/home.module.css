@@ -30,85 +30,6 @@
   display: none;
 }
 
-/* ── Sidebar ─────────────────────────────────────────── */
-.side {
-  flex: 0 0 236px;
-  position: sticky;
-  top: 92px;
-  align-self: flex-start;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  font-size: 14.5px;
-  max-height: calc(100vh - 110px);
-  overflow-y: auto;
-}
-.sideLink,
-.sideCat {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 9px 12px;
-  border-radius: 10px;
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--bt-ink);
-}
-.sideCat {
-  padding: 7px 12px;
-  font-weight: 550;
-}
-.sideLink:hover,
-.sideCat:hover {
-  background: var(--bt-surface);
-}
-.sideStar {
-  color: var(--bt-accent);
-}
-.sideCount {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--bt-muted);
-}
-.sideRule {
-  height: 1px;
-  background: var(--bt-line);
-  margin: 14px 12px;
-}
-.sideHead {
-  padding: 0 12px 6px;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--bt-muted);
-}
-.sideCatIcon {
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
-  display: grid;
-  place-items: center;
-  background: var(--tile-bg);
-  color: var(--tile-fg);
-  flex-shrink: 0;
-}
-.privacy {
-  margin-top: 18px;
-  display: flex;
-  gap: 10px;
-  padding: 14px 16px;
-  background: var(--bt-surface);
-  border: 1px solid var(--bt-line);
-  border-radius: 14px;
-  font-size: 13.5px;
-  color: var(--bt-muted);
-  line-height: 1.45;
-}
-.privacyIcon {
-  color: var(--bt-green);
-  flex-shrink: 0;
-  margin-top: 1px;
-}
-
 /* ── Tiles (icon squares tinted by section) ──────────── */
 .tile32,
 .tile34,
@@ -444,9 +365,6 @@
 @media (max-width: 960px) {
   .page {
     padding: 8px 18px 28px;
-  }
-  .side {
-    display: none;
   }
   .main {
     gap: 28px;

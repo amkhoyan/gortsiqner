@@ -17,6 +17,7 @@ import {
   CodeXmlIcon,
   GlobeIcon,
   MonitorIcon,
+  PanelLeftIcon,
   MoonIcon,
   SearchIcon,
   SunIcon,
@@ -28,6 +29,7 @@ import { STATIC_EXPORT } from "@/lib/build-target";
 import { getLocaleConfig, localePath, splitLocalePath, type Locale } from "@/lib/locales";
 import { SOURCE_URL } from "@/lib/brand";
 import { useLocaleHref } from "@/lib/use-locale-href";
+import { useSidebarStore } from "@/store/sidebar-store";
 import { OPEN_COMMAND_PALETTE_EVENT } from "@/components/layout/command-palette";
 import { GearGlobe } from "./logo";
 import { MENU_LOCALES, useRd } from "./strings";
@@ -114,6 +116,7 @@ export function SiteHeader({ variant = "home" }: { variant?: "home" | "tool" }) 
   return (
     <header className={s.header} data-testid="top-bar">
       <div className={s.inner}>
+        <SidebarToggle />
         <Link href={href("/")} className={s.brand} aria-label="Գործիքներ">
           <GearGlobe size={30} />
           <span className={s.wordmark}>Գործիքներ</span>
@@ -278,35 +281,102 @@ function LanguageMenu() {
 }
 
 /**
- * Theme button. Follows the device setting (prefers-color-scheme) until the
- * visitor picks a theme; each click cycles Auto -> Light -> Dark -> Auto and
- * next-themes remembers the choice in localStorage. Its inline script sets
- * the class before first paint, so there is no flash on load.
+ * Theme menu: Dark, Light or Device. Device (the default) follows the
+ * device's prefers-color-scheme; next-themes remembers a manual choice in
+ * localStorage and its inline script sets the class before first paint, so
+ * there is no flash on load.
  */
-const THEME_ORDER = ["system", "light", "dark"] as const;
+const THEME_ORDER = ["dark", "light", "system"] as const;
 type ThemeChoice = (typeof THEME_ORDER)[number];
+const THEME_ICON = { dark: MoonIcon, light: SunIcon, system: MonitorIcon } as const;
 
 function ThemeToggle() {
   const d = useRd();
   const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
   useEffect(() => setMounted(true), []);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    };
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("mousedown", close);
+    document.addEventListener("keydown", esc);
+    return () => {
+      document.removeEventListener("mousedown", close);
+      document.removeEventListener("keydown", esc);
+    };
+  }, [open]);
   const current: ThemeChoice =
     mounted && (theme === "light" || theme === "dark") ? theme : "system";
-  const next = THEME_ORDER[(THEME_ORDER.indexOf(current) + 1) % THEME_ORDER.length];
   const name = (t: ThemeChoice) =>
     t === "system" ? d.themeAuto : t === "light" ? d.themeLight : d.themeDark;
   const label = `${d.theme}: ${name(current)}`;
-  const Icon = current === "system" ? MonitorIcon : current === "light" ? SunIcon : MoonIcon;
+  const Icon = THEME_ICON[current];
+  return (
+    <div className={s.langWrap} ref={ref}>
+      <button
+        type="button"
+        className={s.iconBtn}
+        aria-haspopup="menu"
+        aria-expanded={open}
+        aria-label={label}
+        title={label}
+        onClick={() => setOpen((o) => !o)}
+      >
+        <Icon size={18} aria-hidden />
+      </button>
+      {open && (
+        <div className={s.menu} role="menu">
+          {THEME_ORDER.map((t) => {
+            const ItemIcon = THEME_ICON[t];
+            const active = t === current;
+            return (
+              <button
+                key={t}
+                type="button"
+                role="menuitemradio"
+                aria-checked={active}
+                className={`${s.menuItem} ${active ? s.menuItemActive : ""}`}
+                onClick={() => {
+                  setOpen(false);
+                  setTheme(t);
+                }}
+              >
+                <ItemIcon size={16} aria-hidden />
+                <span className={s.menuLabel}>{name(t)}</span>
+                {active && <CheckIcon size={15} aria-hidden />}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function SidebarToggle() {
+  const d = useRd();
+  const toggle = useSidebarStore((st) => st.toggle);
+  const open = useSidebarStore((st) => st.open);
+  const drawerOpen = useSidebarStore((st) => st.drawerOpen);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  // Desktop label follows the column; on phones the drawer starts closed.
+  const shown = mounted && (drawerOpen || open);
   return (
     <button
       type="button"
-      className={s.iconBtn}
-      aria-label={label}
-      title={`${label} (→ ${name(next)})`}
-      onClick={() => setTheme(next)}
+      className={`${s.iconBtn} ${s.sideToggle}`}
+      aria-controls="app-sidebar"
+      aria-label={shown ? d.sidebarHide : d.sidebarShow}
+      title={shown ? d.sidebarHide : d.sidebarShow}
+      onClick={toggle}
     >
-      <Icon size={18} aria-hidden />
+      <PanelLeftIcon size={18} aria-hidden />
     </button>
   );
 }

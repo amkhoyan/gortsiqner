@@ -274,6 +274,9 @@
   font-weight: 600;
 }
 .langBtn:hover,
+.sideToggle {
+  flex-shrink: 0;
+}
 .iconBtn:hover,
 .codeLink:hover {
   border-color: var(--bt-line-strong);

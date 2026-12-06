@@ -9,13 +9,14 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { ChevronRightIcon, HistoryIcon, ShieldCheckIcon, StarIcon } from "lucide-react";
+import { ChevronRightIcon, StarIcon } from "lucide-react";
 import { useFavoritesStore } from "@/store/favorites-store";
 import { useRecentToolsStore } from "@/store/recent-tools-store";
 import { useLocaleHref } from "@/lib/use-locale-href";
 import { SECTIONS, BY_SLUG, BY_HREF, sectionTools, tint, type ToolEntry, type SectionDef } from "./catalog";
 import { relativeTime, useRd } from "./strings";
 import { FeaturedPreview } from "./previews";
+import { AppSidebar } from "./app-sidebar";
 import s from "./home.module.css";
 
 function useMounted() {
@@ -43,42 +44,6 @@ export function StarButton({ href, size = 20, className }: { href: string; size?
     >
       <StarIcon size={size} aria-hidden fill={on ? "currentColor" : "none"} />
     </button>
-  );
-}
-
-function Sidebar({ favCount, recentCount }: { favCount: number; recentCount: number }) {
-  const d = useRd();
-  return (
-    <nav className={s.side} aria-label={d.sections}>
-      <a href="#favorites" className={`${s.sideLink} ${s.sideX}`}>
-        <StarIcon size={18} className={s.sideStar} fill="currentColor" aria-hidden />
-        <span className={s.grow}>{d.favorites}</span>
-        <span className={s.sideCount}>{favCount}</span>
-      </a>
-      <a href="#recent" className={`${s.sideLink} ${s.sideX}`}>
-        <HistoryIcon size={18} aria-hidden />
-        <span className={s.grow}>{d.recent}</span>
-        <span className={s.sideCount}>{recentCount}</span>
-      </a>
-      <div className={`${s.sideRule} ${s.sideX}`} />
-      <div className={`${s.sideHead} ${s.sideX}`}>{d.sections}</div>
-      {SECTIONS.map((sec) => {
-        const Icon = sec.icon;
-        return (
-          <a key={sec.key} href={`#sec-${sec.key}`} className={s.sideCat} style={tint(sec.key)}>
-            <span className={s.sideCatIcon}>
-              <Icon size={15} aria-hidden />
-            </span>
-            <span className={s.grow}>{d.sectionNames[sec.key]}</span>
-            <span className={`${s.sideCount} ${s.sideX}`}>{sectionTools(sec.key).length}</span>
-          </a>
-        );
-      })}
-      <div className={`${s.privacy} ${s.sideX}`}>
-        <ShieldCheckIcon size={18} aria-hidden className={s.privacyIcon} />
-        <span>{d.privacy}</span>
-      </div>
-    </nav>
   );
 }
 
@@ -295,7 +260,7 @@ export function RedesignHome() {
 
   return (
     <div className={s.page}>
-      <Sidebar favCount={fav.length} recentCount={recent.length} />
+      <AppSidebar variant="home" />
       <div className={s.main}>
         <Favorites items={fav} />
         <Recent items={recent} />

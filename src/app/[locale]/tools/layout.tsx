@@ -1,5 +1,5 @@
 import { SiteHeader } from "@/components/redesign/site-header";
-import { ToolSidebar } from "@/components/redesign/tool-sidebar";
+import { AppSidebar } from "@/components/redesign/app-sidebar";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
 import Footer from "@/components/layout/footer";
@@ -36,7 +36,7 @@ export default function LocaleToolsLayout({
       <NavigationTracker />
       <SiteHeader variant="tool" />
       <div className={s.toolBody}>
-        <ToolSidebar />
+        <AppSidebar variant="tool" />
         <main className={s.toolMain}>
           {children}
           <ToolReceipt />

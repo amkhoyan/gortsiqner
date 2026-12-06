@@ -16,6 +16,8 @@ type Dict = {
   language: string;
   theme: string;
   themeAuto: string;
+  sidebarShow: string;
+  sidebarHide: string;
   themeDark: string;
   themeLight: string;
   code: string;
@@ -104,6 +106,8 @@ const hy: Dict = {
   language: "Լեզու",
   theme: "Թեմա",
   themeAuto: "Ըստ սարքի",
+  sidebarShow: "Ցույց տալ կողային վահանակը",
+  sidebarHide: "Թաքցնել կողային վահանակը",
   themeDark: "Մուգ",
   themeLight: "Բաց",
   code: "Կոդը",
@@ -244,7 +248,9 @@ const en: Dict = {
   searchOther: "Jump to another tool…",
   language: "Language",
   theme: "Theme",
-  themeAuto: "Auto (device)",
+  themeAuto: "Device",
+  sidebarShow: "Show sidebar",
+  sidebarHide: "Hide sidebar",
   themeDark: "Dark",
   themeLight: "Light",
   code: "Code",
@@ -348,6 +354,8 @@ const ru: Dict = {
   language: "Язык",
   theme: "Тема",
   themeAuto: "Как на устройстве",
+  sidebarShow: "Показать боковую панель",
+  sidebarHide: "Скрыть боковую панель",
   themeDark: "Тёмная",
   themeLight: "Светлая",
   code: "Код",
