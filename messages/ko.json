@@ -6210,6 +6210,8 @@
       "onDeviceBody": "모든 도구는 전적으로 브라우저에서 실행됩니다. 처리하는 이미지, 문서, 텍스트는 로컬에서 읽히고, 변환되고, 다운로드됩니다 — 서버로는 아무것도 업로드되지 않습니다. 직접 확인해 볼 수 있습니다: 아무 도구나 사용하는 동안 브라우저의 네트워크 탭을 열어 보세요.",
       "analyticsHeading": "집계된 사용 통계",
       "analyticsBody": "어떤 페이지와 도구가 많이 쓰이는지 파악하기 위해 Vercel Analytics를 사용합니다. 여기서는 익명화된 집계 수치, 즉 페이지 조회 수와 대략적인 사용 횟수만 보고됩니다. 사용자가 처리하는 내용은 결코 보고되지 않으며, 개인과 연결되는 어떤 정보도 보고되지 않습니다.",
+      "usageStatsHeading": "Tool usage counter (test version only)",
+      "usageStatsBody": "On the test version of this site (stage.gortsiqner.xyz) we count how many times each tool is opened, to see which tools are useful. Your browser sends only the tool's name; the server adds 1 to that tool's counter for the day. We store no IP address, no cookies, no device details and nothing you type or upload, so a count can't be traced back to anyone. Each tool counts once per browser tab session. If your browser sends Global Privacy Control or Do Not Track, nothing is sent at all.",
       "localStorageHeading": "로컬에 저장되는 설정",
       "localStorageBody": "일부 도구는 테마나 최근 목록 같은 설정을 브라우저의 로컬 저장소에 기억해 둡니다. 이 데이터는 사용자의 기기에만 저장되며 어디로도 전송되지 않습니다.",
       "openSourceHeading": "처음부터 끝까지 오픈소스",

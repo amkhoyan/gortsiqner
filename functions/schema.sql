@@ -15,3 +15,12 @@ CREATE TABLE IF NOT EXISTS feedback (
 );
 CREATE INDEX IF NOT EXISTS feedback_created ON feedback(created_at);
 CREATE INDEX IF NOT EXISTS feedback_ip ON feedback(ip_hash, created_at);
+
+-- Tool usage counter (functions/api/usage.ts): one number per UTC day and tool.
+-- No visitor data at all, only how many times each tool page was opened.
+CREATE TABLE IF NOT EXISTS tool_usage (
+  day TEXT NOT NULL,
+  tool TEXT NOT NULL,
+  opens INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, tool)
+);

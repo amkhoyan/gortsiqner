@@ -68,3 +68,9 @@ export const FEEDBACK_ENABLED = process.env.NEXT_PUBLIC_FEEDBACK_ENABLED === "1"
 
 /** Cloudflare Turnstile site key for the feedback form; empty = no widget. */
 export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
+
+/**
+ * Anonymous per-tool open counter (functions/api/usage.ts). It lives next to
+ * the feedback backend, so it is on exactly where feedback is (stage only).
+ */
+export const USAGE_STATS_ENABLED = FEEDBACK_ENABLED;

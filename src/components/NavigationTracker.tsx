@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useRecentToolsStore } from "@/store/recent-tools-store";
 import { findToolByHref } from "@/lib/tools-config";
 import { splitLocalePath } from "@/lib/locales";
+import { pingToolOpen } from "@/lib/usage-ping";
 
 export default function NavigationTracker() {
   const pathname = usePathname();
@@ -18,6 +19,7 @@ export default function NavigationTracker() {
       const tool = findToolByHref(path);
       if (tool && tool.available) {
         addRecentTool(path);
+        pingToolOpen(path.slice("/tools/".length));
       }
     }
   }, [pathname, addRecentTool]);

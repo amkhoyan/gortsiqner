@@ -218,3 +218,53 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* Usage stats (usage-stats.tsx) */
+.usageDays {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 64px;
+  margin: 8px 0 18px;
+  padding: 6px;
+  border: 1px solid var(--bt-line);
+  border-radius: 12px;
+  background: var(--bt-surface);
+}
+.usageDay {
+  flex: 1 1 0;
+  min-width: 2px;
+  border-radius: 2px;
+  background: var(--bt-ink);
+  opacity: 0.8;
+}
+.usageTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.usageTable th,
+.usageTable td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--bt-line);
+}
+.usageTable th {
+  font-weight: 650;
+  color: var(--bt-muted);
+}
+.usageNum {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.usageBarCol {
+  width: 40%;
+}
+.usageBar {
+  display: block;
+  height: 10px;
+  min-width: 2px;
+  border-radius: 5px;
+  background: var(--bt-accent, var(--bt-ink));
+}

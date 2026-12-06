@@ -7,8 +7,9 @@
  * English only: one reader.
  */
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { BASE_PATH, FEEDBACK_ENABLED } from "@/lib/build-target";
+import { UsageStats } from "./usage-stats";
 import s from "./feedback.module.css";
 
 type Item = {
@@ -32,6 +33,13 @@ export function FeedbackAdmin() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [filter, setFilter] = useState("");
+  const [view, setView] = useState<"feedback" | "usage">("feedback");
+
+  const signOut = useCallback(() => {
+    sessionStorage.removeItem(KEY);
+    setItems(null);
+    setToken("");
+  }, []);
 
   async function load(tok: string) {
     setLoading(true);
@@ -80,8 +88,24 @@ export function FeedbackAdmin() {
   return (
     <div className={`${s.page} ${s.wide}`}>
       <header className={s.top}>
-        <h1 className={s.h1}>Feedback inbox</h1>
-        <p className={s.intro}>{items ? `${items.length} messages, newest first.` : "Enter the admin token to read submissions."}</p>
+        <h1 className={s.h1}>{view === "usage" ? "Tool usage" : "Feedback inbox"}</h1>
+        {items && (
+          <div className={s.seg} role="tablist" style={{ margin: "8px 0" }}>
+            {(["feedback", "usage"] as const).map((v) => (
+              <button
+                key={v}
+                type="button"
+                role="tab"
+                aria-selected={view === v}
+                className={`${s.segBtn} ${view === v ? s.segOn : ""}`}
+                onClick={() => setView(v)}
+              >
+                {v === "feedback" ? "Feedback" : "Usage"}
+              </button>
+            ))}
+          </div>
+        )}
+        <p className={s.intro}>{view === "usage" && items ? "How many times each tool was opened. Counts only, no visitor data." : items ? `${items.length} messages, newest first.` : "Enter the admin token to read submissions."}</p>
       </header>
 
       <form
@@ -93,24 +117,24 @@ export function FeedbackAdmin() {
       >
         {items ? (
           <>
-            <input
-              className={s.input}
-              placeholder="Filter"
-              value={filter}
-              onChange={(e) => setFilter(e.target.value)}
-              aria-label="Filter"
-            />
-            <button type="submit" className={s.btn} disabled={loading}>
-              {loading ? "Loading…" : "Refresh"}
-            </button>
+            {view === "feedback" && (
+              <>
+                <input
+                  className={s.input}
+                  placeholder="Filter"
+                  value={filter}
+                  onChange={(e) => setFilter(e.target.value)}
+                  aria-label="Filter"
+                />
+                <button type="submit" className={s.btn} disabled={loading}>
+                  {loading ? "Loading…" : "Refresh"}
+                </button>
+              </>
+            )}
             <button
               type="button"
               className={s.btn}
-              onClick={() => {
-                sessionStorage.removeItem(KEY);
-                setItems(null);
-                setToken("");
-              }}
+              onClick={signOut}
             >
               Sign out
             </button>
@@ -139,7 +163,9 @@ export function FeedbackAdmin() {
         </p>
       )}
 
-      {items && (
+      {items && view === "usage" && <UsageStats token={token} onUnauthorized={signOut} />}
+
+      {items && view === "feedback" && (
         <div className={s.list}>
           {shown.map((i) => (
             <article key={i.id} className={s.item}>

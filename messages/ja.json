@@ -6210,6 +6210,8 @@
       "onDeviceBody": "すべてのツールはブラウザ内で完結します。処理する画像・文書・テキストの読み込み、変換、ダウンロードはすべてローカルで行われ、サーバーへ送信されることは一切ありません。ツールの利用中にブラウザのネットワークタブを開けば、ご自身で確認できます。",
       "analyticsHeading": "集計されたアクセス解析",
       "analyticsBody": "どのページやツールがよく使われているかを把握するため、Vercel Analytics を利用しています。取得されるのは匿名化された集計値（ページビューやおおまかな利用回数）のみで、処理された内容や個人を特定できる情報が含まれることはありません。",
+      "usageStatsHeading": "Tool usage counter (test version only)",
+      "usageStatsBody": "On the test version of this site (stage.gortsiqner.xyz) we count how many times each tool is opened, to see which tools are useful. Your browser sends only the tool's name; the server adds 1 to that tool's counter for the day. We store no IP address, no cookies, no device details and nothing you type or upload, so a count can't be traced back to anyone. Each tool counts once per browser tab session. If your browser sends Global Privacy Control or Do Not Track, nothing is sent at all.",
       "localStorageHeading": "ローカルの設定",
       "localStorageBody": "テーマや履歴など、一部のツールはブラウザのローカルストレージに設定を保存します。このデータはお使いのデバイス上にのみ保存され、外部に送信されることはありません。",
       "openSourceHeading": "最初から最後までオープンソース",

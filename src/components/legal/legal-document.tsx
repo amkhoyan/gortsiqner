@@ -13,6 +13,7 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { USAGE_STATS_ENABLED } from "@/lib/build-target";
 import s from "./legal-document.module.css";
 
 const GITHUB_URL = "https://github.com/aghyad97/browserytools";
@@ -28,6 +29,8 @@ const SECTIONS: Record<Kind, string[]> = {
     "noAccounts",
     "onDevice",
     "analytics",
+    // Only the stage build counts tool opens (functions/api/usage.ts).
+    ...(USAGE_STATS_ENABLED ? ["usageStats"] : []),
     "localStorage",
     "openSource",
     "contact",
