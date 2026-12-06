@@ -260,6 +260,10 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **Invoice Generator**: Create professional invoices with customizable templates, automatic tax calculations, and PDF export.
 - **Expense Tracker**: Track your expenses with detailed categorization, budget management, and comprehensive reports.
 
+### 🏋️ Gym
+
+- **Workout Tracker**: Log gym workouts set by set, with a rest timer, personal records and progress charts, all stored in your browser.
+
 ## 🛠️ Tech Stack
 
 - **Framework**: Next.js 15 with App Router

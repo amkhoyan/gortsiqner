@@ -24,4 +24,5 @@ export const CHIP: Record<string, { bg: string; fg: string }> = {
     fg: "var(--bt-cat-school-fg)",
   },
   business: { bg: "var(--bt-cat-biz-bg)", fg: "var(--bt-cat-biz-fg)" },
+  gym: { bg: "var(--bt-cat-gym-bg)", fg: "var(--bt-cat-gym-fg)" },
 };
