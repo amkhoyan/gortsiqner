@@ -8,10 +8,11 @@
  * the export script, so a refactor can't silently break the deploy: the CI
  * "Static export" workflow builds this variant on every push.
  *
- * Next inlines `process.env.NEXT_PUBLIC_*` at build time, so the branch that
- * does not apply is removed from the bundle (and server-only calls such as
- * `headers()` never run during the static prerender). Keep each read a direct
- * `process.env.NEXT_PUBLIC_X` member access, or inlining stops working.
+ * Next inlines `process.env.NEXT_PUBLIC_*` at build time, so each constant is
+ * fixed per build and the branch that does not apply never runs (server-only
+ * calls such as `headers()` are never reached during the static prerender).
+ * Keep each read a direct `process.env.NEXT_PUBLIC_X` member access, or
+ * inlining stops working.
  *
  * Defaults describe the normal server build, so dev, tests and `bun run build`
  * are unaffected.
