@@ -224,6 +224,10 @@
     "href": "/tools/subtitle-studio"
   },
   {
+    "name": "Subtitle Cinema Player",
+    "href": "/tools/subtitle-cinema-player"
+  },
+  {
     "name": "Video to Audio",
     "href": "/tools/video-to-audio"
   },
@@ -330,6 +334,10 @@
   {
     "name": "QR Code Scanner",
     "href": "/tools/qr-scanner"
+  },
+  {
+    "name": "Airgap QR Transfer",
+    "href": "/tools/airgap-transfer"
   },
   {
     "name": "Barcode Scanner",
@@ -706,5 +714,9 @@
   {
     "name": "Expense Tracker",
     "href": "/tools/expense-tracker"
+  },
+  {
+    "name": "Workout Tracker",
+    "href": "/tools/workout-tracker"
   }
 ]

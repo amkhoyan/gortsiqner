@@ -110,6 +110,7 @@ import {
   FileType2Icon,
   PrinterIcon,
   Music4Icon,
+  DumbbellIcon,
 } from "lucide-react";
 
 export interface Tool {
@@ -2079,6 +2080,23 @@ export const tools: ToolCategory[] = [
         creationDate: "2025-09-11",
         description:
           "Track your expenses with detailed categorization, budget management, and comprehensive reports. Visualize spending patterns with interactive charts and export data for analysis.",
+      },
+    ],
+  },
+  {
+    category: "Gym",
+    id: "gym",
+    order: 15,
+    items: [
+      {
+        name: "Workout Tracker",
+        href: "/tools/workout-tracker",
+        icon: DumbbellIcon,
+        available: true,
+        order: 1,
+        creationDate: "2026-12-06",
+        description:
+          "Log gym workouts set by set, with a rest timer, last-session hints, personal records and progress charts. Everything stays in your browser.",
       },
     ],
   },

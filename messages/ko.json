@@ -105,7 +105,8 @@
       "aiTools": "AI 도구",
       "testsGames": "테스트·게임",
       "schoolLearning": "학교·학습",
-      "business": "비즈니스"
+      "business": "비즈니스",
+      "gym": "Gym"
     },
     "tools": {
       "bg-removal": {
@@ -823,6 +824,10 @@
       "subtitle-cinema-player": {
         "name": "자막 시네마 플레이어",
         "description": "정확한 타이밍의 SRT 자막, 검색 가능한 대본, 시네마 모드, 정밀한 재생 컨트롤로 로컬 동영상을 시청하세요. 아무것도 업로드되지 않습니다."
+      },
+      "workout-tracker": {
+        "name": "Workout Tracker",
+        "description": "Log gym workouts set by set, with a rest timer, last-session hints, personal records and progress charts. Everything stays in your browser."
       }
     },
     "categoriesShort": {
@@ -839,7 +844,8 @@
       "aiTools": "AI",
       "testsGames": "게임",
       "schoolLearning": "학교",
-      "business": "비즈니스"
+      "business": "비즈니스",
+      "gym": "Gym"
     }
   },
   "Tools": {
@@ -5339,6 +5345,96 @@
       "honestyPrint": "PDF 생성에는 브라우저의 인쇄 대화상자를 사용하므로 텍스트를 그대로 선택하고 검색할 수 있습니다. 대상에서 \"PDF로 저장\"을 선택하세요.",
       "honestyPrivacy": "모든 처리가 기기에서 이루어집니다. 파일은 업로드되지 않습니다.",
       "print": "인쇄 / PDF로 저장"
+    },
+    "WorkoutTracker": {
+      "intro": "Log each set as you train. The rest timer starts on its own, and your last session shows what weight to aim for.",
+      "startWorkout": "Start workout",
+      "repeatLast": "Repeat last workout",
+      "currentWorkout": "Current workout",
+      "finishWorkout": "Finish workout",
+      "discard": "Discard",
+      "addExercise": "Add exercise",
+      "chooseExercise": "Choose an exercise",
+      "customExercise": "Custom exercise",
+      "customExercisePlaceholder": "e.g. Dumbbell row",
+      "muscleGroup": "Muscle group",
+      "add": "Add",
+      "noExercisesYet": "Add your first exercise below.",
+      "lastTime": "Last time:",
+      "removeExercise": "Remove exercise",
+      "set": "Set",
+      "reps": "Reps",
+      "markDone": "Mark set done",
+      "removeSet": "Remove set",
+      "addSet": "Add set",
+      "rest": "Rest",
+      "secondsShort": "s",
+      "skipRest": "Skip",
+      "restOver": "Rest is over, next set!",
+      "enterExerciseName": "Enter an exercise name",
+      "nothingToSave": "Mark at least one set as done to save the workout.",
+      "workoutSaved": "Workout saved.",
+      "confirmDiscard": "Discard this workout? Sets you logged will be lost.",
+      "confirmDelete": "Delete this workout? This can't be undone.",
+      "workoutDeleted": "Workout deleted.",
+      "thisWeek": "This week",
+      "weekVolume": "Volume this week",
+      "weekStreak": "Week streak",
+      "totalWorkouts": "Workouts",
+      "view": "View",
+      "history": "History",
+      "progress": "Progress",
+      "noWorkoutsYet": "No workouts yet. Start your first one above.",
+      "summary": "Exercises: {exercises} · Sets: {sets}",
+      "minutes": "{count} min",
+      "repeatWorkout": "Repeat this workout",
+      "deleteWorkout": "Delete workout",
+      "noProgressYet": "Progress shows up after your first workout.",
+      "heaviest": "Heaviest: {value}",
+      "est1RM": "Est. 1RM: {value}",
+      "sessions": "Sessions: {count}",
+      "est1RMHint": "1RM is the most you could lift for one rep, estimated from your sets with the Epley formula: weight × (1 + reps / 30).",
+      "settings": "Settings",
+      "units": "Units",
+      "unitKg": "kg",
+      "unitLb": "lb",
+      "restTimer": "Rest timer",
+      "exportBackup": "Export backup",
+      "importBackup": "Import backup",
+      "imported": "Workouts imported: {count}",
+      "importFailed": "Couldn't read that file. Pick a JSON backup exported from this tool.",
+      "storageNote": "Workouts are saved only in this browser. Export a backup now and then so clearing browser data doesn't wipe them.",
+      "muscles": {
+        "chest": "Chest",
+        "back": "Back",
+        "legs": "Legs",
+        "shoulders": "Shoulders",
+        "arms": "Arms",
+        "core": "Core",
+        "other": "Other"
+      },
+      "exercises": {
+        "benchPress": "Bench press",
+        "inclineBenchPress": "Incline bench press",
+        "pushUp": "Push-up",
+        "squat": "Squat",
+        "legPress": "Leg press",
+        "lunge": "Lunge",
+        "romanianDeadlift": "Romanian deadlift",
+        "hipThrust": "Hip thrust",
+        "calfRaise": "Calf raise",
+        "deadlift": "Deadlift",
+        "pullUp": "Pull-up",
+        "barbellRow": "Barbell row",
+        "latPulldown": "Lat pulldown",
+        "overheadPress": "Overhead press",
+        "lateralRaise": "Lateral raise",
+        "bicepCurl": "Biceps curl",
+        "tricepPushdown": "Triceps pushdown",
+        "dip": "Dip",
+        "plank": "Plank",
+        "crunch": "Crunch"
+      }
     }
   },
   "Blog": {
