@@ -47,6 +47,7 @@ const KEY_TOOL: Record<string, string> = {
   bt_gym_workouts: "workout-tracker",
   bt_career_resume: "resume-builder",
   bt_social_carousel: "carousel-maker",
+  bt_world_time: "world-clock",
   "todo-storage": "todo",
   "expense-store": "expense-tracker",
   "invoice-storage": "invoice",
