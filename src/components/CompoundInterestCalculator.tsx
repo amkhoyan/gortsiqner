@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { Input } from "@/components/ui/input";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
@@ -26,6 +26,17 @@ const COMPOUNDING: { value: Compounding; key: "monthly" | "quarterly" | "semiann
 ];
 const FREQUENCIES: ContributionFrequency[] = ["none", "monthly", "quarterly", "yearly"];
 
+/**
+ * Whole number with spaces between thousands ("1 234 567"). Fixed format
+ * instead of toLocaleString, whose output differs between the build server
+ * and browsers and broke hydration (React error #418).
+ */
+function groupDigits(v: number): string {
+  const n = Math.round(v);
+  const sign = n < 0 ? "-" : "";
+  return sign + String(Math.abs(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+}
+
 function num(s: string): number {
   const n = Number(s.replace(/[\s ]/g, "").replace(",", "."));
   return Number.isFinite(n) && n >= 0 ? n : 0;
@@ -34,8 +45,6 @@ function num(s: string): number {
 export default function CompoundInterestCalculator() {
   const t = useTranslations("Tools.CompoundInterest");
   const tc = useTranslations("ToolsConfig");
-  const rawLocale = useLocale();
-  const locale = rawLocale.startsWith("hy") ? "hy-AM" : rawLocale;
   const [principal, setPrincipal] = useState("1000000");
   const [rate, setRate] = useState("9");
   const [years, setYears] = useState("5");
@@ -75,7 +84,7 @@ export default function CompoundInterestCalculator() {
     });
   }, [goal, input]);
 
-  const money = (v: number) => v.toLocaleString(locale, { maximumFractionDigits: 0 });
+  const money = groupDigits;
   const maxBal = Math.max(1, ...result.rows.map((r) => r.endBalance));
 
   // Running totals of money put in, to split each bar into "invested" and "interest".
