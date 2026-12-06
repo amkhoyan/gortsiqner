@@ -1,0 +1,6 @@
+ResumeSans-Regular.ttf and ResumeSans-Bold.ttf are a merge of subsets of
+Noto Sans (Latin, Cyrillic) and Noto Sans Armenian, from
+https://github.com/notofonts. Copyright 2022 The Noto Project Authors.
+Licensed under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org). Built with fontTools (pyftsubset + merge);
+used by the Resume Builder to embed Armenian and Cyrillic text in PDFs.
