@@ -165,32 +165,36 @@ export const categoryOrder: ElementCategory[] = [
   "unknown",
 ];
 
-// Tailwind utility classes per category (light tile bg + readable text).
+// Tile colours: a light tint with near-black text in the light theme, a deep
+// shade with near-white text in the dark theme, so the number and symbol stay
+// readable in both (each pair passes WCAG AA). These strings live in src/lib,
+// which tailwind.config.ts scans; before it did, most of them were never
+// generated and tiles fell back to pastel backgrounds with white text.
 export const categoryStyles: Record<ElementCategory, string> = {
-  "alkali-metal": "bg-rose-100 text-rose-900 dark:bg-rose-950 dark:text-rose-100",
-  "alkaline-earth-metal": "bg-orange-100 text-orange-900 dark:bg-orange-950 dark:text-orange-100",
-  "transition-metal": "bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-100",
-  "post-transition-metal": "bg-lime-100 text-lime-900 dark:bg-lime-950 dark:text-lime-100",
-  "metalloid": "bg-teal-100 text-teal-900 dark:bg-teal-950 dark:text-teal-100",
-  "nonmetal": "bg-sky-100 text-sky-900 dark:bg-sky-950 dark:text-sky-100",
-  "halogen": "bg-cyan-100 text-cyan-900 dark:bg-cyan-950 dark:text-cyan-100",
-  "noble-gas": "bg-violet-100 text-violet-900 dark:bg-violet-950 dark:text-violet-100",
-  "lanthanide": "bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-950 dark:text-fuchsia-100",
-  "actinide": "bg-pink-100 text-pink-900 dark:bg-pink-950 dark:text-pink-100",
-  "unknown": "bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-slate-100",
+  "alkali-metal": "bg-red-200 text-red-950 border-red-300 dark:bg-red-900 dark:text-red-50 dark:border-red-700",
+  "alkaline-earth-metal": "bg-orange-200 text-orange-950 border-orange-300 dark:bg-orange-900 dark:text-orange-50 dark:border-orange-700",
+  "transition-metal": "bg-yellow-200 text-yellow-950 border-yellow-300 dark:bg-yellow-900 dark:text-yellow-50 dark:border-yellow-700",
+  "post-transition-metal": "bg-lime-200 text-lime-950 border-lime-300 dark:bg-lime-900 dark:text-lime-50 dark:border-lime-700",
+  "metalloid": "bg-emerald-200 text-emerald-950 border-emerald-300 dark:bg-emerald-900 dark:text-emerald-50 dark:border-emerald-700",
+  "nonmetal": "bg-sky-200 text-sky-950 border-sky-300 dark:bg-sky-900 dark:text-sky-50 dark:border-sky-700",
+  "halogen": "bg-indigo-200 text-indigo-950 border-indigo-300 dark:bg-indigo-900 dark:text-indigo-50 dark:border-indigo-700",
+  "noble-gas": "bg-purple-200 text-purple-950 border-purple-300 dark:bg-purple-900 dark:text-purple-50 dark:border-purple-700",
+  "lanthanide": "bg-pink-200 text-pink-950 border-pink-300 dark:bg-pink-900 dark:text-pink-50 dark:border-pink-700",
+  "actinide": "bg-fuchsia-200 text-fuchsia-950 border-fuchsia-300 dark:bg-fuchsia-900 dark:text-fuchsia-50 dark:border-fuchsia-700",
+  "unknown": "bg-zinc-200 text-zinc-950 border-zinc-300 dark:bg-zinc-900 dark:text-zinc-50 dark:border-zinc-700",
 };
 
 // Small swatch color for legend dots.
 export const categorySwatch: Record<ElementCategory, string> = {
-  "alkali-metal": "bg-rose-400",
+  "alkali-metal": "bg-red-400",
   "alkaline-earth-metal": "bg-orange-400",
-  "transition-metal": "bg-amber-400",
+  "transition-metal": "bg-yellow-400",
   "post-transition-metal": "bg-lime-400",
-  "metalloid": "bg-teal-400",
+  "metalloid": "bg-emerald-400",
   "nonmetal": "bg-sky-400",
-  "halogen": "bg-cyan-400",
-  "noble-gas": "bg-violet-400",
-  "lanthanide": "bg-fuchsia-400",
-  "actinide": "bg-pink-400",
-  "unknown": "bg-slate-400",
+  "halogen": "bg-indigo-400",
+  "noble-gas": "bg-purple-400",
+  "lanthanide": "bg-pink-400",
+  "actinide": "bg-fuchsia-400",
+  "unknown": "bg-zinc-400",
 };

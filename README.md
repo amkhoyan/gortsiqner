@@ -76,6 +76,7 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **Screenshot Beautifier**: Turn plain screenshots into beautiful images.
 - **Meme Generator**: Make a meme online for free.
 - **Photo Collage**: Combine multiple photos into a collage with grid, strip, and mosaic layouts.
+- **GIF Collage**: Turn several photos into an animated GIF collage with grid layouts, motion styles and a caption.
 - **EXIF Remover**: Strip EXIF metadata - GPS location, camera model, timestamps - from photos before sharing.
 - **ASCII Art Generator**: Convert any image into ASCII art in your browser.
 - **Image Upscaler**: Upscale and enhance images 2x with an on-device AI super-resolution model.

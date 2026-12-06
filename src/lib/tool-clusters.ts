@@ -136,6 +136,7 @@ export const TOOL_CLUSTERS: readonly ToolCluster[] = [
       "screenshot-beautifier",
       "phone-mockups",
       "photo-collage",
+      "gif-collage",
       "meme-generator",
       "ascii-art",
     ],

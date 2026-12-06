@@ -223,6 +223,16 @@ export const tools: ToolCategory[] = [
           "Combine multiple photos into a collage with grid, strip, and mosaic layouts. Adjust spacing, corner radius, background, and output size, then export as PNG or JPEG. 100% in your browser.",
       },
       {
+        name: "GIF Collage",
+        href: "/tools/gif-collage",
+        icon: ImagesIcon,
+        available: true,
+        order: 72,
+        creationDate: "2026-12-06",
+        description:
+          "Turn several photos into an animated GIF collage. Pick a grid, choose how the photos move (rotate, pop in, pulse or shuffle), add a caption and download the GIF.",
+      },
+      {
         name: "EXIF Remover",
         href: "/tools/exif-remover",
         icon: EraserIcon,

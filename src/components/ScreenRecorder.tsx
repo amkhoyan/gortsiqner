@@ -24,6 +24,7 @@ import {
   CircleDot,
   Camera,
   Film,
+  Smartphone,
 } from "lucide-react";
 import { toast } from "sonner";
 import { ToolShell } from "@/components/template/tool-shell";
@@ -58,9 +59,33 @@ function qualityDimensions(q: Quality): { width?: number; height?: number } {
   return {};
 }
 
+/**
+ * Phone browsers (iOS Safari, Chrome and Firefox on Android) do not expose
+ * getDisplayMedia, so websites cannot record the screen there at all.
+ */
+function detectScreenCapture(): { supported: boolean; mobile: boolean } {
+  const nav = navigator as Navigator & { userAgentData?: { mobile?: boolean } };
+  const mobile =
+    nav.userAgentData?.mobile === true ||
+    /Android|iPhone|iPad|iPod|Mobile/i.test(nav.userAgent) ||
+    // iPadOS reports itself as a Mac with touch.
+    (/Macintosh/.test(nav.userAgent) && nav.maxTouchPoints > 1);
+  const supported =
+    typeof nav.mediaDevices?.getDisplayMedia === "function" &&
+    typeof window.MediaRecorder === "function";
+  return { supported, mobile };
+}
+
 export default function ScreenRecorder() {
   const t = useTranslations("Tools.ScreenRecorder");
   const tc = useTranslations("ToolsConfig");
+
+  // null until mounted, so the server render and first client render match.
+  const [capture, setCapture] = useState<{ supported: boolean; mobile: boolean } | null>(null);
+  useEffect(() => {
+    setCapture(detectScreenCapture());
+  }, []);
+  const unsupported = capture !== null && !capture.supported;
 
   // Settings
   const [includeAudio, setIncludeAudio] = useState(false);
@@ -467,7 +492,30 @@ export default function ScreenRecorder() {
     >
       <div className="space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Controls */}
+          {/* Controls, or a clear notice where the browser cannot record */}
+          {unsupported ? (
+            <Card data-testid="screen-recorder-unsupported">
+              <CardContent className="pt-6 space-y-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                    <Smartphone className="w-5 h-5 text-primary" />
+                  </div>
+                  <h2 className="font-semibold">
+                    {capture?.mobile ? t("unsupportedMobileTitle") : t("unsupportedTitle")}
+                  </h2>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  {capture?.mobile ? t("unsupportedMobileBody") : t("unsupportedBody")}
+                </p>
+                {capture?.mobile && (
+                  <ul className="text-sm space-y-1 list-disc ps-5">
+                    <li>{t("unsupportedIos")}</li>
+                    <li>{t("unsupportedAndroid")}</li>
+                  </ul>
+                )}
+              </CardContent>
+            </Card>
+          ) : (
           <SettingsCard>
               <div className="space-y-4">
                 {/* Inline toggle rows kept bespoke (label-start / switch-end); OptionRow is a stacked label-above-control layout, wrong for switches. */}
@@ -595,6 +643,7 @@ export default function ScreenRecorder() {
                 <p>• {t("privacyNote3")}</p>
               </div>
           </SettingsCard>
+          )}
 
           {/* Preview */}
           <Card>
