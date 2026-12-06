@@ -69,6 +69,7 @@ export const TOOL_SYNONYMS: Record<string, string[]> = {
   "depth-map": ["3d depth from photo", "depth estimation image", "generate depth map from picture"],
   "object-cutout": ["cut out an object from photo", "segment anything", "isolate subject in image", "click to cut out", "remove object from image"],
   "ascii-art": ["convert image to text art", "photo to ascii", "text art generator from image"],
+  "image-editor": ["photo editor", "add text to photo", "text on image", "emoji on photo", "sticker", "reel cover", "instagram cover", "text effects"],
   "gif-collage": ["animated collage", "gif from photos", "photo grid gif", "moving collage"],
   "photo-collage": ["combine photos into one", "make a photo grid", "collage maker"],
   "exif-remover": ["strip photo metadata", "remove gps location from photo", "clean exif data", "remove hidden photo info"],

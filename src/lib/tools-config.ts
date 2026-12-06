@@ -6,6 +6,7 @@ import {
   FileDownIcon,
   HammerIcon,
   ImagesIcon,
+  PenToolIcon,
   SquarePlayIcon,
   FileIcon,
   CodeIcon,
@@ -232,6 +233,16 @@ export const tools: ToolCategory[] = [
         creationDate: "2026-12-06",
         description:
           "Turn several photos into an animated GIF collage. Pick a grid, choose how the photos move (rotate, pop in, pulse or shuffle), add a caption and download the GIF.",
+      },
+      {
+        name: "Image Editor",
+        href: "/tools/image-editor",
+        icon: PenToolIcon,
+        available: true,
+        order: 1,
+        creationDate: "2026-12-06",
+        description:
+          "Add text with effects, emoji and stickers to a photo. Outline, shadow, glow, gradient and background box, filters, drag, resize and rotate, then download PNG or JPG.",
       },
       {
         name: "EXIF Remover",
