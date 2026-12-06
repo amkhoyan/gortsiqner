@@ -670,7 +670,7 @@
       },
       "image-to-text": {
         "name": "Obraz na tekst (OCR)",
-        "description": "Wyodrębniaj tekst z obrazów za darmo dzięki OCR na urządzeniu. Obsługa angielskiego, hiszpańskiego, francuskiego, niemieckiego i arabskiego. Działa w całości w przeglądarce."
+        "description": "Wyodrębniaj tekst z obrazów za darmo dzięki OCR na urządzeniu. Obsługa ormiańskiego, angielskiego, rosyjskiego, hiszpańskiego, francuskiego, niemieckiego i arabskiego. Działa w całości w przeglądarce."
       },
       "text-to-speech": {
         "name": "Tekst na mowę",
@@ -4422,7 +4422,7 @@
       "outputPlaceholder": "Tutaj pojawi się wyodrębniony tekst. Można go edytować przed skopiowaniem.",
       "downloadTxt": "Pobierz .txt",
       "clear": "Wyczyść",
-      "privacyNote": "Silnik OCR działa w całości na urządzeniu. Model językowy jest pobierany raz z oficjalnego źródła tessdata i zapisywany w pamięci podręcznej — obraz nie jest nigdy wysyłany na żaden serwer.",
+      "privacyNote": "Silnik OCR i jego dane językowe są serwowane z tej witryny i działają w całości na urządzeniu. Dane językowe są pobierane raz i zapisywane w pamięci podręcznej — obraz nie jest nigdy wysyłany na żaden serwer.",
       "recognizeSuccess": "Wyodrębniono tekst",
       "recognizeFailed": "Nie udało się wyodrębnić tekstu. Spróbuj z innym obrazem.",
       "noTextFound": "Nie znaleziono tekstu na tym obrazie.",

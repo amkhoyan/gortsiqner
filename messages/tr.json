@@ -670,7 +670,7 @@
       },
       "image-to-text": {
         "name": "Görselden Metne (OCR)",
-        "description": "Cihaz üzerinde çalışan OCR ile görsellerden ücretsiz metin çıkarın. İngilizce, İspanyolca, Fransızca, Almanca ve Arapça desteklenir. Tamamen tarayıcınızda çalışır."
+        "description": "Cihaz üzerinde çalışan OCR ile görsellerden ücretsiz metin çıkarın. Ermenice, İngilizce, Rusça, İspanyolca, Fransızca, Almanca ve Arapça desteklenir. Tamamen tarayıcınızda çalışır."
       },
       "text-to-speech": {
         "name": "Metinden Konuşmaya",
@@ -4422,7 +4422,7 @@
       "outputPlaceholder": "Çıkarılan metin burada görünecek. Kopyalamadan önce düzenleyebilirsiniz.",
       "downloadTxt": ".txt indir",
       "clear": "Temizle",
-      "privacyNote": "OCR motoru tamamen cihazınızda çalışır. Dil modeli resmi tessdata kaynağından bir kez indirilir ve önbelleğe alınır — görseliniz hiçbir sunucuya yüklenmez.",
+      "privacyNote": "OCR motoru ve dil verileri doğrudan bu siteden sunulur ve tamamen cihazınızda çalışır. Dil verileri bir kez indirilir ve önbelleğe alınır — görseliniz hiçbir sunucuya yüklenmez.",
       "recognizeSuccess": "Metin başarıyla çıkarıldı",
       "recognizeFailed": "Metin çıkarılamadı. Lütfen başka bir görsel deneyin.",
       "noTextFound": "Bu görselde metin bulunamadı.",

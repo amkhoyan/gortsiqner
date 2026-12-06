@@ -170,7 +170,8 @@ describe("llms-data-profile registry", () => {
   it("classifies the verified network-touching tools correctly", () => {
     expect(dataProfileFor("speech-to-text")).toBe("remote-processing");
     expect(dataProfileFor("currency-converter")).toBe("remote-data");
-    expect(dataProfileFor("image-to-text")).toBe("model-download");
+    // OCR self-hosts its engine and language data (public/tesseract).
+    expect(dataProfileFor("image-to-text")).toBe("on-device");
     expect(dataProfileFor("audio-transcriber")).toBe("model-download");
   });
 });

@@ -666,7 +666,7 @@
       },
       "image-to-text": {
         "name": "Imagem para Texto (OCR)",
-        "description": "Extraia texto de imagens gratuitamente com OCR no próprio dispositivo. Compatível com inglês, espanhol, francês, alemão e árabe. Roda inteiramente no seu navegador."
+        "description": "Extraia texto de imagens gratuitamente com OCR no próprio dispositivo. Compatível com armênio, inglês, russo, espanhol, francês, alemão e árabe. Roda inteiramente no seu navegador."
       },
       "text-to-speech": {
         "name": "Texto para Fala",
@@ -4378,7 +4378,7 @@
       "outputPlaceholder": "O texto extraído aparecerá aqui. Você pode editá-lo antes de copiar.",
       "downloadTxt": "Baixar .txt",
       "clear": "Limpar",
-      "privacyNote": "O mecanismo de OCR roda inteiramente no seu dispositivo. O modelo de idioma é baixado uma vez da fonte oficial tessdata e armazenado em cache — sua imagem nunca é enviada a nenhum servidor.",
+      "privacyNote": "O mecanismo de OCR e seus dados de idioma são servidos por este próprio site e rodam inteiramente no seu dispositivo. Os dados de idioma são baixados uma vez e armazenados em cache — sua imagem nunca é enviada a nenhum servidor.",
       "recognizeSuccess": "Texto extraído com sucesso!",
       "recognizeFailed": "Falha ao extrair o texto. Tente outra imagem.",
       "noTextFound": "Nenhum texto foi encontrado nesta imagem.",

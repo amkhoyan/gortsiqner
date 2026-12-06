@@ -41,8 +41,8 @@ export default function Content() {
         click to browse. Screenshots, phone photos, and scans all work.
       </p>
       <p>
-        <strong>2. Choose the language.</strong> Pick the language of the text in the image — English,
-        Spanish, French, German, or Arabic. Choosing the right language dramatically improves accuracy because
+        <strong>2. Choose the language.</strong> Pick the language of the text in the image — Armenian,
+        English, Russian, Spanish, French, German, or Arabic. Choosing the right language dramatically improves accuracy because
         the engine loads the matching character model.
       </p>
       <p>
@@ -85,8 +85,8 @@ export default function Content() {
       </p>
       <p>
         The one thing that does get downloaded is the language model — a trained data file for the language
-        you selected. It is fetched once from the official tessdata source and then cached by your browser, so
-        subsequent runs are instant and offline-friendly. The image itself is never sent anywhere.
+        you selected. It is served from this site (not a third-party CDN) and then cached by your browser,
+        so subsequent runs are instant and offline-friendly. The image itself is never sent anywhere.
       </p>
 
       <h2>Common Use Cases</h2>

@@ -8252,9 +8252,6 @@ export const TOOL_DATA_PROFILES: Record<string, ToolDataProfile> = {
   "bg-removal": "model-download",
   // @diffusionstudio/vits-web — Piper voice models (~20-60MB) from a CDN.
   "text-to-speech": "model-download",
-  // tesseract.js: worker + wasm core are self-hosted from /public/tesseract,
-  // but the language traineddata still loads once from the tessdata CDN.
-  "image-to-text": "model-download",
 
   // ── Third-party API for reference data ─────────────────────────────────────
   // api.frankfurter.app, falling back to api.exchangerate-api.com.

@@ -7,7 +7,6 @@
 #   - no blog, middleware, redirects, llms.txt or per-tool OG images
 #   - no /alternatives or /collections (long-form English-only editorial;
 #     nothing else links to them)
-#   - the tesseract (OCR) engine loads from its default CDN instead of being bundled
 #   - pages are marked noindex (testing deploy)
 #
 # Usage: OUT=/path/to/out [BASE_PATH=/sub/path] [CNAME=example.com] [INDEXABLE=1] scripts/static-export.sh
@@ -30,7 +29,7 @@ cd "$WORK"
 # Server-only routes and features.
 rm -rf src/middleware.ts "src/app/[locale]" src/app/coffee src/app/gh src/app/x \
   src/app/llms.txt src/app/llms-full.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts \
-  public/tesseract src/app/blog \
+  src/app/blog \
   src/app/alternatives src/app/collections
 find src/app -name 'opengraph-image.tsx' -delete -o -name 'twitter-image.tsx' -delete
 
@@ -94,7 +93,11 @@ sub("src/lib/locales.ts", [
 sub("src/lib/locales.ts", [("  if (locale === defaultLocale) return clean;\n", "  void locale;\n  return clean;\n")])
 # Vercel Analytics posts to /_vercel/insights, which a static host doesn't serve.
 sub("src/providers/providers.tsx", [("<Analytics />", "")])
-sub("src/components/ImageToText.tsx", [('        workerPath: "/tesseract/worker.min.js",\n        corePath: "/tesseract/",\n', '')])
+# OCR engine, worker and language data are served from this site
+# (public/tesseract), never a CDN. Prefix them with the sub-path.
+if base:
+    sub("src/components/ImageToText.tsx", [('workerPath: "/tesseract/', f'workerPath: "{base}/tesseract/'),
+        ('corePath: "/tesseract/', f'corePath: "{base}/tesseract/'), ('langPath: "/tesseract/', f'langPath: "{base}/tesseract/')])
 PY
 
 # Static-export Next config (no headers/redirects; those need a server).

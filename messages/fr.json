@@ -666,7 +666,7 @@
       },
       "image-to-text": {
         "name": "Image en texte (OCR)",
-        "description": "Extrayez gratuitement du texte d'images grâce à l'OCR sur appareil. Prend en charge l'anglais, l'espagnol, le français, l'allemand et l'arabe. S'exécute entièrement dans votre navigateur."
+        "description": "Extrayez gratuitement du texte d'images grâce à l'OCR sur appareil. Prend en charge l'arménien, l'anglais, le russe, l'espagnol, le français, l'allemand et l'arabe. S'exécute entièrement dans votre navigateur."
       },
       "text-to-speech": {
         "name": "Synthèse vocale",
@@ -4378,7 +4378,7 @@
       "outputPlaceholder": "Le texte extrait apparaîtra ici. Vous pouvez le modifier avant de le copier.",
       "downloadTxt": "Télécharger le .txt",
       "clear": "Effacer",
-      "privacyNote": "Le moteur OCR s'exécute entièrement sur votre appareil. Le modèle de langue est téléchargé une seule fois depuis la source officielle tessdata puis mis en cache — votre image n'est jamais envoyée à un serveur.",
+      "privacyNote": "Le moteur OCR et ses données de langue sont servis par ce site et s'exécutent entièrement sur votre appareil. Les données de langue sont téléchargées une seule fois puis mises en cache — votre image n'est jamais envoyée à un serveur.",
       "recognizeSuccess": "Texte extrait avec succès !",
       "recognizeFailed": "Échec de l'extraction du texte. Veuillez essayer une autre image.",
       "noTextFound": "Aucun texte n'a été trouvé dans cette image.",

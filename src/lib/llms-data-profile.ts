@@ -12,8 +12,7 @@
 // UI copy (see the comments beside each group) — nothing is guessed:
 //   - "model-download" tools call `getPipeline()` (src/lib/hf-pipeline.ts,
 //     Transformers.js/Xenova), use the SAM segmenter (src/lib/sam-segment.ts),
-//     the imgly background-removal WASM+model bundle, or Tesseract.js — every
-//     one of these already ships an honest "downloads a model from a CDN"
+//     or the imgly background-removal WASM+model bundle — every one of these already ships an honest "downloads a model from a CDN"
 //     modelNote/privacyNote string in messages/en.json, quoted below.
 //   - "remote-processing" (speech-to-text): the component calls the browser's
 //     native `SpeechRecognition`/`webkitSpeechRecognition` API. In Chromium
@@ -24,7 +23,9 @@
 //     content is sent — only the request for rates — but it is a live network
 //     dependency the tool cannot function without.
 // Every slug not listed here defaults to "on-device": the user's file/text
-// content is processed locally and never transmitted.
+// content is processed locally and never transmitted. Image to Text is one of
+// these: the Tesseract.js worker, WASM core and language data are all served
+// from this site (public/tesseract, see scripts/copy-tesseract.js).
 //
 // Kept as its own module rather than added to tools-config.ts because that
 // file is parsed by scripts/validate-tools.js with a regex whose `items`
@@ -101,10 +102,6 @@ export const NETWORK_NOTES: Record<string, NetworkNote> = {
   "bg-removal": {
     profile: "model-download",
     note: "The AI background-removal model is downloaded once from a CDN and cached in your browser. Your images are processed entirely on your device and never leave it.",
-  },
-  "image-to-text": {
-    profile: "model-download",
-    note: "The OCR engine (Tesseract.js) runs entirely on your device. Its language data is downloaded once from the official tessdata CDN and cached — your image is never uploaded to any server.",
   },
 
   // ── Genuine network dependencies ──────────────────────────────────────────

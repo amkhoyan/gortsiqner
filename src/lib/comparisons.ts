@@ -21,8 +21,8 @@
 // 6. Accuracy about ourselves: the honest claim is that the user's CONTENT is
 //    never uploaded. It is NOT true that nothing ever leaves the device —
 //    the Transformers.js tools fetch model weights from the Hugging Face CDN on
-//    first use, and Image to Text loads Tesseract language data from the
-//    tessdata CDN. There is also no service worker, so no page here may claim
+//    first use. (Image to Text does NOT: its Tesseract engine and language data
+//    are served from this site.) There is also no service worker, so no page here may claim
 //    the site works offline.
 // 7. Third-party names are used nominatively for comparison only. No logos, no
 //    implied affiliation or endorsement, no disparagement — state facts.
@@ -176,7 +176,7 @@ const ilovepdf: Comparison = {
       {
         key: "ocr",
         aspect: "Scanned pages and OCR",
-        us: "Our Image to Text tool runs Tesseract locally and accepts PDFs, so scanned pages can be read on-device. It is an open-source engine, not a hosted one, and it downloads its language data from the tessdata CDN the first time you pick a language.",
+        us: "Our Image to Text tool runs Tesseract locally and accepts PDFs, so scanned pages can be read on-device. It is an open-source engine, not a hosted one, and its language data is served from this site, so no third party sees the request.",
         them: "OCR is a paid feature. Their pricing page lists PDF to Word (OCR) and PDF to Excel (OCR) as Premium, and the plan includes what they call advanced OCR for scanned documents.",
         edge: "them",
       },
@@ -208,7 +208,7 @@ const ilovepdf: Comparison = {
       "On a lean text or vector PDF, our compressor's output can be larger than the input — a page of type becomes a full-page photograph. The tool still reports that as a success with a negative reduction percentage, so check the before and after numbers rather than assuming it worked.",
       "Merge PDF copies pages only. A source file's bookmarks and outline, its document-level form definition and any embedded attachments are not rebuilt, so interactive forms may stop working. Password-protected PDFs cannot be opened at all and are reported with a generic \"Invalid PDF file\" message rather than saying a password is the problem.",
       "Everything runs on the page's main thread with the whole file in memory and no progress bar. Hundreds of megabytes of scans can make the tab unresponsive or run out of memory, especially on a phone or a low-RAM laptop.",
-      "Your document is never uploaded — but that is not the same as nothing leaving your device. Our OCR tool downloads Tesseract language data from the tessdata CDN the first time you use a language, and our AI tools fetch model files from a CDN on first run. There is also no service worker, so the site does not work offline.",
+      "Your document is never uploaded — but that is not the same as nothing leaving your device. Our AI tools fetch model files from a third-party CDN on first run; the OCR tool loads its engine and language data from this site itself. There is also no service worker, so the site does not work offline.",
     ],
     verdict:
       "Use our tools when the job is small and specific and the file is sensitive: merging a few PDFs, rotating pages, pulling a page range out, turning photos into a PDF, or squeezing a scan under an upload limit. Nothing is uploaded, there is no account, and it costs nothing.\n\nDo not use our compressor on a text document you still need to search. It will flatten your PDF into pictures and may even make it bigger. That is the case where a server-side tool that recompresses the embedded images and leaves the text layer alone is doing something we genuinely cannot do.\n\nAnd if you need OCR on scanned pages, an API, unattended batch processing, or a signature workflow with an audit trail, pay for a service. Those are not near-misses for us — we simply do not have them.",
@@ -275,7 +275,7 @@ const ilovepdf: Comparison = {
       {
         key: "ocr",
         aspect: "الصفحات الممسوحة والتعرّف الضوئي",
-        us: "أداة Image to Text لدينا تشغّل محرك Tesseract محلياً وتقبل ملفات PDF، فتُقرأ الصفحات الممسوحة على الجهاز. إنه محرك مفتوح المصدر لا خدمة مستضافة، ويُنزّل بيانات اللغة من مصدر tessdata في أول مرة تختار فيها لغة.",
+        us: "أداة Image to Text لدينا تشغّل محرك Tesseract محلياً وتقبل ملفات PDF، فتُقرأ الصفحات الممسوحة على الجهاز. إنه محرك مفتوح المصدر لا خدمة مستضافة، وبيانات اللغة تُقدَّم من هذا الموقع نفسه، فلا يرى أي طرف ثالث الطلب.",
         them: "التعرّف الضوئي ميزة مدفوعة. صفحة أسعارهم تُدرج PDF to Word (OCR) وPDF to Excel (OCR) ضمن Premium، وتتضمّن الخطة ما يسمّونه تعرّفاً ضوئياً متقدّماً للمستندات الممسوحة.",
         edge: "them",
       },
@@ -307,7 +307,7 @@ const ilovepdf: Comparison = {
       "مع ملف PDF نصي أو متجهي خفيف، قد يخرج الناتج أكبر من المدخل — صفحة نص تتحوّل إلى صورة فوتوغرافية كاملة. ورغم ذلك تعلن الأداة نجاح العملية مع نسبة تقليص سالبة، فتحقّق من الأرقام قبل وبعد بدل افتراض أنها نجحت.",
       "أداة دمج PDF تنسخ الصفحات فقط. الإشارات المرجعية والفهرس، وتعريف النموذج على مستوى المستند، وأي مرفقات مضمّنة لا يُعاد بناؤها، فقد تتوقّف النماذج التفاعلية عن العمل. أما ملفات PDF المحمية بكلمة مرور فلا يمكن فتحها أصلاً، وتُبلَّغ برسالة عامة «ملف PDF غير صالح» بدل الإشارة إلى أن السبب كلمة مرور.",
       "كل شيء يعمل على الخيط الرئيسي للصفحة والملف بأكمله في الذاكرة وبلا شريط تقدّم. مئات الميغابايتات من الملفات الممسوحة قد تجعل التبويب غير مستجيب أو تستنفد الذاكرة، خصوصاً على هاتف أو حاسوب بذاكرة محدودة.",
-      "مستندك لا يُرفع أبداً — لكن هذا لا يعني أن شيئاً لا يغادر جهازك. أداة التعرّف الضوئي لدينا تُنزّل بيانات لغة Tesseract من مصدر tessdata في أول استخدام للغة، وأدوات الذكاء الاصطناعي لدينا تجلب ملفات النماذج من شبكة توزيع محتوى في أول تشغيل. كما لا يوجد Service Worker، لذلك لا يعمل الموقع دون اتصال.",
+      "مستندك لا يُرفع أبداً — لكن هذا لا يعني أن شيئاً لا يغادر جهازك. أدوات الذكاء الاصطناعي لدينا تجلب ملفات النماذج من شبكة توزيع محتوى خارجية في أول تشغيل، أما أداة التعرّف الضوئي فتحمّل محركها وبيانات اللغة من هذا الموقع نفسه. كما لا يوجد Service Worker، لذلك لا يعمل الموقع دون اتصال.",
     ],
     verdict:
       "استخدم أدواتنا حين تكون المهمة صغيرة ومحدّدة والملف حساساً: دمج بضعة ملفات PDF، أو تدوير صفحات، أو استخراج نطاق صفحات، أو تحويل صور إلى PDF، أو ضغط ملف ممسوح ليمرّ من حدّ رفع. لا شيء يُرفع، ولا حساب، ولا تكلفة.\n\nولا تستخدم أداة الضغط لدينا على مستند نصي ما زلت تحتاج للبحث فيه. ستحوّل ملفك إلى صور وقد تزيد حجمه. هنا تحديداً تفعل أداة الخادم — التي تعيد ضغط الصور المضمّنة وتترك طبقة النص كما هي — شيئاً لا نستطيعه فعلاً.\n\nوإن كنت تحتاج تعرّفاً ضوئياً على صفحات ممسوحة، أو واجهة برمجية، أو معالجة دفعية دون إشراف، أو مسار توقيع بسجل تدقيق، فادفع مقابل خدمة. هذه ليست فوارق طفيفة بالنسبة لنا — نحن ببساطة لا نملكها.",
@@ -419,7 +419,7 @@ const smallpdf: Comparison = {
       {
         key: "ocr",
         aspect: "OCR on scanned pages",
-        us: "Our separate Image to Text tool runs the open-source Tesseract engine locally and accepts PDFs. It downloads its language data from the tessdata CDN the first time you choose a language.",
+        us: "Our separate Image to Text tool runs the open-source Tesseract engine locally and accepts PDFs. Its language data is served from this site, not a third-party CDN.",
         them: "OCR is listed among the features unlocked by the paid tier, alongside text editing and the AI tools.",
         edge: "them",
       },
@@ -521,7 +521,7 @@ const smallpdf: Comparison = {
       {
         key: "ocr",
         aspect: "التعرّف الضوئي على الصفحات الممسوحة",
-        us: "أداة Image to Text المنفصلة لدينا تشغّل محرك Tesseract مفتوح المصدر محلياً وتقبل ملفات PDF، وتُنزّل بيانات اللغة من مصدر tessdata في أول اختيار للغة.",
+        us: "أداة Image to Text المنفصلة لدينا تشغّل محرك Tesseract مفتوح المصدر محلياً وتقبل ملفات PDF، وبيانات اللغة تُقدَّم من هذا الموقع نفسه لا من شبكة توزيع خارجية.",
         them: "التعرّف الضوئي مُدرَج ضمن الميزات التي تفتحها الطبقة المدفوعة، إلى جانب تحرير النص وأدوات الذكاء الاصطناعي.",
         edge: "them",
       },

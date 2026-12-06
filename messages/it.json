@@ -670,7 +670,7 @@
       },
       "image-to-text": {
         "name": "Da immagine a testo (OCR)",
-        "description": "Estrai testo dalle immagini gratis con OCR sul dispositivo. Supporta inglese, spagnolo, francese, tedesco e arabo. Funziona interamente nel browser."
+        "description": "Estrai testo dalle immagini gratis con OCR sul dispositivo. Supporta armeno, inglese, russo, spagnolo, francese, tedesco e arabo. Funziona interamente nel browser."
       },
       "text-to-speech": {
         "name": "Da testo a voce",
@@ -4422,7 +4422,7 @@
       "outputPlaceholder": "Il testo estratto apparirà qui. È possibile modificarlo prima di copiarlo.",
       "downloadTxt": "Scarica .txt",
       "clear": "Cancella",
-      "privacyNote": "Il motore OCR funziona interamente sul dispositivo. Il modello linguistico viene scaricato una sola volta dalla fonte ufficiale tessdata e memorizzato nella cache: l'immagine non viene mai caricata su alcun server.",
+      "privacyNote": "Il motore OCR e i suoi dati linguistici sono serviti da questo sito e funzionano interamente sul dispositivo. I dati linguistici vengono scaricati una sola volta e memorizzati nella cache: l'immagine non viene mai caricata su alcun server.",
       "recognizeSuccess": "Testo estratto",
       "recognizeFailed": "Non è stato possibile estrarre il testo. Prova con un'altra immagine.",
       "noTextFound": "Nessun testo trovato in questa immagine.",
