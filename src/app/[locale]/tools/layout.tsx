@@ -2,7 +2,6 @@ import { SiteHeader } from "@/components/redesign/site-header";
 import { AppSidebar } from "@/components/redesign/app-sidebar";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
-import Footer from "@/components/layout/footer";
 import s from "@/components/redesign/shell.module.css";
 
 /**
@@ -42,7 +41,6 @@ export default function LocaleToolsLayout({
           <ToolReceipt />
         </main>
       </div>
-      <Footer />
     </div>
   );
 }

@@ -3,7 +3,6 @@ import { AppSidebar } from "@/components/redesign/app-sidebar";
 import { ToolTitle } from "@/components/layout/tool-title";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
-import Footer from "@/components/layout/footer";
 import s from "@/components/redesign/shell.module.css";
 
 export default function ToolsLayout({
@@ -24,7 +23,6 @@ export default function ToolsLayout({
           <ToolReceipt />
         </main>
       </div>
-      <Footer />
     </div>
   );
 }

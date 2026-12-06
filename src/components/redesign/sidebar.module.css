@@ -103,6 +103,22 @@
   flex-shrink: 0;
   margin-top: 1px;
 }
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 12px 12px 4px;
+  font-size: 12.5px;
+}
+.legal a {
+  color: var(--bt-muted);
+  text-decoration: none;
+}
+.legal a:hover {
+  color: var(--bt-ink);
+  text-decoration: underline;
+}
+
 /* Collapsible section groups */
 .group {
   display: flex;

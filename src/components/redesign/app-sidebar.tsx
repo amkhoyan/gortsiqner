@@ -18,6 +18,8 @@ import { useFavoritesStore } from "@/store/favorites-store";
 import { useRecentToolsStore } from "@/store/recent-tools-store";
 import { useSidebarStore } from "@/store/sidebar-store";
 import { useLocaleHref } from "@/lib/use-locale-href";
+import { SOURCE_URL, UPSTREAM_URL } from "@/lib/brand";
+import { LEGAL_LICENSE_URL } from "@/components/legal/legal-document";
 import { splitLocalePath } from "@/lib/locales";
 import { SECTIONS, BY_HREF, sectionTools, tint, type ToolEntry } from "./catalog";
 import { relativeTime, useRd } from "./strings";
@@ -26,6 +28,8 @@ import s from "./sidebar.module.css";
 export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
   const d = useRd();
   const tc = useTranslations("ToolsConfig");
+  const tLegal = useTranslations("Legal.nav");
+  const tFooter = useTranslations("Tools.Footer");
   const href = useLocaleHref();
   const pathname = usePathname() || "/";
   const current = splitLocalePath(pathname).path.replace(/\/$/, "");
@@ -236,6 +240,21 @@ export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
         <div className={s.privacy}>
           <ShieldCheckIcon size={18} aria-hidden className={s.privacyIcon} />
           <span>{d.privacy}</span>
+        </div>
+        {/* What the old footer carried: legal pages, the AGPL source offer
+            and attribution to the upstream project. */}
+        <div className={s.legal}>
+          <Link href={href("/privacy")}>{tLegal("privacy")}</Link>
+          <Link href={href("/terms")}>{tLegal("terms")}</Link>
+          <a href={LEGAL_LICENSE_URL} target="_blank" rel="noopener noreferrer">
+            {tLegal("license")}
+          </a>
+          <a href={SOURCE_URL} target="_blank" rel="noopener noreferrer">
+            {tFooter("source")}
+          </a>
+          <a href={UPSTREAM_URL} target="_blank" rel="noopener noreferrer">
+            BrowseryTools (AGPL-3.0)
+          </a>
         </div>
       </nav>
     </>
