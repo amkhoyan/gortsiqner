@@ -21,6 +21,7 @@ import {
   Gamepad2Icon,
   BriefcaseIcon,
   DumbbellIcon,
+  BriefcaseBusinessIcon,
   type LucideIcon,
 } from "lucide-react";
 import { tools, isHiddenVariant, type Tool } from "@/lib/tools-config";
@@ -51,6 +52,7 @@ export const SECTIONS: SectionDef[] = [
   { key: "play", categories: ["testsGames", "schoolLearning"], icon: Gamepad2Icon, featured: "wheel-of-names", picks: ["periodic-table", "typing-test", "group-maker", "bingo-card-generator"] },
   { key: "business", categories: ["business"], icon: BriefcaseIcon, featured: "invoice", picks: ["expense-tracker"] },
   { key: "gym", categories: ["gym"], icon: DumbbellIcon, featured: "workout-tracker", picks: [] },
+  { key: "career", categories: ["career"], icon: BriefcaseBusinessIcon, featured: "resume-builder", picks: [] },
 ];
 
 export interface ToolEntry {

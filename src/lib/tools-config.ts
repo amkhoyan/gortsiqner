@@ -111,6 +111,7 @@ import {
   PrinterIcon,
   Music4Icon,
   DumbbellIcon,
+  FileUserIcon,
 } from "lucide-react";
 
 export interface Tool {
@@ -2097,6 +2098,23 @@ export const tools: ToolCategory[] = [
         creationDate: "2026-12-06",
         description:
           "Log gym workouts set by set, with a rest timer, last-session hints, personal records and progress charts. Everything stays in your browser.",
+      },
+    ],
+  },
+  {
+    category: "Career",
+    id: "career",
+    order: 16,
+    items: [
+      {
+        name: "Resume Builder",
+        href: "/tools/resume-builder",
+        icon: FileUserIcon,
+        available: true,
+        order: 1,
+        creationDate: "2026-12-06",
+        description:
+          "Build a resume with live preview, three templates and PDF export that handles Armenian, Russian and English. Your data stays in your browser.",
       },
     ],
   },
