@@ -7,37 +7,37 @@
   --sp-magenta: #ff2d87;
   --sp-grape: #7b2cff;
   --sp-gradient: linear-gradient(110deg, #ff2d87 0%, #ff3d2e 38%, #ff8a00 70%, #ffc21a 100%);
-  --font-display: var(--font-display-latin), var(--font-armenian), system-ui, sans-serif;
+  --font-display: var(--font-body-latin), var(--font-armenian), system-ui, sans-serif;
   --font-body: var(--font-body-latin), var(--font-armenian), system-ui, sans-serif;
 
-  --bt-bg: #fff4e6;
+  --bt-bg: #f3f4f7;
   --bt-surface: #ffffff;
-  --bt-ink: #1a0b0b;
-  --bt-muted: #6e4a40; /* darkened from #8a8a85 for 4.5:1 AA on surface (R3 foundation review I-1) */
-  --bt-faint: #b08f82;
-  --bt-line: rgba(26, 11, 11, 0.12);
-  --bt-line-strong: rgba(26, 11, 11, 0.32);
-  --bt-accent: #ff3d2e;
-  --bt-green: #0f9d58;
-  --bt-nav-idle: #7a5348;
-  --bt-nav-active: #1a0b0b;
-  --bt-fill: #ffe5c7;
-  --bt-fill-hover: #ffd6a8;
-  --bt-pill-active-bg: #ff3d2e;
+  --bt-ink: #16182b;
+  --bt-muted: #5b6077;
+  --bt-faint: #9a9eb2;
+  --bt-line: #e4e6ed;
+  --bt-line-strong: #c9ccd8;
+  --bt-accent: #ff8a1f;
+  --bt-green: #0b7458;
+  --bt-nav-idle: #5b6077;
+  --bt-nav-active: #16182b;
+  --bt-fill: #f3f4f7;
+  --bt-fill-hover: #e9ebf1;
+  --bt-pill-active-bg: #16182b;
   --bt-pill-active-fg: #ffffff;
-  --bt-pill-idle-fg: rgba(26, 11, 11, 0.62);
-  --bt-divider: rgba(26, 11, 11, 0.12);
-  --bt-new-pink: #ff2d87;
-  --bt-star: #ffc21a;
-  --bt-coffee: #a26b3c;
+  --bt-pill-idle-fg: rgba(22, 24, 43, 0.62);
+  --bt-divider: #e4e6ed;
+  --bt-new-pink: #e8433a;
+  --bt-star: #ff8a1f;
+  --bt-coffee: #a85400;
   /* Thermal-paper tone for the support receipt. Deliberately NOT --bt-surface
      (#ffffff): the receipt's torn edge is cut with a mask, so it only reads if
      the paper is visibly distinct from the page behind it. #ffffff on a #fcfcfb
      page is ~1% apart and the teeth vanish. */
-  --bt-paper: #fff0dc;
-  --bt-hover: rgba(255, 61, 46, 0.08);
+  --bt-paper: #fff8ee;
+  --bt-hover: rgba(22, 24, 43, 0.05);
   --bt-overlay: rgba(22, 22, 21, 0.16);
-  --bt-shadow-pop: 5px 5px 0 0 #1a0b0b;
+  --bt-shadow-pop: 0 8px 24px rgba(22, 24, 43, 0.12);
 
   --bt-cat-image-bg: #f1eefd;  --bt-cat-image-fg: #6e56cf;
   --bt-cat-file-bg: #e7f3fa;   --bt-cat-file-fg: #0e7db8;
@@ -54,36 +54,52 @@
   --bt-cat-school-bg: #e9f4fb; --bt-cat-school-fg: #1d74a6;
   --bt-cat-biz-bg: #f0f1e4;    --bt-cat-biz-fg: #77731c;
 
+
+  /* Redesign section colours (canvas "Gortsikner redesign"). */
+  --rd-image-bg: #efeaff;   --rd-image-fg: #5b3fd1;
+  --rd-file-bg: #e3f0fb;    --rd-file-fg: #0b64a0;
+  --rd-ai-bg: #e8ebff;      --rd-ai-fg: #3b4fd8;
+  --rd-text-bg: #e6ebfc;    --rd-text-fg: #2d4bc9;
+  --rd-media-bg: #fdebdd;   --rd-media-fg: #b0500f;
+  --rd-data-bg: #dff3ec;    --rd-data-fg: #0b7458;
+  --rd-math-bg: #e4f4e2;    --rd-math-fg: #23772e;
+  --rd-design-bg: #fce7f2;  --rd-design-fg: #b0307a;
+  --rd-dev-bg: #eaeef3;     --rd-dev-fg: #43566a;
+  --rd-security-bg: #fce6e4; --rd-security-fg: #b0322b;
+  --rd-productivity-bg: #f0f3da; --rd-productivity-fg: #55690a;
+  --rd-play-bg: #fff0d9;    --rd-play-fg: #9a5600;
+  --rd-business-bg: #eeeedd; --rd-business-fg: #626018;
+
   --bt-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --bt-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 .dark {
-  --bt-bg: #160606;
-  --bt-surface: #241010;
-  --bt-ink: #fff1e6;
-  --bt-muted: #d0a99b;
-  --bt-faint: #7f5c52;
-  --bt-line: rgba(255, 241, 230, 0.12);
-  --bt-line-strong: rgba(255, 241, 230, 0.3);
-  --bt-accent: #ff5a3c;
-  --bt-green: #3ddc84;
-  --bt-nav-idle: #c49a8c;
+  --bt-bg: #111321;
+  --bt-surface: #1a1d2e;
+  --bt-ink: #eceef6;
+  --bt-muted: #8c91aa;
+  --bt-faint: #5e6380;
+  --bt-line: #2a2e44;
+  --bt-line-strong: #3a3f5a;
+  --bt-accent: #ff9a3d;
+  --bt-green: #3fd39a;
+  --bt-nav-idle: #8c91aa;
   --bt-nav-active: #ffffff;
-  --bt-fill: #3a1812;
-  --bt-fill-hover: #4a2018;
-  --bt-pill-active-bg: #ff5a3c;
-  --bt-pill-active-fg: #ffffff;
-  --bt-pill-idle-fg: rgba(255, 241, 230, 0.62);
-  --bt-divider: rgba(255, 241, 230, 0.12);
-  --bt-new-pink: #ff4d9a;
-  --bt-star: #ffc21a;
-  --bt-coffee: #c08654;
+  --bt-fill: #22263a;
+  --bt-fill-hover: #2a2e44;
+  --bt-pill-active-bg: #eceef6;
+  --bt-pill-active-fg: #111321;
+  --bt-pill-idle-fg: rgba(236, 238, 246, 0.62);
+  --bt-divider: #2a2e44;
+  --bt-new-pink: #ff6b5e;
+  --bt-star: #ff9a3d;
+  --bt-coffee: #f0b27a;
   /* Lifted off --bt-surface (#161615) so the torn edge reads in dark too. */
-  --bt-paper: #2a1410;
-  --bt-hover: rgba(255, 90, 60, 0.12);
+  --bt-paper: #22263a;
+  --bt-hover: rgba(236, 238, 246, 0.06);
   --bt-overlay: rgba(0, 0, 0, 0.45);
-  --bt-shadow-pop: 5px 5px 0 0 #ff5a3c;
+  --bt-shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.4);
 
   --bt-cat-image-bg: rgba(110, 86, 207, 0.2);  --bt-cat-image-fg: #a292e6;
   --bt-cat-file-bg: rgba(14, 125, 184, 0.2);   --bt-cat-file-fg: #63b3dd;
@@ -99,4 +115,18 @@
   --bt-cat-games-bg: rgba(212, 87, 14, 0.2);   --bt-cat-games-fg: #ea9462;
   --bt-cat-school-bg: rgba(29, 116, 166, 0.2); --bt-cat-school-fg: #6cacd0;
   --bt-cat-biz-bg: rgba(119, 115, 28, 0.2);    --bt-cat-biz-fg: #b9b56a;
+
+  --rd-image-bg: rgba(185, 169, 245, 0.16);   --rd-image-fg: #b9a9f5;
+  --rd-file-bg: rgba(140, 201, 236, 0.16);    --rd-file-fg: #8cc9ec;
+  --rd-ai-bg: rgba(169, 188, 255, 0.16);      --rd-ai-fg: #a9bcff;
+  --rd-text-bg: rgba(169, 187, 250, 0.16);    --rd-text-fg: #a9bbfa;
+  --rd-media-bg: rgba(240, 178, 122, 0.16);   --rd-media-fg: #f0b27a;
+  --rd-data-bg: rgba(125, 214, 192, 0.16);    --rd-data-fg: #7dd6c0;
+  --rd-math-bg: rgba(154, 216, 160, 0.16);    --rd-math-fg: #9ad8a0;
+  --rd-design-bg: rgba(240, 168, 207, 0.16);  --rd-design-fg: #f0a8cf;
+  --rd-dev-bg: rgba(180, 194, 210, 0.16);     --rd-dev-fg: #b4c2d2;
+  --rd-security-bg: rgba(243, 166, 159, 0.16); --rd-security-fg: #f3a69f;
+  --rd-productivity-bg: rgba(207, 217, 138, 0.16); --rd-productivity-fg: #cfd98a;
+  --rd-play-bg: rgba(242, 194, 122, 0.16);    --rd-play-fg: #f2c27a;
+  --rd-business-bg: rgba(214, 211, 154, 0.16); --rd-business-fg: #d6d39a;
 }

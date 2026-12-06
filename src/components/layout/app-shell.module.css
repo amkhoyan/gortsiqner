@@ -37,7 +37,8 @@
    under the five-zone tool canvas (padding-inline 48px, 18px under 900px), so
    it reads as the closing zone of <ToolShell> rather than a detached section. */
 .toolSeoZone {
-  padding-inline: 48px;
+  padding-inline: 0;
+  max-width: 1040px;
 }
 /* Start-align zone 5 with the (now start-aligned) tool canvas — overrides
    ToolSeoContent's own mx-auto utility (same specificity rationale as the
@@ -47,7 +48,7 @@
 }
 @media (max-width: 900px) {
   .toolSeoZone {
-    padding-inline: 18px;
+    padding-inline: 0;
   }
 }
 

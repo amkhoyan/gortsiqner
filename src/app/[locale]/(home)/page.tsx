@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import Landing from "@/components/landing/landing";
+import { RedesignHome } from "@/components/redesign/home";
 import StructuredData from "@/components/StructuredData";
 import { generateLocalizedHomeMetadata } from "@/lib/locale-metadata";
 import { defaultLocale, isLocale } from "@/lib/locales";
@@ -27,7 +27,7 @@ export default async function LocaleHome({
   return (
     <>
       <StructuredData type="website" />
-      <Landing />
+      <RedesignHome />
     </>
   );
 }
