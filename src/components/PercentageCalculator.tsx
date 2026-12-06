@@ -6,11 +6,9 @@ import { Input } from "@/components/ui/input";
 import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { StatStrip } from "@/components/shared/StatStrip";
+import { formatPercentResult } from "@/lib/calc/percentage-format";
 
-function fmt(n: number): string {
-  if (!isFinite(n)) return "—";
-  return Number.isInteger(n) ? n.toString() : n.toFixed(4).replace(/\.?0+$/, "");
-}
+const fmt = formatPercentResult;
 
 interface CalcSection {
   title: string;
