@@ -24,25 +24,20 @@ git checkout stage
 git push origin stage   # builds and uploads stage.gortsiqner.xyz (~6 min)
 ```
 
-## One-time setup
+## One-time setup (done 2026-12-06)
 
-1. **Cloudflare account**: sign in (or sign up, free) at dash.cloudflare.com.
-   The **Account ID** is on the right of *Workers & Pages* → *Overview*
-   (or in the URL: `dash.cloudflare.com/<account id>/...`).
-2. **API token**: dash.cloudflare.com/profile/api-tokens → *Create Token* →
-   *Create Custom Token* → name `gortsiqner-stage deploy` → Permissions:
-   *Account* · *Cloudflare Pages* · *Edit* → Account Resources: your account →
-   *Continue to summary* → *Create Token*. Copy it (shown once).
-3. **GitHub secrets**: github.com/amkhoyan/gortsiqner/settings/secrets/actions
-   → *New repository secret* twice: `CLOUDFLARE_API_TOKEN` (the token) and
-   `CLOUDFLARE_ACCOUNT_ID` (the account ID).
-4. **First deploy**: Actions → *Deploy stage* → *Run workflow* (branch
-   `stage`). It creates the `gortsiqner-stage` Pages project and uploads the site
-   to `https://gortsiqner-stage.pages.dev`.
-5. **Custom domain**: Cloudflare → *Workers & Pages* → `gortsiqner-stage` →
-   *Custom domains* → *Set up a custom domain* → `stage.gortsiqner.xyz`. It
-   shows the CNAME target to use (normally `gortsiqner-stage.pages.dev`).
-6. **DNS at GoDaddy**: add a record: Type `CNAME`, Name `stage`, Value the
-   target from step 5. Cloudflare issues the HTTPS certificate within minutes.
+- Pages project `gortsiqner-stage` (production branch `stage`) in Cloudflare
+  account `223b47ca8fed3ef0a24979f2e28a2bce`. It was created with `--force`,
+  since current wrangler otherwise makes a Worker, and Workers custom domains
+  need DNS on Cloudflare.
+- Custom domain `stage.gortsiqner.xyz` added to the project; GoDaddy has a
+  `CNAME stage → gortsiqner-stage.pages.dev`.
+- GitHub secrets: `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (a custom
+  token with *Account · Cloudflare Pages · Edit*, made at
+  dash.cloudflare.com/profile/api-tokens). Without them the workflow skips.
 
-Until step 3 is done the stage workflow skips itself with a warning.
+Manual deploy from a Mac (after `npx wrangler login`):
+
+```bash
+npx wrangler pages deploy site --project-name=gortsiqner-stage --branch=stage
+```
