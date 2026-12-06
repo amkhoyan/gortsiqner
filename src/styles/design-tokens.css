@@ -70,6 +70,7 @@
   --rd-productivity-bg: #f0f3da; --rd-productivity-fg: #55690a;
   --rd-play-bg: #fff0d9;    --rd-play-fg: #9a5600;
   --rd-business-bg: #eeeedd; --rd-business-fg: #626018;
+  --rd-gym-bg: #f5ecfb;      --rd-gym-fg: #8a3fb3;
 
   --bt-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --bt-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -131,4 +132,5 @@
   --rd-productivity-bg: rgba(207, 217, 138, 0.16); --rd-productivity-fg: #cfd98a;
   --rd-play-bg: rgba(242, 194, 122, 0.16);    --rd-play-fg: #f2c27a;
   --rd-business-bg: rgba(214, 211, 154, 0.16); --rd-business-fg: #d6d39a;
+  --rd-gym-bg: rgba(199, 155, 224, 0.16);   --rd-gym-fg: #c79be0;
 }

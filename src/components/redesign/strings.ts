@@ -192,6 +192,7 @@ const hy: Dict = {
     productivity: "Արդյունավետություն",
     play: "Ուսուցում և խաղեր",
     business: "Բիզնես",
+    gym: "Մարզասրահ",
   },
 };
 
@@ -330,6 +331,7 @@ const en: Dict = {
     productivity: "Productivity",
     play: "Learning & games",
     business: "Business",
+    gym: "Gym",
   },
 };
 
@@ -430,6 +432,7 @@ const ru: Dict = {
     productivity: "Продуктивность",
     play: "Обучение и игры",
     business: "Бизнес",
+    gym: "Спортзал",
   },
 };
 
