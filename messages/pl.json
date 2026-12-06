@@ -2656,7 +2656,21 @@
       "proComingSoon": "Szablony Pro będą dostępne wkrótce.",
       "proUnlockCta": "Odblokuj Pro",
       "proUnlockedToast": "Odblokowano szablony Pro",
-      "apiWaitlist": "Potrzebne API do faktur? Dołącz do listy oczekujących"
+      "apiWaitlist": "Potrzebne API do faktur? Dołącz do listy oczekujących",
+      "companyLogo": "Logo firmy",
+      "email": "E-mail",
+      "address": "Adres",
+      "city": "Miasto",
+      "state": "Województwo",
+      "zipCode": "Kod pocztowy",
+      "phone": "Telefon",
+      "taxId": "NIP",
+      "removeLogo": "Usuń",
+      "logoHint": "Bez logo faktura pokaże słowo „Invoice” w prawym górnym rogu.",
+      "invoicePreview": "Podgląd faktury",
+      "invoicePreviewDesc": "Zobacz, jak będzie wyglądać faktura",
+      "chooseFile": "Wybierz plik",
+      "noFileChosen": "Nie wybrano pliku"
     },
     "NumberBaseConverter": {
       "title": "Konwerter systemów liczbowych",

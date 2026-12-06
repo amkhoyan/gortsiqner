@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro-Vorlagen sind bald verfügbar.",
       "proUnlockCta": "Pro freischalten",
       "proUnlockedToast": "Pro-Vorlagen freigeschaltet!",
-      "apiWaitlist": "Brauchst du eine Rechnungs-API? Trage dich auf die Warteliste ein"
+      "apiWaitlist": "Brauchst du eine Rechnungs-API? Trage dich auf die Warteliste ein",
+      "companyLogo": "Firmenlogo",
+      "email": "E-Mail",
+      "address": "Adresse",
+      "city": "Stadt",
+      "state": "Bundesland",
+      "zipCode": "Postleitzahl",
+      "phone": "Telefon",
+      "taxId": "Steuernummer",
+      "removeLogo": "Entfernen",
+      "logoHint": "Ohne Logo zeigt die Rechnung oben rechts das Wort „Invoice“.",
+      "invoicePreview": "Rechnungsvorschau",
+      "invoicePreviewDesc": "So wird Ihre Rechnung aussehen",
+      "chooseFile": "Datei auswählen",
+      "noFileChosen": "Keine Datei ausgewählt"
     },
     "NumberBaseConverter": {
       "title": "Zahlensystem-Konverter",

@@ -2656,7 +2656,21 @@
       "proComingSoon": "Шаблоны Pro скоро появятся.",
       "proUnlockCta": "Открыть Pro",
       "proUnlockedToast": "Шаблоны Pro разблокированы!",
-      "apiWaitlist": "Нужен API для счетов? Запишитесь в лист ожидания"
+      "apiWaitlist": "Нужен API для счетов? Запишитесь в лист ожидания",
+      "companyLogo": "Логотип компании",
+      "email": "Эл. почта",
+      "address": "Адрес",
+      "city": "Город",
+      "state": "Регион",
+      "zipCode": "Почтовый индекс",
+      "phone": "Телефон",
+      "taxId": "ИНН",
+      "removeLogo": "Удалить",
+      "logoHint": "Если логотип не загружен, в правом верхнем углу счёта будет надпись «Invoice».",
+      "invoicePreview": "Предпросмотр счёта",
+      "invoicePreviewDesc": "Посмотрите, как будет выглядеть ваш счёт",
+      "chooseFile": "Выбрать файл",
+      "noFileChosen": "Файл не выбран"
     },
     "NumberBaseConverter": {
       "title": "Конвертер систем счисления",

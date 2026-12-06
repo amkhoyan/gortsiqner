@@ -2656,7 +2656,21 @@
       "proComingSoon": "قوالب Pro قادمة قريباً.",
       "proUnlockCta": "فتح Pro",
       "proUnlockedToast": "تم فتح قوالب Pro!",
-      "apiWaitlist": "بحاجة إلى واجهة برمجة تطبيقات للفواتير؟ انضم إلى قائمة الانتظار"
+      "apiWaitlist": "بحاجة إلى واجهة برمجة تطبيقات للفواتير؟ انضم إلى قائمة الانتظار",
+      "companyLogo": "شعار الشركة",
+      "email": "البريد الإلكتروني",
+      "address": "العنوان",
+      "city": "المدينة",
+      "state": "الولاية/المنطقة",
+      "zipCode": "الرمز البريدي",
+      "phone": "الهاتف",
+      "taxId": "الرقم الضريبي",
+      "removeLogo": "إزالة",
+      "logoHint": "إذا لم يتم رفع شعار، ستظهر كلمة \"Invoice\" أعلى يمين الفاتورة.",
+      "invoicePreview": "معاينة الفاتورة",
+      "invoicePreviewDesc": "شاهد كيف ستبدو فاتورتك",
+      "chooseFile": "اختر ملفًا",
+      "noFileChosen": "لم يتم اختيار ملف"
     },
     "NumberBaseConverter": {
       "title": "محوّل قاعدة الأعداد",

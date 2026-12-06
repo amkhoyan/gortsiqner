@@ -71,6 +71,7 @@ import { useTranslations } from "next-intl";
 export default function InvoiceGenerator() {
   const t = useTranslations("Tools.InvoiceGenerator");
   const tc = useTranslations("ToolsConfig");
+  const [logoFileName, setLogoFileName] = useState("");
   const [activeTab, setActiveTab] = useState("details");
   const [showManager, setShowManager] = useState(true); // Start with manager view
 
@@ -1008,15 +1009,26 @@ export default function InvoiceGenerator() {
               description={t("companyInfo")}
             >
               {/* Logo Upload */}
-              <OptionRow label="Company Logo" htmlFor="company-logo">
+              <OptionRow label={t("companyLogo")} htmlFor="company-logo">
                 <div className="flex items-center gap-4">
-                  <Input
+                  <label
+                    htmlFor="company-logo"
+                    className="flex h-9 w-full cursor-pointer items-center gap-3 rounded-md border border-input bg-transparent px-3 text-sm shadow-sm focus-within:ring-1 focus-within:ring-ring"
+                  >
+                    <span className="font-medium">{t("chooseFile")}</span>
+                    <span className="text-muted-foreground">
+                      {logoFileName || t("noFileChosen")}
+                    </span>
+                  </label>
+                  <input
                     id="company-logo"
                     type="file"
                     accept="image/*"
+                    className="sr-only"
                     onChange={(e) => {
                       const file = e.target.files?.[0];
                       if (!file) return;
+                      setLogoFileName(file.name);
                       const reader = new FileReader();
                       reader.onload = () => {
                         updateInvoiceData({
@@ -1039,23 +1051,23 @@ export default function InvoiceGenerator() {
                       <Button
                         variant="outline"
                         size="sm"
-                        onClick={() =>
+                        onClick={() => {
                           updateInvoiceData({
                             company: {
                               ...invoiceData.company,
                               logoDataUrl: undefined,
                             },
-                          })
-                        }
+                          });
+                          setLogoFileName("");
+                        }}
                       >
-                        Remove
+                        {t("removeLogo")}
                       </Button>
                     </div>
                   )}
                 </div>
                 <p className="text-xs text-muted-foreground">
-                  If no logo is uploaded, the invoice will show "Invoice" text
-                  in the top right.
+                  {t("logoHint")}
                 </p>
               </OptionRow>
               <div className="grid grid-cols-2 gap-4">
@@ -1074,7 +1086,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("companyNamePlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="Email" htmlFor="company-email">
+                <OptionRow label={t("email")} htmlFor="company-email">
                   <Input
                     id="company-email"
                     type="email"
@@ -1092,7 +1104,7 @@ export default function InvoiceGenerator() {
                 </OptionRow>
               </div>
 
-              <OptionRow label="Address" htmlFor="company-address">
+              <OptionRow label={t("address")} htmlFor="company-address">
                 <Input
                   id="company-address"
                   value={invoiceData.company.address}
@@ -1109,7 +1121,7 @@ export default function InvoiceGenerator() {
               </OptionRow>
 
               <div className="grid grid-cols-3 gap-4">
-                <OptionRow label="City" htmlFor="company-city">
+                <OptionRow label={t("city")} htmlFor="company-city">
                   <Input
                     id="company-city"
                     value={invoiceData.company.city}
@@ -1124,7 +1136,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("cityPlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="State" htmlFor="company-state">
+                <OptionRow label={t("state")} htmlFor="company-state">
                   <Input
                     id="company-state"
                     value={invoiceData.company.state}
@@ -1139,7 +1151,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("statePlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="ZIP Code" htmlFor="company-zip">
+                <OptionRow label={t("zipCode")} htmlFor="company-zip">
                   <Input
                     id="company-zip"
                     value={invoiceData.company.zipCode}
@@ -1157,7 +1169,7 @@ export default function InvoiceGenerator() {
               </div>
 
               <div className="grid grid-cols-2 gap-4">
-                <OptionRow label="Phone" htmlFor="company-phone">
+                <OptionRow label={t("phone")} htmlFor="company-phone">
                   <Input
                     id="company-phone"
                     value={invoiceData.company.phone}
@@ -1172,7 +1184,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("phonePlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="Tax ID" htmlFor="company-tax-id">
+                <OptionRow label={t("taxId")} htmlFor="company-tax-id">
                   <Input
                     id="company-tax-id"
                     value={invoiceData.company.taxId}
@@ -1216,7 +1228,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("clientNamePlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="Email" htmlFor="client-email">
+                <OptionRow label={t("email")} htmlFor="client-email">
                   <Input
                     id="client-email"
                     type="email"
@@ -1234,7 +1246,7 @@ export default function InvoiceGenerator() {
                 </OptionRow>
               </div>
 
-              <OptionRow label="Address" htmlFor="client-address">
+              <OptionRow label={t("address")} htmlFor="client-address">
                 <Input
                   id="client-address"
                   value={invoiceData.client.address}
@@ -1251,7 +1263,7 @@ export default function InvoiceGenerator() {
               </OptionRow>
 
               <div className="grid grid-cols-3 gap-4">
-                <OptionRow label="City" htmlFor="client-city">
+                <OptionRow label={t("city")} htmlFor="client-city">
                   <Input
                     id="client-city"
                     value={invoiceData.client.city}
@@ -1266,7 +1278,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("cityPlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="State" htmlFor="client-state">
+                <OptionRow label={t("state")} htmlFor="client-state">
                   <Input
                     id="client-state"
                     value={invoiceData.client.state}
@@ -1281,7 +1293,7 @@ export default function InvoiceGenerator() {
                     placeholder={t("statePlaceholder")}
                   />
                 </OptionRow>
-                <OptionRow label="ZIP Code" htmlFor="client-zip">
+                <OptionRow label={t("zipCode")} htmlFor="client-zip">
                   <Input
                     id="client-zip"
                     value={invoiceData.client.zipCode}
@@ -1298,7 +1310,7 @@ export default function InvoiceGenerator() {
                 </OptionRow>
               </div>
 
-              <OptionRow label="Phone" htmlFor="client-phone">
+              <OptionRow label={t("phone")} htmlFor="client-phone">
                 <Input
                   id="client-phone"
                   value={invoiceData.client.phone}
@@ -1637,10 +1649,10 @@ export default function InvoiceGenerator() {
             title={
               <span className="inline-flex items-center gap-2">
                 <Eye className="w-4 h-4" />
-                Invoice Preview
+                {t("invoicePreview")}
               </span>
             }
-            description="Preview how your invoice will look"
+            description={t("invoicePreviewDesc")}
           >
               {/* content value: this block is a WYSIWYG mock of the exported PDF
                   page, so it stays fixed white/black — the exported PDF is always

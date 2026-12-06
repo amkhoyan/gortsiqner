@@ -2656,7 +2656,21 @@
       "proComingSoon": "قالب‌های Pro به‌زودی می‌آیند.",
       "proUnlockCta": "فعال‌سازی Pro",
       "proUnlockedToast": "قالب‌های Pro فعال شد",
-      "apiWaitlist": "به API فاکتور نیاز دارید؟ به فهرست انتظار بپیوندید"
+      "apiWaitlist": "به API فاکتور نیاز دارید؟ به فهرست انتظار بپیوندید",
+      "companyLogo": "لوگوی شرکت",
+      "email": "ایمیل",
+      "address": "نشانی",
+      "city": "شهر",
+      "state": "استان",
+      "zipCode": "کد پستی",
+      "phone": "تلفن",
+      "taxId": "شناسه مالیاتی",
+      "removeLogo": "حذف",
+      "logoHint": "اگر لوگویی بارگذاری نشود، واژه «Invoice» بالا سمت راست فاکتور نمایش داده می‌شود.",
+      "invoicePreview": "پیش‌نمایش فاکتور",
+      "invoicePreviewDesc": "ببینید فاکتور شما چگونه خواهد بود",
+      "chooseFile": "انتخاب فایل",
+      "noFileChosen": "فایلی انتخاب نشده"
     },
     "NumberBaseConverter": {
       "title": "مبدل مبنای عدد",

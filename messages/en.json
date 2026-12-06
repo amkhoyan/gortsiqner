@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro templates are coming soon.",
       "proUnlockCta": "Unlock Pro",
       "proUnlockedToast": "Pro templates unlocked!",
-      "apiWaitlist": "Need an invoice API? Join the waitlist"
+      "apiWaitlist": "Need an invoice API? Join the waitlist",
+      "companyLogo": "Company Logo",
+      "email": "Email",
+      "address": "Address",
+      "city": "City",
+      "state": "State",
+      "zipCode": "ZIP Code",
+      "phone": "Phone",
+      "taxId": "Tax ID",
+      "removeLogo": "Remove",
+      "logoHint": "If no logo is uploaded, the invoice shows the word \"Invoice\" in the top right.",
+      "invoicePreview": "Invoice Preview",
+      "invoicePreviewDesc": "Preview how your invoice will look",
+      "chooseFile": "Choose file",
+      "noFileChosen": "No file chosen"
     },
     "NumberBaseConverter": {
       "title": "Number Base Converter",

@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro 模板即将推出。",
       "proUnlockCta": "解锁 Pro",
       "proUnlockedToast": "Pro 模板已解锁！",
-      "apiWaitlist": "需要发票 API？加入等候名单"
+      "apiWaitlist": "需要发票 API？加入等候名单",
+      "companyLogo": "公司标志",
+      "email": "电子邮件",
+      "address": "地址",
+      "city": "城市",
+      "state": "省/州",
+      "zipCode": "邮政编码",
+      "phone": "电话",
+      "taxId": "税号",
+      "removeLogo": "移除",
+      "logoHint": "未上传标志时，发票右上角会显示“Invoice”字样。",
+      "invoicePreview": "发票预览",
+      "invoicePreviewDesc": "预览发票的样子",
+      "chooseFile": "选择文件",
+      "noFileChosen": "未选择文件"
     },
     "NumberBaseConverter": {
       "title": "数字进制转换器",

@@ -2656,7 +2656,21 @@
       "proComingSoon": "Os modelos Pro estarão disponíveis em breve.",
       "proUnlockCta": "Desbloquear Pro",
       "proUnlockedToast": "Modelos Pro desbloqueados!",
-      "apiWaitlist": "Precisa de uma API de faturas? Entre na lista de espera"
+      "apiWaitlist": "Precisa de uma API de faturas? Entre na lista de espera",
+      "companyLogo": "Logotipo da empresa",
+      "email": "E-mail",
+      "address": "Endereço",
+      "city": "Cidade",
+      "state": "Estado",
+      "zipCode": "CEP",
+      "phone": "Telefone",
+      "taxId": "CNPJ/CPF",
+      "removeLogo": "Remover",
+      "logoHint": "Sem logotipo, a fatura mostra a palavra \"Invoice\" no canto superior direito.",
+      "invoicePreview": "Pré-visualização da fatura",
+      "invoicePreviewDesc": "Veja como sua fatura vai ficar",
+      "chooseFile": "Escolher arquivo",
+      "noFileChosen": "Nenhum arquivo escolhido"
     },
     "NumberBaseConverter": {
       "title": "Conversor de Base Numérica",

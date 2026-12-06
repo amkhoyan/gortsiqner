@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro टेम्पलेट जल्द आ रहे हैं।",
       "proUnlockCta": "Pro अनलॉक करें",
       "proUnlockedToast": "Pro टेम्पलेट अनलॉक हो गए।",
-      "apiWaitlist": "इनवॉइस API चाहिए? वेटलिस्ट में शामिल हों"
+      "apiWaitlist": "इनवॉइस API चाहिए? वेटलिस्ट में शामिल हों",
+      "companyLogo": "कंपनी लोगो",
+      "email": "ईमेल",
+      "address": "पता",
+      "city": "शहर",
+      "state": "राज्य",
+      "zipCode": "पिन कोड",
+      "phone": "फ़ोन",
+      "taxId": "टैक्स आईडी",
+      "removeLogo": "हटाएँ",
+      "logoHint": "लोगो अपलोड न करने पर इनवॉइस के ऊपर दाईं ओर \"Invoice\" शब्द दिखेगा।",
+      "invoicePreview": "इनवॉइस पूर्वावलोकन",
+      "invoicePreviewDesc": "देखें कि आपका इनवॉइस कैसा दिखेगा",
+      "chooseFile": "फ़ाइल चुनें",
+      "noFileChosen": "कोई फ़ाइल नहीं चुनी गई"
     },
     "NumberBaseConverter": {
       "title": "नंबर बेस कन्वर्टर",

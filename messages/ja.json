@@ -2656,7 +2656,21 @@
       "proComingSoon": "Proテンプレートは近日公開予定です。",
       "proUnlockCta": "Proを解除",
       "proUnlockedToast": "Proテンプレートを解除しました",
-      "apiWaitlist": "請求書APIをお探しですか？ウェイトリストに登録"
+      "apiWaitlist": "請求書APIをお探しですか？ウェイトリストに登録",
+      "companyLogo": "会社のロゴ",
+      "email": "メール",
+      "address": "住所",
+      "city": "市区町村",
+      "state": "都道府県",
+      "zipCode": "郵便番号",
+      "phone": "電話番号",
+      "taxId": "税務番号",
+      "removeLogo": "削除",
+      "logoHint": "ロゴがない場合、請求書の右上に「Invoice」と表示されます。",
+      "invoicePreview": "請求書のプレビュー",
+      "invoicePreviewDesc": "請求書の見た目を確認",
+      "chooseFile": "ファイルを選択",
+      "noFileChosen": "ファイルが選択されていません"
     },
     "NumberBaseConverter": {
       "title": "基数変換ツール",

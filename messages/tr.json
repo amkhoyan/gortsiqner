@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro şablonlar yakında.",
       "proUnlockCta": "Pro'yu aç",
       "proUnlockedToast": "Pro şablonlar açıldı",
-      "apiWaitlist": "Fatura API'si mi gerekiyor? Bekleme listesine katılın"
+      "apiWaitlist": "Fatura API'si mi gerekiyor? Bekleme listesine katılın",
+      "companyLogo": "Şirket logosu",
+      "email": "E-posta",
+      "address": "Adres",
+      "city": "Şehir",
+      "state": "İl/Eyalet",
+      "zipCode": "Posta kodu",
+      "phone": "Telefon",
+      "taxId": "Vergi no",
+      "removeLogo": "Kaldır",
+      "logoHint": "Logo yüklenmezse faturanın sağ üst köşesinde \"Invoice\" yazar.",
+      "invoicePreview": "Fatura önizlemesi",
+      "invoicePreviewDesc": "Faturanızın nasıl görüneceğine bakın",
+      "chooseFile": "Dosya seç",
+      "noFileChosen": "Dosya seçilmedi"
     },
     "NumberBaseConverter": {
       "title": "Sayı Tabanı Dönüştürücü",

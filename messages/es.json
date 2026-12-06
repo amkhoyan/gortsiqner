@@ -2656,7 +2656,21 @@
       "proComingSoon": "Las plantillas Pro llegarán próximamente.",
       "proUnlockCta": "Desbloquear Pro",
       "proUnlockedToast": "¡Plantillas Pro desbloqueadas!",
-      "apiWaitlist": "¿Necesitas una API de facturación? Únete a la lista de espera"
+      "apiWaitlist": "¿Necesitas una API de facturación? Únete a la lista de espera",
+      "companyLogo": "Logotipo de la empresa",
+      "email": "Correo electrónico",
+      "address": "Dirección",
+      "city": "Ciudad",
+      "state": "Estado/Provincia",
+      "zipCode": "Código postal",
+      "phone": "Teléfono",
+      "taxId": "NIF",
+      "removeLogo": "Quitar",
+      "logoHint": "Si no subes un logotipo, la factura mostrará la palabra «Invoice» arriba a la derecha.",
+      "invoicePreview": "Vista previa de la factura",
+      "invoicePreviewDesc": "Mira cómo quedará tu factura",
+      "chooseFile": "Elegir archivo",
+      "noFileChosen": "Ningún archivo seleccionado"
     },
     "NumberBaseConverter": {
       "title": "Conversor de bases numéricas",

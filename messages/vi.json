@@ -2656,7 +2656,21 @@
       "proComingSoon": "Mẫu Pro sắp ra mắt.",
       "proUnlockCta": "Mở khoá Pro",
       "proUnlockedToast": "Đã mở khoá mẫu Pro",
-      "apiWaitlist": "Cần API hoá đơn? Tham gia danh sách chờ"
+      "apiWaitlist": "Cần API hoá đơn? Tham gia danh sách chờ",
+      "companyLogo": "Logo công ty",
+      "email": "Email",
+      "address": "Địa chỉ",
+      "city": "Thành phố",
+      "state": "Tỉnh/Bang",
+      "zipCode": "Mã bưu chính",
+      "phone": "Điện thoại",
+      "taxId": "Mã số thuế",
+      "removeLogo": "Xóa",
+      "logoHint": "Nếu không tải logo lên, hóa đơn sẽ hiển thị chữ \"Invoice\" ở góc trên bên phải.",
+      "invoicePreview": "Xem trước hóa đơn",
+      "invoicePreviewDesc": "Xem hóa đơn của bạn sẽ trông thế nào",
+      "chooseFile": "Chọn tệp",
+      "noFileChosen": "Chưa chọn tệp"
     },
     "NumberBaseConverter": {
       "title": "Bộ chuyển đổi hệ cơ số",

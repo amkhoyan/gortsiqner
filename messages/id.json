@@ -2656,7 +2656,21 @@
       "proComingSoon": "Template Pro akan segera hadir.",
       "proUnlockCta": "Buka Pro",
       "proUnlockedToast": "Template Pro terbuka!",
-      "apiWaitlist": "Butuh API faktur? Gabung daftar tunggu"
+      "apiWaitlist": "Butuh API faktur? Gabung daftar tunggu",
+      "companyLogo": "Logo perusahaan",
+      "email": "Email",
+      "address": "Alamat",
+      "city": "Kota",
+      "state": "Provinsi",
+      "zipCode": "Kode pos",
+      "phone": "Telepon",
+      "taxId": "NPWP",
+      "removeLogo": "Hapus",
+      "logoHint": "Jika logo tidak diunggah, faktur menampilkan kata \"Invoice\" di kanan atas.",
+      "invoicePreview": "Pratinjau faktur",
+      "invoicePreviewDesc": "Lihat tampilan faktur Anda",
+      "chooseFile": "Pilih file",
+      "noFileChosen": "Belum ada file dipilih"
     },
     "NumberBaseConverter": {
       "title": "Konverter Basis Angka",

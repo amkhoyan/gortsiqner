@@ -2656,7 +2656,21 @@
       "proComingSoon": "I template Pro saranno disponibili a breve.",
       "proUnlockCta": "Sblocca Pro",
       "proUnlockedToast": "Template Pro sbloccati",
-      "apiWaitlist": "Serve un'API per le fatture? Iscriviti alla lista d'attesa"
+      "apiWaitlist": "Serve un'API per le fatture? Iscriviti alla lista d'attesa",
+      "companyLogo": "Logo aziendale",
+      "email": "Email",
+      "address": "Indirizzo",
+      "city": "Città",
+      "state": "Provincia",
+      "zipCode": "CAP",
+      "phone": "Telefono",
+      "taxId": "Partita IVA",
+      "removeLogo": "Rimuovi",
+      "logoHint": "Senza logo, la fattura mostra la parola \"Invoice\" in alto a destra.",
+      "invoicePreview": "Anteprima fattura",
+      "invoicePreviewDesc": "Guarda come apparirà la tua fattura",
+      "chooseFile": "Scegli file",
+      "noFileChosen": "Nessun file selezionato"
     },
     "NumberBaseConverter": {
       "title": "Convertitore di basi numeriche",

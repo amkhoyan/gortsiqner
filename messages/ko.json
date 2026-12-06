@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro 템플릿은 준비 중입니다.",
       "proUnlockCta": "Pro 잠금 해제",
       "proUnlockedToast": "Pro 템플릿이 잠금 해제되었습니다",
-      "apiWaitlist": "인보이스 API가 필요하신가요? 대기자 명단에 등록하세요"
+      "apiWaitlist": "인보이스 API가 필요하신가요? 대기자 명단에 등록하세요",
+      "companyLogo": "회사 로고",
+      "email": "이메일",
+      "address": "주소",
+      "city": "도시",
+      "state": "주/도",
+      "zipCode": "우편번호",
+      "phone": "전화",
+      "taxId": "사업자 번호",
+      "removeLogo": "제거",
+      "logoHint": "로고를 올리지 않으면 청구서 오른쪽 위에 \"Invoice\"가 표시됩니다.",
+      "invoicePreview": "청구서 미리보기",
+      "invoicePreviewDesc": "청구서가 어떻게 보일지 확인하세요",
+      "chooseFile": "파일 선택",
+      "noFileChosen": "선택된 파일 없음"
     },
     "NumberBaseConverter": {
       "title": "진법 변환기",

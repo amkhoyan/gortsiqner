@@ -126,7 +126,7 @@
       },
       "compress-image-to-50kb": {
         "name": "Սեղմել նկարը մինչև 50ԿԲ",
-        "description": "Փոքրացրեք նկարը մինչև 50ԿԲ՝ քննական պորտալների, աշխատանքի հայտերի և էլ. նամակների համար։"
+        "description": "Փոքրացրեք նկարը մինչև 50ԿԲ՝ քննական պորտալների, աշխատանքի հայտերի և էլ․ նամակների համար։"
       },
       "compress-image-to-100kb": {
         "name": "Սեղմել նկարը մինչև 100ԿԲ",
@@ -142,7 +142,7 @@
       },
       "compress-image-to-1mb": {
         "name": "Սեղմել նկարը մինչև 1ՄԲ",
-        "description": "Սեղմեք բարձր resolution-ի լուսանկարները մինչև 1ՄԲ՝ էլ. փոստի, ձևաթղթերի և արագ կիսվելու համար։"
+        "description": "Սեղմեք բարձր resolution-ի լուսանկարները մինչև 1ՄԲ՝ էլ․ փոստի, ձևաթղթերի և արագ կիսվելու համար։"
       },
       "compress-jpeg-to-50kb": {
         "name": "Սեղմել JPEG-ը մինչև 50ԿԲ",
@@ -378,7 +378,7 @@
       },
       "fake-data": {
         "name": "Կեղծ տվյալների generator",
-        "description": "Ստեղծեք իրատեսական կեղծ տվյալներ՝ անուններ, էլ. հասցեներ, հասցեներ և այլն։"
+        "description": "Ստեղծեք իրատեսական կեղծ տվյալներ՝ անուններ, էլ․ հասցեներ, հասցեներ և այլն։"
       },
       "lorem-ipsum": {
         "name": "Lorem Ipsum generator",
@@ -537,8 +537,8 @@
         "description": "Թերթեք և copy արեք էմոջիներ՝ որոնմամբ և կատեգորիաներով։"
       },
       "screen-recorder": {
-        "name": "Էկրանի ձայնագրիչ",
-        "description": "Ձայնագրեք էկրանը հենց browser-ում։ Հավելված պետք չէ։"
+        "name": "Էկրանի տեսագրիչ",
+        "description": "Տեսագրեք էկրանը հենց browser-ում։ Հավելված պետք չէ։"
       },
       "rich-editor": {
         "name": "Տեքստային editor",
@@ -614,7 +614,7 @@
       },
       "json-schema-builder": {
         "name": "JSON Schema կառուցիչ",
-        "description": "Կառուցեք JSON սխեմաներ LLM գործիքների կանչերի համար։ OpenAI և Anthropic format-եր։"
+        "description": "Կառուցեք JSON սխեմաներ LLM գործիքների կանչերի համար։ Արդյունքը OpenAI և Anthropic format-երով է։"
       },
       "mcp-config": {
         "name": "MCP setting-ների generator",
@@ -766,7 +766,7 @@
       },
       "pii-redactor": {
         "name": "Անձնական տվյալների թաքցում",
-        "description": "Գտեք և թաքցրեք անձնական տվյալները՝ անուններ, էլ. հասցեներ, հեռախոսներ, քարտեր, IP-ներ, սարքում աշխատող AI մոդելով։"
+        "description": "Գտեք և թաքցրեք անձնական տվյալները՝ անուններ, էլ․ հասցեներ, հեռախոսներ, քարտեր, IP-ներ, սարքում աշխատող AI մոդելով։"
       },
       "depth-map": {
         "name": "Խորության քարտեզի generator",
@@ -810,7 +810,7 @@
       },
       "classroom-timer": {
         "name": "Դասարանի timer",
-        "description": "Ամբողջ էկրանով հետհաշվարկի timer դասարանի համար՝ սահմանեք րոպեները և սեղմեք «Սկսել»։"
+        "description": "Ամբողջ էկրանով հետհաշվարկի ժամաչափ՝ սահմանեք րոպեները և սեղմեք «Սկսել»։"
       },
       "pdf-to-word": {
         "name": "PDF-ից Word",
@@ -1728,7 +1728,7 @@
       "inputTitle": "Մուտքագրում",
       "inputDesc": "Մուտքագրեք տեքստը կամ link-ը, որը ցանկանում եք կոդավորել",
       "textOrUrl": "Տեքստ կամ link",
-      "inputPlaceholder": "Մուտքագրեք տեքստ, link, էլ. հասցե կամ այլ տվյալ...",
+      "inputPlaceholder": "Մուտքագրեք տեքստ, link, էլ․ հասցե կամ այլ տվյալ...",
       "quickSamples": "Արագ օրինակներ",
       "settingsTitle": "Setting-ներ",
       "settingsDesc": "Կարգավորեք QR կոդի տեսքը",
@@ -2656,7 +2656,21 @@
       "proComingSoon": "Pro ձևանմուշները շուտով հասանելի կլինեն։",
       "proUnlockCta": "Բացել Pro-ն",
       "proUnlockedToast": "Pro ձևանմուշները բացված են։",
-      "apiWaitlist": "Պե՞տք է հաշիվ-ապրանքագրերի API։ Միացեք սպասման ցուցակին"
+      "apiWaitlist": "Պե՞տք է հաշիվ-ապրանքագրերի API։ Միացեք սպասման ցուցակին",
+      "companyLogo": "Ընկերության լոգո",
+      "email": "Էլ․ փոստ",
+      "address": "Հասցե",
+      "city": "Քաղաք",
+      "state": "Մարզ",
+      "zipCode": "Փոստային ինդեքս",
+      "phone": "Հեռախոս",
+      "taxId": "ՀՎՀՀ",
+      "removeLogo": "Հեռացնել",
+      "logoHint": "Եթե լոգո չվերբեռնեք, հաշիվ-ապրանքագրի վերևի աջ անկյունում կգրվի «Invoice»։",
+      "invoicePreview": "Հաշիվ-ապրանքագրի preview",
+      "invoicePreviewDesc": "Տեսեք, թե ինչպես կերևա ձեր հաշիվ-ապրանքագիրը",
+      "chooseFile": "Ընտրել ֆայլ",
+      "noFileChosen": "Ֆայլ ընտրված չէ"
     },
     "NumberBaseConverter": {
       "title": "Թվային համակարգերի converter",
@@ -3592,26 +3606,26 @@
       "footerCount": "{emojiCount} էմոջի՝ {catCount} կատեգորիայում։"
     },
     "ScreenRecorder": {
-      "title": "Էկրանի ձայնագրիչ",
-      "description": "Ձայնագրեք էկրանն ամբողջությամբ browser-ում․ ոչինչ չի upload արվում",
+      "title": "Էկրանի տեսագրիչ",
+      "description": "Տեսագրեք էկրանն ամբողջությամբ browser-ում․ ոչինչ չի upload արվում",
       "includeMicrophone": "Ներառել mic-ը",
       "videoQuality": "Վիդեոյի որակ",
       "quality720": "720p (խորհուրդ է տրվում)",
       "quality1080": "1080p",
       "qualityMax": "Առավելագույն",
-      "recording": "Ձայնագրվում է",
-      "stopRecording": "Կանգնեցնել ձայնագրումը",
-      "startRecording": "Սկսել ձայնագրումը",
-      "privacyNote1": "Ձայնագրությունները պահվում են տեղում՝ ձեր browser-ում",
+      "recording": "Տեսագրվում է",
+      "stopRecording": "Կանգնեցնել տեսագրումը",
+      "startRecording": "Սկսել տեսագրումը",
+      "privacyNote1": "Տեսագրությունները պահվում են տեղում՝ ձեր browser-ում",
       "privacyNote2": "Ոչինչ չի upload արվում որևէ սերվեր",
       "privacyNote3": "Արդյունքի ձևաչափ՝ WebM (H.264/VP9)",
       "previewPlaceholder": "Preview-ն կհայտնվի այստեղ",
-      "recordingsCount": "Ձայնագրություններ",
-      "recordingStarted": "Ձայնագրումը սկսվեց",
-      "recordingSaved": "Ձայնագրությունը պահպանվեց",
+      "recordingsCount": "Տեսագրություններ",
+      "recordingStarted": "Տեսագրումը սկսվեց",
+      "recordingSaved": "Տեսագրությունը պահպանվեց",
       "downloadStarted": "Download-ը սկսվեց",
       "permissionDenied": "Էկրանի ցուցադրման թույլտվությունը մերժվեց",
-      "startFailed": "Չհաջողվեց սկսել ձայնագրումը",
+      "startFailed": "Չհաջողվեց սկսել տեսագրումը",
       "includeWebcam": "Camera-ի պատկեր վիդեոյի վրա",
       "webcamPosition": "Camera-ի պատկերի դիրք",
       "webcamSize": "Camera-ի պատկերի չափ",
