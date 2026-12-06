@@ -12,6 +12,7 @@ interface SidebarStore {
   /** Show/hide: the drawer on small screens, the side column elsewhere. */
   toggle: () => void;
   closeDrawer: () => void;
+  setOpen: (open: boolean) => void;
 }
 
 export const useSidebarStore = create<SidebarStore>()(
@@ -28,6 +29,7 @@ export const useSidebarStore = create<SidebarStore>()(
         else set({ open: !get().open });
       },
       closeDrawer: () => set({ drawerOpen: false }),
+      setOpen: (open) => set({ open }),
     }),
     {
       name: "bt_sidebar",

@@ -20,6 +20,7 @@ import {
   PanelLeftIcon,
   MoonIcon,
   SearchIcon,
+  SettingsIcon,
   SunIcon,
 } from "lucide-react";
 import { matchesToolQuery } from "@/lib/tool-search-match";
@@ -194,6 +195,14 @@ export function SiteHeader({ variant = "home" }: { variant?: "home" | "tool" }) 
         <div className={s.utils}>
           <LanguageMenu />
           <ThemeToggle />
+          <Link
+            href={href("/settings")}
+            className={`${s.iconBtn} ${s.settingsLink}`}
+            aria-label={d.settings}
+            title={d.settings}
+          >
+            <SettingsIcon size={18} aria-hidden />
+          </Link>
           {/* AGPL-3.0 §13: network users get a link to the source. */}
           <a className={s.codeLink} href={SOURCE_URL} target="_blank" rel="noreferrer">
             <CodeXmlIcon size={16} aria-hidden />

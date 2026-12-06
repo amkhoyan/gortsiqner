@@ -13,7 +13,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { HistoryIcon, ShieldCheckIcon, StarIcon, XIcon } from "lucide-react";
+import { HistoryIcon, SettingsIcon, ShieldCheckIcon, StarIcon, XIcon } from "lucide-react";
 import { useFavoritesStore } from "@/store/favorites-store";
 import { useRecentToolsStore } from "@/store/recent-tools-store";
 import { useSidebarStore } from "@/store/sidebar-store";
@@ -153,6 +153,15 @@ export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
             </a>
           );
         })}
+        <div className={s.rule} />
+        <Link
+          href={href("/settings")}
+          className={`${s.link} ${current === "/settings" ? s.itemActive : ""}`}
+          aria-current={current === "/settings" ? "page" : undefined}
+        >
+          <SettingsIcon size={18} aria-hidden />
+          <span className={s.grow}>{d.settings}</span>
+        </Link>
         <div className={s.privacy}>
           <ShieldCheckIcon size={18} aria-hidden className={s.privacyIcon} />
           <span>{d.privacy}</span>

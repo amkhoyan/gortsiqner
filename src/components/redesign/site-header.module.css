@@ -274,6 +274,9 @@
   font-weight: 600;
 }
 .langBtn:hover,
+.settingsLink {
+  text-decoration: none;
+}
 .sideToggle {
   flex-shrink: 0;
 }
