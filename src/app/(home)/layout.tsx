@@ -1,7 +1,6 @@
-import { AppShell } from "@/components/layout/app-shell";
-import { TopBar } from "@/components/layout/top-bar";
+import { SiteHeader } from "@/components/redesign/site-header";
 import Footer from "@/components/layout/footer";
-import s from "@/components/layout/app-shell.module.css";
+import s from "@/components/redesign/shell.module.css";
 
 export default function HomeLayout({
   children,
@@ -9,13 +8,10 @@ export default function HomeLayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
-      <AppShell />
-      <div className={s.content}>
-        <TopBar />
-        <main>{children}</main>
-        <Footer />
-      </div>
-    </>
+    <div className={s.frame}>
+      <SiteHeader variant="home" />
+      <main>{children}</main>
+      <Footer />
+    </div>
   );
 }

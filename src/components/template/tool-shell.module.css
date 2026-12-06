@@ -7,53 +7,121 @@
 
 .shell {
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", monospace;
-  /* Start-aligned canvas: the shell begins at the content column's
-     inline-start — the same edge the top bar's search field starts from —
-     and the layout's SEO zone is start-aligned to match (user ruling
-     2026-07-12, supersedes the centred-seam reconciliation). */
-  max-inline-size: 880px;
+  max-inline-size: 1040px;
   margin-inline: 0;
-  padding-block: 26px 90px;
-  padding-inline: 48px;
+  padding-block: 0 64px;
+  padding-inline: 0;
   color: var(--bt-ink);
-  font-feature-settings: "ss01";
 }
 
-/* width="wide" (spec §F2): tools whose primary surface needs more room
-   (spreadsheets, charts, canvases) get 1180px instead of 880, still centred.
-   The layout's SEO zone widens to match via [data-width="wide"] :has() (see
-   app-shell.module.css .toolSeoZone). */
+/* width="wide": tools whose primary surface needs more room. */
 .shellWide {
-  max-inline-size: min(100%, 1180px);
+  max-inline-size: 100%;
 }
 
-/* ---------- zone 1 · crumb ---------- */
+/* ---------- zone 1 · breadcrumb ---------- */
 .crumb {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--bt-muted);
-}
-.crumbCat {
-  /* category name painted in its chip foreground token (spec §3). */
-  color: var(--crumb-fg, var(--bt-muted));
-}
-
-/* ---------- zone 2 · title + sub ---------- */
-.title {
-  font-size: 30px;
-  font-weight: 650;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
-  margin-block-start: 10px;
-}
-.sub {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-size: 14px;
   color: var(--bt-muted);
+}
+.crumbLink {
+  color: var(--bt-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--bt-line-strong);
+}
+.crumbLink:hover {
+  color: var(--bt-ink);
+}
+.crumbSep {
+  color: var(--bt-faint);
+}
+.crumbCat {
+  color: var(--bt-muted);
+}
+
+/* ---------- zone 2 · icon, title, actions ---------- */
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  margin-block-start: 14px;
+}
+.headMain {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+  flex: 1 1 420px;
+}
+.headIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: var(--tile-bg);
+  color: var(--tile-fg);
+  flex-shrink: 0;
+}
+.headText {
+  min-width: 0;
+}
+.title {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin: 0;
+}
+.sub {
+  font-size: 15px;
+  color: var(--bt-muted);
   margin-block-start: 6px;
-  max-inline-size: 52ch;
-  line-height: 1.55;
+  max-inline-size: 64ch;
+  line-height: 1.5;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.actBtn {
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid var(--bt-line);
+  border-radius: 12px;
+  background: var(--bt-surface);
+  color: var(--bt-ink);
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.actBtn:hover {
+  border-color: var(--bt-line-strong);
+}
+.actStar {
+  color: var(--bt-ink);
+}
+.actFav {
+  background: color-mix(in srgb, var(--bt-accent) 14%, var(--bt-surface));
+  border-color: var(--bt-accent);
+}
+.actFav .actStar {
+  color: var(--bt-accent);
+}
+.actIcon {
+  color: var(--bt-muted);
 }
 
 /* ---------- zone 3 · stage ---------- */
@@ -126,37 +194,52 @@
   }
 }
 
-/* ---------- zone 5 · related (3 same-category tiles) ---------- */
+/* ---------- zone 5 · next step ---------- */
 .sectionLabel {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin-block: 48px 14px;
+}
+.sectionRule {
+  display: none;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.next {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--bt-muted);
-  margin-block: 40px 12px;
+  padding: 14px;
+  min-height: 68px;
+  box-sizing: border-box;
+  background: var(--bt-surface);
+  border: 1px solid var(--bt-line);
+  border-radius: 16px;
+  color: var(--bt-ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14.5px;
 }
-.sectionRule {
-  flex: 1;
-  height: 1px;
-  background: var(--bt-line);
+.next:hover {
+  border-color: var(--bt-line-strong);
 }
-
-.grid {
-  /* auto-fill already caps at 4-up under width="wide": stage content area is
-     1180 - 2*48 = 1084px; 5 tracks would need 5*210 + 4*12 = 1098px (doesn't
-     fit), 4 tracks need 4*210 + 3*12 = 876px (fits, stretches via 1fr) —
-     verified arithmetically, no explicit column cap needed. */
+.nextIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-  gap: 12px;
+  place-items: center;
+  background: var(--tile-bg);
+  color: var(--tile-fg);
+  flex-shrink: 0;
 }
-
-/* tile — the shared landing tile visual (spec §3: reuse the landing tile),
-   now in src/components/shared/ToolTile.module.css (shared with the
-   landing grid). */
+.nextName {
+  min-width: 0;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .pillDark {
@@ -164,8 +247,16 @@
   }
 }
 
-@media (max-width: 900px) {
-  .shell {
-    padding-inline: 18px;
+@media (max-width: 720px) {
+  .title {
+    font-size: 26px;
+  }
+  .headIcon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+  }
+  .grid {
+    grid-template-columns: 1fr 1fr;
   }
 }

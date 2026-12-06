@@ -806,7 +806,7 @@
       },
       "bingo-card-generator": {
         "name": "Bingo Card Generator",
-        "description": "Generate classic B-I-N-G-O number cards or custom word-pool bingo cards, print as many as your class needs, and hand out a unique sheet to every student."
+        "description": "Generate classic B-I-N-G-O number cards or custom word-pool bingo cards, print as many as you need, each sheet unique."
       },
       "classroom-timer": {
         "name": "Classroom Timer",

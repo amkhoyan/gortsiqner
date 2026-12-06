@@ -1,10 +1,10 @@
-import { AppShell } from "@/components/layout/app-shell";
-import { TopBar } from "@/components/layout/top-bar";
-import { ToolSidePanel } from "@/components/layout/tool-side-panel";
+import { SiteHeader } from "@/components/redesign/site-header";
+import { ToolSidebar } from "@/components/redesign/tool-sidebar";
 import { ToolTitle } from "@/components/layout/tool-title";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
-import s from "@/components/layout/app-shell.module.css";
+import Footer from "@/components/layout/footer";
+import s from "@/components/redesign/shell.module.css";
 
 export default function ToolsLayout({
   children,
@@ -12,24 +12,19 @@ export default function ToolsLayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
+    <div className={s.frame}>
       <NavigationTracker />
-      <AppShell />
-      <ToolSidePanel />
-      <div className={`${s.contentScroll} ${s.contentWithPanel}`}>
-        <TopBar />
-        <main className="py-2">
-          {/* Per-tool <h1> (the retired Header's title function, spec §6.4). */}
+      <SiteHeader variant="tool" />
+      <div className={s.toolBody}>
+        <ToolSidebar />
+        <main className={s.toolMain}>
+          {/* Safety-net <h1> for tools that don't render ToolShell. */}
           <ToolTitle />
-          {/* The tool itself. Each tool page also renders its own SEO block
-              (zone 5, <ToolSeoContent slug>) right after the tool; it sits
-              beneath the fold and scrolls within this same container. */}
           {children}
-          {/* Earned support ask — listens to the download pathway, renders
-              nothing until a tool actually delivers something. */}
           <ToolReceipt />
         </main>
       </div>
-    </>
+      <Footer />
+    </div>
   );
 }

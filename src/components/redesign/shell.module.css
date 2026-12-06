@@ -1,0 +1,101 @@
+/* Page frames for the redesign: home flows with the document; tool pages put
+   a sidebar beside the tool. */
+.frame {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bt-bg);
+}
+.frame > main {
+  flex: 1 1 auto;
+}
+.toolBody {
+  display: flex;
+  gap: 28px;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 28px 28px 40px;
+  box-sizing: border-box;
+}
+.toolMain {
+  flex: 1 1 0%;
+  min-width: 0;
+}
+
+.side {
+  flex: 0 0 228px;
+  position: sticky;
+  top: 92px;
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+  font-size: 14px;
+}
+.sideHead {
+  padding: 10px 12px 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--bt-muted);
+}
+.sideHead:not(:first-child) {
+  margin-top: 14px;
+}
+.sideItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  color: var(--bt-ink);
+  text-decoration: none;
+  font-weight: 550;
+}
+.sideItem:hover {
+  background: var(--bt-surface);
+}
+.sideItemActive {
+  background: var(--bt-surface);
+  border-color: var(--bt-line);
+  font-weight: 650;
+}
+.sideIcon {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: var(--tile-bg);
+  color: var(--tile-fg);
+  flex-shrink: 0;
+}
+.sideName {
+  flex: 1 1 0%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sideWhen {
+  font-size: 12px;
+  color: var(--bt-muted);
+  white-space: nowrap;
+}
+.sideEmpty {
+  padding: 12px;
+  font-size: 13.5px;
+  color: var(--bt-muted);
+}
+
+@media (max-width: 960px) {
+  .side {
+    display: none;
+  }
+  .toolBody {
+    padding: 8px 18px 32px;
+  }
+}

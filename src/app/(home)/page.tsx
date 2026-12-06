@@ -1,4 +1,4 @@
-import Landing from "@/components/landing/landing";
+import { RedesignHome } from "@/components/redesign/home";
 import StructuredData from "@/components/StructuredData";
 import { Metadata } from "next";
 import { redirect } from "next/navigation";
@@ -36,7 +36,7 @@ export default async function Home({ searchParams }: HomeProps) {
   return (
     <>
       <StructuredData type="website" />
-      <Landing />
+      <RedesignHome />
     </>
   );
 }

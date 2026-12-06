@@ -32,10 +32,15 @@
  * throughout (RTL mirrors for free), existing i18n keys only.
  */
 
+import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { ChevronRightIcon, LinkIcon, StarIcon } from "lucide-react";
 import { tools, getRelatedTools } from "@/lib/tools-config";
-import { ToolTile } from "@/components/shared/ToolTile";
-import { CHIP } from "@/lib/category-chips";
+import { useFavoritesStore } from "@/store/favorites-store";
+import { useLocaleHref } from "@/lib/use-locale-href";
+import { SECTIONS, tint } from "@/components/redesign/catalog";
+import { useRd } from "@/components/redesign/strings";
 import { ControlsBar } from "./controls-bar";
 import s from "./tool-shell.module.css";
 
@@ -68,12 +73,57 @@ export interface ToolShellProps {
    is landing-variant aware — see tools-config.ts). */
 const SLUG_CATEGORY = new Map<string, string>();
 const SLUG_ON_DEVICE = new Map<string, boolean>();
+const SLUG_ICON = new Map<string, (typeof tools)[number]["items"][number]["icon"]>();
+const SLUG_HREF = new Map<string, string>();
 for (const category of tools) {
   for (const tool of category.items) {
     const slug = tool.href.split("/").pop() as string;
     SLUG_CATEGORY.set(slug, category.id);
     SLUG_ON_DEVICE.set(slug, tool.onDevice !== false);
+    SLUG_ICON.set(slug, tool.icon);
+    SLUG_HREF.set(slug, tool.href);
   }
+}
+/* tools-config category -> redesign section key (colours, crumb). */
+const CATEGORY_SECTION = new Map<string, string>();
+for (const sec of SECTIONS) for (const c of sec.categories) CATEGORY_SECTION.set(c, sec.key);
+
+function FavoriteButton({ href }: { href: string }) {
+  const d = useRd();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const { favorites, toggleFavorite } = useFavoritesStore();
+  const on = mounted && favorites.includes(href);
+  return (
+    <button
+      type="button"
+      className={`${s.actBtn} ${on ? s.actFav : ""}`}
+      aria-pressed={on}
+      onClick={() => toggleFavorite(href)}
+    >
+      <StarIcon size={17} aria-hidden fill={on ? "currentColor" : "none"} className={s.actStar} />
+      {on ? d.inFavorites : d.addToFavorites}
+    </button>
+  );
+}
+
+function ShareButton() {
+  const d = useRd();
+  const [done, setDone] = useState(false);
+  return (
+    <button
+      type="button"
+      className={s.actBtn}
+      onClick={() => {
+        void navigator.clipboard?.writeText(window.location.href);
+        setDone(true);
+        setTimeout(() => setDone(false), 1600);
+      }}
+    >
+      <LinkIcon size={16} aria-hidden className={s.actIcon} />
+      {done ? d.copied : d.share}
+    </button>
+  );
 }
 
 export function ToolShell({
@@ -87,17 +137,16 @@ export function ToolShell({
 }: ToolShellProps) {
   const tc = useTranslations("ToolsConfig");
   const tt = useTranslations("Template");
+  const d = useRd();
+  const href = useLocaleHref();
 
   const categoryId = SLUG_CATEGORY.get(slug);
-  const chip = categoryId ? CHIP[categoryId] : undefined;
-  const catShort = categoryId
-    ? (tc(`categoriesShort.${categoryId}` as never) as string)
-    : "";
+  const section = (categoryId && CATEGORY_SECTION.get(categoryId)) || "dev";
+  const Icon = SLUG_ICON.get(slug);
+  const toolHref = SLUG_HREF.get(slug) ?? `/tools/${slug}`;
 
-  // 3 related tiles (spec §3). For a normal tool: same-category siblings,
-  // excluding itself and any SEO landing variant. For a landing tool: its
-  // canonical tool first, then sibling variants sharing the same landingFor.
-  const related = getRelatedTools(slug, 3);
+  // Next-step tiles: same-section siblings (landing-variant aware).
+  const related = getRelatedTools(slug, 4);
 
   const isOnDevice = SLUG_ON_DEVICE.get(slug) ?? true;
   const promise = isOnDevice ? tt("onDevicePromise") : tt("networkNote");
@@ -107,30 +156,45 @@ export function ToolShell({
     <div
       className={width === "wide" ? `${s.shell} ${s.shellWide}` : s.shell}
       data-width={width}
+      style={tint(section)}
     >
-      {/* zone 1 · crumb — category-only eyebrow (design ruling: the tool name
-          would exactly duplicate the h1 below, so the crumb carries only the
-          mono category label in its chip colour). */}
-      <div className={s.crumb} data-testid="tool-shell-crumb">
-        <span
-          className={s.crumbCat}
+      {/* zone 1 · breadcrumb: Home > section */}
+      <nav className={s.crumb} data-testid="tool-shell-crumb" aria-label="breadcrumb">
+        <Link href={href("/")} className={s.crumbLink}>
+          {d.home}
+        </Link>
+        <ChevronRightIcon size={14} aria-hidden className={s.crumbSep} />
+        <Link
+          href={href(`/#sec-${section}`)}
+          className={`${s.crumbLink} ${s.crumbCat}`}
           data-testid="tool-shell-crumb-cat"
-          style={{ "--crumb-fg": chip?.fg } as React.CSSProperties}
         >
-          {catShort}
-        </span>
-      </div>
+          {d.sectionNames[section]}
+        </Link>
+      </nav>
 
-      {/* zone 2 · title + sub (sub always ends with the on-device promise).
-          Both carry stable test ids so a tool that prints its own stage (e.g.
-          WordToPdf) can hide the shell's own chrome from the printed page —
-          see the bt-print-word-doc block in globals.css. */}
-      <h1 className={s.title} data-testid="tool-shell-title">
-        {title}
-      </h1>
-      <p className={s.sub} data-testid="tool-shell-sub">
-        {subLine}
-      </p>
+      {/* zone 2 · icon, title + sub, favorite / share */}
+      <div className={s.head}>
+        <div className={s.headMain}>
+          {Icon && (
+            <span className={s.headIcon}>
+              <Icon size={26} aria-hidden />
+            </span>
+          )}
+          <div className={s.headText}>
+            <h1 className={s.title} data-testid="tool-shell-title">
+              {title}
+            </h1>
+            <p className={s.sub} data-testid="tool-shell-sub">
+              {subLine}
+            </p>
+          </div>
+        </div>
+        <div className={s.actions}>
+          <FavoriteButton href={toolHref} />
+          <ShareButton />
+        </div>
+      </div>
 
       {/* zone 3 · stage — the tool's primary surface */}
       <div className={s.stage}>{children}</div>
@@ -140,28 +204,31 @@ export function ToolShell({
         <ControlsBar primaryAction={primaryAction}>{controls}</ControlsBar>
       )}
 
-      {/* zone 5 · related (SEO content block is rendered by the tools layout) */}
+      {/* zone 5 · next step */}
       {related.length > 0 && (
         <>
-          <div className={s.sectionLabel} data-testid="tool-shell-related-label">
-            {tt("related")} <span className={s.sectionRule} />
-          </div>
+          <h2 className={s.sectionLabel} data-testid="tool-shell-related-label">
+            {d.nextStep}
+          </h2>
           <div className={s.grid} data-testid="tool-shell-related">
-            {related.map((r) => (
-              <ToolTile
-                key={r.href}
-                href={r.href}
-                slug={r.slug}
-                icon={r.icon}
-                name={tc(`tools.${r.slug}.name` as never) as string}
-                catLabel={catShort}
-                description={tc(`tools.${r.slug}.description` as never) as string}
-                chipBg={chip?.bg}
-                chipFg={chip?.fg}
-                creationDate={r.creationDate}
-                testId="tool-shell-related-tile"
-              />
-            ))}
+            {related.map((r) => {
+              const RIcon = r.icon;
+              return (
+                <Link
+                  key={r.href}
+                  href={href(r.href)}
+                  className={s.next}
+                  data-testid="tool-shell-related-tile"
+                >
+                  <span className={s.nextIcon}>
+                    <RIcon size={17} aria-hidden />
+                  </span>
+                  <span className={s.nextName}>
+                    {tc(`tools.${r.slug}.name` as never) as string}
+                  </span>
+                </Link>
+              );
+            })}
           </div>
         </>
       )}

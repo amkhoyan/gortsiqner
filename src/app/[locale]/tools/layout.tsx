@@ -1,9 +1,9 @@
-import { AppShell } from "@/components/layout/app-shell";
-import { TopBar } from "@/components/layout/top-bar";
-import { ToolSidePanel } from "@/components/layout/tool-side-panel";
+import { SiteHeader } from "@/components/redesign/site-header";
+import { ToolSidebar } from "@/components/redesign/tool-sidebar";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
-import s from "@/components/layout/app-shell.module.css";
+import Footer from "@/components/layout/footer";
+import s from "@/components/redesign/shell.module.css";
 
 /**
  * Shell for the locale-prefixed tool routes.
@@ -32,19 +32,17 @@ export default function LocaleToolsLayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
+    <div className={s.frame}>
       <NavigationTracker />
-      <AppShell />
-      <ToolSidePanel />
-      <div className={`${s.contentScroll} ${s.contentWithPanel}`}>
-        <TopBar />
-        <main className="py-2">
+      <SiteHeader variant="tool" />
+      <div className={s.toolBody}>
+        <ToolSidebar />
+        <main className={s.toolMain}>
           {children}
-          {/* Earned support ask — listens to the download pathway, renders
-              nothing until a tool actually delivers something. */}
           <ToolReceipt />
         </main>
       </div>
-    </>
+      <Footer />
+    </div>
   );
 }
