@@ -244,6 +244,21 @@
   cursor: pointer;
   white-space: nowrap;
 }
+.allBtn {
+  text-decoration: none;
+}
+.allBtn:hover,
+.secTitleLink:hover .h2 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.secTitleLink {
+  color: var(--bt-ink);
+  text-decoration: none;
+}
+[dir="rtl"] .flipRtl {
+  transform: scaleX(-1);
+}
 .chevUp {
   transform: rotate(-90deg);
 }

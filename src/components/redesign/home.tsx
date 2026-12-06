@@ -49,17 +49,18 @@ export function StarButton({ href, size = 20, className }: { href: string; size?
 
 function MobileChips() {
   const d = useRd();
+  const href = useLocaleHref();
   return (
     <nav className={s.chips} aria-label={d.sections}>
       {SECTIONS.map((sec) => {
         const Icon = sec.icon;
         return (
-          <a key={sec.key} href={`#sec-${sec.key}`} className={s.chip} style={tint(sec.key)}>
+          <Link key={sec.key} href={href(`/category/${sec.key}`)} className={s.chip} style={tint(sec.key)}>
             <span className={s.chipIcon}>
               <Icon size={14} aria-hidden />
             </span>
             {d.sectionNames[sec.key]}
-          </a>
+          </Link>
         );
       })}
     </nav>
@@ -149,7 +150,7 @@ function Recent({ items }: { items: { tool: ToolEntry; at: number }[] }) {
   );
 }
 
-function ToolCard({ t }: { t: ToolEntry }) {
+export function ToolCard({ t }: { t: ToolEntry }) {
   const tc = useTranslations("ToolsConfig");
   const href = useLocaleHref();
   const Icon = t.icon;
@@ -196,17 +197,16 @@ function FeatureCard({ t }: { t: ToolEntry }) {
 
 function Section({ sec }: { sec: SectionDef }) {
   const d = useRd();
-  const [all, setAll] = useState(false);
+  const href = useLocaleHref();
   const list = sectionTools(sec.key);
   const featured = BY_SLUG.get(sec.featured) ?? list[0];
   const picks = sec.picks.map((p) => BY_SLUG.get(p)).filter(Boolean) as ToolEntry[];
-  const shown = new Set([featured.slug, ...picks.map((p) => p.slug)]);
-  const rest = list.filter((t) => !shown.has(t.slug));
+  const pageHref = href(`/category/${sec.key}`);
   const Icon = sec.icon;
   return (
     <section id={`sec-${sec.key}`} aria-labelledby={`h-${sec.key}`} className={s.anchor}>
       <div className={s.secHead}>
-        <div className={s.secTitle} style={tint(sec.key)}>
+        <Link href={pageHref} className={`${s.secTitle} ${s.secTitleLink}`} style={tint(sec.key)}>
           <span className={s.tile36}>
             <Icon size={19} aria-hidden />
           </span>
@@ -217,17 +217,12 @@ function Section({ sec }: { sec: SectionDef }) {
             <span className={s.deskOnly}>{d.toolCount(list.length)}</span>
             <span className={s.mobOnly}>{list.length}</span>
           </span>
-        </div>
-        {rest.length > 0 && (
-          <button
-            type="button"
-            className={s.allBtn}
-            aria-expanded={all}
-            onClick={() => setAll((v) => !v)}
-          >
-            {all ? d.less : d.all}
-            <ChevronRightIcon size={16} aria-hidden className={all ? s.chevUp : undefined} />
-          </button>
+        </Link>
+        {list.length > picks.length + 1 && (
+          <Link href={pageHref} className={s.allBtn}>
+            {d.all}
+            <ChevronRightIcon size={16} aria-hidden className={s.flipRtl} />
+          </Link>
         )}
       </div>
       <div className={s.catGrid}>
@@ -236,13 +231,6 @@ function Section({ sec }: { sec: SectionDef }) {
           <ToolCard key={t.slug} t={t} />
         ))}
       </div>
-      {all && (
-        <div className={s.restGrid}>
-          {rest.map((t) => (
-            <ToolCard key={t.slug} t={t} />
-          ))}
-        </div>
-      )}
     </section>
   );
 }

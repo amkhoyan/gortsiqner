@@ -103,6 +103,87 @@
   flex-shrink: 0;
   margin-top: 1px;
 }
+/* Collapsible section groups */
+.group {
+  display: flex;
+  flex-direction: column;
+}
+.groupRow {
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+.groupRow:hover {
+  background: var(--bt-surface);
+}
+.groupLink {
+  flex: 1 1 0%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 4px 7px 12px;
+  color: var(--bt-ink);
+  text-decoration: none;
+  font-weight: 550;
+}
+.chev {
+  width: 30px;
+  height: 30px;
+  margin-inline-end: 4px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--bt-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.chev:hover {
+  background: var(--bt-fill-hover);
+  color: var(--bt-ink);
+}
+.chev svg {
+  transition: transform 0.16s var(--bt-ease-out);
+}
+.chev[aria-expanded="true"] svg {
+  transform: rotate(90deg);
+}
+[dir="rtl"] .chev[aria-expanded="false"] svg {
+  transform: scaleX(-1);
+}
+.sub {
+  list-style: none;
+  margin: 2px 0 8px;
+  padding: 0;
+  margin-inline-start: 24px;
+  border-inline-start: 2px solid color-mix(in srgb, var(--tile-fg) 30%, transparent);
+}
+.subItem {
+  display: block;
+  padding: 5px 10px 5px 14px;
+  margin-inline-start: -2px;
+  border-inline-start: 2px solid transparent;
+  font-size: 13.5px;
+  color: var(--bt-muted);
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.subItem:hover {
+  color: var(--bt-ink);
+  background: var(--bt-surface);
+}
+.subItemActive,
+.subItemActive:hover {
+  color: var(--bt-ink);
+  font-weight: 650;
+  border-inline-start-color: var(--tile-fg);
+  background: var(--bt-surface);
+}
 .drawerHead,
 .backdrop {
   display: none;

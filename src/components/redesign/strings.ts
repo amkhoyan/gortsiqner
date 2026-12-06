@@ -18,6 +18,8 @@ type Dict = {
   themeAuto: string;
   sidebarShow: string;
   settings: string;
+  filterSection: string;
+  expandSection: (name: string) => string;
   sidebarHide: string;
   themeDark: string;
   themeLight: string;
@@ -109,6 +111,8 @@ const hy: Dict = {
   themeAuto: "Ըստ սարքի",
   sidebarShow: "Ցույց տալ կողային վահանակը",
   settings: "Կարգավորումներ",
+  filterSection: "Որոնել այս բաժնում…",
+  expandSection: (name) => `Ցույց տալ «${name}» բաժնի գործիքները`,
   sidebarHide: "Թաքցնել կողային վահանակը",
   themeDark: "Մուգ",
   themeLight: "Բաց",
@@ -242,6 +246,7 @@ const armglish: Dict = {
   spin: "Spin",
   invoiceCta: "Create invoice",
   settings: "Settings",
+  filterSection: "Search այս բաժնում…",
   sectionNames: { ...hy.sectionNames, ai: "AI", media: "Audio և video", dev: "Code" },
 };
 
@@ -254,6 +259,8 @@ const en: Dict = {
   themeAuto: "Device",
   sidebarShow: "Show sidebar",
   settings: "Settings",
+  filterSection: "Search this section…",
+  expandSection: (name) => `Show tools in ${name}`,
   sidebarHide: "Hide sidebar",
   themeDark: "Dark",
   themeLight: "Light",
@@ -360,6 +367,8 @@ const ru: Dict = {
   themeAuto: "Как на устройстве",
   sidebarShow: "Показать боковую панель",
   settings: "Настройки",
+  filterSection: "Поиск в этом разделе…",
+  expandSection: (name) => `Показать инструменты раздела «${name}»`,
   sidebarHide: "Скрыть боковую панель",
   themeDark: "Тёмная",
   themeLight: "Светлая",
@@ -456,6 +465,9 @@ const ru: Dict = {
     gym: "Спортзал",
   },
 };
+
+/** Armenian section names, for server-rendered page titles. */
+export const SECTION_NAMES_HY = hy.sectionNames;
 
 const DICTS: Record<string, Dict> = { hy, "hy-x-armglish": armglish, en, ru };
 

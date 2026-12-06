@@ -9,11 +9,11 @@
  * the same button opens it as a slide-over drawer.
  */
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { HistoryIcon, SettingsIcon, ShieldCheckIcon, StarIcon, XIcon } from "lucide-react";
+import { ChevronRightIcon, HistoryIcon, SettingsIcon, ShieldCheckIcon, StarIcon, XIcon } from "lucide-react";
 import { useFavoritesStore } from "@/store/favorites-store";
 import { useRecentToolsStore } from "@/store/recent-tools-store";
 import { useSidebarStore } from "@/store/sidebar-store";
@@ -55,9 +55,36 @@ export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
         .slice(0, 6) as { t: ToolEntry; at: number }[])
     : [];
 
-  // On the home page sections are anchors on this page; elsewhere they lead home.
-  const sectionHref = (key: string) =>
-    variant === "home" ? `#sec-${key}` : `${href("/")}#sec-${key}`;
+  // The section of the page being viewed opens in the list; others stay
+  // closed until clicked, so ~180 tools don't flood the sidebar.
+  const currentSection = current.startsWith("/category/")
+    ? current.slice("/category/".length)
+    : BY_HREF.get(current)?.section;
+  const [expanded, setExpanded] = useState<Set<string>>(
+    () => new Set(currentSection ? [currentSection] : [])
+  );
+  useEffect(() => {
+    if (currentSection)
+      setExpanded((prev) => (prev.has(currentSection) ? prev : new Set(prev).add(currentSection)));
+  }, [currentSection]);
+  const toggleSection = (key: string) =>
+    setExpanded((prev) => {
+      const next = new Set(prev);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+
+  // Bring the current tool into view inside the sidebar (not the page).
+  const navRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const nav = navRef.current;
+    const el = nav?.querySelector<HTMLElement>('[data-active="true"]');
+    if (!nav || !el) return;
+    const top = el.getBoundingClientRect().top - nav.getBoundingClientRect().top + nav.scrollTop;
+    if (top < nav.scrollTop || top > nav.scrollTop + nav.clientHeight - 40)
+      nav.scrollTop = top - nav.clientHeight / 3;
+  }, [current, mounted]);
 
   const toolItem = (t: ToolEntry, extra?: string) => {
     const Icon = t.icon;
@@ -91,6 +118,7 @@ export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
       )}
       <nav
         id="app-sidebar"
+        ref={navRef}
         className={s.side}
         aria-label={d.sections}
         data-open={!mounted || open ? "true" : "false"}
@@ -143,14 +171,57 @@ export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
         <div className={s.head}>{d.sections}</div>
         {SECTIONS.map((sec) => {
           const Icon = sec.icon;
+          const tools = sectionTools(sec.key);
+          const isOpen = expanded.has(sec.key);
+          const pageHref = `/category/${sec.key}`;
+          const onPage = current === pageHref;
+          const name = d.sectionNames[sec.key];
           return (
-            <a key={sec.key} href={sectionHref(sec.key)} className={s.item} style={tint(sec.key)}>
-              <span className={s.icon}>
-                <Icon size={15} aria-hidden />
-              </span>
-              <span className={s.grow}>{d.sectionNames[sec.key]}</span>
-              <span className={s.meta}>{sectionTools(sec.key).length}</span>
-            </a>
+            <div key={sec.key} className={s.group} style={tint(sec.key)}>
+              <div className={`${s.groupRow} ${onPage ? s.itemActive : ""}`}>
+                <Link
+                  href={href(pageHref)}
+                  className={s.groupLink}
+                  aria-current={onPage ? "page" : undefined}
+                >
+                  <span className={s.icon}>
+                    <Icon size={15} aria-hidden />
+                  </span>
+                  <span className={s.grow}>{name}</span>
+                  <span className={s.meta}>{tools.length}</span>
+                </Link>
+                <button
+                  type="button"
+                  className={s.chev}
+                  aria-expanded={isOpen}
+                  aria-controls={`side-sec-${sec.key}`}
+                  aria-label={d.expandSection(name)}
+                  title={d.expandSection(name)}
+                  onClick={() => toggleSection(sec.key)}
+                >
+                  <ChevronRightIcon size={15} aria-hidden />
+                </button>
+              </div>
+              {isOpen && (
+                <ul id={`side-sec-${sec.key}`} className={s.sub}>
+                  {tools.map((t) => {
+                    const active = t.href === current;
+                    return (
+                      <li key={t.href}>
+                        <Link
+                          href={href(t.href)}
+                          className={`${s.subItem} ${active ? s.subItemActive : ""}`}
+                          aria-current={active ? "page" : undefined}
+                          data-active={active ? "true" : undefined}
+                        >
+                          {tc(`tools.${t.slug}.name` as never) as string}
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </div>
           );
         })}
         <div className={s.rule} />

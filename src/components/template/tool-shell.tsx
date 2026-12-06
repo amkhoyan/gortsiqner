@@ -165,7 +165,7 @@ export function ToolShell({
         </Link>
         <ChevronRightIcon size={14} aria-hidden className={s.crumbSep} />
         <Link
-          href={href(`/#sec-${section}`)}
+          href={href(`/category/${section}`)}
           className={`${s.crumbLink} ${s.crumbCat}`}
           data-testid="tool-shell-crumb-cat"
         >
