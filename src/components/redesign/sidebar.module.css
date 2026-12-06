@@ -199,7 +199,10 @@
     bottom: 0;
     z-index: 60;
     width: min(300px, 86vw);
+    height: 100dvh;
     max-height: none;
+    align-self: auto;
+    overscroll-behavior: contain;
     padding: 12px 12px 24px;
     background: var(--bt-bg);
     border-inline-end: 1px solid var(--bt-line);
