@@ -19,6 +19,7 @@ import {
   ogAlternateLocales,
   type Locale,
 } from "./locales";
+import { INDEXABLE } from "@/lib/build-target";
 
 
 interface ToolStrings {
@@ -111,11 +112,11 @@ export async function generateLocalizedToolMetadata(
     title,
     description,
     robots: {
-      index: true,
-      follow: true,
+      index: INDEXABLE,
+      follow: INDEXABLE,
       googleBot: {
-        index: true,
-        follow: true,
+        index: INDEXABLE,
+        follow: INDEXABLE,
         "max-video-preview": -1,
         "max-image-preview": "large",
         "max-snippet": -1,

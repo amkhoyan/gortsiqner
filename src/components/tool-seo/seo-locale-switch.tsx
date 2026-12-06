@@ -5,9 +5,10 @@ import { useLocale } from "next-intl";
 
 import type { SeoData } from "@/lib/tool-seo-data";
 import { ToolSeoView } from "@/components/tool-seo/tool-seo-view";
+import { assetPath } from "@/lib/build-target";
 
 /** Where the static build writes per-locale SEO blocks (scripts/build-seo-data.ts). */
-const SEO_DATA_BASE = "/seo-data";
+const SEO_DATA_BASE = assetPath("/seo-data");
 
 type State =
   | { locale: string; status: "loading" }

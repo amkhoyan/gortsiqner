@@ -17,6 +17,7 @@
 // ──────────────────────────────────────────────────────────────────────────────
 
 import { cookies } from "next/headers";
+import { NO_COOKIES, STATIC_EXPORT } from "./build-target";
 import { defaultLocale, isLocale, type Locale } from "./locales";
 import { loadMessages } from "./messages";
 import type { ClusterId } from "./tool-clusters";
@@ -60,7 +61,7 @@ export async function getClusterChrome(locale: Locale): Promise<ClusterChrome> {
  * signal `src/app/layout.tsx` already uses to set `<html lang>`.
  */
 export async function getRequestLocale(): Promise<Locale> {
-  const cookieStore = await cookies();
+  const cookieStore = STATIC_EXPORT ? NO_COOKIES : await cookies();
   const value = cookieStore.get("browsery-locale")?.value;
   return isLocale(value) ? value : defaultLocale;
 }

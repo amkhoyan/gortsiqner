@@ -15,6 +15,7 @@ import {
   ogAlternateLocales,
 } from "@/lib/locales";
 import { loadMessages } from "@/lib/messages";
+import { INDEXABLE, NO_COOKIES, STAGE_LABEL, STATIC_EXPORT } from "@/lib/build-target";
 
 // Gortsikner type system, self-hosted variable fonts (SIL OFL, see
 // src/fonts/OFL-FONTS.txt): Bricolage Grotesque (Latin body), Noto Sans
@@ -120,11 +121,11 @@ export const metadata: Metadata = {
     images: ["/og-image.png"],
   },
   robots: {
-    index: true,
-    follow: true,
+    index: INDEXABLE,
+    follow: INDEXABLE,
     googleBot: {
-      index: true,
-      follow: true,
+      index: INDEXABLE,
+      follow: INDEXABLE,
       "max-video-preview": -1,
       "max-image-preview": "large",
       "max-snippet": -1,
@@ -180,7 +181,8 @@ export default async function RootLayout({
   // are correct for locale-prefixed URLs — which is what makes them indexable.
   // The cookie read stays as a fallback for any request that bypasses the
   // middleware matcher.
-  const headerList = await headers();
+  // The static export has no request: no headers, no cookies, default locale.
+  const headerList = STATIC_EXPORT ? new Headers() : await headers();
   const headerLocale = headerList.get(LOCALE_HEADER);
   const localePinned = headerList.get(LOCALE_SOURCE_HEADER) === "path";
 
@@ -188,7 +190,7 @@ export default async function RootLayout({
   if (isLocale(headerLocale)) {
     initialLocale = headerLocale;
   } else {
-    const localeCookie = (await cookies()).get(LOCALE_COOKIE)?.value;
+    const localeCookie = (STATIC_EXPORT ? NO_COOKIES : await cookies()).get(LOCALE_COOKIE)?.value;
     if (isLocale(localeCookie)) initialLocale = localeCookie;
   }
 
@@ -206,6 +208,12 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <body>
+        {STAGE_LABEL && (
+          // Visible ribbon so a staging build is never mistaken for production.
+          <div style={{ position: "fixed", bottom: 12, left: 12, zIndex: 9999, background: "#1a0b0b", color: "#ffc21a", font: "700 12px/1 ui-monospace,monospace", padding: "8px 12px", borderRadius: 999, letterSpacing: 1, pointerEvents: "none" }}>
+            {STAGE_LABEL}
+          </div>
+        )}
         <Providers
           initialLocale={initialLocale}
           initialMessages={initialMessages}

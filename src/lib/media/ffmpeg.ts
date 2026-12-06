@@ -4,6 +4,7 @@
  * Modeled on src/lib/hf-pipeline.ts.
  */
 import type { FFmpeg } from "@ffmpeg/ffmpeg";
+import { assetPath } from "@/lib/build-target";
 
 let instancePromise: Promise<FFmpeg> | null = null;
 
@@ -25,7 +26,7 @@ export function getFFmpeg(): Promise<FFmpeg> {
         const { FFmpeg } = await import("@ffmpeg/ffmpeg");
         const { toBlobURL } = await import("@ffmpeg/util");
         const ffmpeg = new FFmpeg();
-        const baseURL = "/ffmpeg";
+        const baseURL = assetPath("/ffmpeg");
         await ffmpeg.load({
           coreURL: await toBlobURL(
             `${baseURL}/ffmpeg-core.js`,

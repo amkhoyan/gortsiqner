@@ -1,0 +1,55 @@
+# Builds the static export (the variant that deploys to gortsiqner.xyz and
+# staging) on every push and pull request, so a change that breaks it fails
+# here instead of in the deploy. Uses the staging settings (noindex, ribbon)
+# with a sub-path so the base-path handling is exercised too; nothing is
+# published.
+name: Static export
+
+on:
+  push:
+  pull_request:
+    branches: [main, staging]
+  workflow_dispatch:
+
+concurrency:
+  group: static-export-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  static-export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+      # Same install as the deploy workflows: onnxruntime-node's postinstall
+      # can fail on CI runners and nothing in the static build needs it.
+      - run: bun install || true
+      - run: bun run copy-assets
+      - name: Static export
+        env:
+          OUT: ${{ github.workspace }}/site
+          BASE_PATH: /gortsiqner
+          CNAME: staging.gortsiqner.xyz
+          INDEXABLE: "0"
+          STAGE_LABEL: CI
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: scripts/static-export.sh
+      - name: Check the export
+        run: |
+          set -euo pipefail
+          test -f site/index.html
+          test -f site/404.html
+          test -f site/sitemap.xml
+          test -f site/robots.txt
+          tools=$(find site/tools -mindepth 2 -maxdepth 2 -name index.html | wc -l)
+          echo "tool pages: $tools"
+          test "$tools" -ge 50
+          # Asset URLs must carry the base path.
+          grep -q '/gortsiqner/_next/' site/index.html

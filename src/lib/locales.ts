@@ -9,6 +9,8 @@
  * hreflang, openGraph, cookie handling) derives from this registry too.
  */
 
+import { STATIC_EXPORT } from "./build-target";
+
 export type Dir = "ltr" | "rtl";
 
 export const LOCALES = [
@@ -209,7 +211,9 @@ export const LOCALE_COOKIE = "browsery-locale";
  */
 export function localePath(path: string, locale: Locale): string {
   const clean = path === "" ? "/" : path.startsWith("/") ? path : `/${path}`;
-  if (locale === defaultLocale) return clean;
+  // The static export builds default-locale pages only and switches language
+  // in place, so links never get a /<locale> prefix there.
+  if (locale === defaultLocale || STATIC_EXPORT) return clean;
   return clean === "/" ? `/${locale}` : `/${locale}${clean}`;
 }
 
@@ -240,6 +244,8 @@ export function splitLocalePath(pathname: string): { locale: Locale; path: strin
  */
 export function hreflangLanguages(path: string): Record<string, string> {
   const canonicalEn = `${SITE_URL}${localePath(path, defaultLocale)}`;
+  // Static export: only default-locale pages exist; alternates to /en/… would 404.
+  if (STATIC_EXPORT) return { "x-default": canonicalEn, [defaultLocale]: canonicalEn };
   return {
     "x-default": canonicalEn,
     ...Object.fromEntries(
@@ -250,5 +256,6 @@ export function hreflangLanguages(path: string): Record<string, string> {
 
 /** OpenGraph alternateLocale list — all locales except the primary one. */
 export function ogAlternateLocales(current: Locale = defaultLocale): string[] {
+  if (STATIC_EXPORT) return [];
   return LOCALES.filter((l) => l.code !== current).map((l) => l.ogLocale);
 }

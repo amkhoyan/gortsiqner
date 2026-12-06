@@ -3,6 +3,7 @@ import StructuredData from "@/components/StructuredData";
 import { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { findFirstTool } from "@/lib/search-utils";
+import { STATIC_EXPORT } from "@/lib/build-target";
 
 export const metadata: Metadata = {
   // Title/description/OG come from the root layout (Armenian); only the
@@ -19,8 +20,9 @@ interface HomeProps {
 }
 
 export default async function Home({ searchParams }: HomeProps) {
-  // Await the searchParams promise
-  const params = await searchParams;
+  // Request-time search params don't exist in the static export (reading
+  // them would make the page dynamic and fail the build).
+  const params: { search?: string } = STATIC_EXPORT ? {} : await searchParams;
 
   // Legacy ?search= deep links redirect to the best-matching tool; anything
   // that doesn't match falls through to the landing page.

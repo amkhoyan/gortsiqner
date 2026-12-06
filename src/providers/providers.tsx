@@ -6,6 +6,7 @@ import { MotionConfig } from "framer-motion";
 import { Analytics } from "@vercel/analytics/next";
 import { LanguageProvider } from "./language-provider";
 import { DynamicTitle } from "@/components/dynamic-title";
+import { STATIC_EXPORT } from "@/lib/build-target";
 import type { Locale } from "@/store/language-store";
 import type { Messages } from "next-intl";
 
@@ -41,7 +42,8 @@ export function Providers({
             AnimatePresence, etc.) on the user's reduced-motion preference. */}
         <MotionConfig reducedMotion="user">{children}</MotionConfig>
       </LanguageProvider>
-      <Analytics />
+      {/* Vercel Analytics posts to /_vercel/insights, which a static host doesn't serve. */}
+      {!STATIC_EXPORT && <Analytics />}
     </NextThemesProvider>
   );
 }

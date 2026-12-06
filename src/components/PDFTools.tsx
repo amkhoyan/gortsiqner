@@ -54,12 +54,13 @@ import { WatermarkPanel } from "@/components/pdf-workbench/WatermarkPanel";
 import { ExtractPanel } from "@/components/pdf-workbench/ExtractPanel";
 import { SignPanel } from "@/components/pdf-workbench/SignPanel";
 import * as pdfjsLib from "pdfjs-dist";
+import { assetPath } from "@/lib/build-target";
 
 // Initialize PDF.js worker for thumbnails. Another agent self-hosts the worker
 // from /public; we keep using GlobalWorkerOptions so whichever workerSrc is set
 // (CDN or self-hosted file) is honored. Only set a default if none exists.
 if (typeof window !== "undefined" && !pdfjsLib.GlobalWorkerOptions.workerSrc) {
-  pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+  pdfjsLib.GlobalWorkerOptions.workerSrc = assetPath("/pdf.worker.min.mjs");
 }
 
 interface PDFFile {

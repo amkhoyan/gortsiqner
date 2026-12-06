@@ -13,11 +13,12 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTranslations } from "next-intl";
+import { assetPath } from "@/lib/build-target";
 
 // Initialize PDF.js worker. Only set a default if another module (e.g. the
 // self-hosted worker setup) hasn't already configured workerSrc.
 if (typeof window !== "undefined" && !pdfjsLib.GlobalWorkerOptions.workerSrc) {
-  pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+  pdfjsLib.GlobalWorkerOptions.workerSrc = assetPath("/pdf.worker.min.mjs");
 }
 
 interface PDFPreviewProps {

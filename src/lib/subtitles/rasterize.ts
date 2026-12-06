@@ -17,8 +17,9 @@
 // canvas and `toBlob('image/png')`. The FIRST manualRender only triggers a
 // resize (no draw), so a warm-up call is required before the capture loop.
 import JASSUB from "jassub";
+import { assetPath } from "@/lib/build-target";
 
-const JASSUB_BASE = "/jassub";
+const JASSUB_BASE = assetPath("/jassub");
 
 // Yields until the next compositor frame. JASSUB's worker draws into the
 // OffscreenCanvas it took from `jassubCanvas` via WebGL, and that draw is

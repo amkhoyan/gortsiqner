@@ -29,6 +29,7 @@ import { loadImage, drawToCanvas } from "@/lib/image/canvas";
 // the main bundle — the runtime import stays the dynamic `await import(...)`
 // below.
 import type { Worker } from "tesseract.js";
+import { STATIC_EXPORT } from "@/lib/build-target";
 
 interface ImageInfo {
   url: string;
@@ -135,8 +136,11 @@ export default function ImageToText() {
       // public/tesseract/ by scripts/copy-tesseract.js. The language
       // traineddata still loads once from the official tessdata CDN.
       worker = await createWorker(language, 1, {
-        workerPath: "/tesseract/worker.min.js",
-        corePath: "/tesseract/",
+        // The static export doesn't ship public/tesseract (size); there the
+        // engine loads from tesseract.js's default CDN.
+        ...(STATIC_EXPORT
+          ? {}
+          : { workerPath: "/tesseract/worker.min.js", corePath: "/tesseract/" }),
         logger: (m: { status: string; progress: number }) => {
           if (m.status === "recognizing text") {
             const overall = ((currentPage - 1 + m.progress) / totalPages) * 100;
