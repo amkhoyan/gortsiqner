@@ -45,7 +45,6 @@ export function SectionPage({ sectionKey }: { sectionKey: string }) {
       matchesToolQuery(
         {
           name: tc(`tools.${t.slug}.name` as never) as string,
-          description: tc(`tools.${t.slug}.description` as never) as string,
           category: d.sectionNames[sec.key] ?? "",
           slug: t.slug,
           keywords: t.keywords,
