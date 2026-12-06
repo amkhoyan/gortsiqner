@@ -58,3 +58,13 @@ export function assetPath(path: string): string {
 export const NO_COOKIES = {
   get: (_name: string): { value: string } | undefined => undefined,
 };
+
+/**
+ * Whether the site has the feedback backend (functions/api/feedback.ts, a
+ * Cloudflare Pages Function with a D1 database). Only the stage build sets it;
+ * elsewhere the Feedback page opens a prefilled GitHub issue instead.
+ */
+export const FEEDBACK_ENABLED = process.env.NEXT_PUBLIC_FEEDBACK_ENABLED === "1";
+
+/** Cloudflare Turnstile site key for the feedback form; empty = no widget. */
+export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";

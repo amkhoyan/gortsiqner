@@ -1,0 +1,220 @@
+/* Feedback page and admin list. Same surfaces and type scale as Settings. */
+.page {
+  color: var(--bt-ink);
+  max-width: 760px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.wide {
+  max-width: 1180px;
+}
+.top {
+  margin-bottom: 20px;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin: 0 0 10px;
+}
+.intro {
+  margin: 0;
+  font-size: 16px;
+  color: var(--bt-muted);
+  max-width: 60ch;
+}
+.notice {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  border: 1px solid color-mix(in srgb, var(--bt-accent) 45%, transparent);
+  background: color-mix(in srgb, var(--bt-accent) 10%, var(--bt-surface));
+  border-radius: 14px;
+  font-size: 14.5px;
+}
+.notice p {
+  margin: 0;
+}
+.noticeIcon {
+  flex: none;
+  margin-top: 2px;
+  color: var(--bt-accent);
+}
+.card {
+  background: var(--bt-surface);
+  border: 1px solid var(--bt-line);
+  border-radius: 18px;
+  padding: 22px 24px;
+  display: grid;
+  gap: 20px;
+}
+.field {
+  display: grid;
+  gap: 8px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.label {
+  font-weight: 700;
+  font-size: 15px;
+  padding: 0;
+}
+.opt {
+  font-weight: 500;
+  color: var(--bt-muted);
+}
+.input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--bt-line);
+  border-radius: 10px;
+  background: var(--bt-bg);
+  color: var(--bt-ink);
+  font: inherit;
+}
+.input:focus-visible,
+.btn:focus-visible,
+.segBtn:focus-within {
+  outline: 2px solid var(--bt-accent);
+  outline-offset: 2px;
+}
+.textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+.seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.segBtn {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--bt-line);
+  border-radius: 10px;
+  background: var(--bt-bg);
+  font-weight: 650;
+  cursor: pointer;
+}
+.segBtn input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.segOn {
+  background: var(--bt-ink);
+  border-color: var(--bt-ink);
+  color: var(--bt-bg);
+}
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.captcha {
+  min-height: 65px;
+}
+.error {
+  margin: 0;
+  color: #c62828;
+  font-weight: 600;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--bt-line);
+  border-radius: 12px;
+  background: var(--bt-surface);
+  color: var(--bt-ink);
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.btnPrimary {
+  background: var(--bt-ink);
+  border-color: var(--bt-ink);
+  color: var(--bt-bg);
+}
+.thanks {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  padding: 32px 0;
+}
+.thanksIcon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--bt-accent) 18%, transparent);
+  color: var(--bt-accent);
+}
+
+/* Admin list */
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.toolbar .input {
+  width: auto;
+  flex: 1 1 260px;
+}
+.list {
+  display: grid;
+  gap: 12px;
+}
+.item {
+  background: var(--bt-surface);
+  border: 1px solid var(--bt-line);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 13px;
+  color: var(--bt-muted);
+  margin-bottom: 6px;
+}
+.tag {
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--bt-ink);
+}
+.msg {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
