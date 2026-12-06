@@ -164,17 +164,24 @@ describe("ModePicker", () => {
     }
   });
 
-  it("scrolls the active segment into view when the active option changes", () => {
+  it("scrolls only its own track (never the page) to keep the active segment in view", () => {
     const scrollIntoView = vi.fn();
     HTMLElement.prototype.scrollIntoView = scrollIntoView;
+    const restoreOffsets = stubOffsets([0, 100, 200], [100, 100, 100]);
+    try {
+      const { rerender } = render(
+        <ModePicker options={options} value="js" onChange={() => {}} aria-label="Output language" />
+      );
+      const group = screen.getByRole("group");
+      Object.defineProperty(group, "scrollWidth", { configurable: true, value: 300 });
+      Object.defineProperty(group, "clientWidth", { configurable: true, value: 150 });
 
-    const { rerender } = render(
-      <ModePicker options={options} value="js" onChange={() => {}} aria-label="Output language" />
-    );
-    scrollIntoView.mockClear();
-
-    rerender(<ModePicker options={options} value="go" onChange={() => {}} aria-label="Output language" />);
-    expect(scrollIntoView).toHaveBeenCalledWith(expect.objectContaining({ inline: "nearest", block: "nearest" }));
+      rerender(<ModePicker options={options} value="go" onChange={() => {}} aria-label="Output language" />);
+      expect(group.scrollLeft).toBe(150);
+      expect(scrollIntoView).not.toHaveBeenCalled();
+    } finally {
+      restoreOffsets();
+    }
   });
 
   it("renders correctly with a large option count (6, unit-converter-style) without dropping any", () => {
