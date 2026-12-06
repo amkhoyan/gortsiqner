@@ -675,7 +675,7 @@
       },
       "image-to-text": {
         "name": "Image to Text (OCR)",
-        "description": "Extract text from images for free with on-device OCR. Supports English, Spanish, French, German and Arabic. Runs entirely in your browser."
+        "description": "Extract text from images for free with on-device OCR. Supports Armenian, English, Russian, Spanish, French, German and Arabic. Runs entirely in your browser."
       },
       "text-to-speech": {
         "name": "Text to Speech",
@@ -4442,7 +4442,7 @@
       "outputPlaceholder": "Extracted text will appear here. You can edit it before copying.",
       "downloadTxt": "Download .txt",
       "clear": "Clear",
-      "privacyNote": "The OCR engine runs entirely on your device. The language model is downloaded once from the official tessdata source and cached — your image is never uploaded to any server.",
+      "privacyNote": "The OCR engine runs entirely on your device, and its language data is served from this site, not a third-party CDN. It downloads once and is cached — your image is never uploaded to any server.",
       "recognizeSuccess": "Text extracted successfully!",
       "recognizeFailed": "Failed to extract text. Please try another image.",
       "noTextFound": "No text was found in this image.",

@@ -29,7 +29,7 @@ import { loadImage, drawToCanvas } from "@/lib/image/canvas";
 // the main bundle — the runtime import stays the dynamic `await import(...)`
 // below.
 import type { Worker } from "tesseract.js";
-import { STATIC_EXPORT } from "@/lib/build-target";
+import { assetPath } from "@/lib/build-target";
 
 interface ImageInfo {
   url: string;
@@ -50,8 +50,12 @@ function applyPreprocessing(canvas: HTMLCanvasElement): HTMLCanvasElement {
   return binarize(deskew(canvas, skewDeg));
 }
 
+// Every language here must also be bundled by scripts/copy-tesseract.js
+// (public/tesseract/lang/<code>.traineddata.gz); nothing loads from a CDN.
 const languageOptions = [
   { value: "eng", label: "English" },
+  { value: "hye", label: "Հայերեն" },
+  { value: "rus", label: "Русский" },
   { value: "spa", label: "Español" },
   { value: "fra", label: "Français" },
   { value: "deu", label: "Deutsch" },
@@ -132,15 +136,14 @@ export default function ImageToText() {
     try {
       const { createWorker } = await import("tesseract.js");
 
-      // Self-hosted engine: the worker + core WASM are copied into
-      // public/tesseract/ by scripts/copy-tesseract.js. The language
-      // traineddata still loads once from the official tessdata CDN.
+      // Fully self-hosted: the worker, core WASM and language traineddata
+      // are copied into public/tesseract/ by scripts/copy-tesseract.js, so
+      // OCR makes no third-party requests. tesseract.js caches the language
+      // data in IndexedDB after the first use.
       worker = await createWorker(language, 1, {
-        // The static export doesn't ship public/tesseract (size); there the
-        // engine loads from tesseract.js's default CDN.
-        ...(STATIC_EXPORT
-          ? {}
-          : { workerPath: "/tesseract/worker.min.js", corePath: "/tesseract/" }),
+        workerPath: assetPath("/tesseract/worker.min.js"),
+        corePath: assetPath("/tesseract/"),
+        langPath: assetPath("/tesseract/lang"),
         logger: (m: { status: string; progress: number }) => {
           if (m.status === "recognizing text") {
             const overall = ((currentPage - 1 + m.progress) / totalPages) * 100;

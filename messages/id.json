@@ -667,7 +667,7 @@
       },
       "image-to-text": {
         "name": "Gambar ke Teks (OCR)",
-        "description": "Ekstrak teks dari gambar secara gratis dengan OCR di perangkat. Mendukung Inggris, Spanyol, Prancis, Jerman, dan Arab. Berjalan sepenuhnya di browser Anda."
+        "description": "Ekstrak teks dari gambar secara gratis dengan OCR di perangkat. Mendukung Armenia, Inggris, Rusia, Spanyol, Prancis, Jerman, dan Arab. Berjalan sepenuhnya di browser Anda."
       },
       "text-to-speech": {
         "name": "Teks ke Suara",
@@ -4398,7 +4398,7 @@
       "outputPlaceholder": "Teks yang diekstrak akan muncul di sini. Anda bisa mengeditnya sebelum menyalin.",
       "downloadTxt": "Unduh .txt",
       "clear": "Bersihkan",
-      "privacyNote": "Mesin OCR berjalan sepenuhnya di perangkat Anda. Model bahasa diunduh satu kali dari sumber tessdata resmi dan di-cache — gambar Anda tidak pernah diunggah ke server mana pun.",
+      "privacyNote": "Mesin OCR dan data bahasanya disajikan dari situs ini sendiri dan berjalan sepenuhnya di perangkat Anda. Data bahasa diunduh satu kali dan di-cache — gambar Anda tidak pernah diunggah ke server mana pun.",
       "recognizeSuccess": "Teks berhasil diekstrak!",
       "recognizeFailed": "Gagal mengekstrak teks. Silakan coba gambar lain.",
       "noTextFound": "Tidak ada teks ditemukan pada gambar ini.",

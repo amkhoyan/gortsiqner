@@ -7,7 +7,6 @@
 #   - no blog, middleware, redirects, llms.txt or per-tool OG images
 #   - no /alternatives or /collections (long-form English-only editorial;
 #     nothing else links to them)
-#   - the tesseract (OCR) engine loads from its default CDN instead of being bundled
 #   - pages are marked noindex (testing deploy)
 #
 # Usage: OUT=/path/to/out [BASE_PATH=/sub/path] [CNAME=example.com] [INDEXABLE=1] scripts/static-export.sh
@@ -47,7 +46,6 @@ SERVER_ONLY=(
   src/middleware.ts "src/app/[locale]" src/app/coffee src/app/gh src/app/x
   src/app/llms.txt src/app/llms-full.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts
   src/app/blog src/app/alternatives src/app/collections
-  public/tesseract
 )
 for p in "${SERVER_ONLY[@]}"; do
   if [ ! -e "$p" ]; then

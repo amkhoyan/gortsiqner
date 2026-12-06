@@ -667,7 +667,7 @@
       },
       "image-to-text": {
         "name": "图片转文字 (OCR)",
-        "description": "利用设备端OCR免费从图片中提取文字。支持英语、西班牙语、法语、德语及阿拉伯语。完全在浏览器中运行。"
+        "description": "利用设备端OCR免费从图片中提取文字。支持亚美尼亚语、英语、俄语、西班牙语、法语、德语及阿拉伯语。完全在浏览器中运行。"
       },
       "text-to-speech": {
         "name": "文字转语音",
@@ -4398,7 +4398,7 @@
       "outputPlaceholder": "提取的文字将显示在此处。复制前可以编辑。",
       "downloadTxt": "下载 .txt",
       "clear": "清空",
-      "privacyNote": "OCR 引擎完全在您的设备上运行。语言模型从官方 tessdata 源下载一次并缓存 — 您的图片永远不会上传到任何服务器。",
+      "privacyNote": "OCR 引擎及其语言数据均由本站直接提供，完全在您的设备上运行。语言数据只下载一次并缓存 — 您的图片永远不会上传到任何服务器。",
       "recognizeSuccess": "文字提取成功！",
       "recognizeFailed": "提取文字失败，请尝试其他图片。",
       "noTextFound": "在此图片中未找到文字。",

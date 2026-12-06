@@ -35,7 +35,8 @@ const MODEL_ASSET_SOURCES = [
   "@xenova/transformers",
   "@imgly/background-removal",
   "@diffusionstudio/vits-web",
-  "tesseract.js",
+  // tesseract.js is deliberately absent: Image to Text self-hosts the worker,
+  // core and language data (scripts/copy-tesseract.js), so it is on-device.
 ];
 
 /** Hosts we serve ourselves; not third-party network traffic. */

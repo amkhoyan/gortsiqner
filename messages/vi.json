@@ -671,7 +671,7 @@
       },
       "image-to-text": {
         "name": "Hình ảnh sang văn bản (OCR)",
-        "description": "Trích xuất văn bản từ hình ảnh miễn phí bằng OCR trên thiết bị. Hỗ trợ tiếng Anh, Tây Ban Nha, Pháp, Đức và Ả Rập. Chạy hoàn toàn trong trình duyệt."
+        "description": "Trích xuất văn bản từ hình ảnh miễn phí bằng OCR trên thiết bị. Hỗ trợ tiếng Armenia, Anh, Nga, Tây Ban Nha, Pháp, Đức và Ả Rập. Chạy hoàn toàn trong trình duyệt."
       },
       "text-to-speech": {
         "name": "Văn bản sang giọng nói",
@@ -4442,7 +4442,7 @@
       "outputPlaceholder": "Văn bản trích xuất sẽ hiện ở đây. Có thể chỉnh sửa trước khi sao chép.",
       "downloadTxt": "Tải .txt xuống",
       "clear": "Xoá",
-      "privacyNote": "Bộ máy OCR chạy hoàn toàn trên thiết bị. Mô hình ngôn ngữ được tải xuống một lần từ nguồn tessdata chính thức rồi lưu vào bộ nhớ đệm — hình ảnh không bao giờ được tải lên máy chủ nào.",
+      "privacyNote": "Bộ máy OCR và dữ liệu ngôn ngữ được tải từ chính trang này và chạy hoàn toàn trên thiết bị. Dữ liệu ngôn ngữ chỉ tải xuống một lần rồi lưu vào bộ nhớ đệm — hình ảnh không bao giờ được tải lên máy chủ nào.",
       "recognizeSuccess": "Đã trích xuất văn bản thành công",
       "recognizeFailed": "Không trích xuất được văn bản. Vui lòng thử hình ảnh khác.",
       "noTextFound": "Không tìm thấy văn bản nào trong hình ảnh này.",
