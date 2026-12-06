@@ -6210,6 +6210,8 @@
       "onDeviceBody": "كل أداة تعمل بالكامل داخل متصفحك. الصور والمستندات والنصوص التي تعالجها تُقرأ وتُحوَّل وتُنزَّل محليًا — لا شيء يُرفع إلى أي خادم، أبدًا. يمكنك التأكد بنفسك: افتح تبويب الشبكة في متصفحك أثناء استخدام أي أداة.",
       "analyticsHeading": "إحصاءات استخدام مجمّعة",
       "analyticsBody": "نستخدم Vercel Analytics لمعرفة أي الصفحات والأدوات أكثر استخدامًا. يُبلغ هذا النظام عن أرقام مجمّعة ومجهولة الهوية — عدد الزيارات وتقديرات الاستخدام — ولا يشمل أبدًا محتوى ما تعالجه، ولا أي شيء يمكن ربطه بك شخصيًا.",
+      "usageStatsHeading": "Tool usage counter (test version only)",
+      "usageStatsBody": "On the test version of this site (stage.gortsiqner.xyz) we count how many times each tool is opened, to see which tools are useful. Your browser sends only the tool's name; the server adds 1 to that tool's counter for the day. We store no IP address, no cookies, no device details and nothing you type or upload, so a count can't be traced back to anyone. Each tool counts once per browser tab session. If your browser sends Global Privacy Control or Do Not Track, nothing is sent at all.",
       "localStorageHeading": "تفضيلات محلية",
       "localStorageBody": "بعض الأدوات تتذكر إعداداتك — مثل المظهر أو قائمة حديثة — باستخدام التخزين المحلي في متصفحك. تبقى هذه البيانات على جهازك فقط ولا تُرسَل إلى أي مكان.",
       "openSourceHeading": "مفتوحة المصدر بالكامل",
