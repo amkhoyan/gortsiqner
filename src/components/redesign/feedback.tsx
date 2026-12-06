@@ -106,8 +106,10 @@ export function FeedbackPage() {
     }
 
     if (!FEEDBACK_ENABLED) {
-      const title = `[${kind}] ${toolName || "site"}: ${message.trim().split("\n")[0].slice(0, 70)}`;
-      const body = [message.trim(), "", tool ? `Tool: ${toolName} (/tools/${tool})` : "", contact ? `Contact: ${contact}` : ""]
+      const host = window.location.hostname;
+      const env = host === "gortsiqner.xyz" || host === "www.gortsiqner.xyz" ? "prod" : "dev";
+      const title = `[${env}] [${kind}] ${toolName || "site"}: ${message.trim().split("\n")[0].slice(0, 70)}`;
+      const body = [message.trim(), "", tool ? `Tool: ${toolName} (/tools/${tool})` : "", contact ? `Contact: ${contact}` : "", `Environment: ${env} (${host})`]
         .filter(Boolean)
         .join("\n");
       const url = `${SOURCE_URL}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;

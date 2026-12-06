@@ -6,6 +6,7 @@
  *
  *   POST /api/feedback  JSON {kind, tool?, message, contact?, page?, locale?, website?}
  *                       → 201 {ok:true}. `website` is a honeypot and must be empty.
+ *                       The server adds env (stage/prod/preview/dev) from the host.
  *   GET  /api/feedback  Authorization: Bearer <admin token> → latest 500 rows.
  *
  * Storage: D1 database `gortsiqner-feedback`, bound as FEEDBACK_DB (wrangler.toml);
@@ -35,6 +36,18 @@ interface Env {
   TURNSTILE_SECRET?: string;
 }
 type Ctx = { request: Request; env: Env };
+
+/**
+ * Which deployment a message came from, decided here from the request's host
+ * (never from the client), so it can't be spoofed by the form.
+ */
+function envOf(url: string): string {
+  const host = new URL(url).hostname;
+  if (host === "gortsiqner.xyz" || host === "www.gortsiqner.xyz") return "prod";
+  if (host === "stage.gortsiqner.xyz" || host === "gortsiqner-stage.pages.dev") return "stage";
+  if (host.endsWith(".gortsiqner-stage.pages.dev")) return "preview";
+  return "dev";
+}
 
 const KINDS = new Set(["bug", "idea", "other"]);
 const MAX_MESSAGE = 4000;
@@ -117,9 +130,10 @@ export async function onRequestPost({ request, env }: Ctx): Promise<Response> {
   if ((recent?.n ?? 0) >= PER_HOUR) return json({ ok: false, error: "rate_limited" }, 429);
 
   await env.FEEDBACK_DB.prepare(
-    "INSERT INTO feedback (kind, tool, message, contact, page, locale, user_agent, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
+    "INSERT INTO feedback (env, kind, tool, message, contact, page, locale, user_agent, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
   )
     .bind(
+      envOf(request.url),
       kind,
       clean(body.tool, MAX_SHORT),
       message,
@@ -141,7 +155,7 @@ export async function onRequestGet({ request, env }: Ctx): Promise<Response> {
     return json({ ok: false, error: "unauthorized" }, 401);
   }
   const { results } = await env.FEEDBACK_DB.prepare(
-    "SELECT id, created_at, kind, tool, message, contact, page, locale, user_agent, status FROM feedback ORDER BY id DESC LIMIT 500"
+    "SELECT id, created_at, env, kind, tool, message, contact, page, locale, user_agent, status FROM feedback ORDER BY id DESC LIMIT 500"
   ).all();
   return json({ ok: true, items: results });
 }

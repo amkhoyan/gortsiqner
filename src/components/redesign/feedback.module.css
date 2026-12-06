@@ -268,3 +268,19 @@
   border-radius: 5px;
   background: var(--bt-accent, var(--bt-ink));
 }
+
+/* Which deployment a message came from (stage / prod / preview / dev). */
+.env {
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--bt-line);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.envProd {
+  background: var(--bt-accent);
+  border-color: var(--bt-accent);
+  color: #16182b;
+}

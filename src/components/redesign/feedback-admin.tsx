@@ -15,6 +15,7 @@ import s from "./feedback.module.css";
 type Item = {
   id: number;
   created_at: string;
+  env?: string;
   kind: string;
   tool: string | null;
   message: string;
@@ -82,7 +83,7 @@ export function FeedbackAdmin() {
 
   const q = filter.trim().toLowerCase();
   const shown = (items ?? []).filter(
-    (i) => !q || [i.kind, i.tool, i.message, i.contact, i.locale].some((v) => v?.toLowerCase().includes(q))
+    (i) => !q || [i.env, i.kind, i.tool, i.message, i.contact, i.locale].some((v) => v?.toLowerCase().includes(q))
   );
 
   return (
@@ -170,6 +171,7 @@ export function FeedbackAdmin() {
           {shown.map((i) => (
             <article key={i.id} className={s.item}>
               <div className={s.meta}>
+                <span className={`${s.env} ${i.env === "prod" ? s.envProd : ""}`}>{i.env ?? "stage"}</span>
                 <span className={s.tag}>{i.kind}</span>
                 <span>#{i.id}</span>
                 <time dateTime={i.created_at}>{new Date(i.created_at).toLocaleString()}</time>
