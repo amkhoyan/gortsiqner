@@ -1,3 +1,4 @@
+import { assetPath } from "@/lib/build-target";
 export type Dict = { set: Set<string>; bySortedLetters: Map<string, string[]> };
 
 export const sortLetters = (w: string) => w.toLowerCase().split("").sort().join("");
@@ -116,7 +117,7 @@ export function wordleMatches(
 let inflight: Promise<Dict> | null = null;
 export function loadDictionary(): Promise<Dict> {
   if (inflight) return inflight;
-  inflight = fetch("/wordlist.txt")
+  inflight = fetch(assetPath("/wordlist.txt"))
     .then((r) => {
       if (!r.ok) throw new Error(`wordlist ${r.status}`);
       return r.text();

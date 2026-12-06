@@ -1,4 +1,5 @@
 import * as pdfjsLib from "pdfjs-dist";
+import { assetPath } from "@/lib/build-target";
 
 // Initialize the PDF.js worker exactly as PDFTools.tsx does: honor whatever
 // workerSrc another module may have already set (CDN or self-hosted), and only
@@ -9,7 +10,7 @@ import * as pdfjsLib from "pdfjs-dist";
 // this exact workerSrc guard rather than importing this file for its side
 // effect, matching how pdf-preview.tsx / PDFTools.tsx already do it too.
 if (typeof window !== "undefined" && !pdfjsLib.GlobalWorkerOptions.workerSrc) {
-  pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+  pdfjsLib.GlobalWorkerOptions.workerSrc = assetPath("/pdf.worker.min.mjs");
 }
 
 /**

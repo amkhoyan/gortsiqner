@@ -3,6 +3,7 @@
  * ScreenRecorder and VideoEditor — previously three divergent copies.
  */
 import GIF from "gif.js";
+import { assetPath } from "@/lib/build-target";
 
 export interface GifFrame {
   source: CanvasImageSource;
@@ -31,7 +32,7 @@ export function encodeGif(frames: GifFrame[], opts: GifOptions): Promise<Blob> {
     }
     const gif = new GIF({
       workers: 2,
-      workerScript: "/gif.worker.js",
+      workerScript: assetPath("/gif.worker.js"),
       width: opts.width,
       height: opts.height,
       quality: opts.quality ?? 10,

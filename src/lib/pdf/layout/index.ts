@@ -12,6 +12,7 @@ import { orderSegments } from "./reading-order";
 import { extractRules } from "./rules";
 import { detectRuledTable, detectBorderlessTable, type DetectedTable } from "./tables";
 import { classify, type DocBlock } from "./blocks";
+import { assetPath } from "@/lib/build-target";
 
 // Re-exported so callers (Task 10's PDF -> Word tool, tests) import every
 // public layout-engine type from this single module rather than reaching
@@ -150,7 +151,7 @@ async function loadPdfJs(): Promise<{
 
   const pdfjsLib = await import("pdfjs-dist");
   if (typeof window !== "undefined" && !pdfjsLib.GlobalWorkerOptions.workerSrc) {
-    pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+    pdfjsLib.GlobalWorkerOptions.workerSrc = assetPath("/pdf.worker.min.mjs");
   }
   return {
     getDocument: pdfjsLib.getDocument,

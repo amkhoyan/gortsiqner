@@ -8,8 +8,9 @@
 // worker has bare imports that don't load as a static module worker), and
 // the wasm + font are self-hosted under /jassub/ — NEVER a CDN.
 import JASSUB from "jassub";
+import { assetPath } from "@/lib/build-target";
 
-const JASSUB_BASE = "/jassub";
+const JASSUB_BASE = assetPath("/jassub");
 
 export interface JassubHandle {
   /** Re-feeds a new ASS script to the renderer (replaces the current track). */

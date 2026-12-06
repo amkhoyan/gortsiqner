@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
+/**
+ * Static export (scripts/static-export.sh sets NEXT_PUBLIC_STATIC_EXPORT=1):
+ * plain HTML for GitHub Pages. headers/redirects need a server, so they are
+ * left out; see src/lib/build-target.ts for the code-level switches.
+ */
+const STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+const serverOnly: Pick<NextConfig, "headers" | "redirects"> = {
   async headers() {
     return [
       {
@@ -38,10 +46,22 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+};
+
+const staticExport: NextConfig = {
+  output: "export",
+  ...(BASE_PATH ? { basePath: BASE_PATH } : {}),
+  trailingSlash: true,
+};
+
+const nextConfig: NextConfig = {
+  ...(STATIC_EXPORT ? staticExport : serverOnly),
   productionBrowserSourceMaps: false,
   compress: true,
   // Optimize images
   images: {
+    // No image optimizer without a server.
+    unoptimized: STATIC_EXPORT,
     formats: ["image/webp", "image/avif"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],

@@ -8,6 +8,7 @@ import {
   type Locale,
 } from "@/lib/locales";
 import { buildSeoData } from "@/lib/tool-seo-data";
+import { NO_COOKIES, STATIC_EXPORT } from "@/lib/build-target";
 import { JsonLdScript } from "@/components/JsonLdScript";
 import { SeoLocaleSwitch } from "@/components/tool-seo/seo-locale-switch";
 import { ToolSeoView } from "@/components/tool-seo/tool-seo-view";
@@ -21,9 +22,9 @@ import s from "@/components/layout/app-shell.module.css";
  * `/ru/...` URL whose cookie says otherwise.
  */
 async function getSeoLocale(): Promise<Locale> {
-  const fromHeader = (await headers()).get(LOCALE_HEADER);
+  const fromHeader = (STATIC_EXPORT ? new Headers() : await headers()).get(LOCALE_HEADER);
   if (isLocale(fromHeader)) return fromHeader;
-  const fromCookie = (await cookies()).get(LOCALE_COOKIE)?.value;
+  const fromCookie = (STATIC_EXPORT ? NO_COOKIES : await cookies()).get(LOCALE_COOKIE)?.value;
   return isLocale(fromCookie) ? fromCookie : defaultLocale;
 }
 

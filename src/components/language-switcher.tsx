@@ -8,7 +8,9 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { STATIC_EXPORT } from "@/lib/build-target";
+import { useSearchParamsSafe } from "@/lib/use-search-params-safe";
 import { useLanguageStore } from "@/store/language-store";
 import {
   LOCALES,
@@ -35,7 +37,7 @@ export function LanguageSwitcher({
   const t = useTranslations("LanguageSwitcher");
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
+  const searchParams = useSearchParamsSafe();
 
   /**
    * Switching language now changes the URL, not just client state — that is
@@ -86,7 +88,9 @@ export function LanguageSwitcher({
             onClick={() => {
               setLocale(code);
               playCue("toggle");
-              router.push(hrefFor(code));
+              // The static export has no locale-prefixed pages: the language
+              // switches in place on the same URL.
+              if (!STATIC_EXPORT) router.push(hrefFor(code));
             }}
             className={cn(locale === code && "font-semibold")}
           >

@@ -41,7 +41,8 @@ import {
   Sparkles,
   Check,
 } from "lucide-react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
+import { useSearchParamsSafe } from "@/lib/use-search-params-safe";
 import jsPDF from "jspdf";
 import {
   INVOICE_PRO_PAYMENT_LINK,
@@ -74,7 +75,7 @@ export default function InvoiceGenerator() {
   const [showManager, setShowManager] = useState(true); // Start with manager view
 
   const router = useRouter();
-  const searchParams = useSearchParams();
+  const searchParams = useSearchParamsSafe();
 
   const {
     currentInvoice,

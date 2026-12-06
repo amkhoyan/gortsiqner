@@ -4,6 +4,7 @@ import { getSeoOverride } from "./seo-overrides";
 import { hreflangLanguages, ogAlternateLocales, getLocaleConfig, defaultLocale } from "./locales";
 import { BRAND_NAME, SOURCE_URL } from "./brand";
 import hyMessages from "../../messages/hy.json";
+import { INDEXABLE } from "@/lib/build-target";
 
 /* Unprefixed routes serve the default locale (Armenian), so their metadata is
    Armenian too. English metadata lives on the /en/… routes (locale-metadata.ts),
@@ -59,11 +60,11 @@ export function generateToolMetadata(href: string): Metadata {
     creator: BRAND_NAME,
     publisher: BRAND_NAME,
     robots: {
-      index: true,
-      follow: true,
+      index: INDEXABLE,
+      follow: INDEXABLE,
       googleBot: {
-        index: true,
-        follow: true,
+        index: INDEXABLE,
+        follow: INDEXABLE,
         "max-video-preview": -1,
         "max-image-preview": "large",
         "max-snippet": -1,
@@ -121,11 +122,11 @@ export function generatePageMetadata(
     creator: BRAND_NAME,
     publisher: BRAND_NAME,
     robots: {
-      index: true,
-      follow: true,
+      index: INDEXABLE,
+      follow: INDEXABLE,
       googleBot: {
-        index: true,
-        follow: true,
+        index: INDEXABLE,
+        follow: INDEXABLE,
         "max-video-preview": -1,
         "max-image-preview": "large",
         "max-snippet": -1,

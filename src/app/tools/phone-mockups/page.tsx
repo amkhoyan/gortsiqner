@@ -3,6 +3,7 @@ import path from "path";
 import fs from "fs";
 import PhoneMockups from "@/components/PhoneMockups";
 import ToolSeoContent from "@/components/tool-seo/tool-seo-content";
+import { assetPath } from "@/lib/build-target";
 
 export const metadata = generateToolMetadata("/tools/phone-mockups");
 
@@ -127,7 +128,7 @@ async function loadGroups(): Promise<MockupGroup[]> {
     const parsed = parseFilename(file);
     return {
       ...parsed,
-      url: `/mockup_templates/${file}`,
+      url: assetPath(`/mockup_templates/${file}`),
     };
   });
 

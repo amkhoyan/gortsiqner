@@ -1,0 +1,51 @@
+/**
+ * Build-time switches for the static export (`scripts/static-export.sh`).
+ *
+ * The real app is server-rendered. The static export trades some features for
+ * zero-server hosting (GitHub Pages): no request-time headers/cookies, no
+ * locale-prefixed URLs, optional sub-path hosting. Code that differs between
+ * the two builds branches on the constants below instead of being patched by
+ * the export script, so a refactor can't silently break the deploy: the CI
+ * "Static export" workflow builds this variant on every push.
+ *
+ * Next inlines `process.env.NEXT_PUBLIC_*` at build time, so the branch that
+ * does not apply is removed from the bundle (and server-only calls such as
+ * `headers()` never run during the static prerender). Keep each read a direct
+ * `process.env.NEXT_PUBLIC_X` member access, or inlining stops working.
+ *
+ * Defaults describe the normal server build, so dev, tests and `bun run build`
+ * are unaffected.
+ */
+
+/** True only in the static export build. */
+export const STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+
+/** Sub-path the static site is served under ("" for a domain root). */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+/**
+ * Whether pages may be indexed. Always true for the server build; the static
+ * export is noindex unless built with INDEXABLE=1 (production is, staging not).
+ */
+export const INDEXABLE =
+  !STATIC_EXPORT || process.env.NEXT_PUBLIC_INDEXABLE === "1";
+
+/** Text for a fixed corner ribbon (e.g. "STAGING"); empty for none. */
+export const STAGE_LABEL = process.env.NEXT_PUBLIC_STAGE_LABEL ?? "";
+
+/**
+ * Prefix an absolute public-asset URL (`/pdf.worker.min.mjs`) with the base
+ * path. Next adds basePath to links and `_next` assets on its own, but not to
+ * plain strings handed to workers, `fetch` or third-party loaders.
+ */
+export function assetPath(path: string): string {
+  return `${BASE_PATH}${path}`;
+}
+
+/**
+ * A static stand-in for `cookies()` / `headers()` results: reads nothing.
+ * Request-time locale lookups fall back to the default locale.
+ */
+export const NO_COOKIES = {
+  get: (_name: string): { value: string } | undefined => undefined,
+};
