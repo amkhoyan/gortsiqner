@@ -45,6 +45,7 @@ const BACKUP_APP = "gortsiqner";
 /** localStorage keys that belong to a tool, by tool slug. */
 const KEY_TOOL: Record<string, string> = {
   bt_gym_workouts: "workout-tracker",
+  bt_career_resume: "resume-builder",
   "todo-storage": "todo",
   "expense-store": "expense-tracker",
   "invoice-storage": "invoice",

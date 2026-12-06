@@ -207,6 +207,7 @@ const hy: Dict = {
     play: "Ուսուցում և խաղեր",
     business: "Բիզնես",
     gym: "Մարզասրահ",
+    career: "Կարիերա",
   },
 };
 
@@ -355,6 +356,7 @@ const en: Dict = {
     play: "Learning & games",
     business: "Business",
     gym: "Gym",
+    career: "Career",
   },
 };
 
@@ -463,6 +465,7 @@ const ru: Dict = {
     play: "Обучение и игры",
     business: "Бизнес",
     gym: "Спортзал",
+    career: "Карьера",
   },
 };
 

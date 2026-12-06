@@ -269,6 +269,10 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 
 - **Workout Tracker**: Log gym workouts set by set, with a rest timer, personal records and progress charts, all stored in your browser.
 
+### 💼 Career
+
+- **Resume Builder**: Build a resume with live preview, three templates and PDF export that handles Armenian, Russian and English. Your data stays in your browser.
+
 ## 🛠️ Tech Stack
 
 - **Framework**: Next.js 15 with App Router

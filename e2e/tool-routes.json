@@ -738,5 +738,9 @@
   {
     "name": "Workout Tracker",
     "href": "/tools/workout-tracker"
+  },
+  {
+    "name": "Resume Builder",
+    "href": "/tools/resume-builder"
   }
 ]

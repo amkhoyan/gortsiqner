@@ -256,6 +256,8 @@ const HAS_OWN_H1 = new Set([
   "date-calculator",
   "statistics-calculator",
   "compound-interest",
+  // Career: Resume Builder ships directly on ToolShell.
+  "resume-builder",
   // TOTP Generator (#52) and Video to Audio (#53) ship directly on ToolShell
   // but were never listed here, so ToolTitle added a second <h1> and the e2e
   // smoke suite has failed on those two routes since July.

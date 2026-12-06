@@ -106,7 +106,8 @@
       "testsGames": "टेस्ट और गेम",
       "schoolLearning": "स्कूल और पढ़ाई",
       "business": "बिज़नेस",
-      "gym": "Gym"
+      "gym": "Gym",
+      "career": "Career"
     },
     "tools": {
       "bg-removal": {
@@ -829,6 +830,10 @@
         "name": "Workout Tracker",
         "description": "Log gym workouts set by set, with a rest timer, last-session hints, personal records and progress charts. Everything stays in your browser."
       },
+      "resume-builder": {
+        "name": "Resume Builder",
+        "description": "Build a resume with live preview, three templates and PDF export that handles Armenian, Russian and English. Your data stays in your browser."
+      },
       "amount-in-words": {
         "name": "Amount in Words",
         "description": "Write any amount in words in Armenian, Russian and English for invoices, contracts and payment orders. Supports AMD, USD, EUR and RUB with luma, cents or kopecks."
@@ -865,7 +870,8 @@
       "testsGames": "गेम",
       "schoolLearning": "स्कूल",
       "business": "बिज़नेस",
-      "gym": "Gym"
+      "gym": "Gym",
+      "career": "Career"
     }
   },
   "Tools": {
@@ -5455,6 +5461,84 @@
         "plank": "Plank",
         "crunch": "Crunch"
       }
+    },
+    "ResumeBuilder": {
+      "personal": "Personal details",
+      "photo": "Photo",
+      "addPhoto": "Add photo",
+      "removePhoto": "Remove photo",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "e.g. Anna Petrosyan",
+      "jobTitle": "Job title",
+      "jobTitlePlaceholder": "e.g. Frontend developer",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "locationPlaceholder": "e.g. Yerevan, Armenia",
+      "website": "Website or LinkedIn",
+      "summary": "Summary",
+      "summaryPlaceholder": "Two or three sentences about who you are and what you do best.",
+      "experience": "Experience",
+      "education": "Education",
+      "skills": "Skills",
+      "languages": "Languages",
+      "projects": "Projects",
+      "add": "Add",
+      "emptySection": "Nothing here yet. Press Add to create an entry.",
+      "newEntry": "New entry",
+      "role": "Position",
+      "company": "Company",
+      "start": "Start",
+      "end": "End",
+      "datePlaceholder": "e.g. 2021 or 03/2021",
+      "present": "Present",
+      "currentJob": "I work here now",
+      "description": "Description",
+      "descriptionPlaceholder": "Start a line with - to make it a bullet point.",
+      "degree": "Degree or field",
+      "school": "School or university",
+      "skillPlaceholder": "Type a skill and press Enter. Separate several with commas.",
+      "language": "Language",
+      "level": "Level",
+      "levelPlaceholder": "e.g. Fluent",
+      "projectName": "Project name",
+      "link": "Link",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "remove": "Remove",
+      "dataTitle": "Your data",
+      "storageNote": "Your resume is saved only in this browser. Export a backup to move it to another device or keep a copy.",
+      "exportBackup": "Export backup (JSON)",
+      "importBackup": "Import backup",
+      "loadSample": "Load example",
+      "clearAll": "Clear all",
+      "confirmSample": "Replace your resume with the example? Your current text will be lost.",
+      "confirmClear": "Clear the whole resume? This can't be undone.",
+      "imported": "Resume imported.",
+      "importFailed": "Couldn't read that file. Pick a JSON backup exported from this tool.",
+      "photoFailed": "Couldn't open that image.",
+      "saveFailed": "Couldn't save in this browser. The storage may be full.",
+      "pdfFailed": "Couldn't create the PDF. Please try again.",
+      "fontFailed": "Couldn't load the PDF font. Check your connection and reload the page.",
+      "preparing": "Preparing preview…",
+      "pageLabel": "Resume preview, page {page} of {total}",
+      "template": "Template",
+      "templates": {
+        "classic": "Classic",
+        "modern": "Modern",
+        "minimal": "Minimal"
+      },
+      "accent": "Accent colour",
+      "resumeLanguage": "Resume language",
+      "langs": {
+        "hy": "Հայերեն",
+        "en": "English",
+        "ru": "Русский"
+      },
+      "downloadPdf": "Download PDF",
+      "view": "View",
+      "edit": "Edit",
+      "preview": "Preview"
     },
     "AmountInWords": {
       "amount": "Amount",
