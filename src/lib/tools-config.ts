@@ -111,6 +111,10 @@ import {
   PrinterIcon,
   Music4Icon,
   DumbbellIcon,
+  CalendarRangeIcon,
+  PiggyBankIcon,
+  SigmaIcon,
+  SpellCheckIcon,
 } from "lucide-react";
 
 export interface Tool {
@@ -1008,6 +1012,16 @@ export const tools: ToolCategory[] = [
         description:
           "Find every anagram of a set of letters. Optionally include shorter sub-anagrams, grouped by word length.",
       },
+      {
+        name: "Armenian Transliterator",
+        href: "/tools/armenian-transliterator",
+        icon: LanguagesIcon,
+        available: true,
+        order: 22,
+        creationDate: "2026-12-06",
+        description:
+          "Convert Armenian text to Latin letters (everyday spelling or ISO 9985) and turn chat-style Latin like \"barev\" back into Armenian script.",
+      },
     ],
   },
   {
@@ -1294,6 +1308,26 @@ export const tools: ToolCategory[] = [
         description:
           "Convert numbers to Roman numerals and Roman numerals back to numbers. Supports values from 1 to 3999 with a step-by-step breakdown and reference table.",
       },
+      {
+        name: "Statistics Calculator",
+        href: "/tools/statistics-calculator",
+        icon: SigmaIcon,
+        available: true,
+        order: 15,
+        creationDate: "2026-12-06",
+        description:
+          "Paste a list of numbers to get the mean, median, mode, standard deviation, quartiles, percentiles, outliers and a histogram.",
+      },
+      {
+        name: "Compound Interest Calculator",
+        href: "/tools/compound-interest",
+        icon: PiggyBankIcon,
+        available: true,
+        order: 16,
+        creationDate: "2026-12-06",
+        description:
+          "See how a deposit or savings plan grows with compound interest, monthly top-ups and tax on interest, with a year-by-year table and chart.",
+      },
     ],
   },
   {
@@ -1400,6 +1434,16 @@ export const tools: ToolCategory[] = [
         creationDate: "2026-04-14",
         description:
           "Prevent your laptop or phone from sleeping. Choose a duration — 15 minutes, an hour, all day — or stay awake indefinitely. Uses the Screen Wake Lock API, works on Mac, Windows, Linux, iOS and Android. No install, no accounts.",
+      },
+      {
+        name: "Date Calculator",
+        href: "/tools/date-calculator",
+        icon: CalendarRangeIcon,
+        available: true,
+        order: 21,
+        creationDate: "2026-12-06",
+        description:
+          "Count the days, weeks and working days between two dates, or add and subtract days, months and working days. Armenian public holidays are built in.",
       },
     ],
   },
@@ -2080,6 +2124,16 @@ export const tools: ToolCategory[] = [
         creationDate: "2025-09-11",
         description:
           "Track your expenses with detailed categorization, budget management, and comprehensive reports. Visualize spending patterns with interactive charts and export data for analysis.",
+      },
+      {
+        name: "Amount in Words",
+        href: "/tools/amount-in-words",
+        icon: SpellCheckIcon,
+        available: true,
+        order: 3,
+        creationDate: "2026-12-06",
+        description:
+          "Write any amount in words in Armenian, Russian and English for invoices, contracts and payment orders. Supports AMD, USD, EUR and RUB with luma, cents or kopecks.",
       },
     ],
   },

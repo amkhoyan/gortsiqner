@@ -250,6 +250,12 @@ const HAS_OWN_H1 = new Set([
   "subtitle-cinema-player",
   // Gym: Workout Tracker ships directly on ToolShell.
   "workout-tracker",
+  // Five tools from the Jellykit research pass ship directly on ToolShell.
+  "amount-in-words",
+  "armenian-transliterator",
+  "date-calculator",
+  "statistics-calculator",
+  "compound-interest",
   // TOTP Generator (#52) and Video to Audio (#53) ship directly on ToolShell
   // but were never listed here, so ToolTitle added a second <h1> and the e2e
   // smoke suite has failed on those two routes since July.

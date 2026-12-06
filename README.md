@@ -153,6 +153,7 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **Word Unscrambler**: Unscramble letters into valid words. Filter by minimum length or a required letter, and browse matches grouped by word length.
 - **Wordle Solver**: Solve Wordle puzzles fast. Mark each tile gray, yellow, or green and instantly see every valid candidate word.
 - **Anagram Solver**: Find every anagram of a set of letters. Optionally include shorter sub-anagrams, grouped by word length.
+- **Armenian Transliterator**: Convert Armenian to Latin letters (everyday spelling or ISO 9985) and chat-style Latin back to Armenian script.
 
 ### 📊 Data Tools
 
@@ -186,6 +187,8 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **BMI Calculator**: Calculate Body Mass Index (BMI) in metric or imperial units.
 - **Tip Calculator**: Calculate tips and split bills between multiple people.
 - **Roman Numeral Converter**: Convert numbers to Roman numerals and Roman numerals back to numbers.
+- **Statistics Calculator**: Mean, median, mode, standard deviation, quartiles, percentiles, outliers and a histogram for any list of numbers.
+- **Compound Interest Calculator**: Deposit and savings growth with top-ups, compounding frequency and tax on interest, with a yearly table.
 
 ### ⚡ Productivity Tools
 
@@ -199,6 +202,7 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **Random Picker**: Generate random numbers, roll dice, flip a coin, or pick a random winner from a list.
 - **Mind Map Maker**: Create interactive mind maps in your browser.
 - **Signature Maker**: Create an online signature: draw it freehand with adjustable pen color and thickness, or type your name in a handwriting font.
+- **Date Calculator**: Days, weeks and working days between dates, or add days, months and working days, with Armenian public holidays.
 
 ### 🧑‍💻 Developer Tools
 
@@ -259,6 +263,7 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 
 - **Invoice Generator**: Create professional invoices with customizable templates, automatic tax calculations, and PDF export.
 - **Expense Tracker**: Track your expenses with detailed categorization, budget management, and comprehensive reports.
+- **Amount in Words**: Write amounts in words in Armenian, Russian and English for invoices and contracts (AMD, USD, EUR, RUB).
 
 ### 🏋️ Gym
 

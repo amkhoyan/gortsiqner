@@ -316,6 +316,10 @@
     "href": "/tools/anagram-solver"
   },
   {
+    "name": "Armenian Transliterator",
+    "href": "/tools/armenian-transliterator"
+  },
+  {
     "name": "JSON to CSV",
     "href": "/tools/json-csv"
   },
@@ -424,6 +428,14 @@
     "href": "/tools/roman-numeral"
   },
   {
+    "name": "Statistics Calculator",
+    "href": "/tools/statistics-calculator"
+  },
+  {
+    "name": "Compound Interest Calculator",
+    "href": "/tools/compound-interest"
+  },
+  {
     "name": "Mind Map Maker",
     "href": "/tools/mind-map"
   },
@@ -462,6 +474,10 @@
   {
     "name": "Keep Awake",
     "href": "/tools/keep-awake"
+  },
+  {
+    "name": "Date Calculator",
+    "href": "/tools/date-calculator"
   },
   {
     "name": "UUID Generator",
@@ -714,6 +730,10 @@
   {
     "name": "Expense Tracker",
     "href": "/tools/expense-tracker"
+  },
+  {
+    "name": "Amount in Words",
+    "href": "/tools/amount-in-words"
   },
   {
     "name": "Workout Tracker",
