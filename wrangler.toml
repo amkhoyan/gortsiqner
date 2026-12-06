@@ -1,0 +1,17 @@
+# Cloudflare Pages config for the stage project (gortsiqner-stage).
+# Only used by `wrangler pages deploy` in .github/workflows/deploy-stage.yml;
+# production (GitHub Pages) ignores it. See STAGE.md, "Feedback".
+name = "gortsiqner-stage"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "FEEDBACK_DB"
+database_name = "gortsiqner-feedback"
+database_id = "b682cba3-1926-492f-96ed-886cb6af63a2"
+
+[vars]
+# SHA-256 of the admin token for GET /api/feedback and /feedback/admin.
+# Safe to publish; the token itself is not in the repo. To rotate:
+#   printf %s "NEW_TOKEN" | shasum -a 256
+ADMIN_TOKEN_SHA256 = "4f47ba21b49173cf7b03e2995a3166b91e7fdef6f48f9a13064635e86ec47f92"

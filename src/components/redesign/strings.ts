@@ -45,6 +45,8 @@ type Dict = {
   inFavorites: string;
   addToFavorites: string;
   share: string;
+  feedback: string;
+  reportProblem: string;
   copied: string;
   home: string;
   nextStep: string;
@@ -138,6 +140,8 @@ const hy: Dict = {
   inFavorites: "Ընտրյալներում",
   addToFavorites: "Ընտրյալներին",
   share: "Պատճենել հղումը",
+  feedback: "Կարծիք",
+  reportProblem: "Հայտնել խնդրի մասին",
   copied: "Հղումը պատճենված է",
   home: "Գլխավոր",
   nextStep: "Հաջորդ քայլը",
@@ -230,6 +234,8 @@ const armglish: Dict = {
   inFavorites: "Favorites-ում",
   addToFavorites: "Favorite",
   share: "Copy link",
+  feedback: "Feedback",
+  reportProblem: "Report անել problem-ը",
   copied: "Link-ը copy եղավ",
   dropImages: "Drag արեք նկարներն այստեղ",
   chooseFiles: "choose files",
@@ -287,6 +293,8 @@ const en: Dict = {
   inFavorites: "In favorites",
   addToFavorites: "Favorite",
   share: "Copy link",
+  feedback: "Feedback",
+  reportProblem: "Report a problem",
   copied: "Link copied",
   home: "Home",
   nextStep: "Next step",
@@ -396,6 +404,8 @@ const ru: Dict = {
   inFavorites: "В избранном",
   addToFavorites: "В избранное",
   share: "Скопировать ссылку",
+  feedback: "Обратная связь",
+  reportProblem: "Сообщить о проблеме",
   copied: "Ссылка скопирована",
   home: "Главная",
   nextStep: "Следующий шаг",

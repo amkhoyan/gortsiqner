@@ -13,7 +13,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { ChevronRightIcon, HistoryIcon, SettingsIcon, ShieldCheckIcon, StarIcon, XIcon } from "lucide-react";
+import { ChevronRightIcon, HistoryIcon, MessageSquareIcon, SettingsIcon, ShieldCheckIcon, StarIcon, XIcon } from "lucide-react";
 import { useFavoritesStore } from "@/store/favorites-store";
 import { useRecentToolsStore } from "@/store/recent-tools-store";
 import { useSidebarStore } from "@/store/sidebar-store";
@@ -236,6 +236,14 @@ export function AppSidebar({ variant }: { variant: "home" | "tool" }) {
         >
           <SettingsIcon size={18} aria-hidden />
           <span className={s.grow}>{d.settings}</span>
+        </Link>
+        <Link
+          href={href("/feedback")}
+          className={`${s.link} ${current === "/feedback" ? s.itemActive : ""}`}
+          aria-current={current === "/feedback" ? "page" : undefined}
+        >
+          <MessageSquareIcon size={18} aria-hidden />
+          <span className={s.grow}>{d.feedback}</span>
         </Link>
         <div className={s.privacy}>
           <ShieldCheckIcon size={18} aria-hidden className={s.privacyIcon} />

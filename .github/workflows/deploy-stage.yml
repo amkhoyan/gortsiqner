@@ -11,13 +11,15 @@ name: Deploy stage
 on:
   push:
     branches: [stage]
+  # Run by hand on any other branch to get a Cloudflare preview at
+  # <branch>.gortsiqner-stage.pages.dev (same D1 database as stage).
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: stage
+  group: stage-${{ github.ref_name }}
   cancel-in-progress: true
 
 env:
@@ -64,6 +66,8 @@ jobs:
           CNAME: stage.gortsiqner.xyz
           INDEXABLE: "0"
           STAGE_LABEL: STAGE
+          # Feedback form posts to functions/api/feedback.ts (Pages Function + D1).
+          NEXT_PUBLIC_FEEDBACK_ENABLED: "1"
           FFMPEG_BASE_URL: https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd
           NODE_OPTIONS: --max-old-space-size=6144
         run: |
@@ -83,5 +87,5 @@ jobs:
           # `wrangler pages project create gortsiqner-stage --production-branch=stage --force`;
           # without --force new wrangler turns Pages projects into Workers, which
           # can't use a custom domain whose DNS is outside Cloudflare).
-          npx --yes wrangler@4 pages deploy site --project-name="$CF_PROJECT" --branch=stage \
+          npx --yes wrangler@4 pages deploy site --project-name="$CF_PROJECT" --branch="$GITHUB_REF_NAME" \
             --commit-hash="$GITHUB_SHA" --commit-message="stage ${GITHUB_SHA::7}" --commit-dirty=true

@@ -35,7 +35,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { ChevronRightIcon, LinkIcon, StarIcon } from "lucide-react";
+import { ChevronRightIcon, LinkIcon, MessageSquareWarningIcon, StarIcon } from "lucide-react";
 import { tools, getRelatedTools } from "@/lib/tools-config";
 import { useFavoritesStore } from "@/store/favorites-store";
 import { useLocaleHref } from "@/lib/use-locale-href";
@@ -193,6 +193,14 @@ export function ToolShell({
         <div className={s.actions}>
           <FavoriteButton href={toolHref} />
           <ShareButton />
+          <Link
+            href={href(`/feedback?kind=bug&tool=${encodeURIComponent(slug)}`)}
+            className={s.actBtn}
+            data-testid="tool-shell-report"
+          >
+            <MessageSquareWarningIcon size={16} aria-hidden className={s.actIcon} />
+            {d.reportProblem}
+          </Link>
         </div>
       </div>
 
