@@ -243,6 +243,7 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **SVG Blob Generator**: Generate random organic blob shapes and smooth SVG wave dividers.
 - **Code Screenshot**: Turn code into beautiful, shareable images.
 - **OG Image Generator**: Generate 1200x630 Open Graph and social-share images on a canvas.
+- **Carousel Maker**: Make Instagram carousels (1080×1350 or 1080×1080) with one style across slides, templates, photos, Armenian fonts and seamless panoramas; download PNGs or a ZIP.
 - **Image Color Picker**: Pick any color from an image.
 - **Color Blindness Simulator**: Simulate how images appear to people with different types of color blindness: deuteranopia, protanopia, tritanopia, and achromatopsia.
 

@@ -1,0 +1,10 @@
+Fonts in this folder are subsets served by Google Fonts and are used by the
+Carousel Maker to draw slides on a canvas, so exported PNGs keep Armenian text.
+
+- NotoSansArmenian-*.woff2, NotoSerifArmenian-*.woff2: Copyright 2022 The Noto
+  Project Authors (https://github.com/notofonts/armenian).
+- Unbounded-*.woff2: Copyright 2022 The Unbounded Project Authors
+  (https://github.com/googlefonts/unbounded).
+
+All licensed under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org).

@@ -853,6 +853,10 @@
       "compound-interest": {
         "name": "Compound Interest Calculator",
         "description": "See how a deposit or savings plan grows with compound interest, monthly top-ups and tax on interest, with a year-by-year table and chart."
+      },
+      "carousel-maker": {
+        "name": "Carousel Maker",
+        "description": "Make Instagram carousels: several slides in one consistent style, with templates, photos and Armenian fonts, plus seamless panoramas. Download each slide as PNG or all of them as a ZIP."
       }
     },
     "categoriesShort": {
@@ -5715,6 +5719,106 @@
       "taxCol": "Tax",
       "balance": "Balance",
       "disclaimer": "An estimate for planning. Banks may round, count days or tax interest differently, so check the exact terms of your deposit."
+    },
+    "CarouselMaker": {
+      "format": "Size",
+      "formats": {
+        "portrait": "Portrait 4:5 · 1080×1350",
+        "square": "Square 1:1 · 1080×1080"
+      },
+      "slideN": "Slide {n}",
+      "addSlide": "Add slide",
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "moveLeft": "Move left",
+      "moveRight": "Move right",
+      "maxSlides": "Instagram allows up to 20 slides in one post.",
+      "layout": "Layout",
+      "layouts": {
+        "cover": "Cover",
+        "text": "Text",
+        "list": "List",
+        "quote": "Quote",
+        "photo": "Photo with caption",
+        "cta": "Call to action"
+      },
+      "kicker": "Small label",
+      "title": "Title",
+      "body": "Text",
+      "quoteText": "Quote",
+      "author": "Author",
+      "listHint": "One item per line.",
+      "accentHint": "Wrap words in *asterisks* to colour them with the accent colour.",
+      "image": "Image",
+      "addImage": "Add image",
+      "replaceImage": "Replace",
+      "removeImage": "Remove",
+      "imageFailed": "This image could not be opened.",
+      "overlay": "Darken image",
+      "slideBg": "Slide background",
+      "customBg": "Own colour for this slide",
+      "design": "Design",
+      "designHint": "Applies to every slide, so the whole carousel looks consistent.",
+      "templates": "Templates",
+      "templateNames": {
+        "ink": "Ink",
+        "paper": "Paper",
+        "apricot": "Apricot",
+        "ocean": "Ocean",
+        "mint": "Mint",
+        "plum": "Plum"
+      },
+      "background": "Background",
+      "solid": "Solid",
+      "gradient": "Gradient",
+      "color1": "Colour",
+      "color2": "Second colour",
+      "textColor": "Text",
+      "accent": "Accent",
+      "font": "Font",
+      "fonts": {
+        "display": "Bold display",
+        "sans": "Clean sans",
+        "serif": "Classic serif"
+      },
+      "align": "Alignment",
+      "left": "Left",
+      "centerAlign": "Centre",
+      "textSize": "Text size",
+      "deck": "Details",
+      "handle": "Your handle",
+      "showHandle": "Show handle",
+      "showNumbers": "Show slide numbers",
+      "showArrow": "Show swipe arrow",
+      "showProgress": "Show progress bar",
+      "panorama": "Seamless background",
+      "panoramaHint": "One wide photo stretched across all slides, so it continues as people swipe. To simply split a panorama, clear the text on every slide.",
+      "addPanorama": "Add wide image",
+      "downloadSlide": "Download this slide (PNG)",
+      "downloadAll": "Download all (ZIP)",
+      "exporting": "Preparing…",
+      "exported": "Downloaded {count} slides.",
+      "exportFailed": "Could not create the images.",
+      "example": "Load example",
+      "exampleLoaded": "Example loaded.",
+      "clearAll": "Start blank",
+      "cleared": "Started a blank carousel.",
+      "undo": "Undo",
+      "savedNote": "Text and design are saved in this browser. Images stay in this tab only.",
+      "fontsLoading": "Loading fonts…",
+      "sample": {
+        "kicker": "Guide",
+        "title": "5 tips for *better* carousels",
+        "subtitle": "Swipe to see them all",
+        "tipTitle": "Open with a hook",
+        "tipBody": "The first slide decides whether people swipe. Promise a clear benefit and keep the title short.",
+        "listTitle": "Keep every slide simple",
+        "listBody": "One idea per slide\nLarge, readable text\nThe same colours and fonts throughout",
+        "quote": "Good design is as little design as possible.",
+        "quoteAuthor": "Dieter Rams",
+        "ctaTitle": "Found this *useful*?",
+        "ctaBody": "Save it and send it to a friend."
+      }
     }
   },
   "Blog": {

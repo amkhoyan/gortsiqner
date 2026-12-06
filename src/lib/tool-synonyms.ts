@@ -73,6 +73,7 @@ export const TOOL_SYNONYMS: Record<string, string[]> = {
   "exif-remover": ["strip photo metadata", "remove gps location from photo", "clean exif data", "remove hidden photo info"],
   "screenshot-beautifier": ["add browser frame to screenshot", "pretty screenshot generator", "screenshot with background", "make screenshot look nice"],
   "meme-generator": ["make a meme", "add text to image meme style", "meme maker online"],
+  "carousel-maker": ["instagram carousel", "carousel post maker", "swipe post", "panorama split", "կարուսել", "инстаграм карусель"],
   "bg-removal": ["remove background from image", "transparent png", "cut out background", "background eraser", "make background transparent"],
   "phone-mockups": ["put screenshot in phone frame", "device mockup generator", "iphone screenshot frame"],
   "image-compression": ["reduce photo file size", "compress jpg or png", "shrink image size", "make photo smaller for upload"],
