@@ -363,6 +363,7 @@ const en: Record<ClusterId, ClusterProse> = {
       "screenshot-beautifier": "Put a screenshot on a padded gradient background with rounded corners and a shadow.",
       "phone-mockups": "Drop a screenshot into a device frame, with the screen area detected from the frame's own pixels.",
       "photo-collage": "Lay several images out in a grid with configurable gaps and corner radius.",
+      "gif-collage": "Animate several photos in a grid (rotating, popping in, pulsing or shuffling) and export a GIF.",
       "meme-generator": "Impact, outlined, draggable, word-wrapped.",
       "ascii-art": "Convert an image to text art across four character ramps, exported as text or as an image.",
     },

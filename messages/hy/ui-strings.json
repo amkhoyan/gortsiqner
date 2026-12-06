@@ -1503,7 +1503,7 @@
    "loanDetails": "Վարկի մանրամասներ",
    "loanAmount": "Վարկի գումար",
    "annualInterestRate": "Տարեկան տոկոսադրույք (%)",
-   "loanTerm": "Վարկի ժամկետ (ամիս)",
+   "loanTerm": "Վարկի ժամկետ",
    "monthlyPayment": "Ամսական վճար",
    "totalPayment": "Ընդհանուր վճար",
    "totalInterest": "Ընդհանուր տոկոսներ",

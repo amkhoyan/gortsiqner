@@ -256,6 +256,8 @@ const HAS_OWN_H1 = new Set([
   "date-calculator",
   "statistics-calculator",
   "compound-interest",
+  // GIF Collage (friend feedback, 2026-12) ships directly on ToolShell.
+  "gif-collage",
   // Career: Resume Builder ships directly on ToolShell.
   "resume-builder",
   // Design: Carousel Maker ships directly on ToolShell.

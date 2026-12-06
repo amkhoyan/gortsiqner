@@ -857,6 +857,10 @@
       "carousel-maker": {
         "name": "Carousel Maker",
         "description": "Make Instagram carousels: several slides in one consistent style, with templates, photos and Armenian fonts, plus seamless panoramas. Download each slide as PNG or all of them as a ZIP."
+      },
+      "gif-collage": {
+        "name": "GIF Collage",
+        "description": "Turn several photos into an animated GIF collage. Pick a grid, choose how the photos move, add a caption and download the GIF."
       }
     },
     "categoriesShort": {
@@ -2483,7 +2487,7 @@
       "loanDetails": "लोन की जानकारी",
       "loanAmount": "लोन राशि",
       "annualInterestRate": "सालाना ब्याज दर (%)",
-      "loanTerm": "लोन की अवधि (महीने)",
+      "loanTerm": "लोन की अवधि",
       "monthlyPayment": "मासिक किश्त",
       "totalPayment": "कुल भुगतान",
       "totalInterest": "कुल ब्याज",
@@ -2496,7 +2500,22 @@
       "payments": "किश्तें",
       "month": "महीना",
       "payment": "किश्त",
-      "balance": "शेष राशि"
+      "balance": "शेष राशि",
+      "termUnit": "Term unit",
+      "unitMonths": "months",
+      "unitYears": "years",
+      "currency": "Currency",
+      "currencyAMD": "Armenian dram (֏)",
+      "currencyUSD": "US dollar ($)",
+      "currencyEUR": "Euro (€)",
+      "currencyRUB": "Russian ruble (₽)",
+      "method": "Repayment type",
+      "methodAnnuity": "Annuity (equal payments)",
+      "methodDifferentiated": "Differentiated (falling payments)",
+      "methodAnnuityHint": "The same payment every month. Most consumer loans work this way.",
+      "methodDifferentiatedHint": "An equal share of the principal each month plus interest on what is left, so payments shrink over time.",
+      "firstPayment": "First monthly payment",
+      "lastPayment": "Last payment"
     },
     "PercentageCalculator": {
       "title": "प्रतिशत कैलकुलेटर",
@@ -3677,7 +3696,13 @@
       "delete": "हटाएँ",
       "gifEncoding": "GIF एन्कोड हो रहा है…",
       "gifReady": "GIF एक्सपोर्ट हो गया",
-      "gifFailed": "GIF एक्सपोर्ट विफल रहा"
+      "gifFailed": "GIF एक्सपोर्ट विफल रहा",
+      "unsupportedMobileTitle": "Phone browsers can't record the screen",
+      "unsupportedMobileBody": "iPhone and Android browsers don't let websites record the screen, so this tool only works on a computer. Your phone has its own screen recorder:",
+      "unsupportedIos": "iPhone: open Control Center and tap the Screen Recording button.",
+      "unsupportedAndroid": "Android: swipe down for Quick Settings and tap Screen record.",
+      "unsupportedTitle": "This browser can't record the screen",
+      "unsupportedBody": "Open this page in a recent version of Chrome, Edge, Firefox or Safari on a computer."
     },
     "AgeCalculator": {
       "tabSingle": "एकल उम्र",
@@ -4893,6 +4918,206 @@
         "period": "आवर्त",
         "block": "ब्लॉक",
         "config": "इलेक्ट्रॉन विन्यास"
+      },
+      "mode": "Mode",
+      "modeExplore": "Explore elements",
+      "modeCombine": "Combine elements",
+      "tabProperties": "Properties",
+      "tabIsotopes": "Isotopes",
+      "combineWith": "Combine {symbol} with other elements",
+      "combineTitle": "What do they make together?",
+      "combineHint": "Tap up to {max} elements in the table. Faded tiles have no reaction with your pick in our list.",
+      "combineEmpty": "No elements picked yet.",
+      "combineRemove": "Remove {name}",
+      "combineExact": "Reactions of exactly these elements",
+      "combineMore": "Reactions that also need other elements",
+      "combineNone": "No reaction in our list uses all of these together. Try removing one.",
+      "combineNoble": "Noble gases almost never react: their outer electron shell is already full.",
+      "combineDisclaimer": "A hand-picked list of well-known reactions, not a full chemistry engine. Many of these are dangerous: don't try them at home.",
+      "rxKind": {
+        "synthesis": "Synthesis",
+        "combustion": "Burning",
+        "displacement": "Displacement",
+        "acidBase": "Acid and base",
+        "decomposition": "Decomposition"
+      },
+      "iso": {
+        "isotope": "Isotope",
+        "abundance": "In nature",
+        "halfLife": "Half-life",
+        "stable": "Stable",
+        "note": "All isotopes found in nature, plus the longest-lived radioactive ones. α alpha, β⁻ beta minus, β⁺ beta plus, EC electron capture, SF spontaneous fission. Data: NUBASE2020 and IUPAC."
+      },
+      "hl": {
+        "zs": "zs",
+        "as": "as",
+        "fs": "fs",
+        "ps": "ps",
+        "ns": "ns",
+        "us": "µs",
+        "ms": "ms",
+        "s": "s",
+        "min": "min",
+        "h": "hours",
+        "d": "days",
+        "y": "years",
+        "ky": "thousand years",
+        "My": "million years",
+        "Gy": "billion years"
+      },
+      "rx": {
+        "water": {
+          "name": "Water",
+          "note": "Hydrogen burns in oxygen with an almost invisible flame, and the only product is water."
+        },
+        "peroxide": {
+          "name": "Hydrogen peroxide breaking down",
+          "note": "Peroxide slowly turns into water and oxygen; the fizz on a cut is this reaction sped up by enzymes."
+        },
+        "ozone": {
+          "name": "Ozone",
+          "note": "Lightning and the Sun's ultraviolet light turn ordinary oxygen into ozone, which shields Earth from UV."
+        },
+        "hcl": {
+          "name": "Hydrogen chloride",
+          "note": "Dissolved in water it becomes hydrochloric acid, the same acid your stomach uses to digest food."
+        },
+        "hf": {
+          "name": "Hydrogen fluoride",
+          "note": "Fluorine is so reactive that this mix explodes even in the dark and cold. Its acid can etch glass."
+        },
+        "h2s": {
+          "name": "Hydrogen sulfide",
+          "note": "The gas that smells of rotten eggs. Poisonous even in small amounts."
+        },
+        "ammonia": {
+          "name": "Ammonia",
+          "note": "Made in huge amounts by the Haber process with a catalyst and high pressure; most of it becomes fertiliser."
+        },
+        "methane": {
+          "name": "Methane",
+          "note": "The simplest hydrocarbon and the main part of natural gas."
+        },
+        "co2": {
+          "name": "Carbon dioxide",
+          "note": "Coal and charcoal burn to carbon dioxide, the gas we breathe out and plants take in."
+        },
+        "co": {
+          "name": "Carbon monoxide",
+          "note": "Forms when there is not enough oxygen. It has no smell and is deadly, which is why stoves need ventilation."
+        },
+        "methaneBurn": {
+          "name": "Burning natural gas",
+          "note": "What happens on a gas stove: methane and oxygen give carbon dioxide, water vapour and heat."
+        },
+        "photosynthesis": {
+          "name": "Photosynthesis",
+          "note": "Plants use sunlight to turn carbon dioxide and water into sugar (glucose), releasing oxygen."
+        },
+        "nacl": {
+          "name": "Table salt",
+          "note": "A soft metal and a poisonous gas react violently and give ordinary sodium chloride."
+        },
+        "kcl": {
+          "name": "Potassium chloride",
+          "note": "Used as a salt substitute and in fertiliser."
+        },
+        "naWater": {
+          "name": "Sodium in water",
+          "note": "Sodium races around on the water, fizzing out hydrogen and leaving caustic soda behind."
+        },
+        "kWater": {
+          "name": "Potassium in water",
+          "note": "Even faster than sodium: the hydrogen catches fire with a lilac flame."
+        },
+        "liWater": {
+          "name": "Lithium in water",
+          "note": "The calmest of the alkali metals: it fizzes steadily and floats."
+        },
+        "caWater": {
+          "name": "Calcium in water",
+          "note": "Calcium sinks and bubbles out hydrogen, turning the water cloudy with slaked lime."
+        },
+        "slakedLime": {
+          "name": "Slaked lime",
+          "note": "Quicklime and water get very hot; the result is used in plaster and whitewash."
+        },
+        "mgo": {
+          "name": "Magnesium oxide",
+          "note": "Magnesium burns with a blinding white light, used in flares and old camera flashes."
+        },
+        "cao": {
+          "name": "Quicklime",
+          "note": "Calcium oxide, a white powder used in building since ancient times."
+        },
+        "caco3": {
+          "name": "Limestone (chalk, marble)",
+          "note": "Calcium carbonate: seashells, chalk and marble are all made of it."
+        },
+        "caf2": {
+          "name": "Fluorite",
+          "note": "Calcium fluoride, a mineral that glows under ultraviolet light; it gave us the word fluorescence."
+        },
+        "rust": {
+          "name": "Rust",
+          "note": "Iron slowly combines with oxygen, helped by water, into reddish iron(III) oxide."
+        },
+        "fes": {
+          "name": "Iron sulfide",
+          "note": "Heated iron filings and sulfur glow and fuse into a new, non-magnetic substance."
+        },
+        "al2o3": {
+          "name": "Aluminium oxide",
+          "note": "A thin invisible layer forms at once and protects aluminium from rusting. Rubies and sapphires are this oxide too."
+        },
+        "thermite": {
+          "name": "Thermite",
+          "note": "Aluminium steals oxygen from rust so fiercely that molten iron pours out; used to weld railway rails."
+        },
+        "cuo": {
+          "name": "Copper oxide",
+          "note": "Heated copper turns black on the surface as it combines with oxygen."
+        },
+        "zno": {
+          "name": "Zinc oxide",
+          "note": "A white powder found in sunscreen and baby cream."
+        },
+        "znAcid": {
+          "name": "Zinc in hydrochloric acid",
+          "note": "Zinc dissolves with lots of bubbles: the classic way to make a little hydrogen."
+        },
+        "tarnish": {
+          "name": "Tarnished silver",
+          "note": "Traces of hydrogen sulfide in the air slowly coat silver with black silver sulfide."
+        },
+        "so2": {
+          "name": "Sulfur dioxide",
+          "note": "Sulfur burns with a blue flame into a sharp-smelling gas; in the air it causes acid rain."
+        },
+        "h2so4": {
+          "name": "Sulfuric acid",
+          "note": "The chemical made in the largest amounts worldwide, used in car batteries and fertiliser."
+        },
+        "no2": {
+          "name": "Nitrogen dioxide",
+          "note": "The brown gas in city smog, from car engines."
+        },
+        "nh4cl": {
+          "name": "Ammonium chloride",
+          "note": "Two invisible gases meet and make a cloud of white smoke."
+        },
+        "sio2": {
+          "name": "Silicon dioxide (sand, quartz)",
+          "note": "Sand and quartz are silicon dioxide; glass is made by melting it."
+        },
+        "p4o10": {
+          "name": "Phosphorus oxide",
+          "note": "White phosphorus catches fire by itself in air, giving thick white smoke."
+        },
+        "sodaVinegar": {
+          "name": "Baking soda and vinegar",
+          "note": "The safe kitchen volcano: carbon dioxide bubbles make it foam up."
+        }
       }
     },
     "MindMap": {
@@ -5819,6 +6044,59 @@
         "ctaTitle": "Found this *useful*?",
         "ctaBody": "Save it and send it to a friend."
       }
+    },
+    "GifCollage": {
+      "drop": "Drop photos here, or click to choose",
+      "dropHint": "PNG, JPG, WebP, up to {max} photos",
+      "tooMany": "Up to {max} photos fit in one collage",
+      "loadFailed": "Couldn't open {name}",
+      "photos": "Photos",
+      "clearAll": "Remove all",
+      "remove": "Remove photo",
+      "moveEarlier": "Move earlier",
+      "moveLater": "Move later",
+      "settings": "Collage",
+      "layout": "Layout",
+      "layouts": {
+        "grid-2x2": "Grid of 4",
+        "grid-2x3": "Grid of 6",
+        "grid-3x3": "Grid of 9",
+        "strip-h": "Row of 3",
+        "strip-v": "Column of 3",
+        "mosaic": "One big, two small",
+        "big-top": "Big on top, three below"
+      },
+      "animation": "Motion",
+      "animations": {
+        "cycle": "Rotate: photos move from cell to cell",
+        "reveal": "Pop in: photos appear one by one",
+        "pulse": "Pulse: each photo bounces in turn",
+        "shuffle": "Shuffle: photos swap places"
+      },
+      "speed": "Time per step",
+      "seconds": "s",
+      "shape": "Shape",
+      "shapes": {
+        "square": "Square",
+        "portrait": "Portrait 4:5",
+        "landscape": "Landscape 5:4",
+        "story": "Story 9:16"
+      },
+      "size": "Size",
+      "gap": "Gap",
+      "radius": "Rounded corners",
+      "caption": "Caption",
+      "captionPlaceholder": "Optional, e.g. Summer 2026",
+      "background": "Background",
+      "captionColor": "Caption colour",
+      "empty": "Add photos to see your collage move here.",
+      "make": "Make GIF",
+      "making": "Making GIF…",
+      "ready": "GIF is ready",
+      "failed": "Couldn't make the GIF",
+      "resultAlt": "Your GIF collage",
+      "download": "Download GIF",
+      "privacy": "Photos never leave your device: the GIF is made right in your browser."
     }
   },
   "Blog": {

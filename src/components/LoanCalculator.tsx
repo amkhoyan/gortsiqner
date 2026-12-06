@@ -1,78 +1,78 @@
 "use client";
 
-import { useState, useMemo } from "react";
-import { useTranslations } from "next-intl";
+import { useEffect, useMemo, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { StatStrip } from "@/components/shared/StatStrip";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  LOAN_CURRENCIES,
+  calculateLoan,
+  defaultCurrency,
+  formatMoney,
+  termToMonths,
+  type LoanCurrency,
+  type LoanMethod,
+  type TermUnit,
+} from "@/lib/calc/loan";
 
-function formatCurrency(value: number, currency = "USD") {
-  return new Intl.NumberFormat("en-US", { style: "currency", currency, maximumFractionDigits: 2 }).format(value);
-}
-
-interface AmortizationRow {
-  month: number;
-  payment: number;
-  principal: number;
-  interest: number;
-  balance: number;
-}
-
-function calculateLoan(principal: number, annualRate: number, months: number) {
-  if (principal <= 0 || annualRate < 0 || months <= 0) return null;
-  if (annualRate === 0) {
-    const monthly = principal / months;
-    return {
-      monthlyPayment: monthly,
-      totalPayment: monthly * months,
-      totalInterest: 0,
-      schedule: Array.from({ length: months }, (_, i) => ({
-        month: i + 1,
-        payment: monthly,
-        principal: monthly,
-        interest: 0,
-        balance: principal - monthly * (i + 1),
-      })),
-    };
-  }
-
-  const r = annualRate / 100 / 12;
-  const monthlyPayment = (principal * r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
-  const totalPayment = monthlyPayment * months;
-  const totalInterest = totalPayment - principal;
-
-  let balance = principal;
-  const schedule: AmortizationRow[] = [];
-  for (let i = 1; i <= months; i++) {
-    const interest = balance * r;
-    const prin = Math.min(monthlyPayment - interest, balance);
-    balance -= prin;
-    schedule.push({
-      month: i,
-      payment: monthlyPayment,
-      principal: prin,
-      interest,
-      balance: Math.max(0, balance),
-    });
-  }
-
-  return { monthlyPayment, totalPayment, totalInterest, schedule };
-}
+const CURRENCY_KEY = "bt_loan_currency";
 
 export default function LoanCalculator() {
   const t = useTranslations("Tools.LoanCalculator");
   const tc = useTranslations("ToolsConfig");
-  const [principal, setPrincipal] = useState("10000");
-  const [rate, setRate] = useState("5");
-  const [years, setYears] = useState("3");
+  const locale = useLocale();
+  const [currency, setCurrencyState] = useState<LoanCurrency>(() => defaultCurrency(locale));
+  const [principal, setPrincipal] = useState(() => (defaultCurrency(locale) === "AMD" ? "1000000" : "10000"));
+  const [rate, setRate] = useState("12");
+  const [term, setTerm] = useState("12");
+  const [unit, setUnit] = useState<TermUnit>("months");
+  const [method, setMethod] = useState<LoanMethod>("annuity");
   const [showSchedule, setShowSchedule] = useState(false);
 
-  const months = Math.round(parseFloat(years) * 12) || 0;
+  // Remember the visitor's currency choice (read after mount to keep SSR stable).
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(CURRENCY_KEY) as LoanCurrency | null;
+      if (saved && LOAN_CURRENCIES.includes(saved)) setCurrencyState(saved);
+    } catch {
+      /* storage blocked */
+    }
+  }, []);
+  const setCurrency = (c: LoanCurrency) => {
+    setCurrencyState(c);
+    try {
+      localStorage.setItem(CURRENCY_KEY, c);
+    } catch {
+      /* storage blocked */
+    }
+  };
+  const formatCurrency = (v: number) => formatMoney(v, currency);
+
+  // Switching the unit converts the typed value so the loan stays the same.
+  const changeUnit = (next: TermUnit) => {
+    if (next === unit) return;
+    const v = parseFloat(term);
+    if (Number.isFinite(v) && v > 0) {
+      const converted = next === "years" ? v / 12 : v * 12;
+      setTerm(String(Math.round(converted * 100) / 100));
+    }
+    setUnit(next);
+  };
+
+  const months = termToMonths(parseFloat(term), unit);
   const result = useMemo(
-    () => calculateLoan(parseFloat(principal), parseFloat(rate), months),
-    [principal, rate, months]
+    () => calculateLoan(parseFloat(principal), parseFloat(rate), months, method),
+    [principal, rate, months, method]
   );
 
   const principalPct = result
@@ -115,18 +115,58 @@ export default function LoanCalculator() {
                 dir="ltr"
               />
             </OptionRow>
-            <OptionRow label={t("loanTerm")} htmlFor="loan-years">
-              <Input
-                id="loan-years"
-                type="number"
-                min="0.5"
-                max="50"
-                step="0.5"
-                value={years}
-                onChange={(e) => setYears(e.target.value)}
-                placeholder="3"
-                dir="ltr"
-              />
+            <OptionRow label={t("loanTerm")} htmlFor="loan-term">
+              <div className="flex gap-2">
+                <Input
+                  id="loan-term"
+                  type="number"
+                  min="1"
+                  max={unit === "years" ? "50" : "600"}
+                  step={unit === "years" ? "0.5" : "1"}
+                  value={term}
+                  onChange={(e) => setTerm(e.target.value)}
+                  placeholder="12"
+                  dir="ltr"
+                  className="flex-1"
+                />
+                <Select value={unit} onValueChange={(v) => changeUnit(v as TermUnit)}>
+                  <SelectTrigger className="w-32" aria-label={t("termUnit")} data-testid="loan-term-unit">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="months">{t("unitMonths")}</SelectItem>
+                    <SelectItem value="years">{t("unitYears")}</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+            </OptionRow>
+            <OptionRow label={t("currency")} htmlFor="loan-currency">
+              <Select value={currency} onValueChange={(v) => setCurrency(v as LoanCurrency)}>
+                <SelectTrigger id="loan-currency" data-testid="loan-currency">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {LOAN_CURRENCIES.map((c) => (
+                    <SelectItem key={c} value={c}>
+                      {t(`currency${c}`)}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </OptionRow>
+            <OptionRow label={t("method")} htmlFor="loan-method">
+              <Select value={method} onValueChange={(v) => setMethod(v as LoanMethod)}>
+                <SelectTrigger id="loan-method">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="annuity">{t("methodAnnuity")}</SelectItem>
+                  <SelectItem value="differentiated">{t("methodDifferentiated")}</SelectItem>
+                </SelectContent>
+              </Select>
+              <p className="mt-1 text-xs text-muted-foreground">
+                {method === "annuity" ? t("methodAnnuityHint") : t("methodDifferentiatedHint")}
+              </p>
             </OptionRow>
           </SettingsCard>
 
@@ -138,8 +178,17 @@ export default function LoanCalculator() {
                     number, not a generic stat tile. */}
                 <Card className="bg-primary text-primary-foreground">
                   <CardContent className="pt-6">
-                    <div className="text-sm opacity-80 mb-1">{t("monthlyPayment")}</div>
-                    <div className="text-4xl font-bold" dir="ltr">{formatCurrency(result.monthlyPayment)}</div>
+                    <div className="text-sm opacity-80 mb-1">
+                      {method === "differentiated" ? t("firstPayment") : t("monthlyPayment")}
+                    </div>
+                    <div className="text-4xl font-bold" dir="ltr" data-testid="loan-monthly">
+                      {formatCurrency(result.firstPayment)}
+                    </div>
+                    {method === "differentiated" && (
+                      <div className="mt-1 text-sm opacity-80">
+                        {t("lastPayment")}: <span dir="ltr">{formatCurrency(result.lastPayment)}</span>
+                      </div>
+                    )}
                   </CardContent>
                 </Card>
 

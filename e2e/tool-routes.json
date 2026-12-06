@@ -24,6 +24,10 @@
     "href": "/tools/photo-collage"
   },
   {
+    "name": "GIF Collage",
+    "href": "/tools/gif-collage"
+  },
+  {
     "name": "EXIF Remover",
     "href": "/tools/exif-remover"
   },
