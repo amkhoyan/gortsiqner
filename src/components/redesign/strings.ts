@@ -14,6 +14,8 @@ type Dict = {
   searchLabel: string;
   searchOther: string;
   language: string;
+  theme: string;
+  themeAuto: string;
   themeDark: string;
   themeLight: string;
   code: string;
@@ -100,8 +102,10 @@ const hy: Dict = {
   searchLabel: "Որոնել գործիքներ",
   searchOther: "Անցնել այլ գործիքի…",
   language: "Լեզու",
-  themeDark: "Մուգ թեմա",
-  themeLight: "Բաց թեմա",
+  theme: "Թեմա",
+  themeAuto: "Ըստ սարքի",
+  themeDark: "Մուգ",
+  themeLight: "Բաց",
   code: "Կոդը",
   favorites: "Ընտրյալներ",
   favoritesHint: "Աստղանշեք ցանկացած գործիք՝ այն այստեղ ամրացնելու համար",
@@ -239,8 +243,10 @@ const en: Dict = {
   searchLabel: "Search tools",
   searchOther: "Jump to another tool…",
   language: "Language",
-  themeDark: "Dark theme",
-  themeLight: "Light theme",
+  theme: "Theme",
+  themeAuto: "Auto (device)",
+  themeDark: "Dark",
+  themeLight: "Light",
   code: "Code",
   favorites: "Favorites",
   favoritesHint: "Star any tool to pin it here",
@@ -340,8 +346,10 @@ const ru: Dict = {
   searchLabel: "Поиск инструментов",
   searchOther: "Перейти к другому инструменту…",
   language: "Язык",
-  themeDark: "Тёмная тема",
-  themeLight: "Светлая тема",
+  theme: "Тема",
+  themeAuto: "Как на устройстве",
+  themeDark: "Тёмная",
+  themeLight: "Светлая",
   code: "Код",
   favorites: "Избранное",
   favoritesHint: "Отметьте звёздочкой любой инструмент, чтобы закрепить его здесь",

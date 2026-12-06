@@ -16,6 +16,7 @@ import {
   ChevronDownIcon,
   CodeXmlIcon,
   GlobeIcon,
+  MonitorIcon,
   MoonIcon,
   SearchIcon,
   SunIcon,
@@ -276,21 +277,36 @@ function LanguageMenu() {
   );
 }
 
+/**
+ * Theme button. Follows the device setting (prefers-color-scheme) until the
+ * visitor picks a theme; each click cycles Auto -> Light -> Dark -> Auto and
+ * next-themes remembers the choice in localStorage. Its inline script sets
+ * the class before first paint, so there is no flash on load.
+ */
+const THEME_ORDER = ["system", "light", "dark"] as const;
+type ThemeChoice = (typeof THEME_ORDER)[number];
+
 function ThemeToggle() {
   const d = useRd();
-  const { resolvedTheme, setTheme } = useTheme();
+  const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
-  const dark = mounted && resolvedTheme === "dark";
+  const current: ThemeChoice =
+    mounted && (theme === "light" || theme === "dark") ? theme : "system";
+  const next = THEME_ORDER[(THEME_ORDER.indexOf(current) + 1) % THEME_ORDER.length];
+  const name = (t: ThemeChoice) =>
+    t === "system" ? d.themeAuto : t === "light" ? d.themeLight : d.themeDark;
+  const label = `${d.theme}: ${name(current)}`;
+  const Icon = current === "system" ? MonitorIcon : current === "light" ? SunIcon : MoonIcon;
   return (
     <button
       type="button"
       className={s.iconBtn}
-      aria-label={dark ? d.themeLight : d.themeDark}
-      title={dark ? d.themeLight : d.themeDark}
-      onClick={() => setTheme(dark ? "light" : "dark")}
+      aria-label={label}
+      title={`${label} (→ ${name(next)})`}
+      onClick={() => setTheme(next)}
     >
-      {dark ? <SunIcon size={18} aria-hidden /> : <MoonIcon size={18} aria-hidden />}
+      <Icon size={18} aria-hidden />
     </button>
   );
 }
