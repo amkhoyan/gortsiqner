@@ -116,6 +116,7 @@ import {
   SigmaIcon,
   SpellCheckIcon,
   FileUserIcon,
+  GalleryHorizontalEndIcon,
 } from "lucide-react";
 
 export interface Tool {
@@ -1724,6 +1725,16 @@ export const tools: ToolCategory[] = [
         creationDate: "2026-05-21",
         description:
           "Generate 1200x630 Open Graph and social-share images on a canvas. Pick a template, set title, subtitle, colors, and logo, then export a PNG plus ready-to-paste og:image meta tags.",
+      },
+      {
+        name: "Carousel Maker",
+        href: "/tools/carousel-maker",
+        icon: GalleryHorizontalEndIcon,
+        available: true,
+        order: 22,
+        creationDate: "2026-12-06",
+        description:
+          "Make Instagram carousels: several slides in one consistent style, with templates, photos and Armenian fonts, plus seamless panoramas. Download each slide as PNG or all of them as a ZIP.",
       },
       {
         name: "CSS Gradient Generator",
