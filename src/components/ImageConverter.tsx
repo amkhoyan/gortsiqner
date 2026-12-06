@@ -256,6 +256,8 @@ export default function ImageConverter({
                           ".webp",
                           ".avif",
                           ".heic",
+                          ".gif",
+                          ".bmp",
                         ],
                         "image/heic": [".heic"],
                       }

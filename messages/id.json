@@ -163,7 +163,7 @@
       },
       "image-converter": {
         "name": "Konverter Format",
-        "description": "Konversi gambar antara JPG, PNG, WebP, GIF, BMP, TIFF, dan SVG. Mendukung konversi massal."
+        "description": "Konversi gambar ke JPG, PNG, WebP, atau AVIF. Juga membuka file HEIC, GIF, dan BMP."
       },
       "heic-to-jpg": {
         "name": "HEIC ke JPG",
@@ -179,7 +179,7 @@
       },
       "svg": {
         "name": "Alat SVG",
-        "description": "Edit dan manipulasi grafik vektor SVG. Ubah skala, modifikasi warna, optimalkan jalur."
+        "description": "Gambar grafik vektor SVG: bentuk, garis, teks, dan gambar bebas. Ubah warna dan unduh sebagai SVG atau PNG."
       },
       "color-converter": {
         "name": "Konverter Warna",
@@ -2767,7 +2767,7 @@
       "clear": "Bersihkan",
       "tokenLength": "Panjang token: {count} karakter",
       "validationStatus": "Status Validasi",
-      "validJWT": "JWT Valid",
+      "validJWT": "Terdekode — tanda tangan tidak diperiksa",
       "invalidJWT": "JWT Tidak Valid",
       "tokenTimeline": "Garis Waktu Token",
       "issuedAt": "Diterbitkan Pada:",

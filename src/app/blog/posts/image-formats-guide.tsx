@@ -194,7 +194,7 @@ export default function Content() {
       </p>
       <p>
         To convert your existing images to WebP or AVIF for this kind of multi-format setup, the{" "}
-        <a href="/tools/image-converter">Gortsikner Image Converter</a> handles batch conversions
+        <a href="/tools/image-converter">Gortsikner Image Converter</a> converts them one at a time
         without uploading anything to a server — your source files stay on your device.
       </p>
 

@@ -9,7 +9,8 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { ToolShell } from "@/components/template/tool-shell";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { StatStrip } from "@/components/shared/StatStrip";
-import { AI_MODELS } from "@/lib/ai-models";
+import { AI_MODELS, AI_PRICES_CHECKED } from "@/lib/ai-models";
+import { useLiteral } from "@/lib/use-literal";
 
 export default function AICostCalculator() {
   const t = useTranslations("Tools.AICostCalculator");
@@ -18,14 +19,25 @@ export default function AICostCalculator() {
   const [inputTokens, setInputTokens] = useState<string>("1000");
   const [outputTokens, setOutputTokens] = useState<string>("500");
   const [requests, setRequests] = useState<string>("1");
+  const L = useLiteral();
+  // Prices start from the built-in list but can be overwritten, since providers change them often.
+  const [priceOverride, setPriceOverride] = useState<{ id: string; input: string; output: string } | null>(null);
 
   const model = AI_MODELS.find((m) => m.id === modelId) ?? AI_MODELS[0];
   const inp = parseInt(inputTokens) || 0;
   const out = parseInt(outputTokens) || 0;
   const reqs = parseInt(requests) || 1;
 
-  const inputCostPerReq = (inp / 1_000_000) * model.inputPricePer1M;
-  const outputCostPerReq = (out / 1_000_000) * model.outputPricePer1M;
+  const override = priceOverride?.id === model.id ? priceOverride : null;
+  const inPriceText = override?.input ?? String(model.inputPricePer1M);
+  const outPriceText = override?.output ?? String(model.outputPricePer1M);
+  const inPrice = parseFloat(inPriceText) || 0;
+  const outPrice = parseFloat(outPriceText) || 0;
+  const setPrice = (which: "input" | "output", value: string) =>
+    setPriceOverride({ id: model.id, input: inPriceText, output: outPriceText, [which]: value });
+
+  const inputCostPerReq = (inp / 1_000_000) * inPrice;
+  const outputCostPerReq = (out / 1_000_000) * outPrice;
   const totalPerReq = inputCostPerReq + outputCostPerReq;
   const totalAll = totalPerReq * reqs;
 
@@ -42,6 +54,7 @@ export default function AICostCalculator() {
     setOutputTokens("500");
     setRequests("1");
     setModelId("gpt-4o");
+    setPriceOverride(null);
   };
 
   return (
@@ -70,11 +83,33 @@ export default function AICostCalculator() {
                 ))}
               </SelectContent>
             </Select>
-            <div className="flex gap-4 text-xs text-muted-foreground">
-              <span>{t("inputPrice")}: ${model.inputPricePer1M} {t("per1MTokens")}</span>
-              <span>{t("outputPrice")}: ${model.outputPricePer1M} {t("per1MTokens")}</span>
-            </div>
           </OptionRow>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <OptionRow label={`${t("inputPrice")} ($ ${t("per1MTokens")})`} htmlFor="cost-input-price">
+              <Input
+                id="cost-input-price"
+                type="number"
+                min="0"
+                step="0.01"
+                value={inPriceText}
+                onChange={(e) => setPrice("input", e.target.value)}
+              />
+            </OptionRow>
+            <OptionRow label={`${t("outputPrice")} ($ ${t("per1MTokens")})`} htmlFor="cost-output-price">
+              <Input
+                id="cost-output-price"
+                type="number"
+                min="0"
+                step="0.01"
+                value={outPriceText}
+                onChange={(e) => setPrice("output", e.target.value)}
+              />
+            </OptionRow>
+          </div>
+          <p className="text-xs text-muted-foreground" data-testid="prices-checked">
+            {L("Prices as of")} {AI_PRICES_CHECKED}. {L("Providers change prices often. Check their pricing page and type the current price above if it differs.")}
+          </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <OptionRow label={t("inputTokensLabel")} htmlFor="cost-input-tokens">

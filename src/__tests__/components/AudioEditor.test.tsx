@@ -39,11 +39,17 @@ class MockAudio {
 vi.stubGlobal("Audio", MockAudio);
 
 // Mock Web Audio decode so initializeAudioContext resolves and drawWaveform runs.
-const decodeAudioData = vi.fn().mockResolvedValue({
-  numberOfChannels: 1,
-  length: 8,
-  sampleRate: 8000,
-  getChannelData: () => new Float32Array(8),
+// The editor reads the duration from the decoded buffer; first file 10 s, then 20 s.
+let decodeCount = 0;
+const decodeAudioData = vi.fn().mockImplementation(() => {
+  decodeCount += 1;
+  return Promise.resolve({
+    numberOfChannels: 1,
+    length: 8,
+    sampleRate: 8000,
+    duration: decodeCount === 1 ? 10 : 20,
+    getChannelData: () => new Float32Array(8),
+  });
 });
 class MockAudioContext {
   decodeAudioData = decodeAudioData;
@@ -63,6 +69,7 @@ function makeFile(name: string) {
 
 beforeEach(() => {
   audioInstanceCount = 0;
+  decodeCount = 0;
   decodeAudioData.mockClear();
   useAudioStore.setState({
     audioFile: null,
@@ -143,5 +150,25 @@ describe("AudioEditor", () => {
       expect(screen.getByText("20 seconds")).toBeInTheDocument()
     );
     expect(screen.queryByText("10 seconds")).not.toBeInTheDocument();
+  });
+
+  it("shows an error, not an empty editor, when the file can't be decoded", async () => {
+    decodeAudioData.mockImplementationOnce(() => Promise.reject(new Error("bad")));
+    render(<AudioEditor />);
+    const input = document.getElementById("audio-upload") as HTMLInputElement;
+    const user = userEvent.setup();
+    await user.upload(input, makeFile("broken.mp3"));
+    await waitFor(() => expect(decodeAudioData).toHaveBeenCalled());
+    expect(screen.queryByText("broken.mp3")).not.toBeInTheDocument();
+    expect(screen.getByText(/drop audio file here/i)).toBeInTheDocument();
+  });
+
+  it("starts empty when reopened, even if a file was loaded before", async () => {
+    const first = render(<AudioEditor />);
+    await uploadAudio(document.getElementById("audio-upload") as HTMLInputElement, "a.mp3");
+    first.unmount();
+    render(<AudioEditor />);
+    expect(screen.getByText(/drop audio file here/i)).toBeInTheDocument();
+    expect(screen.queryByText("a.mp3")).not.toBeInTheDocument();
   });
 });

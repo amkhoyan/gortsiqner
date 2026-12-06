@@ -265,14 +265,11 @@ describe("ToolSeoContent", () => {
     ).toBeDefined();
   });
 
-  it("renders the Arabic bespoke prose and FAQPage for /ar/tools/token-counter", async () => {
+  it("does not render prose for a hidden language (Arabic)", async () => {
     setRequest("/ar/tools/token-counter", { locale: "ar" });
     await renderBlock();
     const first = toolContent["token-counter"].ar.intro.split("\n\n")[0];
-    expect(screen.getByText(first)).toBeInTheDocument();
-    expect(
-      getJsonLdScripts().find((s) => s["@type"] === "FAQPage")
-    ).toBeDefined();
+    expect(screen.queryByText(first)).not.toBeInTheDocument();
   });
 
   it("takes the locale from the URL-derived header over a stale cookie", async () => {

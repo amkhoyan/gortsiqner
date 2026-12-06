@@ -10,6 +10,9 @@ export interface AIModel {
   notes?: string;
 }
 
+/** When the prices below were last checked against the providers' pages. */
+export const AI_PRICES_CHECKED = "March 2026";
+
 export const AI_MODELS: AIModel[] = [
   {
     id: "gpt-4o",

@@ -7,9 +7,11 @@ import {
   TRANSFORMERS,
 } from "@lexical/markdown";
 import { Button } from "@/components/ui/button";
+import { useLiteral } from "@/lib/use-literal";
 
 export function MarkdownToggle() {
   const [editor] = useLexicalComposerContext();
+  const L = useLiteral();
 
   const handleExportMarkdown = () => {
     let md = "";
@@ -43,10 +45,10 @@ export function MarkdownToggle() {
   return (
     <div className="flex gap-2">
       <Button variant="outline" size="sm" onClick={handleImportMarkdown}>
-        MD In
+        {L("Import Markdown")}
       </Button>
       <Button size="sm" onClick={handleExportMarkdown}>
-        MD Out
+        {L("Export Markdown")}
       </Button>
     </div>
   );

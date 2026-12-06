@@ -204,11 +204,10 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
       </div>
 
       <Tabs defaultValue="trend" className="space-y-6">
-        <TabsList className="grid w-full grid-cols-4">
+        <TabsList className="grid w-full grid-cols-3">
           <TabsTrigger value="trend">{L("Spending Trend")}</TabsTrigger>
           <TabsTrigger value="categories">{L("Categories")}</TabsTrigger>
           <TabsTrigger value="monthly">{L("Monthly View")}</TabsTrigger>
-          <TabsTrigger value="comparison">{L("Comparison")}</TabsTrigger>
         </TabsList>
 
         <TabsContent value="trend" className="space-y-6">
@@ -311,20 +310,6 @@ export default function ExpenseCharts({ type = "full" }: ExpenseChartsProps) {
           </Card>
         </TabsContent>
 
-        <TabsContent value="comparison" className="space-y-6">
-          <Card>
-            <CardHeader>
-              <CardTitle>{L("Spending Comparison")}</CardTitle>
-              <CardDescription>{L("Compare different time periods and categories")}</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <div className="text-center py-8">
-                <p className="text-muted-foreground">{L("Advanced comparison charts coming soon!")}</p>
-                <p className="text-sm text-muted-foreground mt-2">{L("This will include year-over-year comparisons, category trends, and more.")}</p>
-              </div>
-            </CardContent>
-          </Card>
-        </TabsContent>
       </Tabs>
     </div>
   );

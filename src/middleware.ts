@@ -4,6 +4,7 @@ import {
   LOCALE_HEADER,
   LOCALE_SOURCE_HEADER,
   defaultLocale,
+  isKnownLocale,
   isLocale,
   type Locale,
 } from "@/lib/locales";
@@ -29,6 +30,13 @@ export function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = request.nextUrl.pathname.slice(defaultLocale.length + 1) || "/";
     return NextResponse.redirect(url, 308);
+  }
+
+  // Hidden languages: send old /es/… links to the same page in the default language (temporary, so it can be undone).
+  if (!fromPath && isKnownLocale(segment)) {
+    const url = request.nextUrl.clone();
+    url.pathname = request.nextUrl.pathname.slice(segment.length + 1) || "/";
+    return NextResponse.redirect(url, 307);
   }
 
   const cookieValue = request.cookies.get(LOCALE_COOKIE)?.value;

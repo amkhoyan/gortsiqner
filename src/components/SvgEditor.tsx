@@ -25,11 +25,13 @@ import {
   Redo,
 } from "lucide-react";
 import { toast } from "sonner";
+import { useLiteral } from "@/lib/use-literal";
 
 type Tool = "rect" | "circle" | "ellipse" | "text" | "path" | "select" | "line";
 type Action = { type: string; element: any };
 
 export default function SvgEditor() {
+  const L = useLiteral();
   const t = useTranslations("Tools.SvgEditor");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
@@ -220,6 +222,34 @@ export default function SvgEditor() {
     setUndoStack((prev) => [...prev, action]);
   };
 
+  const downloadPNG = () => {
+    if (!drawRef.current) return;
+    const svgEl = drawRef.current.node as SVGSVGElement;
+    const rect = svgEl.getBoundingClientRect();
+    const w = Math.max(1, Math.round(rect.width));
+    const h = Math.max(1, Math.round(rect.height));
+    const scale = 2; // sharper export
+    const data = new XMLSerializer().serializeToString(svgEl);
+    const url = URL.createObjectURL(new Blob([data], { type: "image/svg+xml" }));
+    const img = new Image();
+    img.onload = () => {
+      const canvas = document.createElement("canvas");
+      canvas.width = w * scale;
+      canvas.height = h * scale;
+      const ctx = canvas.getContext("2d")!;
+      ctx.scale(scale, scale);
+      ctx.drawImage(img, 0, 0, w, h);
+      URL.revokeObjectURL(url);
+      canvas.toBlob((blob) => {
+        if (!blob) return;
+        downloadBlob(blob, "drawing.png");
+        toast.success(t("downloadedSuccess"));
+      }, "image/png");
+    };
+    img.onerror = () => URL.revokeObjectURL(url);
+    img.src = url;
+  };
+
   const downloadSVG = () => {
     if (!drawRef.current) return;
 
@@ -235,6 +265,11 @@ export default function SvgEditor() {
       title={tc("tools.svg.name")}
       sub={tc("tools.svg.description")}
       primaryAction={{ label: tCommon("download"), onClick: downloadSVG }}
+      controls={
+        <Button variant="outline" size="sm" onClick={downloadPNG} data-testid="svg-download-png">
+          {L("Download PNG")}
+        </Button>
+      }
     >
       <div className="space-y-4">
           <Card className="p-4">

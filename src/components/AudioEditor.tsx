@@ -210,22 +210,45 @@ export default function AudioEditor() {
   };
 
   // ── File loading ─────────────────────────────────────────────────────────
-  const handleFileUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0];
-    // Allow re-selecting the same file twice in a row.
-    event.target.value = "";
-    if (!file) return;
-    if (!file.type.startsWith("audio/")) {
-      toast.error(t("invalidAudioFile"));
-      return;
-    }
-    // Clear everything derived from the previous file before the new one decodes.
+  const audioUrlRef = useRef<string | null>(null);
+
+  const releaseAudio = () => {
     audioRef.current?.pause();
+    audioRef.current = null;
+    if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
+    audioUrlRef.current = null;
     if (animationFrameRef.current) cancelAnimationFrame(animationFrameRef.current);
     if (audioContextRef.current) {
       audioContextRef.current.close().catch(() => {});
       audioContextRef.current = null;
     }
+  };
+
+  // The store is global: without this, leaving the page and coming back shows
+  // the old file name with no waveform and a dead play button.
+  useEffect(() => {
+    reset();
+    return () => {
+      releaseAudio();
+      reset();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const AUDIO_EXT = /\.(mp3|wav|m4a|aac|ogg|oga|opus|flac|weba|webm|aif|aiff|caf)$/i;
+
+  const handleFileUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    // Allow re-selecting the same file twice in a row.
+    event.target.value = "";
+    if (!file) return;
+    // Some systems report no MIME type (e.g. .opus, .flac), so trust the extension too.
+    if (!file.type.startsWith("audio/") && !AUDIO_EXT.test(file.name)) {
+      toast.error(t("invalidAudioFile"));
+      return;
+    }
+    // Clear everything derived from the previous file before the new one decodes.
+    releaseAudio();
     peaksRef.current = null;
     stopAtRef.current = null;
     setIsPlaying(false);
@@ -234,34 +257,40 @@ export default function AudioEditor() {
     setAudioBuffer(null);
     setSel({ start: 0, end: 0 });
 
+    // Decode first: if the browser can't read the file, say so instead of
+    // showing an empty editor (the old flow waited on <audio> metadata that
+    // never arrived and toasted "loaded" anyway).
+    let buffer: AudioBuffer;
+    let context: AudioContext;
     try {
-      setAudioFile(file);
-      const audio = new Audio(URL.createObjectURL(file));
-      audioRef.current = audio;
-      audio.addEventListener("loadedmetadata", () => {
-        setDuration(audio.duration);
-        void decode(file);
-      });
-      audio.addEventListener("ended", () => setIsPlaying(false));
-      toast.success(t("fileLoadedSuccess"));
-    } catch {
-      toast.error(t("errorLoadingFile"));
-      reset();
-    }
-  };
-
-  const decode = async (file: File) => {
-    try {
-      const context = new AudioContext();
-      const buffer = await context.decodeAudioData(await file.arrayBuffer());
-      audioContextRef.current = context;
-      setAudioBuffer(buffer);
-      computePeaks(buffer);
-      draw();
+      context = new AudioContext();
+      buffer = await context.decodeAudioData(await file.arrayBuffer());
     } catch {
       toast.error(t("errorProcessingFile"));
+      reset();
+      return;
     }
+    audioContextRef.current = context;
+    const url = URL.createObjectURL(file);
+    audioUrlRef.current = url;
+    const audio = new Audio(url);
+    audio.playbackRate = speed;
+    audio.volume = Math.min(1, gain);
+    audio.addEventListener("ended", () => setIsPlaying(false));
+    audioRef.current = audio;
+    setAudioFile(file);
+    setDuration(buffer.duration);
+    setAudioBuffer(buffer);
+    toast.success(t("fileLoadedSuccess"));
   };
+
+  // Peaks need the canvas, which only mounts once a file is set.
+  useEffect(() => {
+    if (!audioBuffer) return;
+    computePeaks(audioBuffer);
+    draw();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [audioBuffer]);
 
   // ── Waveform interaction: drag to select, drag edges, click to seek ──────
   const timeAt = (clientX: number) => {

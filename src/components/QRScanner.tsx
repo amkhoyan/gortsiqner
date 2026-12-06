@@ -33,6 +33,7 @@ import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { useLiteral } from "@/lib/use-literal";
+import { decodeQrFromImageFile } from "@/lib/qr-decode";
 
 export default function QRScanner() {
   const L = useLiteral();
@@ -67,6 +68,8 @@ export default function QRScanner() {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const scanningTimerRef = useRef<NodeJS.Timeout | null>(null);
   const noQRTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const stopLoopRef = useRef<() => void>(() => {});
+  const stopCameraRef = useRef<() => void>(() => {});
 
   // QR Code detection with timeout handling
   useEffect(() => {
@@ -91,45 +94,44 @@ export default function QRScanner() {
         setShowNoQRAlert(true);
       }, 10000);
 
-      // Simple QR detection using canvas and manual processing
-      const detectQR = () => {
-        if (video.readyState === video.HAVE_ENOUGH_DATA && canvasRef.current) {
-          const canvas = canvasRef.current;
-          const ctx = canvas.getContext("2d");
+      // Real detection: grab a frame, run jsQR on it, repeat ~6x per second.
+      let cancelled = false;
+      let timer: ReturnType<typeof setTimeout> | null = null;
+      const jsQRPromise = import("jsqr").then((m) => m.default);
+      const detectQR = async () => {
+        if (cancelled) return;
+        const canvas = canvasRef.current;
+        if (video.readyState >= video.HAVE_CURRENT_DATA && canvas && video.videoWidth) {
+          const ctx = canvas.getContext("2d", { willReadFrequently: true });
           if (ctx) {
             canvas.width = video.videoWidth;
             canvas.height = video.videoHeight;
             ctx.drawImage(video, 0, 0);
-
-            // For now, we'll use a placeholder QR detection
-            // In a real implementation, you'd use a library like jsQR or QuaggaJS
-            const imageData = ctx.getImageData(
-              0,
-              0,
-              canvas.width,
-              canvas.height
-            );
-
-            // Placeholder: simulate QR detection (very low chance for demo)
-            if (Math.random() > 0.998) {
-              // 0.2% chance of "detecting" something
-              setScannedData("Sample QR Code Data: https://example.com");
-              setIsScanning(false);
-              stopCamera();
+            const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+            const jsQR = await jsQRPromise;
+            if (cancelled) return;
+            const code = jsQR(imageData.data, imageData.width, imageData.height);
+            if (code?.data) {
+              setScannedData(code.data);
+              stopCameraRef.current();
+              toast.success(t("scanResult"));
               return;
             }
           }
         }
-        if (isScanning) {
-          requestAnimationFrame(detectQR);
-        }
+        timer = setTimeout(detectQR, 150);
       };
 
-      detectQR();
+      void detectQR();
+      stopLoopRef.current = () => {
+        cancelled = true;
+        if (timer) clearTimeout(timer);
+      };
     }
 
     // Cleanup function
     return () => {
+      stopLoopRef.current();
       if (scanningTimerRef.current) {
         clearInterval(scanningTimerRef.current);
         scanningTimerRef.current = null;
@@ -236,6 +238,7 @@ export default function QRScanner() {
   };
 
   const stopCamera = () => {
+    stopLoopRef.current();
     if (cameraStream) {
       cameraStream.getTracks().forEach((track) => track.stop());
       setCameraStream(null);
@@ -255,6 +258,8 @@ export default function QRScanner() {
     }
   };
 
+  stopCameraRef.current = stopCamera;
+
   const handleImageUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
     if (file) {
@@ -264,17 +269,13 @@ export default function QRScanner() {
         setUploadedImage(result);
         setShowNoQRAlert(false);
 
-        // In a real implementation, you'd process the image for QR codes here
-        // For now, we'll simulate detection with a very low chance
-        setTimeout(() => {
-          if (Math.random() > 0.8) {
-            // 20% chance of finding QR code in uploaded image
-            setScannedData("Sample QR Code from Image: https://example.com");
-          } else {
-            // Show no QR code found alert for uploaded images
-            setShowNoQRAlert(true);
-          }
-        }, 1500);
+        setScannedData("");
+        decodeQrFromImageFile(file)
+          .then((data) => {
+            if (data) setScannedData(data);
+            else setShowNoQRAlert(true);
+          })
+          .catch(() => setShowNoQRAlert(true));
       };
       reader.readAsDataURL(file);
     }
@@ -302,8 +303,8 @@ export default function QRScanner() {
 
   const isUrl = (text: string) => {
     try {
-      new URL(text);
-      return true;
+      const u = new URL(text);
+      return u.protocol === "http:" || u.protocol === "https:";
     } catch {
       return false;
     }
@@ -725,7 +726,7 @@ export default function QRScanner() {
             <div className="flex gap-2">
               {isUrl(scannedData) && (
                 <Button
-                  onClick={() => window.open(scannedData, "_blank")}
+                  onClick={() => window.open(scannedData, "_blank", "noopener,noreferrer")}
                   variant="outline"
                   size="sm"
                 >

@@ -163,7 +163,7 @@
       },
       "image-converter": {
         "name": "Convertitore di formato",
-        "description": "Converti le immagini tra JPG, PNG, WebP, GIF, BMP, TIFF e SVG. Conversione in blocco supportata."
+        "description": "Converti le immagini in JPG, PNG, WebP o AVIF. Apre anche file HEIC, GIF e BMP."
       },
       "heic-to-jpg": {
         "name": "Da HEIC a JPG",
@@ -179,7 +179,7 @@
       },
       "svg": {
         "name": "Strumenti SVG",
-        "description": "Modifica e manipola la grafica vettoriale SVG. Ridimensiona, cambia i colori, ottimizza i tracciati."
+        "description": "Disegna grafica vettoriale SVG: forme, linee, testo e mano libera. Cambia i colori e scarica in SVG o PNG."
       },
       "color-converter": {
         "name": "Convertitore di colori",
@@ -2767,7 +2767,7 @@
       "clear": "Cancella",
       "tokenLength": "Lunghezza del token: {count} caratteri",
       "validationStatus": "Stato della validazione",
-      "validJWT": "JWT valido",
+      "validJWT": "Decodificato — firma non verificata",
       "invalidJWT": "JWT non valido",
       "tokenTimeline": "Cronologia del token",
       "issuedAt": "Emesso il:",

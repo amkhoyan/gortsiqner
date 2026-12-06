@@ -13,6 +13,11 @@ import { OutputPanel } from "@/components/shared/OutputPanel";
 import { toast } from "sonner";
 import { Trash2, CheckCircle2, XCircle, Minimize2, FlaskConical, FileJson } from "lucide-react";
 import { useTranslations } from "next-intl";
+import hljs from "highlight.js/lib/core";
+import jsonLang from "highlight.js/lib/languages/json";
+import "@/styles/hljs-theme.css";
+
+if (!hljs.getLanguage("json")) hljs.registerLanguage("json", jsonLang);
 
 type ValidationState = "idle" | "valid" | "invalid";
 type IndentSize = "2" | "4";
@@ -67,6 +72,11 @@ export default function JsonFormatter() {
   }, null, 2), [tCommon]);
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
+  // Very large outputs stay as plain text so highlighting can't freeze the page.
+  const highlighted = useMemo(
+    () => (output && output.length < 500_000 ? hljs.highlight(output, { language: "json" }).value : ""),
+    [output],
+  );
   const [indentSize, setIndentSize] = useState("2" as IndentSize);
   const [sortKeys, setSortKeys] = useState(false);
   const [validationState, setValidationState] = useState("idle" as ValidationState);
@@ -204,13 +214,23 @@ export default function JsonFormatter() {
                 </>
               }
             >
-              <Textarea
-                placeholder={t("outputPlaceholder")}
-                className="min-h-[420px] rounded-none border-0 bg-transparent font-mono text-sm resize-none text-left focus-visible:ring-0"
-                dir="ltr"
-                value={output}
-                readOnly
-              />
+              {highlighted ? (
+                <pre
+                  className="min-h-[420px] max-h-[640px] overflow-auto m-0 p-3 font-mono text-sm text-left whitespace-pre"
+                  dir="ltr"
+                  data-testid="json-highlighted"
+                >
+                  <code className="hljs language-json" dangerouslySetInnerHTML={{ __html: highlighted }} />
+                </pre>
+              ) : (
+                <Textarea
+                  placeholder={t("outputPlaceholder")}
+                  className="min-h-[420px] rounded-none border-0 bg-transparent font-mono text-sm resize-none text-left focus-visible:ring-0"
+                  dir="ltr"
+                  value={output}
+                  readOnly
+                />
+              )}
             </OutputPanel>
           }
         />

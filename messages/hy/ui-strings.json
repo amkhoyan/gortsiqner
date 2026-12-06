@@ -1766,7 +1766,7 @@
    "clear": "Մաքրել",
    "tokenLength": "Թոքենի երկարություն՝ {count} նիշ",
    "validationStatus": "Ստուգման արդյունք",
-   "validJWT": "Վավեր JWT",
+   "validJWT": "Վերծանված է — ստորագրությունը չի ստուգվել",
    "invalidJWT": "Անվավեր JWT",
    "tokenTimeline": "Թոքենի ժամանակագրություն",
    "issuedAt": "Թողարկվել է՝",

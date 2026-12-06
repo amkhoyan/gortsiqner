@@ -163,7 +163,7 @@
       },
       "image-converter": {
         "name": "형식 변환기",
-        "description": "JPG, PNG, WebP, GIF, BMP, TIFF, SVG 형식 간에 이미지를 변환합니다. 일괄 변환을 지원합니다."
+        "description": "이미지를 JPG, PNG, WebP 또는 AVIF로 변환합니다. HEIC, GIF, BMP 파일도 열 수 있습니다."
       },
       "heic-to-jpg": {
         "name": "HEIC → JPG 변환",
@@ -179,7 +179,7 @@
       },
       "svg": {
         "name": "SVG 도구",
-        "description": "SVG 벡터 그래픽을 편집하고 다룹니다. 크기 조절, 색상 변경, 패스 최적화를 지원합니다."
+        "description": "SVG 벡터 그래픽을 그립니다: 도형, 선, 텍스트, 자유 그리기. 색상을 바꾸고 SVG 또는 PNG로 다운로드하세요."
       },
       "color-converter": {
         "name": "색상 변환기",
@@ -2767,7 +2767,7 @@
       "clear": "지우기",
       "tokenLength": "토큰 길이: {count}자",
       "validationStatus": "검증 상태",
-      "validJWT": "유효한 JWT",
+      "validJWT": "디코딩됨 — 서명은 확인하지 않음",
       "invalidJWT": "유효하지 않은 JWT",
       "tokenTimeline": "토큰 타임라인",
       "issuedAt": "발급 시각:",

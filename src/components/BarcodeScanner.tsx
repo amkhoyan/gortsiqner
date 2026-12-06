@@ -43,6 +43,11 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { downloadText } from "@/lib/download";
 import { useLiteral } from "@/lib/use-literal";
+import {
+  detectBarcode,
+  detectBarcodeInFile,
+  isBarcodeDetectorSupported,
+} from "@/lib/barcode-decode";
 
 export default function BarcodeScanner() {
   const L = useLiteral();
@@ -78,6 +83,11 @@ export default function BarcodeScanner() {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const scanningTimerRef = useRef<NodeJS.Timeout | null>(null);
   const noBarcodeTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const stopLoopRef = useRef<() => void>(() => {});
+  const stopCameraRef = useRef<() => void>(() => {});
+  // null until mounted (SSR has no window), then whether the browser can decode.
+  const [detectorSupported, setDetectorSupported] = useState<boolean | null>(null);
+  useEffect(() => setDetectorSupported(isBarcodeDetectorSupported()), []);
 
   const barcodeTypes = [
     { value: "CODE128", label: "CODE128" },
@@ -113,47 +123,37 @@ export default function BarcodeScanner() {
         setShowNoBarcodeAlert(true);
       }, 10000);
 
-      // Simple barcode detection simulation
-      const detectBarcode = () => {
-        if (video.readyState === video.HAVE_ENOUGH_DATA && canvasRef.current) {
-          const canvas = canvasRef.current;
-          const ctx = canvas.getContext("2d");
-          if (ctx) {
-            canvas.width = video.videoWidth;
-            canvas.height = video.videoHeight;
-            ctx.drawImage(video, 0, 0);
-
-            // Placeholder: simulate barcode detection (very low chance for demo)
-            if (Math.random() > 0.998) {
-              // 0.2% chance of "detecting" something
-              const sampleBarcodes = [
-                { data: "1234567890123", type: "EAN13" },
-                { data: "123456789012", type: "UPC" },
-                { data: "ABC123456789", type: "CODE128" },
-                { data: "1234567890", type: "CODE39" },
-              ];
-              const randomBarcode =
-                sampleBarcodes[
-                  Math.floor(Math.random() * sampleBarcodes.length)
-                ];
-              setScannedData(randomBarcode.data);
-              setBarcodeType(randomBarcode.type);
-              setIsScanning(false);
-              stopCamera();
+      // Real detection via the browser's BarcodeDetector, ~6 frames a second.
+      let cancelled = false;
+      let timer: ReturnType<typeof setTimeout> | null = null;
+      const tick = async () => {
+        if (cancelled) return;
+        if (video.readyState >= video.HAVE_CURRENT_DATA && video.videoWidth) {
+          try {
+            const found = await detectBarcode(video);
+            if (cancelled) return;
+            if (found) {
+              setScannedData(found.data);
+              setBarcodeType(found.type);
+              stopCameraRef.current();
               return;
             }
+          } catch (err) {
+            console.error("Barcode detection failed:", err);
           }
         }
-        if (isScanning) {
-          requestAnimationFrame(detectBarcode);
-        }
+        timer = setTimeout(tick, 150);
       };
-
-      detectBarcode();
+      void tick();
+      stopLoopRef.current = () => {
+        cancelled = true;
+        if (timer) clearTimeout(timer);
+      };
     }
 
     // Cleanup function
     return () => {
+      stopLoopRef.current();
       if (scanningTimerRef.current) {
         clearInterval(scanningTimerRef.current);
         scanningTimerRef.current = null;
@@ -266,6 +266,7 @@ export default function BarcodeScanner() {
   };
 
   const stopCamera = () => {
+    stopLoopRef.current();
     if (cameraStream) {
       cameraStream.getTracks().forEach((track) => track.stop());
       setCameraStream(null);
@@ -285,6 +286,8 @@ export default function BarcodeScanner() {
     }
   };
 
+  stopCameraRef.current = stopCamera;
+
   const handleImageUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
     if (file) {
@@ -294,25 +297,19 @@ export default function BarcodeScanner() {
         setUploadedImage(result);
         setShowNoBarcodeAlert(false);
 
-        // In a real implementation, you'd process the image for barcodes here
-        // For now, we'll simulate detection with a very low chance
-        setTimeout(() => {
-          if (Math.random() > 0.8) {
-            // 20% chance of finding barcode in uploaded image
-            const sampleBarcodes = [
-              { data: "9876543210987", type: "EAN13" },
-              { data: "987654321098", type: "UPC" },
-              { data: "XYZ987654321", type: "CODE128" },
-            ];
-            const randomBarcode =
-              sampleBarcodes[Math.floor(Math.random() * sampleBarcodes.length)];
-            setScannedData(randomBarcode.data);
-            setBarcodeType(randomBarcode.type);
-          } else {
-            // Show no barcode found alert for uploaded images
-            setShowNoBarcodeAlert(true);
-          }
-        }, 1500);
+        setScannedData("");
+        setBarcodeType("");
+        if (!isBarcodeDetectorSupported()) return;
+        detectBarcodeInFile(file)
+          .then((found) => {
+            if (found) {
+              setScannedData(found.data);
+              setBarcodeType(found.type);
+            } else {
+              setShowNoBarcodeAlert(true);
+            }
+          })
+          .catch(() => setShowNoBarcodeAlert(true));
       };
       reader.readAsDataURL(file);
     }
@@ -464,6 +461,14 @@ export default function BarcodeScanner() {
       width="wide"
     >
       <div className="w-full">
+      {detectorSupported === false && (
+        <Alert variant="destructive" className="mb-4" data-testid="barcode-unsupported">
+          <AlertCircle className="h-4 w-4" />
+          <AlertDescription>
+            {L("This browser can't read barcodes. Open this page in Chrome or Edge (desktop or Android) to scan.")}
+          </AlertDescription>
+        </Alert>
+      )}
       <Tabs defaultValue="camera" className="w-full">
         <TabsList className="grid w-full grid-cols-2">
           <TabsTrigger value="camera">{t("cameraScan")}</TabsTrigger>

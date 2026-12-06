@@ -14,7 +14,12 @@ import {
 import { toast } from "sonner";
 import hljs from "highlight.js";
 import "@/styles/hljs-theme.css";
-import { RotateCcw } from "lucide-react";
+import { RotateCcw, Wand2 } from "lucide-react";
+import { reindentBraces } from "@/lib/code-indent";
+import { formatHtml } from "@/components/HtmlFormatter";
+import { formatSql } from "@/components/SqlFormatter";
+import { beautifyCss } from "@/components/CssMinifier";
+import { useLiteral } from "@/lib/use-literal";
 import { useTranslations } from "next-intl";
 import { ToolShell } from "@/components/template/tool-shell";
 import { CopyButton } from "@/components/shared/CopyButton";
@@ -89,9 +94,28 @@ class DataProcessor {
   // Add more samples for other languages
 };
 
+const BRACE_LANGUAGES = new Set(["javascript", "typescript", "java", "cpp", "go", "rust", "php"]);
+
+/** Reformat code; null when the language has no formatter here. */
+export function formatCode(code: string, language: string): string | null {
+  switch (language) {
+    case "json":
+      return JSON.stringify(JSON.parse(code), null, 2) + "\n";
+    case "css":
+      return beautifyCss(code);
+    case "html":
+      return formatHtml(code, 2);
+    case "sql":
+      return formatSql(code, false);
+    default:
+      return BRACE_LANGUAGES.has(language) ? reindentBraces(code) : null;
+  }
+}
+
 export default function CodeHighlighter() {
   const t = useTranslations("Tools.CodeHighlighter");
   const tc = useTranslations("ToolsConfig");
+  const L = useLiteral();
   const [language, setLanguage] = useState("javascript");
   const [code, setCode] = useState(
     SAMPLE_CODE[language as keyof typeof SAMPLE_CODE] || ""
@@ -109,6 +133,20 @@ export default function CodeHighlighter() {
     const sampleCode = SAMPLE_CODE[language as keyof typeof SAMPLE_CODE] || "";
     setCode(sampleCode);
     toast.info(t("resetToSample"));
+  };
+
+  const canFormat = language === "json" || language === "css" || language === "html" || language === "sql" || BRACE_LANGUAGES.has(language);
+
+  const handleFormat = () => {
+    try {
+      const formatted = formatCode(code, language);
+      if (formatted !== null) {
+        setCode(formatted);
+        toast.success(L("Code formatted"));
+      }
+    } catch (e) {
+      toast.error(`${L("Could not format")}: ${e instanceof Error ? e.message : String(e)}`);
+    }
   };
 
   const handleLanguageChange = (value: string) => {
@@ -136,6 +174,10 @@ export default function CodeHighlighter() {
               ))}
             </SelectContent>
           </Select>
+          <Button onClick={handleFormat} disabled={!canFormat} data-testid="format-code" className="gap-2">
+            <Wand2 className="h-4 w-4" />
+            {L("Format")}
+          </Button>
           <Button variant="outline" onClick={resetCode} size="icon">
             <RotateCcw className="h-4 w-4" />
           </Button>
@@ -148,6 +190,11 @@ export default function CodeHighlighter() {
       }
     >
       <div className="space-y-4 min-h-[600px]">
+          {!canFormat && (
+            <p className="text-sm text-muted-foreground" data-testid="format-unavailable">
+              {L("Automatic formatting isn't available for this language yet. The code is colour-highlighted only.")}
+            </p>
+          )}
           <TwoPane
             start={
               <Card className="flex flex-col">

@@ -163,7 +163,7 @@
       },
       "image-converter": {
         "name": "画像形式変換",
-        "description": "JPG・PNG・WebP・GIF・BMP・TIFF・SVGを相互に変換します。一括変換にも対応。"
+        "description": "画像をJPG・PNG・WebP・AVIFに変換します。HEIC・GIF・BMPファイルも開けます。"
       },
       "heic-to-jpg": {
         "name": "HEIC to JPG",
@@ -179,7 +179,7 @@
       },
       "svg": {
         "name": "SVGツール",
-        "description": "SVGベクター画像を編集・加工します。拡大縮小、色の変更、パスの最適化に対応。"
+        "description": "SVGベクター画像を描けます：図形・線・テキスト・フリーハンド。色を変えてSVGまたはPNGでダウンロード。"
       },
       "color-converter": {
         "name": "カラー変換",
@@ -2767,7 +2767,7 @@
       "clear": "クリア",
       "tokenLength": "トークンの長さ: {count} 文字",
       "validationStatus": "検証結果",
-      "validJWT": "有効な JWT",
+      "validJWT": "デコード済み — 署名は未検証",
       "invalidJWT": "無効な JWT",
       "tokenTimeline": "トークンの有効期間",
       "issuedAt": "発行日時:",

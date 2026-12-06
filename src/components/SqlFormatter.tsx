@@ -108,7 +108,7 @@ function uppercaseKeywords(sql: string): string {
 
 // ── Formatter ─────────────────────────────────────────────────────────────────
 
-function formatSql(sql: string, commaFirst: boolean): string {
+export function formatSql(sql: string, commaFirst: boolean): string {
   // Normalise whitespace, uppercase keywords
   const s = uppercaseKeywords(sql.replace(/\s+/g, " ").trim());
 

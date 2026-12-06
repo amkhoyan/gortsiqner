@@ -163,7 +163,7 @@
       },
       "image-converter": {
         "name": "格式转换器",
-        "description": "在 JPG、PNG、WebP、GIF、BMP、TIFF 和 SVG 之间转换图片。支持批量转换。"
+        "description": "将图片转换为 JPG、PNG、WebP 或 AVIF。也可打开 HEIC、GIF 和 BMP 文件。"
       },
       "heic-to-jpg": {
         "name": "HEIC 转 JPG",
@@ -179,7 +179,7 @@
       },
       "svg": {
         "name": "SVG 工具",
-        "description": "编辑和操作 SVG 矢量图形。缩放、修改颜色、优化路径。"
+        "description": "绘制 SVG 矢量图形：形状、线条、文字和自由绘制。修改颜色并下载为 SVG 或 PNG。"
       },
       "color-converter": {
         "name": "颜色转换器",
@@ -2767,7 +2767,7 @@
       "clear": "清除",
       "tokenLength": "Token长度：{count}个字符",
       "validationStatus": "验证状态",
-      "validJWT": "有效JWT",
+      "validJWT": "已解码 — 未验证签名",
       "invalidJWT": "无效的JWT",
       "tokenTimeline": "Token时间线",
       "issuedAt": "签发于：",
