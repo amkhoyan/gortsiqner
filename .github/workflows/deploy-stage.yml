@@ -1,0 +1,85 @@
+# Stage: every push to the `stage` branch builds the static site and uploads
+# it to the Cloudflare Pages project `gortsiqner-stage`, which serves
+# https://stage.gortsiqner.xyz. Separate from production (GitHub Pages, `main`)
+# and staging (GitHub Pages, `staging`); see STAGE.md.
+#
+# Stage is never indexed (INDEXABLE=0) and shows a STAGE ribbon. Cloudflare
+# Pages refuses files over 25 MiB, so ffmpeg's ~31 MB wasm core is loaded from
+# jsDelivr instead of being uploaded (same @ffmpeg/core version as package.json).
+name: Deploy stage
+
+on:
+  push:
+    branches: [stage]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stage
+  cancel-in-progress: true
+
+env:
+  CF_PROJECT: gortsiqner-stage
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: stage
+      url: https://stage.gortsiqner.xyz
+    steps:
+      - name: Check Cloudflare secrets
+        id: secrets
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$TOKEN" ] || [ -z "$ACCOUNT" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID are not set — see STAGE.md. Skipping stage deploy."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.secrets.outputs.ok == 'true'
+        uses: actions/checkout@v4
+      - if: steps.secrets.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - if: steps.secrets.outputs.ok == 'true'
+        uses: oven-sh/setup-bun@v2
+      # onnxruntime-node's postinstall can fail on CI runners; the static build
+      # does not need it.
+      - if: steps.secrets.outputs.ok == 'true'
+        run: bun install || true
+      - if: steps.secrets.outputs.ok == 'true'
+        run: bun run copy-assets
+      - name: Static export (stage)
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          OUT: ${{ github.workspace }}/site
+          CNAME: stage.gortsiqner.xyz
+          INDEXABLE: "0"
+          STAGE_LABEL: STAGE
+          FFMPEG_BASE_URL: https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: |
+          scripts/static-export.sh
+          # GitHub Pages leftovers; Cloudflare ignores them but keep the upload clean.
+          rm -f site/CNAME site/.nojekyll
+          big=$(find site -type f -size +25M)
+          if [ -n "$big" ]; then echo "::error::Files over Cloudflare's 25 MiB limit: $big"; exit 1; fi
+          echo "files: $(find site -type f | wc -l)"
+      - name: Upload to Cloudflare Pages
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          # First run creates the project; later runs see "already exists".
+          npx --yes wrangler@4 pages project create "$CF_PROJECT" --production-branch=stage || true
+          npx --yes wrangler@4 pages deploy site --project-name="$CF_PROJECT" --branch=stage \
+            --commit-hash="$GITHUB_SHA" --commit-message="stage ${GITHUB_SHA::7}" --commit-dirty=true

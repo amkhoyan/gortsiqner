@@ -31,6 +31,14 @@ export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const INDEXABLE =
   !STATIC_EXPORT || process.env.NEXT_PUBLIC_INDEXABLE === "1";
 
+/**
+ * Where ffmpeg.wasm's core (ffmpeg-core.js / .wasm) is fetched from. Empty
+ * means the site's own /ffmpeg folder. Cloudflare Pages rejects files over
+ * 25 MiB and the wasm is ~31 MB, so the stage build points this at a CDN copy
+ * of the same @ffmpeg/core version.
+ */
+export const FFMPEG_BASE_URL = process.env.NEXT_PUBLIC_FFMPEG_BASE_URL ?? "";
+
 /** Text for a fixed corner ribbon (e.g. "STAGING"); empty for none. */
 export const STAGE_LABEL = process.env.NEXT_PUBLIC_STAGE_LABEL ?? "";
 

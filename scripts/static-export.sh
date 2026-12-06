@@ -14,6 +14,7 @@
 #   CNAME      writes a CNAME file for GitHub Pages custom domains
 #   INDEXABLE  set to 1 to let search engines index the site
 #   STAGE_LABEL  optional text for a fixed corner ribbon (e.g. STAGING)
+#   FFMPEG_BASE_URL  optional URL to load ffmpeg core from (its /ffmpeg folder is then left out)
 #
 # How it works: the app's code branches on build-time constants
 # (src/lib/build-target.ts, next.config.ts) instead of being patched here, so
@@ -34,6 +35,7 @@ export NEXT_PUBLIC_STATIC_EXPORT=1
 export NEXT_PUBLIC_BASE_PATH="$BASE_PATH"
 export NEXT_PUBLIC_INDEXABLE="$INDEXABLE"
 export NEXT_PUBLIC_STAGE_LABEL="${STAGE_LABEL:-}"
+export NEXT_PUBLIC_FFMPEG_BASE_URL="${FFMPEG_BASE_URL:-}"
 
 tar -C "$ROOT" --exclude=./node_modules --exclude=./.next --exclude=./.git --exclude=./out -cf - . | tar -C "$WORK" -xf -
 ln -s "$ROOT/node_modules" "$WORK/node_modules"
@@ -61,6 +63,7 @@ find src/app \( -name 'opengraph-image.tsx' -o -name 'twitter-image.tsx' \) -del
 bun scripts/build-seo-data.ts public/seo-data
 NEXT_TELEMETRY_DISABLED=1 npx next build --webpack
 rm -rf "$OUT" && mkdir -p "$OUT" && cp -r out/. "$OUT/"
+if [ -n "${FFMPEG_BASE_URL:-}" ]; then rm -rf "$OUT/ffmpeg"; fi
 touch "$OUT/.nojekyll"
 
 # Old or shared /<locale>/... links: the 404 page sends them to the real page.
