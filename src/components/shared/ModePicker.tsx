@@ -118,11 +118,16 @@ export function ModePicker<T extends string = string>({
   }, [measure]);
 
   // Keep the active segment in view when the track scrolls horizontally.
+  // Scroll only the track itself: scrollIntoView also scrolls every scrollable
+  // ancestor, so a picker below the fold made the whole page jump on load.
   useEffect(() => {
-    segmentRefs.current[activeIndex]?.scrollIntoView({
-      inline: "nearest",
-      block: "nearest",
-    });
+    const root = rootRef.current;
+    const segment = segmentRefs.current[activeIndex];
+    if (!root || !segment || root.scrollWidth <= root.clientWidth) return;
+    const left = segment.offsetLeft;
+    const right = left + segment.offsetWidth;
+    if (left < root.scrollLeft) root.scrollLeft = left;
+    else if (right > root.scrollLeft + root.clientWidth) root.scrollLeft = right - root.clientWidth;
   }, [activeIndex]);
 
   return (

@@ -40,7 +40,8 @@ export function DynamicTitle() {
 
       let next: string;
       if (isArmenian(locale)) {
-        next = source.replace(/Gortsikner/g, "Գործիքներ");
+        // "Գործիքներ Gortsikner" (the home title) must not become "Գործիքներ Գործիքներ".
+        next = source.replace(/(Գործիքներ\s+)?Gortsikner/g, "Գործիքներ");
       } else if (toolName) {
         next = `${toolName} | Gortsikner`;
       } else if (homeHero) {
