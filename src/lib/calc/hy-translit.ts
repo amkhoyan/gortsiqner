@@ -160,8 +160,8 @@ const PHONETIC: [string, string][] = [
   ["&", "և"],
 ];
 
-/** Short words that chat Latin spells with "e" but Armenian writes with է. */
-const E_WORDS: Record<string, string> = { e: "է", el: "էլ", em: "եմ", es: "ես", en: "են", eq: "եք", enq: "ենք" };
+/** Short words starting with "e" whose Armenian spelling the letter rules would miss ("ev" is the conjunction և). */
+const E_WORDS: Record<string, string> = { e: "է", el: "էլ", em: "եմ", es: "ես", en: "են", eq: "եք", enq: "ենք", ev: "և" };
 
 const LATIN_VOWELS = new Set(["a", "e", "i", "o", "u"]);
 

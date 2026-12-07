@@ -42,6 +42,9 @@ describe("Armenian numbers", () => {
     expect(hyNumber(2000)).toBe("երկու հազար");
     expect(hyNumber(1_000_000)).toBe("մեկ միլիոն");
     expect(hyNumber(1_000_000_000)).toBe("մեկ միլիարդ");
+    expect(hyNumber(1_001_000)).toBe("մեկ միլիոն մեկ հազար");
+    expect(hyNumber(2_100_100)).toBe("երկու միլիոն մեկ հարյուր հազար մեկ հարյուր");
+    expect(hyNumber(1_000_001_000)).toBe("մեկ միլիարդ մեկ հազար");
     expect(amountInWords(1000, { lang: "hy", currency: "none" })).toBe("Հազար");
   });
   it("formats AMD amounts", () => {
