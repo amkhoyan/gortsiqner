@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useCallback, useEffect, useRef } from "react";
+import { useState, useMemo, useCallback, useEffect, useRef, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import {
@@ -11,109 +11,63 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { RotateCcw, ArrowLeftRight, ChevronDown, ChevronUp, Play, Square } from "lucide-react";
+import { RotateCcw, ArrowLeftRight, ChevronDown, ChevronUp, Play, Square, Info, AlertTriangle } from "lucide-react";
 import { playMorse } from "@/lib/morse-audio";
 import { useLiteral } from "@/lib/use-literal";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import {
+  COMMON_SYMBOLS,
+  MORSE_ALPHABETS,
+  UNKNOWN_MARK,
+  ARMENIAN_SYMBOL_CLASHES,
+  alphabetForLocale,
+  decodeMorse,
+  dominantAlphabet,
+  encodeText,
+  lettersOf,
+  type MorseAlphabet,
+} from "@/lib/morse";
 import { ToolShell } from "@/components/template/tool-shell";
 import { TwoPane } from "@/components/shared/TwoPane";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { ModePicker } from "@/components/shared/ModePicker";
 
-const MORSE_MAP: Record<string, string> = {
-  A: ".-",
-  B: "-...",
-  C: "-.-.",
-  D: "-..",
-  E: ".",
-  F: "..-.",
-  G: "--.",
-  H: "....",
-  I: "..",
-  J: ".---",
-  K: "-.-",
-  L: ".-..",
-  M: "--",
-  N: "-.",
-  O: "---",
-  P: ".--.",
-  Q: "--.-",
-  R: ".-.",
-  S: "...",
-  T: "-",
-  U: "..-",
-  V: "...-",
-  W: ".--",
-  X: "-..-",
-  Y: "-.--",
-  Z: "--..",
-  "0": "-----",
-  "1": ".----",
-  "2": "..---",
-  "3": "...--",
-  "4": "....-",
-  "5": ".....",
-  "6": "-....",
-  "7": "--...",
-  "8": "---..",
-  "9": "----.",
-  ".": ".-.-.-",
-  ",": "--..--",
-  "?": "..--..",
-  "!": "-.-.--",
-  "/": "-..-.",
-  "(": "-.--.",
-  ")": "-.--.-",
-  "&": ".-...",
-  ":": "---...",
-  ";": "-.-.-.",
-  "=": "-...-",
-  "+": ".-.-.",
-  "-": "-....-",
-  _: "..--.-",
-  '"': ".-..-.",
-  $: "...-..-",
-  "@": ".--.-.",
+const ALPHABET_LABEL_KEY: Record<MorseAlphabet, "alphabetArmenian" | "alphabetRussian" | "alphabetLatin"> = {
+  armenian: "alphabetArmenian",
+  russian: "alphabetRussian",
+  latin: "alphabetLatin",
 };
 
-const REVERSE_MORSE: Record<string, string> = Object.fromEntries(
-  Object.entries(MORSE_MAP).map(([k, v]) => [v, k])
-);
+const SOURCE_KEY: Record<MorseAlphabet, "sourceArmenian" | "sourceRussian" | "sourceLatin"> = {
+  armenian: "sourceArmenian",
+  russian: "sourceRussian",
+  latin: "sourceLatin",
+};
 
-function textToMorse(text: string): string {
-  return text
-    .toUpperCase()
-    .split(" ")
-    .map((word) =>
-      word
-        .split("")
-        .map((char) => MORSE_MAP[char] ?? "")
-        .filter(Boolean)
-        .join(" ")
-    )
-    .filter(Boolean)
-    .join(" / ");
+const SHARED_SYMBOLS = Object.entries(COMMON_SYMBOLS);
+
+function Note({ tone = "info", children, testId }: { tone?: "info" | "warn"; children: ReactNode; testId?: string }) {
+  return (
+    <p
+      data-testid={testId}
+      className={`mt-2 flex gap-2 rounded-md border px-3 py-2 text-xs leading-relaxed ${
+        tone === "warn"
+          ? "border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200"
+          : "bg-muted/40 text-muted-foreground"
+      }`}
+    >
+      {tone === "warn" ? <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" /> : <Info className="mt-0.5 h-3.5 w-3.5 shrink-0" />}
+      <span>{children}</span>
+    </p>
+  );
 }
-
-function morseToText(morse: string): string {
-  return morse
-    .split(" / ")
-    .map((word) =>
-      word
-        .split(" ")
-        .map((code) => REVERSE_MORSE[code.trim()] ?? "?")
-        .join("")
-    )
-    .join(" ");
-}
-
-const REFERENCE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789".split("");
 
 export default function MorseCodeConverter() {
   const t = useTranslations("Tools.MorseCodeConverter");
   const tCommon = useTranslations("Common");
   const tc = useTranslations("ToolsConfig");
   const L = useLiteral();
+  const locale = useLocale();
 
   const [activeTab, setActiveTab] = useState<"text-to-morse" | "morse-to-text">(
     "text-to-morse"
@@ -121,9 +75,15 @@ export default function MorseCodeConverter() {
   const [textInput, setTextInput] = useState("");
   const [morseInput, setMorseInput] = useState("");
   const [showReference, setShowReference] = useState(false);
+  const [decodeAlphabet, setDecodeAlphabet] = useState<MorseAlphabet>(() => alphabetForLocale(locale));
+  const [referenceAlphabet, setReferenceAlphabet] = useState<MorseAlphabet>(() => alphabetForLocale(locale));
 
-  const morseOutput = useMemo(() => textToMorse(textInput), [textInput]);
-  const textOutput = useMemo(() => morseToText(morseInput), [morseInput]);
+  const encoded = useMemo(() => encodeText(textInput), [textInput]);
+  const decoded = useMemo(() => decodeMorse(morseInput, decodeAlphabet), [morseInput, decodeAlphabet]);
+  const morseOutput = encoded.morse;
+  const textOutput = decoded.text;
+  const alphabetName = (a: MorseAlphabet) => t(ALPHABET_LABEL_KEY[a]);
+  const alphabetOptions = MORSE_ALPHABETS.map((a) => ({ value: a, label: alphabetName(a) }));
 
   const isTextToMorse = activeTab === "text-to-morse";
   const copyValue = isTextToMorse ? morseOutput : textOutput;
@@ -152,12 +112,15 @@ export default function MorseCodeConverter() {
   const handleSwap = useCallback(() => {
     if (activeTab === "text-to-morse") {
       setMorseInput(morseOutput);
+      // Decode in the alphabet the text was written in, so the swap round-trips.
+      const dominant = dominantAlphabet(textInput);
+      if (dominant) setDecodeAlphabet(dominant);
       setActiveTab("morse-to-text");
     } else {
       setTextInput(textOutput);
       setActiveTab("text-to-morse");
     }
-  }, [activeTab, morseOutput, textOutput]);
+  }, [activeTab, morseOutput, textOutput, textInput]);
 
   const handleClear = useCallback(() => {
     if (activeTab === "text-to-morse") {
@@ -217,6 +180,29 @@ export default function MorseCodeConverter() {
           ]}
         />
       </div>
+
+      <details className="mb-4 rounded-md border bg-muted/30 px-4 py-3 text-sm" open data-testid="morse-how">
+        <summary className="cursor-pointer select-none font-medium">{t("howTitle")}</summary>
+        <ul className="mt-2 list-disc space-y-1.5 ps-5 text-muted-foreground">
+          <li>{t("how1")}</li>
+          <li>{t("how2")}</li>
+          <li>{t("how3")}</li>
+          <li>{t("how4")}</li>
+        </ul>
+      </details>
+
+      {!isTextToMorse && (
+        <div className="mb-4" data-testid="morse-decode-alphabet">
+          <div className="mb-2 text-sm font-medium">{t("decodeAs")}</div>
+          <ModePicker
+            aria-label={t("decodeAs")}
+            value={decodeAlphabet}
+            onChange={setDecodeAlphabet}
+            options={alphabetOptions}
+          />
+          <p className="mt-2 text-xs text-muted-foreground">{t("decodeHint")}</p>
+        </div>
+      )}
 
       <TwoPane
         start={
@@ -280,6 +266,38 @@ export default function MorseCodeConverter() {
               className={`min-h-[240px] rounded-none border-0 bg-transparent resize-none focus-visible:ring-0${isTextToMorse ? " font-mono text-sm" : ""}`}
               rows={10}
             />
+            <div className="px-3 pb-3">
+              {isTextToMorse ? (
+                <>
+                  {encoded.alphabets.length > 0 && (
+                    <Note testId="morse-detected">
+                      {t("detected", { list: encoded.alphabets.map(alphabetName).join(", ") })}
+                    </Note>
+                  )}
+                  {encoded.alphabets.length > 1 && (
+                    <Note tone="warn" testId="morse-mixed">{t("mixedWarning")}</Note>
+                  )}
+                  {encoded.clashes.length > 0 && (
+                    <Note tone="warn" testId="morse-clash">
+                      {t("clashWarning", {
+                        list: encoded.clashes.map((c) => `${c} → ${ARMENIAN_SYMBOL_CLASHES[c]}`).join(", "),
+                      })}
+                    </Note>
+                  )}
+                  {encoded.unsupported.length > 0 && (
+                    <Note tone="warn" testId="morse-unsupported">
+                      {t("unsupportedWarning", { chars: encoded.unsupported.map((c) => `«${c}»`).join(" ") })}
+                    </Note>
+                  )}
+                </>
+              ) : (
+                decoded.unknown.length > 0 && (
+                  <Note tone="warn" testId="morse-unknown">
+                    {t("unknownWarning", { mark: UNKNOWN_MARK, codes: decoded.unknown.join("  ") })}
+                  </Note>
+                )
+              )}
+            </div>
           </OutputPanel>
         }
       />
@@ -304,18 +322,39 @@ export default function MorseCodeConverter() {
         </CardHeader>
         {showReference && (
           <CardContent>
-            <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-9 gap-2">
-              {REFERENCE_CHARS.map((char) => (
+            <ModePicker
+              aria-label={t("referenceTitle")}
+              value={referenceAlphabet}
+              onChange={setReferenceAlphabet}
+              options={alphabetOptions}
+            />
+            <div className="mt-4 grid grid-cols-4 sm:grid-cols-6 md:grid-cols-9 gap-2" data-testid="morse-reference">
+              {lettersOf(referenceAlphabet).map(([char, code]) => (
                 <div
                   key={char}
                   className="flex flex-col items-center p-2 rounded-md border bg-muted/40 text-center"
                 >
                   <span className="font-bold text-base leading-none">{char}</span>
-                  <span className="font-mono text-xs text-muted-foreground mt-1 leading-tight">
-                    {MORSE_MAP[char]}
-                  </span>
+                  <span className="font-mono text-xs text-muted-foreground mt-1 leading-tight">{code}</span>
                 </div>
               ))}
+            </div>
+            <p className="mt-2 text-xs text-muted-foreground">{t(SOURCE_KEY[referenceAlphabet])}</p>
+            <h3 className="mt-6 mb-2 text-sm font-medium">{t("referenceShared")}</h3>
+            <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-9 gap-2">
+              {SHARED_SYMBOLS.map(([char, code]) => (
+                <div
+                  key={char}
+                  className="flex flex-col items-center p-2 rounded-md border bg-muted/40 text-center"
+                >
+                  <span className="font-bold text-base leading-none">{char}</span>
+                  <span className="font-mono text-xs text-muted-foreground mt-1 leading-tight">{code}</span>
+                </div>
+              ))}
+              <div className="flex flex-col items-center p-2 rounded-md border bg-muted/40 text-center">
+                <span className="font-bold text-base leading-none">։</span>
+                <span className="font-mono text-xs text-muted-foreground mt-1 leading-tight">---...</span>
+              </div>
             </div>
           </CardContent>
         )}
