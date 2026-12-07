@@ -1,4 +1,7 @@
 -- D1 schema for the feedback endpoint (functions/api/feedback.ts).
+-- Columns added later on the live db (2026-12-06):
+--   ALTER TABLE feedback ADD COLUMN triage_note TEXT;
+--   ALTER TABLE feedback ADD COLUMN env TEXT NOT NULL DEFAULT 'stage';
 -- Apply once: npx wrangler d1 execute gortsiqner-feedback --remote --file=functions/schema.sql
 CREATE TABLE IF NOT EXISTS feedback (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -11,7 +14,9 @@ CREATE TABLE IF NOT EXISTS feedback (
   locale TEXT,
   user_agent TEXT,
   ip_hash TEXT,
-  status TEXT NOT NULL DEFAULT 'new'
+  status TEXT NOT NULL DEFAULT 'new',
+  triage_note TEXT,                      -- written by the hourly triage job
+  env TEXT NOT NULL DEFAULT 'stage'      -- 'stage' | 'prod' | 'preview' | 'dev', set by the server from the host
 );
 CREATE INDEX IF NOT EXISTS feedback_created ON feedback(created_at);
 CREATE INDEX IF NOT EXISTS feedback_ip ON feedback(ip_hash, created_at);
