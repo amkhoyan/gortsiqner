@@ -17,7 +17,6 @@ import { ToolShell } from "@/components/template/tool-shell";
 import { ModePicker } from "@/components/shared/ModePicker";
 import { SettingsCard, OptionRow } from "@/components/shared/SettingsCard";
 import { TwoPane } from "@/components/shared/TwoPane";
-import { useLiteral } from "@/lib/use-literal";
 
 interface ConversionUnit {
   name: string;
@@ -107,11 +106,27 @@ const conversionCategories: ConversionCategory[] = [
 ];
 
 export default function UnitConverter() {
-  const L = useLiteral();
   const t = useTranslations("Tools.UnitConverter");
   const tc = useTranslations("ToolsConfig");
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const tAny = t as any;
+  const unitKey = (name: string) => name.replace(/[^A-Za-z]+/g, "_").replace(/^_+|_+$/g, "");
+  const uName = (name: string): string => {
+    const k = `unitNames.${unitKey(name)}`;
+    return t.has(k as never) ? tAny(k) : name;
+  };
+  const uSym = (name: string, fallback: string): string => {
+    const k = `unitSymbols.${unitKey(name)}`;
+    return t.has(k as never) ? tAny(k) : fallback;
+  };
+  const sym = (u: ConversionUnit) => uSym(u.name, u.symbol);
+  const symOf = (name: string) => {
+    for (const c of conversionCategories) {
+      const u = c.units.find((x) => x.name === name);
+      if (u) return sym(u);
+    }
+    return name;
+  };
   const [activeCategory, setActiveCategory] = useState("Length");
   const [fromUnit, setFromUnit] = useState("Meter");
   const [toUnit, setToUnit] = useState("Kilometer");
@@ -316,7 +331,7 @@ export default function UnitConverter() {
                   <SelectContent>
                     {currentCategory?.units.map((unit) => (
                       <SelectItem key={unit.name} value={unit.name}>
-                        {unit.name} ({unit.symbol})
+                        {uName(unit.name)} ({sym(unit)})
                       </SelectItem>
                     ))}
                   </SelectContent>
@@ -354,7 +369,7 @@ export default function UnitConverter() {
                   <SelectContent>
                     {currentCategory?.units.map((unit) => (
                       <SelectItem key={unit.name} value={unit.name}>
-                        {unit.name} ({unit.symbol})
+                        {uName(unit.name)} ({sym(unit)})
                       </SelectItem>
                     ))}
                   </SelectContent>
@@ -381,9 +396,9 @@ export default function UnitConverter() {
                 <div dir="ltr">
                   <p className="text-lg font-medium">
                     <NumberFlow value={parseFloat(fromValue)} />{" "}
-                    {fromUnitData.symbol} ={" "}
+                    {sym(fromUnitData)} ={" "}
                     <NumberFlow value={parseFloat(toValue)} />{" "}
-                    {toUnitData.symbol}
+                    {sym(toUnitData)}
                   </p>
 
                   {/* Working Calculation */}
@@ -394,27 +409,25 @@ export default function UnitConverter() {
                     {activeCategory === "Temperature" ? (
                       <div className="text-sm space-y-1">
                         <p>
-                          • Convert {fromValue}°
-                          {fromUnitData.name === "Celsius"
-                            ? "C"
-                            : fromUnitData.name === "Fahrenheit"
-                            ? "F"
-                            : "K"}{" "}
-                          to Celsius
+                          •{" "}
+                          {t("tempToCelsius", {
+                            value: fromValue,
+                            unit: sym(fromUnitData),
+                            celsius: uName("Celsius"),
+                          })}
                         </p>
                         <p>
-                          • Convert Celsius to{" "}
-                          {toUnitData.name === "Celsius"
-                            ? "Celsius"
-                            : toUnitData.name === "Fahrenheit"
-                            ? "Fahrenheit"
-                            : "Kelvin"}
+                          •{" "}
+                          {t("tempFromCelsius", {
+                            celsius: uName("Celsius"),
+                            unit: uName(toUnitData.name),
+                          })}
                         </p>
                       </div>
                     ) : (
                       <div className="text-sm space-y-1">
                         <p>
-                          • {fromValue} {fromUnitData.symbol} ×{" "}
+                          • {fromValue} {sym(fromUnitData)} ×{" "}
                           {fromUnitData.factor} ={" "}
                           {parseFloat(fromValue) * fromUnitData.factor}{" "}
                           ({t("baseUnit")})
@@ -422,7 +435,7 @@ export default function UnitConverter() {
                         <p>
                           • {parseFloat(fromValue) * fromUnitData.factor}{" "}
                           ÷ {toUnitData.factor} = {toValue}{" "}
-                          {toUnitData.symbol}
+                          {sym(toUnitData)}
                         </p>
                       </div>
                     )}
@@ -430,11 +443,11 @@ export default function UnitConverter() {
 
                   {activeCategory !== "Temperature" && (
                     <p className="text-xs text-muted-foreground mt-2">
-                      1 {fromUnitData.symbol} ={" "}
+                      1 {sym(fromUnitData)} ={" "}
                       {parseFloat(
                         (fromUnitData.factor / toUnitData.factor).toFixed(6)
                       )}{" "}
-                      {toUnitData.symbol}
+                      {sym(toUnitData)}
                     </p>
                   )}
                 </div>
@@ -457,34 +470,34 @@ export default function UnitConverter() {
             dir="ltr"
           >
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">{L("Length")}</p>
-              <p>1 meter = 3.281 feet</p>
-              <p>1 kilometer = 0.621 miles</p>
+              <p className="font-medium">{tAny("categories.Length")}</p>
+              <p>1 {symOf("Meter")} = 3.281 {symOf("Foot")}</p>
+              <p>1 {symOf("Kilometer")} = 0.621 {symOf("Mile")}</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">{L("Weight")}</p>
-              <p>1 kilogram = 2.205 pounds</p>
-              <p>1 pound = 0.454 kilograms</p>
+              <p className="font-medium">{tAny("categories.Weight")}</p>
+              <p>1 {symOf("Kilogram")} = 2.205 {symOf("Pound")}</p>
+              <p>1 {symOf("Pound")} = 0.454 {symOf("Kilogram")}</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">{L("Temperature")}</p>
+              <p className="font-medium">{tAny("categories.Temperature")}</p>
               <p>0°C = 32°F</p>
               <p>100°C = 212°F</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">{L("Area")}</p>
-              <p>{L("1 square meter = 10.764 square feet")}</p>
-              <p>{L("1 acre = 4,047 square meters")}</p>
+              <p className="font-medium">{tAny("categories.Area")}</p>
+              <p>1 {symOf("Square Meter")} = 10.764 {symOf("Square Foot")}</p>
+              <p>1 {symOf("Acre")} = 4,047 {symOf("Square Meter")}</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">{L("Volume")}</p>
-              <p>1 liter = 0.264 gallons</p>
-              <p>1 gallon = 3.785 liters</p>
+              <p className="font-medium">{tAny("categories.Volume")}</p>
+              <p>1 {symOf("Liter")} = 0.264 {symOf("Gallon (US)")}</p>
+              <p>1 {symOf("Gallon (US)")} = 3.785 {symOf("Liter")}</p>
             </div>
             <div className="p-3 bg-muted rounded-lg">
-              <p className="font-medium">{L("Speed")}</p>
-              <p>1 m/s = 3.6 km/h</p>
-              <p>1 mph = 1.609 km/h</p>
+              <p className="font-medium">{tAny("categories.Speed")}</p>
+              <p>1 {symOf("Meter per Second")} = 3.6 {symOf("Kilometer per Hour")}</p>
+              <p>1 {symOf("Mile per Hour")} = 1.609 {symOf("Kilometer per Hour")}</p>
             </div>
           </div>
         </SettingsCard>
