@@ -15,6 +15,8 @@ import {
   ogAlternateLocales,
 } from "@/lib/locales";
 import { loadMessages } from "@/lib/messages";
+import { AdSenseScript } from "@/components/ads/adsense-script";
+import { ADSENSE_CLIENT, ADS_ENABLED } from "@/lib/monetization";
 import { INDEXABLE, NO_COOKIES, STAGE_LABEL, STATIC_EXPORT } from "@/lib/build-target";
 
 // Gortsikner type system, self-hosted variable fonts (SIL OFL, see
@@ -157,6 +159,8 @@ export const metadata: Metadata = {
   other: {
     "msapplication-TileColor": "#161615",
     "msapplication-config": "/browserconfig.xml",
+    // Lets AdSense verify site ownership without reading the script tag.
+    ...(ADS_ENABLED ? { "google-adsense-account": ADSENSE_CLIENT } : {}),
   },
 };
 
@@ -208,6 +212,7 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <body>
+        <AdSenseScript />
         {STAGE_LABEL && (
           // Visible ribbon so a staging build is never mistaken for production.
           <div style={{ position: "fixed", bottom: 12, left: 12, zIndex: 9999, background: "#1a0b0b", color: "#ffc21a", font: "700 12px/1 ui-monospace,monospace", padding: "8px 12px", borderRadius: 999, letterSpacing: 1, pointerEvents: "none" }}>

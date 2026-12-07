@@ -35,6 +35,7 @@ import { useGithubStars, formatStars, GITHUB_URL } from "@/lib/use-github-stars"
 import { splitLocalePath } from "@/lib/locales";
 import { formatBytes } from "@/lib/format";
 import { tools } from "@/lib/tools-config";
+import { BMC_URL } from "@/lib/monetization";
 import s from "./tool-receipt.module.css";
 
 /** slug -> on-device flag, built once from the shared config. */
@@ -189,13 +190,15 @@ export function ToolReceipt() {
                 <span className={s.count}>{formatStars(stars)}</span>
               )}
             </a>
-            {/* Plain <a>: /coffee is a server route that redirects off-site to
-                Stripe, which the client router cannot follow. */}
-            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-            <a className={s.link} href="/coffee">
-              <CoffeeIcon size={12} className={s.coffeeIcon} />
-              {t("coffee")}
-            </a>
+            {/* Off-site, so a plain <a> (the old /coffee redirect route does
+                not exist in the static export). Hidden until a Buy Me a
+                Coffee username is set in src/lib/monetization.ts. */}
+            {BMC_URL && (
+              <a className={s.link} href={BMC_URL} target="_blank" rel="noopener">
+                <CoffeeIcon size={12} className={s.coffeeIcon} />
+                {t("coffee")}
+              </a>
+            )}
           </div>
           <button
             type="button"

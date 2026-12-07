@@ -1,0 +1,29 @@
+/* Quiet, clearly separated from the tool above it. */
+.wrap {
+  margin-block: 32px 8px;
+  padding-block-start: 12px;
+  border-block-start: 1px solid var(--bt-divider, rgba(127, 127, 127, 0.2));
+  max-inline-size: 880px;
+}
+
+/* AdSense marks a unit it could not fill; drop the box and its label. */
+.wrap:has(ins[data-ad-status="unfilled"]) {
+  display: none;
+}
+
+.label {
+  display: block;
+  margin-block-end: 6px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.55;
+}
+
+.ins {
+  min-block-size: 90px;
+}
+
+.wrap[data-placement="home"] {
+  max-inline-size: none;
+}

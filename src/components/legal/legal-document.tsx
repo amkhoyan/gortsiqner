@@ -14,6 +14,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { USAGE_STATS_ENABLED } from "@/lib/build-target";
+import { ADS_ENABLED } from "@/lib/monetization";
 import s from "./legal-document.module.css";
 
 const GITHUB_URL = "https://github.com/aghyad97/browserytools";
@@ -29,6 +30,8 @@ const SECTIONS: Record<Kind, string[]> = {
     "noAccounts",
     "onDevice",
     "analytics",
+    // Shown once an AdSense publisher id is set (src/lib/monetization.ts).
+    ...(ADS_ENABLED ? ["ads"] : []),
     // Only the stage build counts tool opens (functions/api/usage.ts).
     ...(USAGE_STATS_ENABLED ? ["usageStats"] : []),
     "localStorage",
@@ -38,6 +41,14 @@ const SECTIONS: Record<Kind, string[]> = {
   ],
   terms: ["license", "free", "warranty", "acceptableUse", "changes", "contact"],
 };
+
+/* With ads on, a locale may word its analytics section differently (hy says
+   "no tracking cookies" otherwise): `analyticsAdsBody` wins when present. */
+function bodyKey(kind: Kind, key: string, has: (k: string) => boolean): string {
+  const ads = `${kind}.${key}AdsBody`;
+  if (ADS_ENABLED && key === "analytics" && has(ads)) return ads;
+  return `${kind}.${key}Body`;
+}
 
 export function LegalDocument({ kind }: { kind: Kind }) {
   const t = useTranslations("Legal");
@@ -66,7 +77,7 @@ export function LegalDocument({ kind }: { kind: Kind }) {
       {sections.map((key) => (
         <section key={key} className={s.section}>
           <h2 className={s.heading}>{t(`${kind}.${key}Heading` as never)}</h2>
-          <p className={s.body}>{t(`${kind}.${key}Body` as never)}</p>
+          <p className={s.body}>{t(bodyKey(kind, key, (k) => t.has(k as never)) as never)}</p>
           {key === "contact" && (
             <a className={s.link} href={LEGAL_ISSUES_URL} target="_blank" rel="noreferrer">
               {t("common.contactLinkText")} <span aria-hidden>→</span>

@@ -15,6 +15,7 @@ import {
   CheckIcon,
   ChevronDownIcon,
   CodeXmlIcon,
+  CoffeeIcon,
   GlobeIcon,
   MonitorIcon,
   PanelLeftIcon,
@@ -29,6 +30,7 @@ import { loadMessages } from "@/lib/messages";
 import { STATIC_EXPORT } from "@/lib/build-target";
 import { getLocaleConfig, localePath, splitLocalePath, type Locale } from "@/lib/locales";
 import { SOURCE_URL } from "@/lib/brand";
+import { BMC_URL } from "@/lib/monetization";
 import { useLocaleHref } from "@/lib/use-locale-href";
 import { useSidebarStore } from "@/store/sidebar-store";
 import { OPEN_COMMAND_PALETTE_EVENT } from "@/components/layout/command-palette";
@@ -203,6 +205,19 @@ export function SiteHeader({ variant = "home" }: { variant?: "home" | "tool" }) 
           >
             <SettingsIcon size={18} aria-hidden />
           </Link>
+          {BMC_URL && (
+            <a
+              className={s.coffeeLink}
+              href={BMC_URL}
+              target="_blank"
+              rel="noopener"
+              aria-label={d.coffee}
+              title={d.coffee}
+            >
+              <CoffeeIcon size={16} aria-hidden />
+              <span className={s.coffeeText}>{d.coffee}</span>
+            </a>
+          )}
           {/* AGPL-3.0 §13: network users get a link to the source. */}
           <a className={s.codeLink} href={SOURCE_URL} target="_blank" rel="noreferrer">
             <CodeXmlIcon size={16} aria-hidden />

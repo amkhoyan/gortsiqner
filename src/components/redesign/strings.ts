@@ -24,6 +24,8 @@ type Dict = {
   themeDark: string;
   themeLight: string;
   code: string;
+  coffee: string;
+  ad: string;
   favorites: string;
   favoritesHint: string;
   favEmptyTitle: string;
@@ -119,6 +121,8 @@ const hy: Dict = {
   themeDark: "Մուգ",
   themeLight: "Բաց",
   code: "Կոդը",
+  coffee: "Հյուրասիրել սուրճով",
+  ad: "Գովազդ",
   favorites: "Ընտրյալներ",
   favoritesHint: "Աստղանշեք ցանկացած գործիք՝ այն այստեղ ամրացնելու համար",
   favEmptyTitle: "Դեռ ընտրյալներ չկան",
@@ -219,6 +223,8 @@ const armglish: Dict = {
   ...hy,
   search: (n) => `Search ${n} գործիքի մեջ… օր.՝ PDF, image, QR`,
   code: "Code",
+  coffee: "Buy me a coffee",
+  ad: "Գովազդ",
   favorites: "Favorites",
   favoritesHint: "Star արեք ցանկացած tool, որ այստեղ pin լինի",
   favEmptyTitle: "Դեռ favorites չկան",
@@ -272,6 +278,8 @@ const en: Dict = {
   themeDark: "Dark",
   themeLight: "Light",
   code: "Code",
+  coffee: "Buy me a coffee",
+  ad: "Advertisement",
   favorites: "Favorites",
   favoritesHint: "Star any tool to pin it here",
   favEmptyTitle: "No favorites yet",
@@ -383,6 +391,8 @@ const ru: Dict = {
   themeDark: "Тёмная",
   themeLight: "Светлая",
   code: "Код",
+  coffee: "Угостить кофе",
+  ad: "Реклама",
   favorites: "Избранное",
   favoritesHint: "Отметьте звёздочкой любой инструмент, чтобы закрепить его здесь",
   favEmptyTitle: "Избранного пока нет",
