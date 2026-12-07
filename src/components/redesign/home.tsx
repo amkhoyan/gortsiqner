@@ -6,7 +6,7 @@
  * a live preview and four picks. "All" expands the section in place.
  */
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { ChevronRightIcon, StarIcon } from "lucide-react";
@@ -17,6 +17,7 @@ import { SECTIONS, BY_SLUG, BY_HREF, sectionTools, tint, type ToolEntry, type Se
 import { relativeTime, useRd } from "./strings";
 import { FeaturedPreview } from "./previews";
 import { AppSidebar } from "./app-sidebar";
+import { AdSlot } from "@/components/ads/ad-slot";
 import s from "./home.module.css";
 
 function useMounted() {
@@ -253,8 +254,12 @@ export function RedesignHome() {
         <Favorites items={fav} />
         <Recent items={recent} />
         <MobileChips />
-        {SECTIONS.map((sec) => (
-          <Section key={sec.key} sec={sec} />
+        {SECTIONS.map((sec, i) => (
+          <Fragment key={sec.key}>
+            <Section sec={sec} />
+            {/* One ad on the home page, between catalog sections. */}
+            {i === 2 && <AdSlot placement="home" />}
+          </Fragment>
         ))}
       </div>
     </div>

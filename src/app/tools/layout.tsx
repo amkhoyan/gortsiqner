@@ -3,6 +3,7 @@ import { AppSidebar } from "@/components/redesign/app-sidebar";
 import { ToolTitle } from "@/components/layout/tool-title";
 import NavigationTracker from "@/components/NavigationTracker";
 import { ToolReceipt } from "@/components/support/tool-receipt";
+import { AdSlot } from "@/components/ads/ad-slot";
 import s from "@/components/redesign/shell.module.css";
 
 export default function ToolsLayout({
@@ -21,6 +22,8 @@ export default function ToolsLayout({
           <ToolTitle />
           {children}
           <ToolReceipt />
+          {/* Below the tool, never inside its work area. */}
+          <AdSlot placement="tool" />
         </main>
       </div>
     </div>

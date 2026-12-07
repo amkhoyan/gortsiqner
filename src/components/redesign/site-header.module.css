@@ -337,3 +337,47 @@
     display: none;
   }
 }
+
+/* Buy Me a Coffee: same footprint as the code link, warm accent. Text only
+   on wide screens; an icon button on narrower ones. */
+.coffeeLink {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--bt-line);
+  border-radius: 10px;
+  background: var(--bt-surface);
+  color: var(--bt-ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.coffeeLink svg {
+  color: #c77c1e;
+}
+.coffeeLink:hover {
+  border-color: var(--bt-line-strong);
+}
+/* The tool receipt's own coffee ask owns the slot while it is up. */
+:global(html[data-support-asking]) .coffeeLink {
+  display: none;
+}
+@media (max-width: 1180px) {
+  .coffeeText {
+    display: none;
+  }
+  .coffeeLink {
+    width: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+}
+@media (max-width: 720px) {
+  .coffeeLink {
+    width: 44px;
+    height: 44px;
+  }
+}

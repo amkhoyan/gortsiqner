@@ -46,7 +46,7 @@ cd "$WORK"
 # this list that no longer exists is an error, so the list stays accurate.
 SERVER_ONLY=(
   src/middleware.ts "src/app/[locale]" src/app/coffee src/app/gh src/app/x
-  src/app/llms.txt src/app/llms-full.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts
+  src/app/llms.txt src/app/llms-full.txt src/app/ads.txt src/app/robots.ts src/app/sitemap.ts src/app/manifest.ts
   src/app/blog src/app/alternatives src/app/collections
 )
 for p in "${SERVER_ONLY[@]}"; do
@@ -113,6 +113,20 @@ if indexable and len(urls) < 50:
     sys.exit(f"static-export: only {len(urls)} indexable pages; expected the tool pages")
 PY
 if [ -n "${CNAME:-}" ]; then echo "$CNAME" > "$OUT/CNAME"; fi
+
+# ads.txt from the AdSense publisher id in src/lib/monetization.ts (the server
+# build serves the same text from src/app/ads.txt/route.ts).
+python3 - "$OUT" "$ROOT/src/lib/monetization.ts" <<'PY'
+import re, sys
+out, src = sys.argv[1], open(sys.argv[2], encoding="utf-8").read()
+m = re.search(r'export const ADSENSE_CLIENT = "([^"]*)"', src)
+if not m: sys.exit("static-export: ADSENSE_CLIENT not found in monetization.ts")
+pub = m.group(1)
+line = (f"google.com, {pub[3:]}, DIRECT, f08c47fec0942fa0\n" if re.fullmatch(r"ca-pub-\d{16}", pub)
+        else "# No authorized ad sellers yet.\n")
+open(out + "/ads.txt", "w").write(line)
+print("ads.txt:", line.strip())
+PY
 
 # The home page's robots meta must match INDEXABLE (production indexable,
 # staging/tests not).
