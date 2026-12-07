@@ -77,6 +77,26 @@ jobs:
           big=$(find site -type f -size +25M)
           if [ -n "$big" ]; then echo "::error::Files over Cloudflare's 25 MiB limit: $big"; exit 1; fi
           echo "files: $(find site -type f | wc -l)"
+      # Astro rebuild preview (astro/), served at /new next to the Next.js site.
+      # It reuses the tool code from src/ and loads big assets (pdf worker,
+      # ffmpeg, tesseract, fonts) from the site root, so it adds little weight.
+      - name: Astro build (/new)
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          ASTRO_OUT: ${{ github.workspace }}/site/new
+          ASTRO_BASE: /new
+          ASTRO_SITE: https://stage.gortsiqner.xyz
+          ASTRO_TELEMETRY_DISABLED: "1"
+          INDEXABLE: "0"
+          STAGE_LABEL: ASTRO PREVIEW
+          NEXT_PUBLIC_FEEDBACK_ENABLED: "1"
+          FFMPEG_BASE_URL: https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: |
+          bun run astro:build
+          big=$(find site -type f -size +25M)
+          if [ -n "$big" ]; then echo "::error::Files over Cloudflare's 25 MiB limit: $big"; exit 1; fi
+          echo "files: $(find site -type f | wc -l)"
       - name: Upload to Cloudflare Pages
         if: steps.secrets.outputs.ok == 'true'
         env:

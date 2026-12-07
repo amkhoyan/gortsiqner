@@ -1,0 +1,6 @@
+---
+import HomePage from "../../layouts/HomePage.astro";
+import { langPaths, type SiteLocale } from "../../lib/site";
+export const getStaticPaths = langPaths;
+---
+<HomePage locale={Astro.params.lang as SiteLocale} />

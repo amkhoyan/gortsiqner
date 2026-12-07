@@ -482,6 +482,13 @@ const ru: Dict = {
 /** Armenian section names, for server-rendered page titles. */
 export const SECTION_NAMES_HY = hy.sectionNames;
 
+/** Section names per language, for statically rendered page titles. */
+export const SECTION_NAMES: Record<string, Record<string, string>> = {
+  hy: hy.sectionNames,
+  en: en.sectionNames,
+  ru: ru.sectionNames,
+};
+
 const DICTS: Record<string, Dict> = { hy, "hy-x-armglish": armglish, en, ru };
 
 export function useRd(): Dict {

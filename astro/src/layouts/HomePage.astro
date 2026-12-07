@@ -1,0 +1,18 @@
+---
+import Base from "./Base.astro";
+import HeaderIsland from "../islands/HeaderIsland";
+import HomeIsland from "../islands/HomeIsland";
+import s from "../../../src/components/redesign/shell.module.css";
+import { pagePath, type SiteLocale } from "../lib/site";
+import { siteTitle } from "../lib/meta";
+
+interface Props { locale: SiteLocale }
+const { locale } = Astro.props;
+const path = pagePath("/", locale);
+---
+<Base title={siteTitle(locale)} locale={locale} path="/">
+  <div class={s.frame}>
+    <HeaderIsland client:load variant="home" locale={locale} path={path} />
+    <main><HomeIsland client:load locale={locale} path={path} /></main>
+  </div>
+</Base>

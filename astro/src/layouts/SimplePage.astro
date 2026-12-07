@@ -1,0 +1,35 @@
+---
+import Base from "./Base.astro";
+import HeaderIsland from "../islands/HeaderIsland";
+import SidebarIsland from "../islands/SidebarIsland";
+import PageIsland, { type PageKind } from "../islands/PageIsland";
+import s from "../../../src/components/redesign/shell.module.css";
+import { pagePath, type SiteLocale } from "../lib/site";
+
+interface Props { kind: PageKind; locale: SiteLocale }
+const { kind, locale } = Astro.props;
+const appPath = `/${kind}`;
+const path = pagePath(appPath, locale);
+const TITLES: Record<PageKind, string> = {
+  settings: "Կարգավորումներ",
+  feedback: "Կարծիք",
+  privacy: "Գաղտնիության քաղաքականություն",
+  terms: "Օգտագործման պայմաններ",
+};
+const legal = kind === "privacy" || kind === "terms";
+---
+<Base title={`${TITLES[kind]} | Գործիքներ`} locale={locale} path={appPath}>
+  <div class={s.frame}>
+    <HeaderIsland client:load variant={legal ? "home" : "tool"} locale={locale} path={path} />
+    {legal ? (
+      <main><PageIsland client:load kind={kind} locale={locale} path={path} /></main>
+    ) : (
+      <div class={s.toolBody}>
+        <SidebarIsland client:idle locale={locale} path={path} />
+        <div class={s.toolMain}>
+          <PageIsland client:load kind={kind} locale={locale} path={path} />
+        </div>
+      </div>
+    )}
+  </div>
+</Base>

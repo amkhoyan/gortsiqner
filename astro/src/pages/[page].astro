@@ -1,0 +1,7 @@
+---
+import SimplePage from "../layouts/SimplePage.astro";
+import type { PageKind } from "../islands/PageIsland";
+export const getStaticPaths = () =>
+  ["settings", "feedback", "privacy", "terms"].map((page) => ({ params: { page } }));
+---
+<SimplePage kind={Astro.params.page as PageKind} locale="hy" />

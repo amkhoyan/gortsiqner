@@ -1,0 +1,8 @@
+---
+import CategoryPage from "../../../layouts/CategoryPage.astro";
+import { SECTIONS } from "@/components/redesign/catalog";
+import { PREFIXED_LOCALES, type SiteLocale } from "../../../lib/site";
+export const getStaticPaths = () =>
+  PREFIXED_LOCALES.flatMap((lang) => SECTIONS.map((s) => ({ params: { lang, key: s.key } })));
+---
+<CategoryPage sectionKey={Astro.params.key!} locale={Astro.params.lang as SiteLocale} />
