@@ -26,15 +26,29 @@ describe("Armenian numbers", () => {
     expect(hyNumber(15)).toBe("տասնհինգ");
     expect(hyNumber(21)).toBe("քսանմեկ");
     expect(hyNumber(99)).toBe("իննսունինը");
-    expect(hyNumber(110)).toBe("մեկ հարյուր տասը");
-    expect(hyNumber(110, false)).toBe("հարյուր տասը");
-    expect(hyNumber(1945)).toBe("մեկ հազար ինը հարյուր քառասունհինգ");
-    expect(hyNumber(1945, false)).toBe("հազար ինը հարյուր քառասունհինգ");
+    expect(hyNumber(110)).toBe("հարյուր տասը");
+    expect(hyNumber(110, true)).toBe("մեկ հարյուր տասը");
+    expect(hyNumber(1945)).toBe("հազար ինը հարյուր քառասունհինգ");
+    expect(hyNumber(1945, true)).toBe("մեկ հազար ինը հարյուր քառասունհինգ");
     expect(hyNumber(2_000_017)).toBe("երկու միլիոն տասնյոթ");
     expect(hyNumber(1_000_000, false)).toBe("մեկ միլիոն");
   });
+  it("says plain «հարյուր», «հազար» by default, «մեկ» only before millions and up", () => {
+    expect(hyNumber(100)).toBe("հարյուր");
+    expect(hyNumber(1000)).toBe("հազար");
+    expect(hyNumber(1100)).toBe("հազար հարյուր");
+    expect(hyNumber(100_000)).toBe("հարյուր հազար");
+    expect(hyNumber(101_000)).toBe("հարյուր մեկ հազար");
+    expect(hyNumber(2000)).toBe("երկու հազար");
+    expect(hyNumber(1_000_000)).toBe("մեկ միլիոն");
+    expect(hyNumber(1_000_000_000)).toBe("մեկ միլիարդ");
+    expect(amountInWords(1000, { lang: "hy", currency: "none" })).toBe("Հազար");
+  });
   it("formats AMD amounts", () => {
-    expect(amountInWords(1500.5, { lang: "hy", currency: "AMD" })).toBe("Մեկ հազար հինգ հարյուր ՀՀ դրամ 50 լումա");
+    expect(amountInWords(1500.5, { lang: "hy", currency: "AMD" })).toBe("Հազար հինգ հարյուր ՀՀ դրամ 50 լումա");
+    expect(amountInWords(1500.5, { lang: "hy", currency: "AMD", sayOne: true })).toBe(
+      "Մեկ հազար հինգ հարյուր ՀՀ դրամ 50 լումա",
+    );
     expect(amountInWords(3, { lang: "hy", currency: "USD", minorInWords: true })).toBe("Երեք ԱՄՆ դոլար զրո ցենտ");
   });
 });

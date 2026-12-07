@@ -38,7 +38,7 @@ export default function AmountInWords() {
   const [text, setText] = useState("1500.50");
   const [currency, setCurrency] = useState<CurrencyCode>("AMD");
   const [minorInWords, setMinorInWords] = useState(false);
-  const [sayOne, setSayOne] = useState(true);
+  const [sayOne, setSayOne] = useState(false);
   const [capitalize, setCapitalize] = useState(true);
   const [withDigits, setWithDigits] = useState(false);
 
@@ -101,7 +101,7 @@ export default function AmountInWords() {
         {results ? (
           results.map((r) => (
             <OutputPanel key={r.lang} text={r.text} title={t(`lang.${r.lang}`)} copySuccessMessage={t("copied")}>
-              <p className="text-base leading-relaxed" lang={r.lang} data-testid={`aiw-${r.lang}`}>
+              <p className="p-3.5 text-base leading-relaxed" lang={r.lang} data-testid={`aiw-${r.lang}`}>
                 {r.text}
               </p>
             </OutputPanel>
