@@ -21,11 +21,26 @@ CREATE TABLE IF NOT EXISTS feedback (
 CREATE INDEX IF NOT EXISTS feedback_created ON feedback(created_at);
 CREATE INDEX IF NOT EXISTS feedback_ip ON feedback(ip_hash, created_at);
 
--- Tool usage counter (functions/api/usage.ts): one number per UTC day and tool.
--- No visitor data at all, only how many times each tool page was opened.
+-- Tool usage counter (functions/api/usage.ts). No visitor data at all, only
+-- how many times each tool page was opened.
+-- First version, one number per UTC day and tool (all stage); no longer written.
 CREATE TABLE IF NOT EXISTS tool_usage (
   day TEXT NOT NULL,
   tool TEXT NOT NULL,
   opens INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (day, tool)
 );
+
+-- Current counter: one number per UTC day, environment and tool. env is set by
+-- the server from the page's origin: 'stage' | 'prod' | 'preview' | 'dev'.
+CREATE TABLE IF NOT EXISTS tool_opens (
+  day TEXT NOT NULL,
+  env TEXT NOT NULL,
+  tool TEXT NOT NULL,
+  opens INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, env, tool)
+);
+-- What the admin page and dashboard read: both tables, old rows as stage.
+CREATE VIEW IF NOT EXISTS tool_usage_all AS
+  SELECT day, env, tool, opens FROM tool_opens
+  UNION ALL SELECT day, 'stage' AS env, tool, opens FROM tool_usage;
