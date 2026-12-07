@@ -1,0 +1,10 @@
+---
+import SimplePage from "../../layouts/SimplePage.astro";
+import type { PageKind } from "../../islands/PageIsland";
+import { PREFIXED_LOCALES, type SiteLocale } from "../../lib/site";
+export const getStaticPaths = () =>
+  PREFIXED_LOCALES.flatMap((lang) =>
+    ["settings", "feedback", "privacy", "terms"].map((page) => ({ params: { lang, page } })),
+  );
+---
+<SimplePage kind={Astro.params.page as PageKind} locale={Astro.params.lang as SiteLocale} />

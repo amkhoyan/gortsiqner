@@ -1,0 +1,12 @@
+/* Same self-hosted faces the Next.js layout loads through next/font/local. */
+@font-face { font-family: "Bricolage Grotesque"; src: url("../../../src/fonts/BricolageGrotesque-latin.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Noto Sans Armenian"; src: url("../../../src/fonts/NotoSansArmenian-armenian.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Unbounded"; src: url("../../../src/fonts/Unbounded-latin.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Satoshi"; src: url("../../../src/fonts/Satoshi-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --font-body-latin: "Bricolage Grotesque";
+  --font-armenian: "Noto Sans Armenian";
+  --font-display-latin: "Unbounded";
+  --font-satoshi: "Satoshi";
+  --font-ibm-plex-arabic: "IBM Plex Sans Arabic";
+}

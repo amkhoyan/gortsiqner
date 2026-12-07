@@ -1,0 +1,33 @@
+---
+import Base from "./Base.astro";
+import HeaderIsland from "../islands/HeaderIsland";
+import SidebarIsland from "../islands/SidebarIsland";
+import SectionIsland from "../islands/SectionIsland";
+import s from "../../../src/components/redesign/shell.module.css";
+import { sectionTools } from "@/components/redesign/catalog";
+import { SECTION_NAMES } from "@/components/redesign/strings";
+import { pagePath, type SiteLocale } from "../lib/site";
+
+interface Props { sectionKey: string; locale: SiteLocale }
+const { sectionKey, locale } = Astro.props;
+const appPath = `/category/${sectionKey}`;
+const path = pagePath(appPath, locale);
+const name = SECTION_NAMES[locale]?.[sectionKey] ?? sectionKey;
+const count = sectionTools(sectionKey).length;
+const title = {
+  hy: `${name}՝ ${count} անվճար գործիք | Գործիքներ`,
+  en: `${name}: ${count} free tools | Gortsiqner`,
+  ru: `${name}: ${count} бесплатных инструментов | Gortsiqner`,
+}[locale];
+---
+<Base title={title} locale={locale} path={appPath}>
+  <div class={s.frame}>
+    <HeaderIsland client:load variant="tool" locale={locale} path={path} />
+    <div class={s.toolBody}>
+      <SidebarIsland client:idle locale={locale} path={path} />
+      <div class={s.toolMain}>
+        <SectionIsland client:load sectionKey={sectionKey} locale={locale} path={path} />
+      </div>
+    </div>
+  </div>
+</Base>

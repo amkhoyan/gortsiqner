@@ -1,0 +1,53 @@
+---
+import "../../../src/app/globals.css";
+import "../styles/fonts.css";
+import { SITE_LOCALES, pagePath, type SiteLocale } from "../lib/site";
+
+interface Props {
+  title: string;
+  description?: string;
+  locale: SiteLocale;
+  /** App path without locale prefix, e.g. "/tools/qr-code". */
+  path: string;
+}
+const { title, description, locale, path } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const site = (Astro.site?.toString() ?? "").replace(/\/$/, "");
+const url = (l: SiteLocale) => {
+  const p = pagePath(path, l);
+  return `${site}${base}${p === "/" ? "/" : p + "/"}`;
+};
+const ribbon = process.env.STAGE_LABEL ?? "ASTRO";
+const indexable = process.env.INDEXABLE === "1";
+---
+<!doctype html>
+<html lang={locale} dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={url(locale)} />
+    {SITE_LOCALES.map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={url("hy")} />
+    {!indexable && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={url(locale)} />
+    <meta property="og:image" content={`${site}/og-image.png`} />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F4F7" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111321" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+  <body>
+    {ribbon && (
+      <div style="position:fixed;bottom:12px;left:12px;z-index:9999;background:#1a0b0b;color:#ffc21a;font:700 12px/1 ui-monospace,monospace;padding:8px 12px;border-radius:999px;letter-spacing:1px;pointer-events:none">
+        {ribbon}
+      </div>
+    )}
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,29 @@
+---
+import Base from "./Base.astro";
+import HeaderIsland from "../islands/HeaderIsland";
+import SidebarIsland from "../islands/SidebarIsland";
+import SeoBlock from "../islands/SeoBlock";
+import s from "../../../src/components/redesign/shell.module.css";
+import { buildSeoData } from "@/lib/tool-seo-data";
+import { pagePath, type SiteLocale } from "../lib/site";
+import { toolMeta } from "../lib/meta";
+
+interface Props { slug: string; locale: SiteLocale }
+const { slug, locale } = Astro.props;
+const appPath = `/tools/${slug}`;
+const path = pagePath(appPath, locale);
+const { title, description } = toolMeta(slug, locale);
+const seo = await buildSeoData(slug, locale);
+---
+<Base title={title} description={description} locale={locale} path={appPath}>
+  <div class={s.frame}>
+    <HeaderIsland client:load variant="tool" locale={locale} path={path} />
+    <div class={s.toolBody}>
+      <SidebarIsland client:idle locale={locale} path={path} />
+      <main class={s.toolMain}>
+        <slot />
+        {seo && <SeoBlock data={seo.data} jsonLd={seo.jsonLd} locale={locale} path={path} />}
+      </main>
+    </div>
+  </div>
+</Base>

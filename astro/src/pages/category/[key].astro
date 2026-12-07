@@ -1,0 +1,6 @@
+---
+import CategoryPage from "../../layouts/CategoryPage.astro";
+import { SECTIONS } from "@/components/redesign/catalog";
+export const getStaticPaths = () => SECTIONS.map((s) => ({ params: { key: s.key } }));
+---
+<CategoryPage sectionKey={Astro.params.key!} locale="hy" />

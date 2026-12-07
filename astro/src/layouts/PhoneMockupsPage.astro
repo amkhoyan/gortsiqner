@@ -1,0 +1,13 @@
+---
+// Hand-written: this tool's list of mockups is read from disk at build time.
+import ToolPage from "./ToolPage.astro";
+import Island from "../islands/PhoneMockupsIsland";
+import { loadGroups } from "@/lib/mockup-groups";
+import { pagePath, type SiteLocale } from "../lib/site";
+interface Props { locale: SiteLocale }
+const { locale } = Astro.props;
+const groups = await loadGroups();
+---
+<ToolPage slug="phone-mockups" locale={locale}>
+  <Island client:load groups={groups} locale={locale} path={pagePath("/tools/phone-mockups", locale)} />
+</ToolPage>
