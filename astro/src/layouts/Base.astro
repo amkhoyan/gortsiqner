@@ -1,7 +1,7 @@
 ---
 import "../../../src/app/globals.css";
 import "../styles/fonts.css";
-import "../styles/calm.css";
+import { ClientRouter } from "astro:transitions";
 import { SITE_LOCALES, pagePath, type SiteLocale } from "../lib/site";
 
 interface Props {
@@ -22,9 +22,26 @@ const ribbon = process.env.STAGE_LABEL ?? "ASTRO";
 const indexable = process.env.INDEXABLE === "1";
 ---
 <!doctype html>
-<html lang={locale} dir="ltr">
+<html lang={locale} dir="ltr" transition:animate="none">
   <head>
     <meta charset="utf-8" />
+    <!-- Apply the saved theme before first paint (and again after each
+         client-side page swap), so dark mode never flashes light. Same
+         storage key and values as next-themes. -->
+    <script is:inline>
+      (function () {
+        function apply(doc) {
+          var t = "system";
+          try { t = localStorage.getItem("theme") || "system"; } catch (e) {}
+          var dark = t === "dark" || (t === "system" && matchMedia("(prefers-color-scheme: dark)").matches);
+          doc.documentElement.classList.toggle("dark", dark);
+          doc.documentElement.classList.toggle("light", !dark);
+          doc.documentElement.style.colorScheme = dark ? "dark" : "light";
+        }
+        apply(document);
+        document.addEventListener("astro:before-swap", function (e) { apply(e.newDocument); });
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
@@ -42,6 +59,9 @@ const indexable = process.env.INDEXABLE === "1";
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
+    <!-- Navigate between pages without a full reload: the header and sidebar
+         stay mounted (transition:persist), so nothing blinks. -->
+    <ClientRouter fallback="swap" />
   </head>
   <body>
     {ribbon && (

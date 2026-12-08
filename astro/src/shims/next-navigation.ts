@@ -1,5 +1,7 @@
 import { useMemo, useSyncExternalStore } from "react";
-import { resolveHref, usePageInfo } from "./page-context";
+import { navigate } from "astro:transitions/client";
+import { splitLocalePath } from "@/lib/locales";
+import { resolveHref, stripBase, usePageInfo } from "./page-context";
 
 export function usePathname(): string {
   return usePageInfo().path;
@@ -12,6 +14,13 @@ function go(href: string, locale: Parameters<typeof resolveHref>[1], replace = f
     if (replace) window.history.replaceState(null, "", next);
     else window.history.pushState(null, "", next);
     window.dispatchEvent(new PopStateEvent("popstate"));
+    return;
+  }
+  // Same language: client-side swap, header and sidebar stay put. Another
+  // language needs a full load, because each page loads one language's text.
+  const target = splitLocalePath(stripBase(url.split(/[?#]/)[0])).locale;
+  if (target === locale) {
+    void navigate(url, { history: replace ? "replace" : "push" });
     return;
   }
   if (replace) window.location.replace(url);

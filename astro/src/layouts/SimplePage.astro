@@ -20,12 +20,12 @@ const legal = kind === "privacy" || kind === "terms";
 ---
 <Base title={`${TITLES[kind]} | Գործիքներ`} locale={locale} path={appPath}>
   <div class={s.frame}>
-    <HeaderIsland client:load variant={legal ? "home" : "tool"} locale={locale} path={path} />
+    <HeaderIsland client:load transition:persist="site-header" variant={legal ? "home" : "tool"} locale={locale} path={path} />
     {legal ? (
       <main><PageIsland client:load kind={kind} locale={locale} path={path} /></main>
     ) : (
       <div class={s.toolBody}>
-        <SidebarIsland client:idle locale={locale} path={path} />
+        <SidebarIsland client:load transition:persist="app-sidebar" locale={locale} path={path} />
         <div class={s.toolMain}>
           <PageIsland client:load kind={kind} locale={locale} path={path} />
         </div>

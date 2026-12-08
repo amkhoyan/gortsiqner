@@ -12,16 +12,17 @@ import { fileURLToPath } from "node:url";
 const r = (p) => fileURLToPath(new URL(p, import.meta.url));
 const env = (k, d = "") => JSON.stringify(process.env[k] ?? d);
 
-// The "calm" look (see src/styles/calm.css): lower the heavy font weights in
-// the shared shell's CSS modules for this build only, so the Next.js site is
-// untouched while the two are compared.
-const WEIGHTS = { 900: 700, 800: 650, 750: 620, 700: 600, 650: 560 };
-const calmWeights = {
-  name: "calm-weights",
-  enforce: "pre",
+// number-flow (animated numbers in a dozen tools) calls attachShadow() even
+// when the server-rendered declarative shadow root is already there, which
+// throws after a client-side page swap. Reuse the existing root instead.
+const numberFlowShadow = {
+  name: "number-flow-shadow",
   transform(code, id) {
-    if (!/\/src\/components\/(redesign|layout|template|support|tool-seo|legal)\/.*\.css(\?|$)/.test(id)) return null;
-    return code.replace(/font-weight:\s*(\d{3})/g, (m, w) => (WEIGHTS[w] ? `font-weight: ${WEIGHTS[w]}` : m));
+    if (!/node_modules\/number-flow\/dist\/.*\.mjs/.test(id)) return null;
+    return code.replace(
+      /this\.attachShadow\(\{ mode: "open" \}\)/g,
+      '(this.shadowRoot ? this.shadowRoot.replaceChildren() : this.attachShadow({ mode: "open" }))',
+    );
   },
 };
 
@@ -39,7 +40,7 @@ export default defineConfig({
   build: { format: "directory", inlineStylesheets: "auto" },
   integrations: [react()],
   vite: {
-    plugins: [calmWeights],
+    plugins: [numberFlowShadow],
     resolve: {
       alias: [
         { find: /^@\//, replacement: r("../src/") + "/" },
