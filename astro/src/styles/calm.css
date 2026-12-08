@@ -1,0 +1,159 @@
+/* "Calm" look for the Astro preview: lighter type, softer contrast, muted
+   category colours. Loaded after globals.css; only affects /new. Font weights
+   inside the redesign's CSS modules are lowered by a small build step in
+   astro.config.mjs (calmWeights). */
+
+:root {
+  --bt-ink: #23263a;
+  --bt-accent: #f08a3c;
+  --bt-star: #f08a3c;
+  --bt-cat-image-bg: color-mix(in oklab, #f1eefd 80%, #8a8ea3);
+  --bt-cat-image-fg: color-mix(in oklab, #6e56cf 72%, #8a8ea3);
+  --bt-cat-file-bg: color-mix(in oklab, #e7f3fa 80%, #8a8ea3);
+  --bt-cat-file-fg: color-mix(in oklab, #0e7db8 72%, #8a8ea3);
+  --bt-cat-media-bg: color-mix(in oklab, #fcf1e4 80%, #8a8ea3);
+  --bt-cat-media-fg: color-mix(in oklab, #c46b1b 72%, #8a8ea3);
+  --bt-cat-text-bg: color-mix(in oklab, #ecf0fc 80%, #8a8ea3);
+  --bt-cat-text-fg: color-mix(in oklab, #3a5ccc 72%, #8a8ea3);
+  --bt-cat-data-bg: color-mix(in oklab, #e5f5f1 80%, #8a8ea3);
+  --bt-cat-data-fg: color-mix(in oklab, #0d8a72 72%, #8a8ea3);
+  --bt-cat-math-bg: color-mix(in oklab, #eaf6eb 80%, #8a8ea3);
+  --bt-cat-math-fg: color-mix(in oklab, #2e9939 72%, #8a8ea3);
+  --bt-cat-prod-bg: color-mix(in oklab, #f2f6e2 80%, #8a8ea3);
+  --bt-cat-prod-fg: color-mix(in oklab, #5c7c0f 72%, #8a8ea3);
+  --bt-cat-dev-bg: color-mix(in oklab, #eef2f5 80%, #8a8ea3);
+  --bt-cat-dev-fg: color-mix(in oklab, #52697a 72%, #8a8ea3);
+  --bt-cat-design-bg: color-mix(in oklab, #fdedf7 80%, #8a8ea3);
+  --bt-cat-design-fg: color-mix(in oklab, #d6409f 72%, #8a8ea3);
+  --bt-cat-sec-bg: color-mix(in oklab, #fdecec 80%, #8a8ea3);
+  --bt-cat-sec-fg: color-mix(in oklab, #ce2c31 72%, #8a8ea3);
+  --bt-cat-ai-bg: color-mix(in oklab, #eaefff 80%, #8a8ea3);
+  --bt-cat-ai-fg: color-mix(in oklab, #2e5cff 72%, #8a8ea3);
+  --bt-cat-games-bg: color-mix(in oklab, #fff0e8 80%, #8a8ea3);
+  --bt-cat-games-fg: color-mix(in oklab, #d4570e 72%, #8a8ea3);
+  --bt-cat-school-bg: color-mix(in oklab, #e9f4fb 80%, #8a8ea3);
+  --bt-cat-school-fg: color-mix(in oklab, #1d74a6 72%, #8a8ea3);
+  --bt-cat-biz-bg: color-mix(in oklab, #f0f1e4 80%, #8a8ea3);
+  --bt-cat-biz-fg: color-mix(in oklab, #77731c 72%, #8a8ea3);
+  --bt-cat-gym-bg: color-mix(in oklab, #f5ecfb 80%, #8a8ea3);
+  --bt-cat-gym-fg: color-mix(in oklab, #8a3fb3 72%, #8a8ea3);
+  --bt-cat-career-bg: color-mix(in oklab, #e6f2f0 80%, #8a8ea3);
+  --bt-cat-career-fg: color-mix(in oklab, #0f766e 72%, #8a8ea3);
+  --rd-image-bg: color-mix(in oklab, #efeaff 80%, #8a8ea3);
+  --rd-image-fg: color-mix(in oklab, #5b3fd1 72%, #8a8ea3);
+  --rd-file-bg: color-mix(in oklab, #e3f0fb 80%, #8a8ea3);
+  --rd-file-fg: color-mix(in oklab, #0b64a0 72%, #8a8ea3);
+  --rd-ai-bg: color-mix(in oklab, #e8ebff 80%, #8a8ea3);
+  --rd-ai-fg: color-mix(in oklab, #3b4fd8 72%, #8a8ea3);
+  --rd-text-bg: color-mix(in oklab, #e6ebfc 80%, #8a8ea3);
+  --rd-text-fg: color-mix(in oklab, #2d4bc9 72%, #8a8ea3);
+  --rd-media-bg: color-mix(in oklab, #fdebdd 80%, #8a8ea3);
+  --rd-media-fg: color-mix(in oklab, #b0500f 72%, #8a8ea3);
+  --rd-data-bg: color-mix(in oklab, #dff3ec 80%, #8a8ea3);
+  --rd-data-fg: color-mix(in oklab, #0b7458 72%, #8a8ea3);
+  --rd-math-bg: color-mix(in oklab, #e4f4e2 80%, #8a8ea3);
+  --rd-math-fg: color-mix(in oklab, #23772e 72%, #8a8ea3);
+  --rd-design-bg: color-mix(in oklab, #fce7f2 80%, #8a8ea3);
+  --rd-design-fg: color-mix(in oklab, #b0307a 72%, #8a8ea3);
+  --rd-dev-bg: color-mix(in oklab, #eaeef3 80%, #8a8ea3);
+  --rd-dev-fg: color-mix(in oklab, #43566a 72%, #8a8ea3);
+  --rd-security-bg: color-mix(in oklab, #fce6e4 80%, #8a8ea3);
+  --rd-security-fg: color-mix(in oklab, #b0322b 72%, #8a8ea3);
+  --rd-productivity-bg: color-mix(in oklab, #f0f3da 80%, #8a8ea3);
+  --rd-productivity-fg: color-mix(in oklab, #55690a 72%, #8a8ea3);
+  --rd-play-bg: color-mix(in oklab, #fff0d9 80%, #8a8ea3);
+  --rd-play-fg: color-mix(in oklab, #9a5600 72%, #8a8ea3);
+  --rd-business-bg: color-mix(in oklab, #eeeedd 80%, #8a8ea3);
+  --rd-business-fg: color-mix(in oklab, #626018 72%, #8a8ea3);
+  --rd-gym-bg: color-mix(in oklab, #f5ecfb 80%, #8a8ea3);
+  --rd-gym-fg: color-mix(in oklab, #8a3fb3 72%, #8a8ea3);
+  --rd-career-bg: color-mix(in oklab, #e6f2f0 80%, #8a8ea3);
+  --rd-career-fg: color-mix(in oklab, #0f766e 72%, #8a8ea3);
+}
+
+.dark {
+  --bt-bg: #171927;
+  --bt-surface: #1e2131;
+  --bt-ink: #d8dae4;
+  --bt-muted: #969ab0;
+  --bt-line: #2b2f42;
+  --bt-nav-active: #e6e8f0;
+  --bt-fill: #23273a;
+  --bt-pill-active-bg: #d8dae4;
+  --bt-accent: #e8955a;
+  --bt-star: #e8955a;
+  --bt-cat-image-bg: color-mix(in oklab, rgba(110, 86, 207, 0.2) 70%, #2a2d3d);
+  --bt-cat-image-fg: color-mix(in oklab, #a292e6 68%, #2a2d3d);
+  --bt-cat-file-bg: color-mix(in oklab, rgba(14, 125, 184, 0.2) 70%, #2a2d3d);
+  --bt-cat-file-fg: color-mix(in oklab, #63b3dd 68%, #2a2d3d);
+  --bt-cat-media-bg: color-mix(in oklab, rgba(196, 107, 27, 0.2) 70%, #2a2d3d);
+  --bt-cat-media-fg: color-mix(in oklab, #e0a06a 68%, #2a2d3d);
+  --bt-cat-text-bg: color-mix(in oklab, rgba(58, 92, 204, 0.2) 70%, #2a2d3d);
+  --bt-cat-text-fg: color-mix(in oklab, #8fa6ea 68%, #2a2d3d);
+  --bt-cat-data-bg: color-mix(in oklab, rgba(13, 138, 114, 0.2) 70%, #2a2d3d);
+  --bt-cat-data-fg: color-mix(in oklab, #5cc2ab 68%, #2a2d3d);
+  --bt-cat-math-bg: color-mix(in oklab, rgba(46, 153, 57, 0.2) 70%, #2a2d3d);
+  --bt-cat-math-fg: color-mix(in oklab, #7cc884 68%, #2a2d3d);
+  --bt-cat-prod-bg: color-mix(in oklab, rgba(92, 124, 15, 0.22) 70%, #2a2d3d);
+  --bt-cat-prod-fg: color-mix(in oklab, #a9c25e 68%, #2a2d3d);
+  --bt-cat-dev-bg: color-mix(in oklab, rgba(82, 105, 122, 0.25) 70%, #2a2d3d);
+  --bt-cat-dev-fg: color-mix(in oklab, #9fb4c4 68%, #2a2d3d);
+  --bt-cat-design-bg: color-mix(in oklab, rgba(214, 64, 159, 0.2) 70%, #2a2d3d);
+  --bt-cat-design-fg: color-mix(in oklab, #e58cc4 68%, #2a2d3d);
+  --bt-cat-sec-bg: color-mix(in oklab, rgba(206, 44, 49, 0.2) 70%, #2a2d3d);
+  --bt-cat-sec-fg: color-mix(in oklab, #e2807f 68%, #2a2d3d);
+  --bt-cat-ai-bg: color-mix(in oklab, rgba(46, 92, 255, 0.22) 70%, #2a2d3d);
+  --bt-cat-ai-fg: color-mix(in oklab, #8fa8ff 68%, #2a2d3d);
+  --bt-cat-games-bg: color-mix(in oklab, rgba(212, 87, 14, 0.2) 70%, #2a2d3d);
+  --bt-cat-games-fg: color-mix(in oklab, #ea9462 68%, #2a2d3d);
+  --bt-cat-school-bg: color-mix(in oklab, rgba(29, 116, 166, 0.2) 70%, #2a2d3d);
+  --bt-cat-school-fg: color-mix(in oklab, #6cacd0 68%, #2a2d3d);
+  --bt-cat-biz-bg: color-mix(in oklab, rgba(119, 115, 28, 0.2) 70%, #2a2d3d);
+  --bt-cat-biz-fg: color-mix(in oklab, #b9b56a 68%, #2a2d3d);
+  --bt-cat-gym-bg: color-mix(in oklab, rgba(138, 63, 179, 0.22) 70%, #2a2d3d);
+  --bt-cat-gym-fg: color-mix(in oklab, #c79be0 68%, #2a2d3d);
+  --bt-cat-career-bg: color-mix(in oklab, rgba(15, 118, 110, 0.22) 70%, #2a2d3d);
+  --bt-cat-career-fg: color-mix(in oklab, #6cc5bb 68%, #2a2d3d);
+  --rd-image-bg: color-mix(in oklab, rgba(185, 169, 245, 0.16) 70%, #2a2d3d);
+  --rd-image-fg: color-mix(in oklab, #b9a9f5 68%, #2a2d3d);
+  --rd-file-bg: color-mix(in oklab, rgba(140, 201, 236, 0.16) 70%, #2a2d3d);
+  --rd-file-fg: color-mix(in oklab, #8cc9ec 68%, #2a2d3d);
+  --rd-ai-bg: color-mix(in oklab, rgba(169, 188, 255, 0.16) 70%, #2a2d3d);
+  --rd-ai-fg: color-mix(in oklab, #a9bcff 68%, #2a2d3d);
+  --rd-text-bg: color-mix(in oklab, rgba(169, 187, 250, 0.16) 70%, #2a2d3d);
+  --rd-text-fg: color-mix(in oklab, #a9bbfa 68%, #2a2d3d);
+  --rd-media-bg: color-mix(in oklab, rgba(240, 178, 122, 0.16) 70%, #2a2d3d);
+  --rd-media-fg: color-mix(in oklab, #f0b27a 68%, #2a2d3d);
+  --rd-data-bg: color-mix(in oklab, rgba(125, 214, 192, 0.16) 70%, #2a2d3d);
+  --rd-data-fg: color-mix(in oklab, #7dd6c0 68%, #2a2d3d);
+  --rd-math-bg: color-mix(in oklab, rgba(154, 216, 160, 0.16) 70%, #2a2d3d);
+  --rd-math-fg: color-mix(in oklab, #9ad8a0 68%, #2a2d3d);
+  --rd-design-bg: color-mix(in oklab, rgba(240, 168, 207, 0.16) 70%, #2a2d3d);
+  --rd-design-fg: color-mix(in oklab, #f0a8cf 68%, #2a2d3d);
+  --rd-dev-bg: color-mix(in oklab, rgba(180, 194, 210, 0.16) 70%, #2a2d3d);
+  --rd-dev-fg: color-mix(in oklab, #b4c2d2 68%, #2a2d3d);
+  --rd-security-bg: color-mix(in oklab, rgba(243, 166, 159, 0.16) 70%, #2a2d3d);
+  --rd-security-fg: color-mix(in oklab, #f3a69f 68%, #2a2d3d);
+  --rd-productivity-bg: color-mix(in oklab, rgba(207, 217, 138, 0.16) 70%, #2a2d3d);
+  --rd-productivity-fg: color-mix(in oklab, #cfd98a 68%, #2a2d3d);
+  --rd-play-bg: color-mix(in oklab, rgba(242, 194, 122, 0.16) 70%, #2a2d3d);
+  --rd-play-fg: color-mix(in oklab, #f2c27a 68%, #2a2d3d);
+  --rd-business-bg: color-mix(in oklab, rgba(214, 211, 154, 0.16) 70%, #2a2d3d);
+  --rd-business-fg: color-mix(in oklab, #d6d39a 68%, #2a2d3d);
+  --rd-gym-bg: color-mix(in oklab, rgba(199, 155, 224, 0.16) 70%, #2a2d3d);
+  --rd-gym-fg: color-mix(in oklab, #c79be0 68%, #2a2d3d);
+  --rd-career-bg: color-mix(in oklab, rgba(108, 197, 187, 0.16) 70%, #2a2d3d);
+  --rd-career-fg: color-mix(in oklab, #6cc5bb 68%, #2a2d3d);
+}
+.dark {
+  --background: 233 25% 12%;
+  --card: 230 24% 16%;
+  --foreground: 230 18% 87%;
+}
+
+/* Tailwind weights used inside tool UIs. */
+.font-black { font-weight: 700; }
+.font-extrabold { font-weight: 650; }
+.font-bold { font-weight: 600; }
+
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
