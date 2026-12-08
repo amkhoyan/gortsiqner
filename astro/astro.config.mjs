@@ -12,6 +12,20 @@ import { fileURLToPath } from "node:url";
 const r = (p) => fileURLToPath(new URL(p, import.meta.url));
 const env = (k, d = "") => JSON.stringify(process.env[k] ?? d);
 
+// number-flow (animated numbers in a dozen tools) calls attachShadow() even
+// when the server-rendered declarative shadow root is already there, which
+// throws after a client-side page swap. Reuse the existing root instead.
+const numberFlowShadow = {
+  name: "number-flow-shadow",
+  transform(code, id) {
+    if (!/node_modules\/number-flow\/dist\/.*\.mjs/.test(id)) return null;
+    return code.replace(
+      /this\.attachShadow\(\{ mode: "open" \}\)/g,
+      '(this.shadowRoot ? this.shadowRoot.replaceChildren() : this.attachShadow({ mode: "open" }))',
+    );
+  },
+};
+
 // Where the site is mounted. /new while it sits next to the Next.js export.
 const BASE = process.env.ASTRO_BASE ?? "/new";
 
@@ -26,6 +40,7 @@ export default defineConfig({
   build: { format: "directory", inlineStylesheets: "auto" },
   integrations: [react()],
   vite: {
+    plugins: [numberFlowShadow],
     resolve: {
       alias: [
         { find: /^@\//, replacement: r("../src/") + "/" },

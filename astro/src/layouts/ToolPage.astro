@@ -17,9 +17,9 @@ const seo = await buildSeoData(slug, locale);
 ---
 <Base title={title} description={description} locale={locale} path={appPath}>
   <div class={s.frame}>
-    <HeaderIsland client:load variant="tool" locale={locale} path={path} />
+    <HeaderIsland client:load transition:persist="site-header" variant="tool" locale={locale} path={path} />
     <div class={s.toolBody}>
-      <SidebarIsland client:idle locale={locale} path={path} />
+      <SidebarIsland client:load transition:persist="app-sidebar" locale={locale} path={path} />
       <main class={s.toolMain}>
         <slot />
         {seo && <SeoBlock data={seo.data} jsonLd={seo.jsonLd} locale={locale} path={path} />}

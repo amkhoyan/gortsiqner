@@ -12,7 +12,7 @@ const path = pagePath("/", locale);
 ---
 <Base title={siteTitle(locale)} locale={locale} path="/">
   <div class={s.frame}>
-    <HeaderIsland client:load variant="home" locale={locale} path={path} />
+    <HeaderIsland client:load transition:persist="site-header" variant="home" locale={locale} path={path} />
     <main><HomeIsland client:load locale={locale} path={path} /></main>
   </div>
 </Base>

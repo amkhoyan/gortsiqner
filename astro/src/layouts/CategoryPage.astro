@@ -22,9 +22,9 @@ const title = {
 ---
 <Base title={title} locale={locale} path={appPath}>
   <div class={s.frame}>
-    <HeaderIsland client:load variant="tool" locale={locale} path={path} />
+    <HeaderIsland client:load transition:persist="site-header" variant="tool" locale={locale} path={path} />
     <div class={s.toolBody}>
-      <SidebarIsland client:idle locale={locale} path={path} />
+      <SidebarIsland client:load transition:persist="app-sidebar" locale={locale} path={path} />
       <div class={s.toolMain}>
         <SectionIsland client:load sectionKey={sectionKey} locale={locale} path={path} />
       </div>
