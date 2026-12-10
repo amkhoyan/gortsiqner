@@ -6,7 +6,7 @@ import Translator from "@/components/Translator";
 // Mock the shared HF runner so tests don't load a real model.
 const translator = vi
   .fn()
-  .mockResolvedValue([{ translation_text: "مرحبا بالعالم" }]);
+  .mockResolvedValue([{ translation_text: "Բարև! Որտեղ է դեղատունը?" }]);
 const getPipeline = vi.fn().mockResolvedValue(translator);
 vi.mock("@/lib/hf-pipeline", () => ({
   getPipeline: (...args: unknown[]) => getPipeline(...args),
@@ -16,7 +16,7 @@ vi.mock("@/lib/hf-pipeline", () => ({
 beforeEach(() => {
   getPipeline.mockClear();
   translator.mockClear();
-  translator.mockResolvedValue([{ translation_text: "مرحبا بالعالم" }]);
+  translator.mockResolvedValue([{ translation_text: "Բարև! Որտեղ է դեղատունը?" }]);
 });
 
 describe("Translator", () => {
@@ -39,16 +39,16 @@ describe("Translator", () => {
     expect(getPipeline).not.toHaveBeenCalled();
   });
 
-  it("translates text and shows the output", async () => {
+  it("translates text and shows the output with Armenian punctuation", async () => {
     const user = userEvent.setup();
     render(<Translator />);
     const input = screen.getByLabelText(/text to translate/i);
-    await user.type(input, "Hello world");
+    await user.type(input, "Hello! Where is the pharmacy?");
     await user.click(screen.getByRole("button", { name: /translate/i }));
 
     await waitFor(() =>
       expect(screen.getByTestId("translator-output")).toHaveValue(
-        "مرحبا بالعالم"
+        "Բարև՜։ Որտե՞ղ է դեղատունը։"
       )
     );
     expect(getPipeline).toHaveBeenCalledWith(
@@ -57,8 +57,8 @@ describe("Translator", () => {
       expect.objectContaining({ device: "auto" })
     );
     expect(translator).toHaveBeenCalledWith(
-      "Hello world",
-      expect.objectContaining({ src_lang: "en", tgt_lang: "ar" })
+      "Hello! Where is the pharmacy?",
+      expect.objectContaining({ src_lang: "en", tgt_lang: "hy" })
     );
   });
 
@@ -72,13 +72,13 @@ describe("Translator", () => {
     await user.click(screen.getByRole("button", { name: /swap languages/i }));
     expect(input).toHaveValue("");
 
-    // After swap, default en->ar becomes ar->en. Type new text and translate.
-    await user.type(input, "مرحبا");
+    // After swap, default en->hy becomes hy->en. Type new text and translate.
+    await user.type(input, "Բարև");
     await user.click(screen.getByRole("button", { name: /^translate$/i }));
     await waitFor(() =>
       expect(translator).toHaveBeenCalledWith(
-        "مرحبا",
-        expect.objectContaining({ src_lang: "ar", tgt_lang: "en" })
+        "Բարև",
+        expect.objectContaining({ src_lang: "hy", tgt_lang: "en" })
       )
     );
   });

@@ -20,12 +20,14 @@ import { TwoPane } from "@/components/shared/TwoPane";
 import { OutputPanel } from "@/components/shared/OutputPanel";
 import { getPipeline, type LoadProgress } from "@/lib/hf-pipeline";
 import { useEstimatedModelSize } from "@/lib/use-model-size";
+import { fixArmenianPunctuation } from "@/lib/hy-punctuation";
 import { formatBytes } from "@/lib/format";
 
 const MODEL = "Xenova/m2m100_418M";
 
 // m2m100 language codes. Labels are shown in the UI; codes are passed to the model.
 const LANGUAGES: { code: string; label: string }[] = [
+  { code: "hy", label: "Հայերեն" },
   { code: "en", label: "English" },
   { code: "ar", label: "العربية" },
   { code: "fr", label: "Français" },
@@ -57,7 +59,7 @@ export default function Translator() {
   const [input, setInput] = useState("");
   const [output, setOutput] = useState("");
   const [source, setSource] = useState("en");
-  const [target, setTarget] = useState("ar");
+  const [target, setTarget] = useState("hy");
   const [busy, setBusy] = useState(false);
   const [progress, setProgress] = useState<LoadProgress | null>(null);
 
@@ -91,7 +93,9 @@ export default function Translator() {
         src_lang: source,
         tgt_lang: target,
       });
-      setOutput(out[0]?.translation_text ?? "");
+      const text = out[0]?.translation_text ?? "";
+      // m2m100 writes Latin "?" "!" "." in Armenian; use ՞ ՜ ։ instead.
+      setOutput(target === "hy" ? fixArmenianPunctuation(text) : text);
     } catch (err) {
       console.error(err);
       toast.error(t("failed"));
