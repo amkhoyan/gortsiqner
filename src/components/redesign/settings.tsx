@@ -46,6 +46,11 @@ const BACKUP_APP = "gortsiqner";
 const KEY_TOOL: Record<string, string> = {
   bt_gym_workouts: "workout-tracker",
   bt_career_resume: "resume-builder",
+  bt_coffee_ratio: "coffee-ratio-calculator",
+  bt_coffee_surj: "armenian-coffee",
+  bt_coffee_caffeine: "caffeine-tracker",
+  bt_coffee_cost: "coffee-cost-calculator",
+  bt_coffee_tasting: "coffee-tasting-notes",
   bt_social_carousel: "carousel-maker",
   "todo-storage": "todo",
   "expense-store": "expense-tracker",

@@ -118,6 +118,11 @@ import {
   SpellCheckIcon,
   FileUserIcon,
   GalleryHorizontalEndIcon,
+  CoffeeIcon,
+  ActivityIcon,
+  WalletIcon,
+  NotebookPenIcon,
+  SparklesIcon,
 } from "lucide-react";
 
 export interface Tool {
@@ -2201,6 +2206,73 @@ export const tools: ToolCategory[] = [
         creationDate: "2026-12-06",
         description:
           "Build a resume with live preview, three templates and PDF export that handles Armenian, Russian and English. Your data stays in your browser.",
+      },
+    ],
+  },
+  {
+    category: "Coffee",
+    id: "coffee",
+    order: 17,
+    items: [
+      {
+        name: "Coffee Ratio Calculator",
+        href: "/tools/coffee-ratio-calculator",
+        icon: ScaleIcon,
+        available: true,
+        order: 1,
+        creationDate: "2026-12-11",
+        description:
+          "Work out coffee and water for V60, French press, AeroPress and espresso, then brew with a step-by-step timer.",
+      },
+      {
+        name: "Armenian Coffee Guide",
+        href: "/tools/armenian-coffee",
+        icon: CoffeeIcon,
+        available: true,
+        order: 2,
+        creationDate: "2026-12-11",
+        description:
+          "How much water, coffee and sugar to put in the jazzve for any number of cups, with a timer for the foam rises.",
+      },
+      {
+        name: "Caffeine Tracker",
+        href: "/tools/caffeine-tracker",
+        icon: ActivityIcon,
+        available: true,
+        order: 3,
+        creationDate: "2026-12-11",
+        description:
+          "Log your coffee and tea and see how much caffeine is still in your body at bedtime, with a daily curve and a last-cup hint.",
+      },
+      {
+        name: "Coffee Cost Calculator",
+        href: "/tools/coffee-cost-calculator",
+        icon: WalletIcon,
+        available: true,
+        order: 4,
+        creationDate: "2026-12-11",
+        description:
+          "Compare what your café coffee habit costs per month and per year with brewing the same cups at home.",
+      },
+      {
+        name: "Coffee Tasting Notes",
+        href: "/tools/coffee-tasting-notes",
+        icon: NotebookPenIcon,
+        available: true,
+        order: 5,
+        creationDate: "2026-12-11",
+        description:
+          "Score the coffees you try, pick flavors on a tasting wheel and keep a searchable journal in your browser.",
+      },
+      {
+        name: "Coffee Cup Fortune",
+        href: "/tools/coffee-fortune",
+        icon: SparklesIcon,
+        available: true,
+        order: 6,
+        creationDate: "2026-12-11",
+        description:
+          "Turn your cup over and get a playful coffee-ground reading, a nod to the Armenian tradition. Just for fun.",
       },
     ],
   },

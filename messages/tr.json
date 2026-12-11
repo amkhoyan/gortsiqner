@@ -107,7 +107,8 @@
       "schoolLearning": "Okul ve Öğrenme",
       "business": "İş",
       "gym": "Gym",
-      "career": "Career"
+      "career": "Career",
+      "coffee": "Coffee"
     },
     "tools": {
       "bg-removal": {
@@ -865,6 +866,30 @@
       "image-editor": {
         "name": "Image Editor",
         "description": "Add text with effects, emoji and stickers to a photo. Outline, shadow, glow, gradient and background box, filters, drag, resize and rotate, then download PNG or JPG."
+      },
+      "coffee-ratio-calculator": {
+        "name": "Coffee Ratio Calculator",
+        "description": "Work out coffee and water for V60, French press, AeroPress and espresso, then brew with a step-by-step timer."
+      },
+      "armenian-coffee": {
+        "name": "Armenian Coffee Guide",
+        "description": "How much water, coffee and sugar to put in the jazzve for any number of cups, with a timer for the foam rises."
+      },
+      "caffeine-tracker": {
+        "name": "Caffeine Tracker",
+        "description": "Log your coffee and tea and see how much caffeine is still in your body at bedtime, with a daily curve and a last-cup hint."
+      },
+      "coffee-cost-calculator": {
+        "name": "Coffee Cost Calculator",
+        "description": "Compare what your café coffee habit costs per month and per year with brewing the same cups at home."
+      },
+      "coffee-tasting-notes": {
+        "name": "Coffee Tasting Notes",
+        "description": "Score the coffees you try, pick flavors on a tasting wheel and keep a searchable journal in your browser."
+      },
+      "coffee-fortune": {
+        "name": "Coffee Cup Fortune",
+        "description": "Turn your cup over and get a playful coffee-ground reading, a nod to the Armenian tradition. Just for fun."
       }
     },
     "categoriesShort": {
@@ -883,7 +908,8 @@
       "schoolLearning": "Okul",
       "business": "İş",
       "gym": "Gym",
-      "career": "Career"
+      "career": "Career",
+      "coffee": "Coffee"
     }
   },
   "Tools": {
@@ -6360,6 +6386,515 @@
         "places": "Places",
         "symbols": "Symbols"
       }
+    },
+    "CoffeeRatio": {
+      "method": "Brew method",
+      "methods": {
+        "v60": "V60",
+        "frenchPress": "French press",
+        "aeropress": "AeroPress",
+        "espresso": "Espresso"
+      },
+      "amounts": "Amounts",
+      "coffee": "Coffee",
+      "water": "Water",
+      "waterHint": "Change either one, the other follows the ratio.",
+      "yield": "Yield in the cup",
+      "yieldHint": "Weigh the espresso in the cup, not the water.",
+      "g": "g",
+      "ml": "ml",
+      "ratio": "Ratio",
+      "ratioHint": {
+        "v60": "1:15 is stronger, 1:17 is lighter. Most pour-over recipes sit at 1:16.",
+        "frenchPress": "1:15 is a good start. Go to 1:12 for a bolder cup.",
+        "aeropress": "1:15 for a regular cup. Use 1:6 to 1:8 for a concentrate to top up with water or milk.",
+        "espresso": "1:2 is a classic shot. 1:1 to 1:1.5 is a ristretto, 1:3 is a lungo."
+      },
+      "timer": "Brew timer",
+      "start": "Start",
+      "pause": "Pause",
+      "resume": "Resume",
+      "reset": "Reset",
+      "timerHint": "Start the timer when the water first hits the coffee. It beeps at every step.",
+      "nextIn": "Next step in {time}",
+      "enjoy": "Done. Enjoy your coffee!",
+      "grind": "Grind",
+      "grinds": {
+        "fine": "Fine",
+        "mediumFine": "Medium-fine",
+        "medium": "Medium",
+        "coarse": "Coarse"
+      },
+      "temperature": "Water",
+      "brewTime": "Brew time",
+      "inCup": "In the cup",
+      "inCupApprox": "In the cup, approx.",
+      "recipe": "Step by step",
+      "steps": {
+        "bloom": "Bloom: pour {water} g of water, just enough to wet all the grounds, and wait.",
+        "pourTo": "Pour slowly in circles until the scale reads {water} g.",
+        "swirl": "Give the dripper a gentle swirl so the bed sits flat.",
+        "drawdownDone": "The water should have drained through. Remove the dripper and serve.",
+        "pourAll": "Pour all the water, {water} g, over the grounds.",
+        "stirLid": "Stir gently, put the lid on and leave it.",
+        "breakCrust": "Break the crust with a spoon and skim off the foam.",
+        "plunge": "Press the plunger slowly and pour right away so it doesn't keep brewing.",
+        "stirCap": "Stir 3 times, attach the cap with a wet filter.",
+        "press": "Press down slowly for about 30 seconds.",
+        "aeroDone": "Stop when you hear a hiss. Done.",
+        "startShot": "Start the shot.",
+        "firstDrops": "First drops should appear around now.",
+        "stopShot": "Stop the shot at about {water} g in the cup (25–30 seconds total)."
+      }
+    },
+    "ArmenianCoffee": {
+      "yourCoffee": "Your coffee",
+      "cups": "Cups",
+      "fewerCups": "Fewer cups",
+      "moreCups": "More cups",
+      "cupSize": "Cup size",
+      "sizes": {
+        "small": "Small, {ml} ml",
+        "standard": "Usual, {ml} ml",
+        "large": "Large, {ml} ml"
+      },
+      "strength": "Strength",
+      "strengths": {
+        "mild": "Mild",
+        "regular": "Regular",
+        "strong": "Strong"
+      },
+      "sugar": "Sugar",
+      "sweetness": {
+        "none": "Bitter",
+        "little": "A little",
+        "medium": "Medium",
+        "sweet": "Sweet"
+      },
+      "rises": "Foam rises",
+      "risesHint": "Two is the usual home way, three gives a thicker cup.",
+      "foamTimer": "Foam timer",
+      "timerIdle": "Press the button when you put the jazzve on low heat. Tap again each time the foam rises.",
+      "waitFirst": "On low heat the first rise usually comes between {from} and {to}. Don't walk away.",
+      "watchNow": "Watch closely, the foam is about to rise.",
+      "liftOff": "Lift the jazzve off the heat and let the foam settle for a few seconds.",
+      "backOnHeat": "Put it back on the heat and wait for rise {n}.",
+      "pourNow": "Spoon a little foam into each cup first, then pour slowly so the foam stays on top.",
+      "settling": "Let the grounds settle: {s} s",
+      "ready": "Ready. Anoush lini!",
+      "putOnHeat": "Put on the heat",
+      "foamRising": "Foam is rising ({n})",
+      "poured": "Poured",
+      "startOver": "Start over",
+      "riseAt": "Rise {n} at {time}",
+      "coldWater": "Cold water",
+      "waterSub": "{cups, plural, one {# cup} other {# cups}} and a splash",
+      "ml": "ml",
+      "g": "g",
+      "groundCoffee": "Coffee",
+      "tsp": "{n} tsp",
+      "sugarLabel": "Sugar",
+      "noSugar": "None",
+      "jazzve": "Jazzve size",
+      "jazzveSub": "Fill at most ⅔",
+      "howTo": "How to make it",
+      "steps": {
+        "water": "Pour cold water into the jazzve. Cold water gives the foam more time to form.",
+        "sugar": "Add the sugar and stir until it dissolves.",
+        "coffee": "Add the coffee on top. Stir once or twice, just until no dry powder is left.",
+        "heat": "Put it on the lowest heat. Don't stir from here on.",
+        "rise1": "When the foam rises to the neck, lift the jazzve off the heat before it boils over.",
+        "rise2": "Let it settle for a few seconds, then put it back and let it rise again.",
+        "rise3": "Do it one more time for a thicker cup.",
+        "pour": "Spoon foam into each cup first, then pour slowly from low down.",
+        "settle": "Wait about a minute for the grounds to sink before you drink. Leave the last sip, that's the grounds."
+      },
+      "tipsTitle": "Tips",
+      "tips": {
+        "grind": "Use coffee ground to a fine powder, finer than espresso. Ask for “Armenian” or “Turkish” grind.",
+        "sand": "On hot sand the heat is gentler and the foam rises slowly and evenly. Move the jazzve deeper into the sand to speed it up.",
+        "noBoil": "Never let it boil hard. Boiling breaks the foam and makes the coffee bitter.",
+        "water": "Serve with a glass of cold water.",
+        "cardamom": "For a twist, add a pinch of ground cardamom with the coffee."
+      },
+      "heapedTsp": "{n} heaped tsp"
+    },
+    "CaffeineTracker": {
+      "mg": "mg",
+      "now": "In your body now",
+      "atBedtime": "At bedtime, {time}",
+      "sleepOk": "Fine for sleep",
+      "sleepNotOk": "May keep you awake",
+      "today": "Today",
+      "ofLimit": "of {limit} mg a day",
+      "clearAfter": "Sleep-friendly after",
+      "alreadyClear": "Now",
+      "belowMg": "below {mg} mg",
+      "curve": "Caffeine through the day",
+      "curveHint": "Each drink peaks about 45 minutes after you finish it, then fades. The green line is your sleep level, the dashed blue line is bedtime.",
+      "lastCup": "One more filter coffee is fine until about {time}.",
+      "noMoreToday": "Another filter coffee today would still be in your system at bedtime.",
+      "addDrink": "Add a drink",
+      "when": "When",
+      "whenHint": "Leave empty for now. A time later than now counts as last night.",
+      "customMg": "Other amount",
+      "add": "Add",
+      "added": "Added: {drink}, {mg} mg",
+      "overLimit": "That's {limit} mg today, the usual daily maximum for healthy adults.",
+      "todayList": "Today's drinks",
+      "nothingYet": "Nothing logged today yet.",
+      "remove": "Remove",
+      "last7": "Last 7 days",
+      "weekdays": {
+        "0": "Su",
+        "1": "Mo",
+        "2": "Tu",
+        "3": "We",
+        "4": "Th",
+        "5": "Fr",
+        "6": "Sa"
+      },
+      "settings": "Settings",
+      "bedtime": "Bedtime",
+      "halfLife": "Caffeine half-life",
+      "hours": "{n} h",
+      "halfLifeHint": "Half of the caffeine is gone after this many hours. It's about 5 hours for most adults, longer during pregnancy or with some medicines, shorter for smokers.",
+      "sleepLevel": "Sleep level",
+      "disclaimer": "Caffeine amounts are typical averages, real drinks vary a lot. This is an estimate, not medical advice. Your log stays in this browser.",
+      "drinks": {
+        "armenianCoffee": "Armenian coffee",
+        "espresso": "Espresso",
+        "doubleEspresso": "Double espresso",
+        "americano": "Americano",
+        "cappuccino": "Cappuccino / latte",
+        "filter": "Filter coffee",
+        "instant": "Instant coffee",
+        "coldBrew": "Cold brew",
+        "blackTea": "Black tea",
+        "greenTea": "Green tea",
+        "cola": "Cola",
+        "energyDrink": "Energy drink",
+        "custom": "Other"
+      }
+    },
+    "CoffeeCost": {
+      "habit": "Your café habit",
+      "currency": "Currency",
+      "currencyAMD": "Armenian dram (֏)",
+      "currencyUSD": "US dollar ($)",
+      "currencyEUR": "Euro (€)",
+      "currencyRUB": "Russian ruble (₽)",
+      "cupsPerDay": "Cups a day",
+      "daysPerWeek": "Days a week",
+      "cafePrice": "Café price per cup",
+      "home": "Brewing at home",
+      "bagPrice": "Price of a bag of beans",
+      "bagGrams": "Bag weight",
+      "g": "g",
+      "gramsPerCup": "Coffee per cup",
+      "gramsPerCupHint": "About 15 g for a mug of filter coffee, 18 g for a double espresso, 7 g for Armenian coffee.",
+      "extras": "Extras per cup",
+      "extrasHint": "Milk, sugar, syrup, filters.",
+      "equipment": "Equipment",
+      "equipmentHint": "One-time cost of a grinder, machine or dripper. Put 0 if you already have one.",
+      "homeCup": "Home cup",
+      "vsCafe": "vs. {price} at the café",
+      "cafeMonth": "Café, per month",
+      "cupsMonth": "{n, plural, one {# cup} other {# cups}}",
+      "saveMonth": "Saved per month at home",
+      "breakEven": "Equipment pays off in",
+      "rightAway": "Right away",
+      "days": "{n, plural, one {# day} other {# days}}",
+      "cups": "{n, plural, one {# cup} other {# cups}}",
+      "noBreakEven": "Home isn't cheaper per cup",
+      "perYear": "Per year",
+      "cafeYear": "Café",
+      "homeYear": "Home",
+      "summarySave": "Brewing at home saves you {amount} in the first year, equipment included.",
+      "summaryLater": "The equipment eats the first year's saving, but after that you save about {amount} a year.",
+      "summaryCafeCheaper": "With these numbers the café is as cheap as home. Check the bag price and grams per cup."
+    },
+    "CoffeeTasting": {
+      "newTasting": "New tasting",
+      "export": "Export",
+      "import": "Import",
+      "theCoffee": "The coffee",
+      "name": "Coffee name",
+      "namePlaceholder": "e.g. Ethiopia Guji",
+      "roaster": "Roaster",
+      "origin": "Origin",
+      "originPlaceholder": "Country, region or farm",
+      "date": "Date",
+      "process": "Process",
+      "processes": {
+        "washed": "Washed",
+        "natural": "Natural",
+        "honey": "Honey",
+        "anaerobic": "Anaerobic",
+        "other": "Other"
+      },
+      "roast": "Roast",
+      "roasts": {
+        "light": "Light",
+        "medium": "Medium",
+        "mediumDark": "Medium-dark",
+        "dark": "Dark"
+      },
+      "method": "Brewed as",
+      "methods": {
+        "cupping": "Cupping",
+        "v60": "V60 / pour-over",
+        "frenchPress": "French press",
+        "aeropress": "AeroPress",
+        "espresso": "Espresso",
+        "armenian": "Armenian coffee",
+        "other": "Other"
+      },
+      "scoresTitle": "Scores",
+      "scoresHint": "0 is poor, 10 is outstanding. Trust your first impression.",
+      "scores": {
+        "aroma": "Aroma",
+        "flavor": "Flavor",
+        "acidity": "Acidity",
+        "body": "Body",
+        "sweetness": "Sweetness",
+        "aftertaste": "Aftertaste",
+        "balance": "Balance"
+      },
+      "overall": "Overall",
+      "flavorsTitle": "Flavor wheel",
+      "flavorsHint": "Start from the middle: is it fruity, nutty, roasted? Then tap the notes you taste on the outer ring.",
+      "noFlavors": "No flavors picked yet.",
+      "removeFlavor": "Remove {flavor}",
+      "notesTitle": "Notes",
+      "notesPlaceholder": "How did it change as it cooled? Would you buy it again?",
+      "cancel": "Cancel",
+      "save": "Save tasting",
+      "saved": "Tasting saved.",
+      "nameRequired": "Give the coffee a name first.",
+      "confirmDelete": "Delete this tasting? This can't be undone.",
+      "journal": "Tasting journal ({count})",
+      "sortBy": "Sort by",
+      "sortDate": "Newest first",
+      "sortScore": "Highest score",
+      "empty": "No tastings yet. Press “New tasting” after your next cup.",
+      "search": "Search by name, origin or flavor",
+      "edit": "Edit",
+      "delete": "Delete",
+      "imported": "Tastings imported: {count}",
+      "importFailed": "Couldn't read that file. Pick a JSON file exported from this tool.",
+      "storageFull": "Couldn't save, the browser's storage is full.",
+      "storageNote": "Your journal is saved only in this browser. Export it now and then as a backup.",
+      "families": {
+        "fruity": "Fruity",
+        "floral": "Floral",
+        "sweet": "Sweet",
+        "nutty": "Nutty, cocoa",
+        "spice": "Spices",
+        "roasted": "Roasted",
+        "green": "Green",
+        "fermented": "Fermented",
+        "other": "Other"
+      },
+      "notes": {
+        "berry": "Berry",
+        "citrus": "Citrus",
+        "stoneFruit": "Stone fruit",
+        "tropical": "Tropical",
+        "driedFruit": "Dried fruit",
+        "jasmine": "Jasmine",
+        "rose": "Rose",
+        "chamomile": "Chamomile",
+        "blackTea": "Black tea",
+        "honey": "Honey",
+        "caramel": "Caramel",
+        "brownSugar": "Brown sugar",
+        "vanilla": "Vanilla",
+        "almond": "Almond",
+        "hazelnut": "Hazelnut",
+        "peanut": "Peanut",
+        "milkChocolate": "Milk chocolate",
+        "darkChocolate": "Dark chocolate",
+        "cinnamon": "Cinnamon",
+        "clove": "Clove",
+        "cardamom": "Cardamom",
+        "pepper": "Pepper",
+        "toast": "Toast",
+        "cereal": "Cereal",
+        "smoky": "Smoky",
+        "tobacco": "Tobacco",
+        "herbal": "Herbal",
+        "hay": "Hay",
+        "vegetal": "Vegetal",
+        "oliveOil": "Olive oil",
+        "winey": "Winey",
+        "sourish": "Sour",
+        "boozy": "Boozy",
+        "fermented": "Fermented",
+        "earthy": "Earthy",
+        "woody": "Woody",
+        "papery": "Papery",
+        "medicinal": "Medicinal"
+      }
+    },
+    "CoffeeFortune": {
+      "before": "Before you read",
+      "name": "Your name",
+      "nameHint": "Optional, it just makes the reading more personal.",
+      "namePlaceholder": "e.g. Ani",
+      "topic": "What's on your mind?",
+      "topics": {
+        "general": "Everything",
+        "love": "Love",
+        "work": "Work",
+        "money": "Money",
+        "travel": "Travel"
+      },
+      "howItWorks": "Finish your coffee, make a wish, then turn the cup over onto the saucer. Let it cool and see what the grounds have drawn.",
+      "flip": "Make a wish and turn the cup",
+      "again": "Turn another cup",
+      "idle": "Your cup is waiting.",
+      "cooling": "Let the cup cool… {s}",
+      "tapSymbol": "Tap a shape in the cup to see what it means.",
+      "yourReading": "Your reading",
+      "copy": "Copy",
+      "copied": "Reading copied.",
+      "copyFailed": "Couldn't copy. Select the text and copy it by hand.",
+      "intro": "Let's see what your cup is saying.",
+      "introNamed": "{name}, let's see what your cup is saying.",
+      "moods": {
+        "bright": "The grounds are light and open, a good sign. Bright days are ahead.",
+        "calm": "The cup is calm and even. Things are settling into place.",
+        "busy": "The cup is full of lines and paths. Busy days are coming, but they lead somewhere good.",
+        "surprising": "The shapes are scattered all around. Expect a pleasant surprise."
+      },
+      "places": {
+        "rim": "Near the rim, very soon:",
+        "middle": "In the middle, in the coming weeks:",
+        "bottom": "At the bottom, further ahead:"
+      },
+      "topicLines": {
+        "general": "Overall, the cup says to trust your instincts this month.",
+        "love": "For your heart, the cup says to say the kind thing you've been holding back.",
+        "work": "For work, the cup says an idea you have now is worth sharing.",
+        "money": "For money, the cup says small savings will add up faster than you think.",
+        "travel": "For travel, the cup says pack light, the road is calling."
+      },
+      "wish": {
+        "yes": "Your wish: the saucer stuck to the cup. That means it will come true!",
+        "soon": "Your wish: the path to it is clear, it will come true sooner than you expect.",
+        "patience": "Your wish: it needs a little patience, but the cup doesn't say no."
+      },
+      "lucky": "Lucky number: {number}. Lucky day: {day}.",
+      "weekdays": {
+        "0": "Monday",
+        "1": "Tuesday",
+        "2": "Wednesday",
+        "3": "Thursday",
+        "4": "Friday",
+        "5": "Saturday",
+        "6": "Sunday"
+      },
+      "disclaimer": "Just for fun. The reading is picked at random and doesn't predict anything. Nothing you type leaves your browser.",
+      "symbols": {
+        "bird": {
+          "name": "A bird",
+          "meaning": "Good news is flying your way."
+        },
+        "fish": {
+          "name": "A fish",
+          "meaning": "Luck with money, maybe a small unexpected gain."
+        },
+        "ring": {
+          "name": "A ring",
+          "meaning": "A promise or a new bond, in love or friendship."
+        },
+        "road": {
+          "name": "A road",
+          "meaning": "A trip or a new direction is opening up."
+        },
+        "key": {
+          "name": "A key",
+          "meaning": "A door that was closed will open for you."
+        },
+        "heart": {
+          "name": "A heart",
+          "meaning": "Warm feelings, someone is thinking of you."
+        },
+        "mountain": {
+          "name": "A mountain",
+          "meaning": "A challenge you will climb over, and be proud of."
+        },
+        "tree": {
+          "name": "A tree",
+          "meaning": "Growth, good health and strong roots."
+        },
+        "moon": {
+          "name": "A moon",
+          "meaning": "A dream or a secret will soon make sense."
+        },
+        "sun": {
+          "name": "A sun",
+          "meaning": "Joy and success, your efforts will be seen."
+        },
+        "star": {
+          "name": "A star",
+          "meaning": "A wish is closer than it looks."
+        },
+        "house": {
+          "name": "A house",
+          "meaning": "Good things for your home and family."
+        },
+        "anchor": {
+          "name": "An anchor",
+          "meaning": "Stability, something in your life will settle down."
+        },
+        "horse": {
+          "name": "A horse",
+          "meaning": "Things will move fast, be ready to ride along."
+        },
+        "dog": {
+          "name": "A dog",
+          "meaning": "A loyal friend will be there when you need them."
+        },
+        "flower": {
+          "name": "A flower",
+          "meaning": "Happiness, and maybe a new romance."
+        },
+        "snake": {
+          "name": "A snake",
+          "meaning": "Be a little careful whom you trust this month."
+        },
+        "ladder": {
+          "name": "A ladder",
+          "meaning": "A step up, at work or in life."
+        },
+        "boat": {
+          "name": "A boat",
+          "meaning": "A change is coming, let it carry you."
+        },
+        "letter": {
+          "name": "An envelope",
+          "meaning": "A message you've been waiting for will arrive."
+        },
+        "eye": {
+          "name": "An eye",
+          "meaning": "Someone is watching over you, and you notice more than others."
+        },
+        "crown": {
+          "name": "A crown",
+          "meaning": "Recognition, people will see what you're worth."
+        },
+        "grapes": {
+          "name": "Grapes",
+          "meaning": "A celebration and a full table with friends."
+        },
+        "butterfly": {
+          "name": "A butterfly",
+          "meaning": "A change for the better, lightness after effort."
+        }
+      },
+      "symbolLine": "{place} {symbol}. {meaning}"
     }
   },
   "Blog": {

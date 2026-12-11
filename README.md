@@ -276,6 +276,15 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 
 - **Resume Builder**: Build a resume with live preview, three templates and PDF export that handles Armenian, Russian and English. Your data stays in your browser.
 
+### ☕ Coffee
+
+- **Coffee Ratio Calculator**: Work out coffee and water for V60, French press, AeroPress and espresso, then brew with a step-by-step timer.
+- **Armenian Coffee Guide**: How much water, coffee and sugar to put in the jazzve for any number of cups, with a timer for the foam rises.
+- **Caffeine Tracker**: Log your coffee and tea and see how much caffeine is still in your body at bedtime, with a daily curve and a last-cup hint.
+- **Coffee Cost Calculator**: Compare what your café coffee habit costs per month and per year with brewing the same cups at home.
+- **Coffee Tasting Notes**: Score the coffees you try, pick flavors on a tasting wheel and keep a searchable journal in your browser.
+- **Coffee Cup Fortune**: Turn your cup over and get a playful coffee-ground reading, a nod to the Armenian tradition. Just for fun.
+
 ## 🛠️ Tech Stack
 
 - **Framework**: Next.js 15 with App Router
