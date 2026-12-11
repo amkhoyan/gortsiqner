@@ -1,4 +1,6 @@
 import {
+  HourglassIcon,
+  FlameIcon,
   FileVideoIcon,
   ShuffleIcon,
   BrainIcon,
@@ -2069,6 +2071,86 @@ export const tools: ToolCategory[] = [
         creationDate: "2026-07-16",
         description:
           "Test controller buttons, sticks, triggers, and vibration for any USB or Bluetooth gamepad.",
+      },
+      {
+        name: "Armenian Word Guess",
+        href: "/tools/armenian-word-guess",
+        icon: SpellCheckIcon,
+        available: true,
+        order: 4,
+        creationDate: "2026-12-11",
+        description:
+          "Guess the five-letter Armenian word of the day in six tries, with an on-screen Armenian keyboard, practice rounds, stats and a shareable result grid.",
+      },
+      {
+        name: "Armenian Typing Test",
+        href: "/tools/armenian-typing-test",
+        icon: KeyboardIcon,
+        available: true,
+        order: 5,
+        creationDate: "2026-12-11",
+        description:
+          "Measure your Armenian typing speed and accuracy on real Armenian text, with a phonetic keyboard map that works even without an Armenian layout installed.",
+      },
+      {
+        name: "Nardi Score Keeper",
+        href: "/tools/nardi-score",
+        icon: DicesIcon,
+        available: true,
+        order: 6,
+        creationDate: "2026-12-11",
+        description:
+          "Keep score in long or short nardi: oyn, mars and koks points, matches to 3, 5 or 7, built-in dice and head-to-head records between friends.",
+      },
+      {
+        name: "Explain the Word",
+        href: "/tools/word-explain-game",
+        icon: HourglassIcon,
+        available: true,
+        order: 7,
+        creationDate: "2026-12-11",
+        description:
+          "Party word game with a round timer: split players into teams, explain the word on the card without saying it, and score as many as you can in Armenian, English or Russian.",
+      },
+      {
+        name: "Truth or Dare",
+        href: "/tools/truth-or-dare",
+        icon: FlameIcon,
+        available: true,
+        order: 8,
+        creationDate: "2026-12-11",
+        description:
+          "Truth or dare cards in Armenian, English and Russian, with a light and a bolder level, player turns and your own custom cards.",
+      },
+      {
+        name: "Photo Memory Game",
+        href: "/tools/photo-memory-game",
+        icon: BrainIcon,
+        available: true,
+        order: 9,
+        creationDate: "2026-12-11",
+        description:
+          "Memory match game made from your own photos: pick a grid, flip cards to find pairs, play solo against the clock or with a friend. Photos never leave your device.",
+      },
+      {
+        name: "Sliding Puzzle",
+        href: "/tools/sliding-puzzle",
+        icon: PuzzleIcon,
+        available: true,
+        order: 10,
+        creationDate: "2026-12-11",
+        description:
+          "Classic sliding tile puzzle in 3×3, 4×4 or 5×5, with numbers or your own photo, a move counter, timer and best scores.",
+      },
+      {
+        name: "Dice, Coin & Decision Wheel",
+        href: "/tools/dice-coin-wheel",
+        icon: CoinsIcon,
+        available: true,
+        order: 11,
+        creationDate: "2026-12-11",
+        description:
+          "Roll any dice from d4 to d100, flip a coin with streak stats, or spin a decision wheel with your own options or ready-made presets.",
       },
     ],
   },

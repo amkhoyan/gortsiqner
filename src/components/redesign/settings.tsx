@@ -45,6 +45,14 @@ const BACKUP_APP = "gortsiqner";
 /** localStorage keys that belong to a tool, by tool slug. */
 const KEY_TOOL: Record<string, string> = {
   bt_gym_workouts: "workout-tracker",
+  bt_games_word_guess: "armenian-word-guess",
+  bt_games_typing_hy: "armenian-typing-test",
+  bt_games_nardi: "nardi-score",
+  bt_games_word_explain: "word-explain-game",
+  bt_games_truth_dare: "truth-or-dare",
+  bt_games_memory: "photo-memory-game",
+  bt_games_sliding: "sliding-puzzle",
+  bt_games_dice_kit: "dice-coin-wheel",
   bt_career_resume: "resume-builder",
   bt_social_carousel: "carousel-maker",
   "todo-storage": "todo",
