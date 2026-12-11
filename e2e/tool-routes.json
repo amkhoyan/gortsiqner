@@ -588,6 +588,10 @@
     "href": "/tools/og-image-generator"
   },
   {
+    "name": "Carousel Maker",
+    "href": "/tools/carousel-maker"
+  },
+  {
     "name": "CSS Gradient Generator",
     "href": "/tools/css-gradient"
   },
@@ -712,6 +716,38 @@
     "href": "/tools/gamepad-tester"
   },
   {
+    "name": "Armenian Word Guess",
+    "href": "/tools/armenian-word-guess"
+  },
+  {
+    "name": "Armenian Typing Test",
+    "href": "/tools/armenian-typing-test"
+  },
+  {
+    "name": "Nardi Score Keeper",
+    "href": "/tools/nardi-score"
+  },
+  {
+    "name": "Explain the Word",
+    "href": "/tools/word-explain-game"
+  },
+  {
+    "name": "Truth or Dare",
+    "href": "/tools/truth-or-dare"
+  },
+  {
+    "name": "Photo Memory Game",
+    "href": "/tools/photo-memory-game"
+  },
+  {
+    "name": "Sliding Puzzle",
+    "href": "/tools/sliding-puzzle"
+  },
+  {
+    "name": "Dice, Coin & Decision Wheel",
+    "href": "/tools/dice-coin-wheel"
+  },
+  {
     "name": "Periodic Table",
     "href": "/tools/periodic-table"
   },
@@ -750,9 +786,5 @@
   {
     "name": "Resume Builder",
     "href": "/tools/resume-builder"
-  },
-  {
-    "name": "Carousel Maker",
-    "href": "/tools/carousel-maker"
   }
 ]

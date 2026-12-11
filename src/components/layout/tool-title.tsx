@@ -250,6 +250,15 @@ const HAS_OWN_H1 = new Set([
   "subtitle-cinema-player",
   // Gym: Workout Tracker ships directly on ToolShell.
   "workout-tracker",
+  // Games (2026-12-11) ship directly on ToolShell.
+  "armenian-word-guess",
+  "armenian-typing-test",
+  "nardi-score",
+  "word-explain-game",
+  "truth-or-dare",
+  "photo-memory-game",
+  "sliding-puzzle",
+  "dice-coin-wheel",
   // Five tools from the Jellykit research pass ship directly on ToolShell.
   "amount-in-words",
   "armenian-transliterator",
