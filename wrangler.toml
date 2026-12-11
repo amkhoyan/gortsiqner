@@ -19,4 +19,4 @@ ADMIN_TOKEN_SHA256 = "4f47ba21b49173cf7b03e2995a3166b91e7fdef6f48f9a13064635e86e
 # site (functions/_middleware.ts). Production (GitHub Pages) is not affected.
 # Safe to publish; the password is not in the repo. To change the login:
 #   printf %s "USER:NEW_PASSWORD" | shasum -a 256
-STAGE_AUTH_SHA256 = "4adb969aa61eae36977b3dc2d178113cc50cd478874a5e17d269f09f10e14528"
+STAGE_AUTH_SHA256 = "af3ab0298c87331d4333c57995f099916a8be2341c26492d09ef54e2bb7a7df8"
