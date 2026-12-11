@@ -588,6 +588,10 @@
     "href": "/tools/og-image-generator"
   },
   {
+    "name": "Carousel Maker",
+    "href": "/tools/carousel-maker"
+  },
+  {
     "name": "CSS Gradient Generator",
     "href": "/tools/css-gradient"
   },
@@ -752,7 +756,27 @@
     "href": "/tools/resume-builder"
   },
   {
-    "name": "Carousel Maker",
-    "href": "/tools/carousel-maker"
+    "name": "Coffee Ratio Calculator",
+    "href": "/tools/coffee-ratio-calculator"
+  },
+  {
+    "name": "Armenian Coffee Guide",
+    "href": "/tools/armenian-coffee"
+  },
+  {
+    "name": "Caffeine Tracker",
+    "href": "/tools/caffeine-tracker"
+  },
+  {
+    "name": "Coffee Cost Calculator",
+    "href": "/tools/coffee-cost-calculator"
+  },
+  {
+    "name": "Coffee Tasting Notes",
+    "href": "/tools/coffee-tasting-notes"
+  },
+  {
+    "name": "Coffee Cup Fortune",
+    "href": "/tools/coffee-fortune"
   }
 ]

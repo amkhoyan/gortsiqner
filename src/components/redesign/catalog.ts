@@ -22,6 +22,7 @@ import {
   BriefcaseIcon,
   DumbbellIcon,
   BriefcaseBusinessIcon,
+  CoffeeIcon,
   type LucideIcon,
 } from "lucide-react";
 import { tools, isHiddenVariant, type Tool } from "@/lib/tools-config";
@@ -53,6 +54,7 @@ export const SECTIONS: SectionDef[] = [
   { key: "business", categories: ["business"], icon: BriefcaseIcon, featured: "invoice", picks: ["expense-tracker"] },
   { key: "gym", categories: ["gym"], icon: DumbbellIcon, featured: "workout-tracker", picks: [] },
   { key: "career", categories: ["career"], icon: BriefcaseBusinessIcon, featured: "resume-builder", picks: [] },
+  { key: "coffee", categories: ["coffee"], icon: CoffeeIcon, featured: "coffee-ratio-calculator", picks: ["armenian-coffee", "caffeine-tracker", "coffee-cost-calculator", "coffee-fortune"] },
 ];
 
 export interface ToolEntry {

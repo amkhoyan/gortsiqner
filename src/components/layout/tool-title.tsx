@@ -250,6 +250,13 @@ const HAS_OWN_H1 = new Set([
   "subtitle-cinema-player",
   // Gym: Workout Tracker ships directly on ToolShell.
   "workout-tracker",
+  // Coffee tools ship directly on ToolShell.
+  "coffee-ratio-calculator",
+  "armenian-coffee",
+  "caffeine-tracker",
+  "coffee-cost-calculator",
+  "coffee-tasting-notes",
+  "coffee-fortune",
   // Five tools from the Jellykit research pass ship directly on ToolShell.
   "amount-in-words",
   "armenian-transliterator",
