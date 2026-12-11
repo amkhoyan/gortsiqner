@@ -1,5 +1,6 @@
 /**
- * Tool usage counter (Cloudflare Pages Function, stage only).
+ * Tool usage counter (Cloudflare Pages Function). Counts production visits only;
+ * stage, branch previews and dev are not tracked (POST returns 204, stores nothing).
  *
  * The minimum needed to see which tools people open, and nothing else:
  *
@@ -83,6 +84,8 @@ export async function onRequestPost({ request, env }: Ctx): Promise<Response> {
     return json({ ok: false, error: "invalid" }, 400);
   }
   const where = envOf(new URL(origin ?? request.url).hostname);
+  // Only production visits are counted; stage, previews and dev are not tracked.
+  if (where !== "prod") return json(null, 204);
   await env.FEEDBACK_DB.prepare(
     "INSERT INTO tool_opens (day, env, tool, opens) VALUES (strftime('%Y-%m-%d','now'), ?, ?, 1) " +
       "ON CONFLICT (day, env, tool) DO UPDATE SET opens = opens + 1"
