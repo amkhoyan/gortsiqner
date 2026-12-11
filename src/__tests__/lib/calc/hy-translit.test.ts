@@ -24,6 +24,7 @@ describe("hyToLatin", () => {
 describe("latinToHy", () => {
   it("converts chat Latin", () => {
     expect(latinToHy("barev")).toBe("բարև");
+    expect(latinToHy("du ev es")).toBe("դու և ես");
     expect(latinToHy("Yerevan")).toBe("Երևան");
     expect(latinToHy("vonc es")).toBe("ոնց ես");
     expect(latinToHy("hayer")).toBe("հայեր");

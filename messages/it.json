@@ -5900,7 +5900,7 @@
       "noCurrencyNote": "Without a currency the number is rounded to a whole number.",
       "options": "Options",
       "minorInWords": "Write luma, cents or kopecks in words too",
-      "sayOne": "Armenian: write «մեկ հարյուր», «մեկ հազար» (common in documents)",
+      "sayOne": "Armenian: write «մեկ հարյուր», «մեկ հազար» instead of «հարյուր», «հազար»",
       "capitalize": "Start with a capital letter",
       "withDigits": "Put the digits in front: 1 500,50 (…)",
       "lang": {
