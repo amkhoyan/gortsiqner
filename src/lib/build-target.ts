@@ -70,7 +70,9 @@ export const FEEDBACK_ENABLED = process.env.NEXT_PUBLIC_FEEDBACK_ENABLED === "1"
 export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
 
 /**
- * Anonymous per-tool open counter (functions/api/usage.ts). It lives next to
- * the feedback backend, so it is on exactly where feedback is (stage only).
+ * Anonymous per-tool open counter (functions/api/usage.ts). Off unless a build
+ * sets NEXT_PUBLIC_USAGE_STATS_ENABLED=1. Stage does not set it: visits to the
+ * (password-protected) stage site are not counted. The server also drops any
+ * count that does not come from production.
  */
-export const USAGE_STATS_ENABLED = FEEDBACK_ENABLED;
+export const USAGE_STATS_ENABLED = process.env.NEXT_PUBLIC_USAGE_STATS_ENABLED === "1";

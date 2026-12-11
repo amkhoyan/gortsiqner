@@ -10,6 +10,24 @@
 Stage is the integration branch for bigger changes (redesign and so on). It is
 `noindex`, has `robots.txt: Disallow: /` and shows a **STAGE** ribbon.
 
+## Login (HTTP Basic Auth)
+
+The whole stage project (stage.gortsiqner.xyz, gortsiqner-stage.pages.dev and
+every `<branch>.gortsiqner-stage.pages.dev` preview) asks for a username and
+password. `functions/_middleware.ts` checks them against `STAGE_AUTH_SHA256`
+in `wrangler.toml` (the SHA-256 of `user:password`; the password itself is not
+in the repo) and adds `X-Robots-Tag: noindex` to every response. Production is
+GitHub Pages, which ignores `functions/`, so it stays public.
+
+To change the login, put a new hash in `wrangler.toml` and push to `stage`:
+
+```bash
+printf %s "USER:NEW_PASSWORD" | shasum -a 256
+```
+
+Admin calls with `Authorization: Bearer <admin token>` to `/api/*` skip the
+Basic check, since those endpoints verify the admin token themselves.
+
 DNS for gortsiqner.xyz stays at GoDaddy; only the `stage` subdomain points at
 Cloudflare, so production and staging are untouched.
 
@@ -41,6 +59,12 @@ Manual deploy from a Mac (after `npx wrangler login`):
 ```bash
 npx wrangler pages deploy site --project-name=gortsiqner-stage --branch=stage
 ```
+
+## Usage counter
+
+Stage does not count tool opens. `functions/api/usage.ts` stores counts only
+for production origins, and the counter only runs in builds with
+`NEXT_PUBLIC_USAGE_STATS_ENABLED=1` (none set it today).
 
 ## Feedback (stage only)
 

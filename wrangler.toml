@@ -15,3 +15,8 @@ database_id = "b682cba3-1926-492f-96ed-886cb6af63a2"
 # Safe to publish; the token itself is not in the repo. To rotate:
 #   printf %s "NEW_TOKEN" | shasum -a 256
 ADMIN_TOKEN_SHA256 = "4f47ba21b49173cf7b03e2995a3166b91e7fdef6f48f9a13064635e86ec47f92"
+# SHA-256 of "user:password" for the Basic Auth that locks the whole stage
+# site (functions/_middleware.ts). Production (GitHub Pages) is not affected.
+# Safe to publish; the password is not in the repo. To change the login:
+#   printf %s "USER:NEW_PASSWORD" | shasum -a 256
+STAGE_AUTH_SHA256 = "af3ab0298c87331d4333c57995f099916a8be2341c26492d09ef54e2bb7a7df8"
