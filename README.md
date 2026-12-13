@@ -254,6 +254,14 @@ Two caveats worth stating plainly, since "everything is local" is the headline c
 - **Typing Test**: Measure your typing speed (WPM) and accuracy with optional mechanical keyboard click sounds.
 - **Keyboard Tester**: Test every key on your keyboard with a live visual layout, key history, and rollover check.
 - **Gamepad Tester**: Test controller buttons, sticks, triggers, and vibration for any USB or Bluetooth gamepad.
+- **Armenian Word Guess**: Guess the five-letter Armenian word of the day in six tries, with an on-screen Armenian keyboard, practice rounds, stats and a shareable result grid.
+- **Armenian Typing Test**: Measure your Armenian typing speed and accuracy on real Armenian text, with a phonetic keyboard map that works even without an Armenian layout installed.
+- **Nardi Score Keeper**: Keep score in long or short nardi: oyn, mars and koks points, matches to 3, 5 or 7, built-in dice and head-to-head records between friends.
+- **Explain the Word**: Party word game with a round timer: split players into teams, explain the word on the card without saying it, and score as many as you can in Armenian, English or Russian.
+- **Truth or Dare**: Truth or dare cards in Armenian, English and Russian, with a light and a bolder level, player turns and your own custom cards.
+- **Photo Memory Game**: Memory match game made from your own photos: pick a grid, flip cards to find pairs, play solo against the clock or with a friend. Photos never leave your device.
+- **Sliding Puzzle**: Classic sliding tile puzzle in 3×3, 4×4 or 5×5, with numbers or your own photo, a move counter, timer and best scores.
+- **Dice, Coin & Decision Wheel**: Roll any dice from d4 to d100, flip a coin with streak stats, or spin a decision wheel with your own options or ready-made presets.
 
 ### 🎓 School & Learning
 

@@ -27,15 +27,14 @@ describe("Landing — category filter store", () => {
   });
 
   it("filters the Popular grid to the store's active category", () => {
-    // testsGames held exactly one tool (Typing Test) pre-Wave-1; Task 3 added
-    // Keyboard Tester and Gamepad Tester to the category, so it now resolves
-    // to 3 — still a small, easy-to-assert category.
+    // testsGames: Typing Test, Keyboard Tester, Gamepad Tester, plus the eight
+    // games added on 2026-12-11 — 11 tools.
     useCategoryFilterStore.setState({ category: "testsGames" });
     render(<Landing />);
 
     const grid = getPopularGrid();
     const links = within(grid).getAllByRole("link");
-    expect(links).toHaveLength(3);
+    expect(links).toHaveLength(11);
     expect(within(grid).getByText("Typing Test")).toBeInTheDocument();
   });
 
@@ -46,6 +45,6 @@ describe("Landing — category filter store", () => {
     useCategoryFilterStore.setState({ category: "testsGames" });
     rerender(<Landing />);
 
-    expect(within(getPopularGrid()).getAllByRole("link")).toHaveLength(3);
+    expect(within(getPopularGrid()).getAllByRole("link")).toHaveLength(11);
   });
 });

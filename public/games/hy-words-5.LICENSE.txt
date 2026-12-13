@@ -1,0 +1,6 @@
+hy-words-5.txt: five-letter Armenian word forms (ու counted as one letter),
+expanded from the Armenian Hunspell dictionary as packaged in
+https://github.com/wooorm/dictionaries (dictionaries/hy).
+That dictionary is tri-licensed GPL 2.0 or later / LGPL 2.1 / MPL 1.1;
+it is used here under GPL (compatible with this project's AGPL-3.0).
+Used only as the list of accepted guesses in /tools/armenian-word-guess.
