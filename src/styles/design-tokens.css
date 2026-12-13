@@ -55,6 +55,7 @@
   --bt-cat-biz-bg: #f0f1e4;    --bt-cat-biz-fg: #77731c;
   --bt-cat-gym-bg: #f5ecfb;    --bt-cat-gym-fg: #8a3fb3;
   --bt-cat-career-bg: #e6f2f0; --bt-cat-career-fg: #0f766e;
+  --bt-cat-coffee-bg: #f6ede4; --bt-cat-coffee-fg: #8b4a1f;
 
 
   /* Redesign section colours (canvas "Gortsikner redesign"). */
@@ -73,6 +74,7 @@
   --rd-business-bg: #eeeedd; --rd-business-fg: #626018;
   --rd-gym-bg: #f5ecfb;      --rd-gym-fg: #8a3fb3;
   --rd-career-bg: #e6f2f0;   --rd-career-fg: #0f766e;
+  --rd-coffee-bg: #f6ede4;   --rd-coffee-fg: #8b4a1f;
 
   --bt-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --bt-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -121,6 +123,7 @@
   --bt-cat-biz-bg: rgba(119, 115, 28, 0.2);    --bt-cat-biz-fg: #b9b56a;
   --bt-cat-gym-bg: rgba(138, 63, 179, 0.22);   --bt-cat-gym-fg: #c79be0;
   --bt-cat-career-bg: rgba(15, 118, 110, 0.22); --bt-cat-career-fg: #6cc5bb;
+  --bt-cat-coffee-bg: rgba(196, 128, 80, 0.22); --bt-cat-coffee-fg: #d9a57c;
 
   --rd-image-bg: rgba(185, 169, 245, 0.16);   --rd-image-fg: #b9a9f5;
   --rd-file-bg: rgba(140, 201, 236, 0.16);    --rd-file-fg: #8cc9ec;
@@ -137,4 +140,5 @@
   --rd-business-bg: rgba(214, 211, 154, 0.16); --rd-business-fg: #d6d39a;
   --rd-gym-bg: rgba(199, 155, 224, 0.16);   --rd-gym-fg: #c79be0;
   --rd-career-bg: rgba(108, 197, 187, 0.16); --rd-career-fg: #6cc5bb;
+  --rd-coffee-bg: rgba(217, 165, 124, 0.16); --rd-coffee-fg: #d9a57c;
 }

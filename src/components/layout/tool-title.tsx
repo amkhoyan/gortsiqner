@@ -259,6 +259,13 @@ const HAS_OWN_H1 = new Set([
   "photo-memory-game",
   "sliding-puzzle",
   "dice-coin-wheel",
+  // Coffee tools ship directly on ToolShell.
+  "coffee-ratio-calculator",
+  "armenian-coffee",
+  "caffeine-tracker",
+  "coffee-cost-calculator",
+  "coffee-tasting-notes",
+  "coffee-fortune",
   // Five tools from the Jellykit research pass ship directly on ToolShell.
   "amount-in-words",
   "armenian-transliterator",

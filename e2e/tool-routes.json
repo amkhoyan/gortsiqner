@@ -786,5 +786,29 @@
   {
     "name": "Resume Builder",
     "href": "/tools/resume-builder"
+  },
+  {
+    "name": "Coffee Ratio Calculator",
+    "href": "/tools/coffee-ratio-calculator"
+  },
+  {
+    "name": "Armenian Coffee Guide",
+    "href": "/tools/armenian-coffee"
+  },
+  {
+    "name": "Caffeine Tracker",
+    "href": "/tools/caffeine-tracker"
+  },
+  {
+    "name": "Coffee Cost Calculator",
+    "href": "/tools/coffee-cost-calculator"
+  },
+  {
+    "name": "Coffee Tasting Notes",
+    "href": "/tools/coffee-tasting-notes"
+  },
+  {
+    "name": "Coffee Cup Fortune",
+    "href": "/tools/coffee-fortune"
   }
 ]

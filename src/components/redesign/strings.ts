@@ -212,6 +212,7 @@ const hy: Dict = {
     business: "Բիզնես",
     gym: "Մարզասրահ",
     career: "Կարիերա",
+    coffee: "Սուրճ",
   },
 };
 
@@ -365,6 +366,7 @@ const en: Dict = {
     business: "Business",
     gym: "Gym",
     career: "Career",
+    coffee: "Coffee",
   },
 };
 
@@ -476,6 +478,7 @@ const ru: Dict = {
     business: "Бизнес",
     gym: "Спортзал",
     career: "Карьера",
+    coffee: "Кофе",
   },
 };
 
