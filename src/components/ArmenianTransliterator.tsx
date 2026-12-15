@@ -90,7 +90,7 @@ export default function ArmenianTransliterator() {
         </SettingsCard>
 
         <OutputPanel text={output} title={t("output")} copySuccessMessage={t("copied")} filename="transliteration.txt">
-          <p className="whitespace-pre-wrap break-words text-base leading-relaxed" data-testid="translit-output">
+          <p className="whitespace-pre-wrap break-words p-3.5 text-base leading-relaxed" data-testid="translit-output">
             {output || <span className="text-muted-foreground">{t("empty")}</span>}
           </p>
         </OutputPanel>

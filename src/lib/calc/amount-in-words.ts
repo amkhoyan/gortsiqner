@@ -74,20 +74,25 @@ function hyBelow1000(n: number, sayOne: boolean): string {
 }
 
 /**
- * Armenian words for a whole number. With `sayOne` (the usual style in
- * financial documents) 100 and 1000 read "մեկ հարյուր", "մեկ հազար";
- * without it, "հարյուր", "հազար".
+ * Armenian words for a whole number. Standard Armenian says "հարյուր",
+ * "հազար" for 100 and 1000; with `sayOne` they read "մեկ հարյուր",
+ * "մեկ հազար", which some document templates ask for. Millions and up
+ * always take "մեկ", and so does everything after them.
  */
-export function hyNumber(n: number, sayOne = true): string {
+export function hyNumber(n: number, sayOne = false): string {
   if (n === 0) return "զրո";
   const groups = toGroups(n);
   const parts: string[] = [];
+  // After a million or more, «մեկ» comes back: «մեկ միլիոն մեկ հազար»,
+  // not «մեկ միլիոն հազար».
+  let one = sayOne;
   for (let i = groups.length - 1; i >= 0; i--) {
     const g = groups[i];
     if (g === 0) continue;
-    if (i === 0) parts.push(hyBelow1000(g, sayOne));
-    else if (g === 1 && i === 1 && !sayOne) parts.push(HY_SCALES[i]);
-    else parts.push(`${hyBelow1000(g, sayOne)} ${HY_SCALES[i]}`);
+    if (i === 0) parts.push(hyBelow1000(g, one));
+    else if (g === 1 && i === 1 && !one) parts.push(HY_SCALES[i]);
+    else parts.push(`${hyBelow1000(g, one)} ${HY_SCALES[i]}`);
+    if (i >= 2) one = true;
   }
   return parts.join(" ");
 }
@@ -193,7 +198,7 @@ function toGroups(n: number): number[] {
   return groups.length ? groups : [0];
 }
 
-export function numberInWords(n: number, lang: WordsLang, sayOne = true): string {
+export function numberInWords(n: number, lang: WordsLang, sayOne = false): string {
   if (lang === "hy") return hyNumber(n, sayOne);
   if (lang === "ru") return ruNumber(n);
   return enNumber(n);
@@ -246,12 +251,12 @@ function cap(s: string): string {
 
 /**
  * Money amount in words, e.g. (hy, AMD) 1500.5 →
- * "Մեկ հազար հինգ հարյուր ՀՀ դրամ 50 լումա".
+ * "Հազար հինգ հարյուր ՀՀ դրամ 50 լումա".
  * With currency "none" the whole part is spelled and decimals are dropped
  * (rounded to the nearest whole number).
  */
 export function amountInWords(amount: number, opts: AmountOptions): string {
-  const { lang, currency, minorInWords = false, sayOne = true, capitalize = true } = opts;
+  const { lang, currency, minorInWords = false, sayOne = false, capitalize = true } = opts;
   if (!Number.isFinite(amount) || amount < 0 || amount > MAX_AMOUNT) throw new RangeError("out of range");
   let out: string;
   if (currency === "none") {
