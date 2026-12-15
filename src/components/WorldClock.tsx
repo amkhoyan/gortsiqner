@@ -1,218 +1,237 @@
 "use client";
 
-import { useState, useEffect, useCallback, useMemo } from "react";
-import { useTranslations } from "next-intl";
-import { useLanguageStore } from "@/store/language-store";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
-import { Sun, Moon, Copy, X, ArrowUpDown, Plus } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { ArrowUpDown, Copy, Moon, RotateCcw, Search, Sun, Briefcase, X, MapPin } from "lucide-react";
 import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Slider } from "@/components/ui/slider";
 import { ToolShell } from "@/components/template/tool-shell";
 import { ControlStat } from "@/components/template/controls-bar";
+import { ModePicker } from "@/components/shared/ModePicker";
+import { DEFAULT_CITY_IDS } from "@/lib/world-time/cities";
+import {
+  alignedHours,
+  cityName,
+  dayDelta,
+  flagEmoji,
+  formatDiff,
+  formatOffset,
+  hourKind,
+  offsetMinutes,
+  placeKeyForZone,
+  resolvePlace,
+  searchPlaces,
+  startOfZonedDay,
+  supportedZones,
+  zoneLabel,
+  zonedParts,
+  type HourKind,
+  type Place,
+} from "@/lib/world-time/time";
+import { HY_COUNTRIES, hyRelativeDay, hyShortDate, intlHasArmenian } from "@/lib/world-time/hy";
 
-interface CityConfig {
-  id: string;
-  city: string;
-  country: string;
-  flag: string;
-  timezone: string;
+const SLUG = "world-clock";
+export const STORAGE_KEY = "bt_world_time";
+const PLAN_RANGE = 24 * 60; // minutes either side of now
+const STEP = 15;
+
+interface Saved {
+  places: string[];
+  hour12: boolean;
 }
 
-const DEFAULT_CITIES: CityConfig[] = [
-  { id: "new-york", city: "New York", country: "United States", flag: "🇺🇸", timezone: "America/New_York" },
-  { id: "london", city: "London", country: "United Kingdom", flag: "🇬🇧", timezone: "Europe/London" },
-  { id: "paris", city: "Paris", country: "France", flag: "🇫🇷", timezone: "Europe/Paris" },
-  { id: "dubai", city: "Dubai", country: "UAE", flag: "🇦🇪", timezone: "Asia/Dubai" },
-  { id: "tokyo", city: "Tokyo", country: "Japan", flag: "🇯🇵", timezone: "Asia/Tokyo" },
-  { id: "sydney", city: "Sydney", country: "Australia", flag: "🇦🇺", timezone: "Australia/Sydney" },
-];
-
-const ALL_TIMEZONES: CityConfig[] = [
-  ...DEFAULT_CITIES,
-  { id: "los-angeles", city: "Los Angeles", country: "United States", flag: "🇺🇸", timezone: "America/Los_Angeles" },
-  { id: "chicago", city: "Chicago", country: "United States", flag: "🇺🇸", timezone: "America/Chicago" },
-  { id: "toronto", city: "Toronto", country: "Canada", flag: "🇨🇦", timezone: "America/Toronto" },
-  { id: "singapore", city: "Singapore", country: "Singapore", flag: "🇸🇬", timezone: "Asia/Singapore" },
-  { id: "hong-kong", city: "Hong Kong", country: "China", flag: "🇭🇰", timezone: "Asia/Hong_Kong" },
-  { id: "berlin", city: "Berlin", country: "Germany", flag: "🇩🇪", timezone: "Europe/Berlin" },
-  { id: "madrid", city: "Madrid", country: "Spain", flag: "🇪🇸", timezone: "Europe/Madrid" },
-  { id: "moscow", city: "Moscow", country: "Russia", flag: "🇷🇺", timezone: "Europe/Moscow" },
-  { id: "istanbul", city: "Istanbul", country: "Turkey", flag: "🇹🇷", timezone: "Europe/Istanbul" },
-  { id: "cairo", city: "Cairo", country: "Egypt", flag: "🇪🇬", timezone: "Africa/Cairo" },
-  { id: "johannesburg", city: "Johannesburg", country: "South Africa", flag: "🇿🇦", timezone: "Africa/Johannesburg" },
-  { id: "mumbai", city: "Mumbai", country: "India", flag: "🇮🇳", timezone: "Asia/Kolkata" },
-  { id: "bangkok", city: "Bangkok", country: "Thailand", flag: "🇹🇭", timezone: "Asia/Bangkok" },
-  { id: "seoul", city: "Seoul", country: "South Korea", flag: "🇰🇷", timezone: "Asia/Seoul" },
-  { id: "shanghai", city: "Shanghai", country: "China", flag: "🇨🇳", timezone: "Asia/Shanghai" },
-  { id: "auckland", city: "Auckland", country: "New Zealand", flag: "🇳🇿", timezone: "Pacific/Auckland" },
-  { id: "sao-paulo", city: "Sao Paulo", country: "Brazil", flag: "🇧🇷", timezone: "America/Sao_Paulo" },
-  { id: "mexico-city", city: "Mexico City", country: "Mexico", flag: "🇲🇽", timezone: "America/Mexico_City" },
-  { id: "riyadh", city: "Riyadh", country: "Saudi Arabia", flag: "🇸🇦", timezone: "Asia/Riyadh" },
-  { id: "karachi", city: "Karachi", country: "Pakistan", flag: "🇵🇰", timezone: "Asia/Karachi" },
-];
-
-interface ClockData {
-  time: string;
-  date: string;
-  dayOfWeek: string;
-  ampm: string;
-  utcOffset: string;
-  utcOffsetMinutes: number;
-  isDaytime: boolean;
-  isBusinessHours: boolean;
+function intlLocale(locale: string): string {
+  return locale.startsWith("hy") ? "hy-AM" : locale;
 }
 
-function getClockData(timezone: string, locale = "en"): ClockData {
-  const now = new Date();
-  // Use Latin numerals for Arabic to keep time digits readable
-  const timeLocale = locale === "ar" ? "ar-u-nu-latn" : "en-US";
-  const dateLocale = locale === "ar" ? "ar-SA" : "en-US";
-
-  const timeParts = new Intl.DateTimeFormat(timeLocale, {
-    timeZone: timezone, hour: "numeric", minute: "2-digit", second: "2-digit", hour12: true,
-  }).formatToParts(now);
-
-  const dateParts = new Intl.DateTimeFormat(dateLocale, {
-    timeZone: timezone, weekday: "short", month: "short", day: "numeric",
-  }).formatToParts(now);
-
-  const hours24Parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: timezone, hour: "numeric", hour12: false,
-  }).formatToParts(now);
-
-  const get = (parts: Intl.DateTimeFormatPart[], type: string) =>
-    parts.find((p) => p.type === type)?.value ?? "";
-
-  const hourStr = get(timeParts, "hour");
-  const minuteStr = get(timeParts, "minute");
-  const secondStr = get(timeParts, "second");
-  const ampm = get(timeParts, "dayPeriod").toUpperCase();
-  const hours24Raw = get(hours24Parts, "hour");
-  const hours24 = parseInt(hours24Raw === "24" ? "0" : hours24Raw, 10);
-  const dayOfWeek = get(dateParts, "weekday");
-  const month = get(dateParts, "month");
-  const day = get(dateParts, "day");
-
-  const offsetFormatter = new Intl.DateTimeFormat("en-US", {
-    timeZone: timezone, timeZoneName: "shortOffset",
-  });
-  const offsetStr = offsetFormatter.formatToParts(now).find((p) => p.type === "timeZoneName")?.value ?? "UTC";
-
-  let utcOffsetMinutes = 0;
-  const offsetMatch = offsetStr.match(/GMT([+-])(\d+)(?::(\d+))?/);
-  if (offsetMatch) {
-    const sign = offsetMatch[1] === "+" ? 1 : -1;
-    const hrs = parseInt(offsetMatch[2], 10);
-    const mins = parseInt(offsetMatch[3] ?? "0", 10);
-    utcOffsetMinutes = sign * (hrs * 60 + mins);
+function loadSaved(): Partial<Saved> {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? (JSON.parse(raw) as Partial<Saved>) : {};
+  } catch {
+    return {};
   }
-
-  return {
-    time: `${String(hourStr).padStart(2, "0")}:${minuteStr}:${secondStr}`,
-    date: `${month} ${day}`,
-    dayOfWeek,
-    ampm,
-    utcOffset: offsetStr.replace("GMT", "UTC"),
-    utcOffsetMinutes,
-    isDaytime: hours24 >= 6 && hours24 < 20,
-    isBusinessHours: hours24 >= 8 && hours24 < 18,
-  };
 }
 
-function formatDiff(diffMinutes: number): string {
-  if (diffMinutes === 0) return "local";
-  const sign = diffMinutes > 0 ? "+" : "-";
-  const abs = Math.abs(diffMinutes);
-  const h = Math.floor(abs / 60);
-  const m = abs % 60;
-  return m === 0 ? `${sign}${h}h` : `${sign}${h}h ${m}m`;
-}
+const KIND_CELL: Record<HourKind, string> = {
+  work: "bg-emerald-500/70 dark:bg-emerald-500/60",
+  day: "bg-amber-300/60 dark:bg-amber-400/40",
+  night: "bg-indigo-500/25 dark:bg-indigo-400/25",
+};
 
 export default function WorldClock() {
   const t = useTranslations("Tools.WorldClock");
   const tc = useTranslations("ToolsConfig");
-  const { locale } = useLanguageStore();
-  const [cities, setCities] = useState<CityConfig[]>(DEFAULT_CITIES);
-  const [clockDataMap, setClockDataMap] = useState<Record<string, ClockData>>({});
+  const appLocale = useLocale();
+  const locale = intlLocale(appLocale);
+  // Chromium has no Armenian ICU data; fill in dates and countries ourselves there.
+  const hyFallback = useMemo(() => appLocale.startsWith("hy") && !intlHasArmenian(), [appLocale]);
+
+  const [now, setNow] = useState<Date | null>(null);
+  const [localTz, setLocalTz] = useState("UTC");
+  const [keys, setKeys] = useState<string[]>([]);
+  const [hour12, setHour12] = useState(false);
+  const [planOffset, setPlanOffset] = useState(0);
   const [sortByOffset, setSortByOffset] = useState(false);
-  const [selectedTz, setSelectedTz] = useState<string>("");
+  const [query, setQuery] = useState("");
+  const [zones, setZones] = useState<string[]>([]);
+  const loaded = useRef(false);
 
-  const localOffsetMinutes = useMemo(() => -new Date().getTimezoneOffset(), []);
-
-  const updateClocks = useCallback(() => {
-    const map: Record<string, ClockData> = {};
-    cities.forEach((c) => {
-      try { map[c.id] = getClockData(c.timezone, locale); } catch {}
-    });
-    setClockDataMap(map);
-  }, [cities, locale]);
+  // Everything depends on the visitor's clock and storage, so start after mount.
+  useEffect(() => {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+    setLocalTz(tz);
+    setZones(supportedZones());
+    const saved = loadSaved();
+    const savedKeys = (saved.places ?? []).filter((k) => resolvePlace(k));
+    if (savedKeys.length) setKeys(savedKeys);
+    else {
+      const own = placeKeyForZone(tz);
+      setKeys([own, ...DEFAULT_CITY_IDS.filter((k) => k !== own)]);
+    }
+    setHour12(typeof saved.hour12 === "boolean" ? saved.hour12 : appLocale === "en");
+    loaded.current = true;
+    setNow(new Date());
+    const id = setInterval(() => setNow(new Date()), 1000);
+    return () => clearInterval(id);
+  }, [appLocale]);
 
   useEffect(() => {
-    updateClocks();
-    const id = setInterval(updateClocks, 1000);
-    return () => clearInterval(id);
-  }, [updateClocks]);
-
-  const handleRemove = useCallback((id: string) => {
-    setCities((prev) => prev.filter((c) => c.id !== id));
-  }, []);
-
-  const handleAddCity = (tzId: string) => {
-    const found = ALL_TIMEZONES.find((tz) => tz.id === tzId);
-    if (!found) return;
-    const cityName = t(`cities.${found.id}` as any);
-    if (cities.some((c) => c.id === found.id)) {
-      toast.info(t("alreadyDisplayed", { city: cityName }));
-      return;
+    if (!loaded.current) return;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ places: keys, hour12 } satisfies Saved));
+    } catch {
+      /* private mode: keep working without saving */
     }
-    setCities((prev) => [...prev, found]);
-    setSelectedTz("");
-    toast.success(t("added", { city: cityName }));
-  };
+  }, [keys, hour12]);
 
-  const availableToAdd = useMemo(
-    () => ALL_TIMEZONES.filter((tz) => !cities.some((c) => c.id === tz.id)),
-    [cities]
+  const at = useMemo(() => (now ? new Date(now.getTime() + planOffset * 60000) : null), [now, planOffset]);
+
+  const places = useMemo(() => keys.map(resolvePlace).filter((p): p is Place => p !== null), [keys]);
+
+  const regionNames = useMemo(() => {
+    try {
+      return new Intl.DisplayNames([locale, "en"], { type: "region" });
+    } catch {
+      return null;
+    }
+  }, [locale]);
+
+  const nameOf = useCallback(
+    (p: { city?: Place["city"]; tz: string }) => {
+      if (!p.city) return zoneLabel(p.tz);
+      if (appLocale.startsWith("hy") || appLocale.startsWith("ru") || appLocale === "en") return cityName(p.city, appLocale);
+      const key = `cities.${p.city.id}`;
+      return t.has(key as never) ? t(key as never) : p.city.en;
+    },
+    [appLocale, t],
   );
 
-  const displayCities = useMemo(() => {
-    if (!sortByOffset) return cities;
-    return [...cities].sort((a, b) => {
-      const aOff = clockDataMap[a.id]?.utcOffsetMinutes ?? 0;
-      const bOff = clockDataMap[b.id]?.utcOffsetMinutes ?? 0;
-      return aOff - bOff;
-    });
-  }, [cities, clockDataMap, sortByOffset]);
+  const subOf = useCallback(
+    (p: { city?: Place["city"]; tz: string }) => {
+      if (!p.city) return p.tz.replace(/_/g, " ");
+      if (hyFallback) return HY_COUNTRIES[p.city.cc] ?? p.city.cc;
+      return regionNames?.of(p.city.cc) ?? p.city.cc;
+    },
+    [regionNames, hyFallback],
+  );
+
+  const fmt = useMemo(() => {
+    const opts = (tz: string): Intl.DateTimeFormatOptions => ({ timeZone: tz, hour: "numeric", minute: "2-digit", hour12 });
+    const cache = new Map<string, { time: Intl.DateTimeFormat; date: Intl.DateTimeFormat }>();
+    return (tz: string) => {
+      let f = cache.get(tz);
+      if (!f) {
+        f = {
+          time: new Intl.DateTimeFormat(locale, opts(tz)),
+          date: new Intl.DateTimeFormat(locale, { timeZone: tz, weekday: "short", day: "numeric", month: "short" }),
+        };
+        cache.set(tz, f);
+      }
+      return f;
+    };
+  }, [locale, hour12]);
+
+  const relDay = useMemo(() => {
+    if (hyFallback) return hyRelativeDay;
+    const rtf = new Intl.RelativeTimeFormat(locale, { numeric: "auto" });
+    return (delta: number) => rtf.format(delta, "day");
+  }, [locale, hyFallback]);
+  const dateText = useCallback(
+    (tz: string, d: Date) => (hyFallback ? hyShortDate(tz, d) : fmt(tz).date.format(d)),
+    [hyFallback, fmt],
+  );
+
+  const displayPlaces = useMemo(() => {
+    if (!sortByOffset || !at) return places;
+    return [...places].sort((a, b) => offsetMinutes(a.tz, at) - offsetMinutes(b.tz, at));
+  }, [places, sortByOffset, at]);
+
+  const hits = useMemo(() => searchPlaces(query, zones), [query, zones]);
+
+  const addPlace = (key: string, label: string) => {
+    setQuery("");
+    if (keys.includes(key)) {
+      toast.info(t("alreadyDisplayed", { city: label }));
+      return;
+    }
+    setKeys((prev) => [...prev, key]);
+    toast.success(t("added", { city: label }));
+  };
+
+  const lineFor = (p: Place, d: Date) => {
+    const f = fmt(p.tz);
+    return `${nameOf(p)}: ${f.time.format(d)}, ${dateText(p.tz, d)} (${formatOffset(offsetMinutes(p.tz, d))})`;
+  };
+
+  const copy = async (text: string, ok: string) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      toast.success(ok);
+    } catch {
+      toast.error(t("failedCopy"));
+    }
+  };
+
+  const localOffset = at ? offsetMinutes(localTz, at) : 0;
+  const dayStart = at ? startOfZonedDay(localTz, at).getTime() : 0;
+  const plannedColumn = at ? Math.floor((at.getTime() - dayStart) / 3600000) : -1;
+
+  const pickHour = (i: number) => {
+    if (!now) return;
+    const target = dayStart + i * 3600000;
+    const diff = (target - now.getTime()) / 60000;
+    setPlanOffset(Math.max(-PLAN_RANGE, Math.min(PLAN_RANGE, diff)));
+  };
+
+  const planText = (() => {
+    if (planOffset === 0) return t("planNow");
+    const sign = planOffset > 0 ? "+" : "-";
+    const abs = Math.round(Math.abs(planOffset));
+    const h = Math.floor(abs / 60);
+    const m = abs % 60;
+    return t("planShift", { shift: `${sign}${h}${m ? `:${String(m).padStart(2, "0")}` : ""}` });
+  })();
 
   return (
     <ToolShell
-      slug="world-clock"
+      slug={SLUG}
       title={tc("tools.world-clock.name")}
       sub={tc("tools.world-clock.description")}
       width="wide"
       controls={
         <>
-          <Select value={selectedTz} onValueChange={handleAddCity}>
-            <SelectTrigger className="w-52 h-9">
-              <Plus className="w-4 h-4 me-1 shrink-0" />
-              <SelectValue placeholder={t("addCity")} />
-            </SelectTrigger>
-            <SelectContent className="max-h-72">
-              {availableToAdd.map((tz) => (
-                <SelectItem key={tz.id} value={tz.id}>
-                  {tz.flag} {t(`cities.${tz.id}` as any)}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+          <ModePicker
+            aria-label={t("clockFormat")}
+            value={hour12 ? "12" : "24"}
+            onChange={(v) => setHour12(v === "12")}
+            options={[
+              { value: "24", label: t("hour24") },
+              { value: "12", label: t("hour12") },
+            ]}
+          />
           <Button
             variant={sortByOffset ? "default" : "outline"}
             size="sm"
@@ -221,79 +240,227 @@ export default function WorldClock() {
           >
             <ArrowUpDown className="w-3.5 h-3.5" /> {t("sortByUTC")}
           </Button>
-          <ControlStat>{t("citiesCount", { count: cities.length })}</ControlStat>
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-9 gap-1.5"
+            disabled={!at || places.length === 0}
+            onClick={() => at && copy(places.map((p) => lineFor(p, at)).join("\n"), t("copiedAll"))}
+          >
+            <Copy className="w-3.5 h-3.5" /> {t("copyAll")}
+          </Button>
+          <ControlStat>{t("citiesCount", { count: places.length })}</ControlStat>
         </>
       }
     >
       <div className="max-w-5xl mx-auto space-y-6">
+        {/* Add a city */}
+        <div className="relative">
+          <Search className="absolute start-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
+          <Input
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && hits[0]) addPlace(hits[0].key, nameOf(hits[0]));
+              if (e.key === "Escape") setQuery("");
+            }}
+            placeholder={t("searchPlaceholder")}
+            aria-label={t("searchPlaceholder")}
+            className="ps-9 h-11"
+            data-testid="world-time-search"
+          />
+          {query.trim() && (
+            <div className="absolute z-20 mt-1 w-full rounded-md border bg-popover shadow-md max-h-80 overflow-auto" role="listbox">
+              {hits.length === 0 ? (
+                <div className="px-3 py-2 text-sm text-muted-foreground">{t("noResults", { query: query.trim() })}</div>
+              ) : (
+                hits.map((h) => {
+                  const label = nameOf(h);
+                  return (
+                    <button
+                      key={h.key}
+                      type="button"
+                      role="option"
+                      aria-selected={false}
+                      className="flex w-full items-center gap-2 px-3 py-2 text-start text-sm hover:bg-accent focus:bg-accent focus:outline-none"
+                      onClick={() => addPlace(h.key, label)}
+                    >
+                      <span className="text-lg leading-none">{h.city ? flagEmoji(h.city.cc) : "🌐"}</span>
+                      <span className="font-medium">{label}</span>
+                      <span className="text-muted-foreground truncate">{subOf(h)}</span>
+                      {at && (
+                        <span className="ms-auto font-mono tabular-nums text-muted-foreground" dir="ltr">
+                          {fmt(h.tz).time.format(at)}
+                        </span>
+                      )}
+                    </button>
+                  );
+                })
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* Time planner */}
+        <div className="rounded-lg border p-4 space-y-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-sm font-medium">{t("planLabel")}</span>
+            <span className={`text-sm tabular-nums ${planOffset ? "text-primary font-medium" : "text-muted-foreground"}`} dir="auto">
+              {planText}
+            </span>
+            {planOffset !== 0 && (
+              <Button variant="ghost" size="sm" className="h-7 gap-1 ms-auto" onClick={() => setPlanOffset(0)}>
+                <RotateCcw className="w-3.5 h-3.5" /> {t("now")}
+              </Button>
+            )}
+          </div>
+          <Slider
+            min={-PLAN_RANGE}
+            max={PLAN_RANGE}
+            step={STEP}
+            value={[planOffset]}
+            onValueChange={([v]) => setPlanOffset(v)}
+            aria-label={t("planLabel")}
+            dir="ltr"
+          />
+          <p className="text-xs text-muted-foreground">{t("planHint")}</p>
+        </div>
+
+        {places.length === 0 && <p className="text-sm text-muted-foreground text-center py-8">{t("empty")}</p>}
+
+        {/* Clocks */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {displayCities.map((city) => {
-            const data = clockDataMap[city.id];
-            if (!data) return null;
-            const diff = data.utcOffsetMinutes - localOffsetMinutes;
-            return (
-              <Card key={city.id} className="relative group overflow-hidden">
-                <CardContent className="pt-4 pb-4">
-                  <div className="flex items-start justify-between mb-3">
-                    <div className="flex items-center gap-2">
-                      <span className="text-2xl leading-none">{city.flag}</span>
-                      <div>
-                        <div className="font-semibold text-sm leading-tight">{t(`cities.${city.id}` as any)}</div>
-                        <div className="text-xs text-muted-foreground">{t(`countries.${city.country}` as any)}</div>
+          {at &&
+            displayPlaces.map((p) => {
+              const off = offsetMinutes(p.tz, at);
+              const diff = off - localOffset;
+              const delta = dayDelta(p.tz, localTz, at);
+              const kind = hourKind(zonedParts(p.tz, at).hour);
+              const label = nameOf(p);
+              const f = fmt(p.tz);
+              const isLocal = p.tz === localTz;
+              return (
+                <div key={p.key} className="group relative rounded-lg border bg-card p-4" data-testid="world-time-card">
+                  <div className="flex items-start justify-between gap-2 mb-3">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span className="text-2xl leading-none">{p.city ? flagEmoji(p.city.cc) : "🌐"}</span>
+                      <div className="min-w-0">
+                        <div className="font-semibold text-sm leading-tight truncate flex items-center gap-1">
+                          {label}
+                          {isLocal && <MapPin className="w-3 h-3 text-primary shrink-0" aria-label={t("yourTime")} />}
+                        </div>
+                        <div className="text-xs text-muted-foreground truncate">{subOf(p)}</div>
                       </div>
                     </div>
-                    <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <div className="flex items-center gap-0.5 sm:opacity-0 sm:group-hover:opacity-100 sm:focus-within:opacity-100 transition-opacity">
                       <Button
-                        variant="ghost" size="icon" className="h-7 w-7"
-                        onClick={async () => {
-                          const cityName = t(`cities.${city.id}` as any);
-                          try {
-                            await navigator.clipboard.writeText(`${cityName}: ${data.time} ${data.ampm} (${data.utcOffset}) — ${data.dayOfWeek}, ${data.date}`);
-                            toast.success(t("copiedCity", { city: cityName }));
-                          } catch { toast.error(t("failedCopy")); }
-                        }}
+                        variant="ghost"
+                        size="icon"
+                        className="h-7 w-7"
+                        aria-label={t("copiedCity", { city: label })}
+                        onClick={() => copy(lineFor(p, at), t("copiedCity", { city: label }))}
                       >
                         <Copy className="w-3.5 h-3.5" />
                       </Button>
                       <Button
-                        variant="ghost" size="icon" className="h-7 w-7 text-muted-foreground hover:text-destructive"
-                        onClick={() => handleRemove(city.id)}
+                        variant="ghost"
+                        size="icon"
+                        className="h-7 w-7 text-muted-foreground hover:text-destructive"
+                        aria-label={t("remove", { city: label })}
+                        onClick={() => setKeys((prev) => prev.filter((k) => k !== p.key))}
                       >
                         <X className="w-3.5 h-3.5" />
                       </Button>
                     </div>
                   </div>
 
-                  <div className="flex items-baseline gap-2 mb-2">
-                    <span dir="ltr" className="text-3xl font-mono font-bold tracking-tight tabular-nums">{data.time}</span>
-                    <span className="text-sm font-medium text-muted-foreground">{data.ampm}</span>
+                  <div className="flex items-baseline gap-2 mb-1">
+                    <span dir="ltr" className="text-3xl font-mono font-bold tracking-tight tabular-nums">
+                      {f.time.format(at)}
+                    </span>
                     <span className="ms-auto">
-                      {data.isDaytime ? <Sun className="w-5 h-5 text-amber-400" /> : <Moon className="w-5 h-5 text-indigo-400" />}
+                      {kind === "work" ? (
+                        <Briefcase className="w-5 h-5 text-emerald-600 dark:text-emerald-400" aria-label={t("legendWork")} />
+                      ) : kind === "day" ? (
+                        <Sun className="w-5 h-5 text-amber-400" aria-label={t("legendDay")} />
+                      ) : (
+                        <Moon className="w-5 h-5 text-indigo-400" aria-label={t("legendNight")} />
+                      )}
                     </span>
                   </div>
 
-                  <div className="text-sm text-muted-foreground mb-3">{data.dayOfWeek}, {data.date}</div>
-
-                  <div className="flex flex-wrap gap-1.5">
-                    <Badge variant="secondary" className="text-xs font-mono" dir="ltr">{data.utcOffset}</Badge>
-                    <Badge variant="secondary" className={`text-xs ${diff === 0 ? "bg-primary/10 text-primary" : "text-muted-foreground"}`} dir="ltr">
-                      {formatDiff(diff)}
-                    </Badge>
-                    <Badge variant="secondary" className={`text-xs ${data.isBusinessHours ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400" : "text-muted-foreground"}`}>
-                      {data.isBusinessHours ? t("businessHours") : t("offHours")}
-                    </Badge>
+                  <div className="text-sm text-muted-foreground mb-3">
+                    {dateText(p.tz, at)}
+                    {delta !== 0 && <span className="ms-1 font-medium text-foreground">· {relDay(delta)}</span>}
                   </div>
-                </CardContent>
-              </Card>
-            );
-          })}
+
+                  <div className="flex flex-wrap gap-1.5 text-xs">
+                    <span className="rounded bg-secondary px-1.5 py-0.5 font-mono" dir="ltr">
+                      {formatOffset(off)}
+                    </span>
+                    <span className={`rounded px-1.5 py-0.5 ${diff === 0 ? "bg-primary/10 text-primary" : "bg-secondary text-muted-foreground"}`}>
+                      {diff === 0
+                        ? t("diffSame")
+                        : diff > 0
+                          ? t("diffAhead", { hours: formatDiff(diff).slice(1) })
+                          : t("diffBehind", { hours: formatDiff(diff).slice(1) })}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
         </div>
 
-        <div className="flex flex-wrap gap-4 text-xs text-muted-foreground pt-2">
-          <span className="flex items-center gap-1.5"><Sun className="w-3.5 h-3.5 text-amber-400" /> {t("dayLabel")}</span>
-          <span className="flex items-center gap-1.5"><Moon className="w-3.5 h-3.5 text-indigo-400" /> {t("nightLabel")}</span>
-          <span className="flex items-center gap-1.5"><span className="inline-block w-2 h-2 rounded-full bg-emerald-500" /> {t("businessLabel")}</span>
-        </div>
+        {/* Day overview: the visitor's day, hour by hour, in each city */}
+        {at && places.length > 0 && (
+          <div className="rounded-lg border p-4 space-y-3">
+            <div>
+              <div className="text-sm font-medium">{t("dayOverview")}</div>
+              <p className="text-xs text-muted-foreground">{t("dayOverviewHint")}</p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full border-separate border-spacing-0.5 text-[11px]" dir="ltr">
+                <tbody>
+                  {[{ key: "__you", tz: localTz } as Place, ...displayPlaces.filter((p) => p.tz !== localTz)].map((p) => {
+                    const cells = alignedHours(p.tz, localTz, at);
+                    return (
+                      <tr key={p.key}>
+                        <th scope="row" className="pe-2 text-start font-medium whitespace-nowrap max-w-32 truncate" dir="auto">
+                          {p.key === "__you" ? t("yourTime") : nameOf(p)}
+                        </th>
+                        {cells.map((c, i) => (
+                          <td key={i} className="p-0">
+                            <button
+                              type="button"
+                              onClick={() => pickHour(i)}
+                              title={`${String(c.hour).padStart(2, "0")}:${String(c.minute).padStart(2, "0")}`}
+                              className={`block h-7 w-full min-w-6 rounded-sm tabular-nums ${KIND_CELL[c.kind]} ${
+                                i === plannedColumn ? "ring-2 ring-primary" : ""
+                              } ${c.newDay ? "border-s-2 border-foreground/50" : ""}`}
+                            >
+                              {c.minute ? `${c.hour}½` : c.hour}
+                            </button>
+                          </td>
+                        ))}
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+            <div className="flex flex-wrap gap-4 text-xs text-muted-foreground">
+              <span className="flex items-center gap-1.5">
+                <span className={`inline-block w-3 h-3 rounded-sm ${KIND_CELL.work}`} /> {t("legendWork")}
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className={`inline-block w-3 h-3 rounded-sm ${KIND_CELL.day}`} /> {t("legendDay")}
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className={`inline-block w-3 h-3 rounded-sm ${KIND_CELL.night}`} /> {t("legendNight")}
+              </span>
+            </div>
+          </div>
+        )}
       </div>
     </ToolShell>
   );

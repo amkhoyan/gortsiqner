@@ -60,6 +60,7 @@ const KEY_TOOL: Record<string, string> = {
   bt_coffee_cost: "coffee-cost-calculator",
   bt_coffee_tasting: "coffee-tasting-notes",
   bt_social_carousel: "carousel-maker",
+  bt_world_time: "world-clock",
   "todo-storage": "todo",
   "expense-store": "expense-tracker",
   "invoice-storage": "invoice",
